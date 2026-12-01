@@ -45,16 +45,16 @@ What the register already shows:
 | 9 | Student portal | Describe-first RMS form: categories auto-filled with confidence and a reason; top 3 when unsure | | Done: categories fill in as the student types; asks for the building when needed; manual dropdowns and triage as fallbacks |
 | 10 | Staff console | Department queue with one-click "Not my department" that moves the request to the suggested desk | | Done: shows the next desk before the click, never returns a request to a desk that had it, logs every move |
 | **D** | **Smarter routing** | | | |
-| 11 | ML classifier (v1) | TF-IDF + logistic regression; accuracy vs rules vs students' own picks | | To do |
+| 11 | ML classifier (v1) | TF-IDF + logistic regression; accuracy vs rules vs students' own picks | | Done: `backend/ml_router.py`, trained on route cards only. Test half 89% top-1 / 96% top-3 (rules 83% / 94%); real requests 81% (rules 65%). Combined with rules for confidence: at 75%+ it was right 34 of 34 (`analysis/evaluate_engines.py`) |
 | 12 | Semantic matcher (v2) | Sentence-embedding matcher for new phrasing and Hinglish; three-engine comparison | | To do |
-| 13 | Claude fallback (v3) | Claude only for low-confidence requests, with personal details masked; cascade accuracy and cost | API key, if Claude is used | Early prototype: wired into the v0 API for requests below 45%, with masking; not yet measured |
-| 14 | Urgency and deadlines | Deadline and priority detection, due-by time, escalation timer; "placement drive tomorrow" demo | | To do |
-| 15 | Learning loop | Staff corrections retrain the model; accuracy before vs after | | To do |
+| 13 | Claude fallback (v3) | Claude only for low-confidence requests, with personal details masked; cascade accuracy and cost | API key, if Claude is used | Done: Azure AI Foundry model (`backend/foundry_fallback.py`) for requests below 75% confidence, called once typing pauses, masked, limited to real topics, capped per hour. Accuracy not yet measured on a live key |
+| 14 | Urgency and deadlines | Deadline and priority detection, due-by time, escalation timer; "placement drive tomorrow" demo | | Done: `backend/urgency.py` reads deadlines and safety words; priority, due date and a respond-by timer; queues sorted by urgency, overdue flagged |
+| 15 | Learning loop | Staff corrections retrain the model; accuracy before vs after | | Done (first version): staff moves are sent to the AI as worked examples; retraining the ML classifier on them waits for real volume |
 | **E** | **Prove it and ship** | | | |
-| 16 | Analytics dashboard | Misroute rate, forwards and days to close by department | | To do |
+| 16 | Analytics dashboard | Misroute rate, forwards and days to close by department | | Done: Dashboard view: auto-routed share, forwards, overdue, priority, engine used, time to resolve, per-desk table |
 | 17 | Instant answers (stretch) | Information questions answered from circulars before a ticket is filed | Circulars and notices as PDF or text | To do |
 | 18 | Evaluation | Replay of the test set, plus 10–15 students trying the old vs new form; estimated days saved | 10–15 students for a 15-minute test | To do |
-| 19 | Hardening and deployment | Personal-data masking, student and staff logins, tests, a hosted demo link | Hosting choice | To do |
+| 19 | Hardening and deployment | Personal-data masking, student and staff logins, tests, a hosted demo link | Render free tier (`render.yaml`) | In progress: one Render service runs API + site; IST times; logins not added (demo is open) |
 | 20 | Final report and demo | Report, poster, 2-minute demo video, presentation | Presenting | To do |
 
 ## How we measure success

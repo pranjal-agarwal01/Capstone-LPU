@@ -89,3 +89,14 @@ Build the survey form by pasting `survey/create_form.gs` into a new project at h
 ## Next steps
 
 See [ROADMAP.md](ROADMAP.md) for the 20-part plan and where each part stands.
+
+## Live demo on Render
+
+One free Render service builds the React site and runs the API, which serves the site. Anyone with the link can file requests, act as any desk, and see the dashboard.
+
+1. Push this repository to GitHub (a private repository is fine).
+2. In Render: **New → Blueprint**, pick the repository. Render reads `render.yaml`.
+3. When asked, fill in `FOUNDRY_ENDPOINT`, `FOUNDRY_API_KEY` and `FOUNDRY_DEPLOYMENT` from your Azure AI Foundry deployment. Without them the app still runs, with rules + ML only.
+4. Open the `onrender.com` link. The free tier sleeps after 15 minutes idle, so the first visit takes about 30 seconds. Demo requests are cleared when the service restarts.
+
+Locally, put the same three values in `backend/.env` (see `backend/.env.example`), then run `npm --prefix frontend run build` and `uvicorn app:app --port 8000` from `backend/`, and open http://localhost:8000.

@@ -1,0 +1,1006 @@
+{
+  "category_types": {
+    "Academic and Administrative Issues": {
+      "masters": 21,
+      "categories": 95,
+      "sub_categories": 468,
+      "per_master": [
+        {
+          "master": "Academics",
+          "categories": 3,
+          "sub_categories": 22
+        },
+        {
+          "master": "Administrative Office(Students)",
+          "categories": 1,
+          "sub_categories": 1
+        },
+        {
+          "master": "Admissions",
+          "categories": 1,
+          "sub_categories": 14
+        },
+        {
+          "master": "Division of Research and Development",
+          "categories": 1,
+          "sub_categories": 6
+        },
+        {
+          "master": "Examination",
+          "categories": 1,
+          "sub_categories": 14
+        },
+        {
+          "master": "External Agency Scholarships and Credit Card Schemes",
+          "categories": 1,
+          "sub_categories": 4
+        },
+        {
+          "master": "Fee and Accounts",
+          "categories": 2,
+          "sub_categories": 14
+        },
+        {
+          "master": "International Affairs",
+          "categories": 1,
+          "sub_categories": 0
+        },
+        {
+          "master": "IT-Network/Internet/Wi-fi/UMS",
+          "categories": 1,
+          "sub_categories": 9
+        },
+        {
+          "master": "Library",
+          "categories": 13,
+          "sub_categories": 52
+        },
+        {
+          "master": "PEP (Centre for Professional Enhancement)",
+          "categories": 8,
+          "sub_categories": 12
+        },
+        {
+          "master": "Ph.D - Centre for Research Degree Programmes",
+          "categories": 1,
+          "sub_categories": 10
+        },
+        {
+          "master": "Ph.D - Research Degree Evaluation Cell",
+          "categories": 1,
+          "sub_categories": 10
+        },
+        {
+          "master": "Placements (Career Services)",
+          "categories": 13,
+          "sub_categories": 14
+        },
+        {
+          "master": "Records and Certificates",
+          "categories": 1,
+          "sub_categories": 5
+        },
+        {
+          "master": "Residential Services",
+          "categories": 22,
+          "sub_categories": 174
+        },
+        {
+          "master": "Security and Safety",
+          "categories": 4,
+          "sub_categories": 32
+        },
+        {
+          "master": "Student Relationship (DSR)",
+          "categories": 5,
+          "sub_categories": 9
+        },
+        {
+          "master": "Student Services",
+          "categories": 5,
+          "sub_categories": 26
+        },
+        {
+          "master": "Student Welfare (DSW)",
+          "categories": 9,
+          "sub_categories": 39
+        },
+        {
+          "master": "Uniform",
+          "categories": 1,
+          "sub_categories": 1
+        }
+      ]
+    },
+    "Maintenance / Electrical Complaints": {
+      "masters": 1,
+      "categories": 19,
+      "sub_categories": 69,
+      "per_master": [
+        {
+          "master": "Maintenance / Electrical",
+          "categories": 19,
+          "sub_categories": 69
+        }
+      ]
+    }
+  },
+  "sub_categories": 537,
+  "desks": 126,
+  "sub_categories_per_desk": {
+    "D03": 62,
+    "D49": 39,
+    "D102": 28,
+    "D39": 10,
+    "D85": 8,
+    "D99": 8,
+    "D100": 8,
+    "D101": 8,
+    "D50": 7,
+    "D77": 7,
+    "D78": 7,
+    "D79": 7,
+    "D80": 7,
+    "D81": 7,
+    "D82": 7,
+    "D83": 7,
+    "D84": 7,
+    "D86": 7,
+    "D87": 7,
+    "D88": 7,
+    "D89": 7,
+    "D90": 7,
+    "D91": 7,
+    "D92": 7,
+    "D97": 7,
+    "D98": 7,
+    "D126": 6,
+    "D01": 5,
+    "D109": 5,
+    "D120": 5,
+    "D124": 5,
+    "D38": 4,
+    "D107": 4,
+    "D119": 4,
+    "D06": 3,
+    "D12": 3,
+    "D30": 3,
+    "D55": 3,
+    "D62": 3,
+    "D103": 3,
+    "D105": 3,
+    "D115": 3,
+    "D122": 3,
+    "D125": 3,
+    "D02": 2,
+    "D09": 2,
+    "D15": 2,
+    "D18": 2,
+    "D20": 2,
+    "D24": 2,
+    "D31": 2,
+    "D40": 2,
+    "D43": 2,
+    "D44": 2,
+    "D63": 2,
+    "D64": 2,
+    "D65": 2,
+    "D68": 2,
+    "D70": 2,
+    "D72": 2,
+    "D73": 2,
+    "D75": 2,
+    "D95": 2,
+    "D108": 2,
+    "D111": 2,
+    "D04": 1,
+    "D05": 1,
+    "D07": 1,
+    "D08": 1,
+    "D10": 1,
+    "D11": 1,
+    "D13": 1,
+    "D14": 1,
+    "D16": 1,
+    "D17": 1,
+    "D19": 1,
+    "D21": 1,
+    "D22": 1,
+    "D23": 1,
+    "D25": 1,
+    "D26": 1,
+    "D27": 1,
+    "D28": 1,
+    "D29": 1,
+    "D32": 1,
+    "D33": 1,
+    "D34": 1,
+    "D35": 1,
+    "D36": 1,
+    "D37": 1,
+    "D41": 1,
+    "D45": 1,
+    "D46": 1,
+    "D47": 1,
+    "D48": 1,
+    "D51": 1,
+    "D52": 1,
+    "D53": 1,
+    "D54": 1,
+    "D56": 1,
+    "D57": 1,
+    "D58": 1,
+    "D59": 1,
+    "D60": 1,
+    "D61": 1,
+    "D66": 1,
+    "D67": 1,
+    "D69": 1,
+    "D71": 1,
+    "D74": 1,
+    "D76": 1,
+    "D93": 1,
+    "D94": 1,
+    "D96": 1,
+    "D104": 1,
+    "D106": 1,
+    "D110": 1,
+    "D112": 1,
+    "D113": 1,
+    "D114": 1,
+    "D116": 1,
+    "D117": 1,
+    "D118": 1,
+    "D121": 1,
+    "D123": 1,
+    "D42": 1
+  },
+  "categories_split_across_desks": [
+    {
+      "master": "Academics",
+      "category": "Academics Concerns",
+      "desks": 11
+    },
+    {
+      "master": "Admissions",
+      "category": "Admissions",
+      "desks": 11
+    },
+    {
+      "master": "Examination",
+      "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+      "desks": 11
+    },
+    {
+      "master": "Ph.D - Centre for Research Degree Programmes",
+      "category": "Ph.D - Centre for Research Degree Programmes",
+      "desks": 8
+    },
+    {
+      "master": "IT-Network/Internet/Wi-fi/UMS",
+      "category": "IT-Network/Internet/Wi-fi/UMS",
+      "desks": 7
+    },
+    {
+      "master": "Student Services",
+      "category": "Vendor and Contractor Management",
+      "desks": 6
+    },
+    {
+      "master": "Division of Research and Development",
+      "category": "Division of Research and Development",
+      "desks": 5
+    },
+    {
+      "master": "Ph.D - Research Degree Evaluation Cell",
+      "category": "Ph.D - Research Degree Evaluation Cell",
+      "desks": 5
+    },
+    {
+      "master": "Residential Services",
+      "category": "Residential Services (Hostel Allotment/Transfer)",
+      "desks": 5
+    },
+    {
+      "master": "Fee and Accounts",
+      "category": "Academic Fee",
+      "desks": 4
+    },
+    {
+      "master": "Records and Certificates",
+      "category": "Records and Certificates",
+      "desks": 4
+    },
+    {
+      "master": "Student Services",
+      "category": "Health Services",
+      "desks": 3
+    },
+    {
+      "master": "Student Welfare (DSW)",
+      "category": "Community Service Cell",
+      "desks": 3
+    },
+    {
+      "master": "Fee and Accounts",
+      "category": "Residential Fee",
+      "desks": 2
+    },
+    {
+      "master": "Library",
+      "category": "Central Library(Block 37)",
+      "desks": 2
+    },
+    {
+      "master": "Library",
+      "category": "Library of Mittal School of Business(Block-14)",
+      "desks": 2
+    },
+    {
+      "master": "Library",
+      "category": "Library of Education(Block-18)",
+      "desks": 2
+    },
+    {
+      "master": "Library",
+      "category": "Library of School of Law(Block-20)",
+      "desks": 2
+    },
+    {
+      "master": "Library",
+      "category": "LIT (Pharmacy) Library(Block-4)",
+      "desks": 2
+    },
+    {
+      "master": "Library",
+      "category": "Library of Architecture and Design(Block-6)",
+      "desks": 2
+    },
+    {
+      "master": "Library",
+      "category": "Department of Pharmaceutical Sciences Library(Block-7)",
+      "desks": 2
+    },
+    {
+      "master": "Library",
+      "category": "Library of Hotel Management and Tourism(Block-15B)",
+      "desks": 2
+    },
+    {
+      "master": "Library",
+      "category": "Library of Mechanical/Civil/Poly(Block-57A)",
+      "desks": 2
+    },
+    {
+      "master": "Library",
+      "category": "Library of Fashion Design(Block-1)",
+      "desks": 2
+    },
+    {
+      "master": "Library",
+      "category": "Library of Physical Education(Block-18)",
+      "desks": 2
+    },
+    {
+      "master": "Library",
+      "category": "Library of Agriculture(Block-57A)",
+      "desks": 2
+    },
+    {
+      "master": "Library",
+      "category": "School of Allied Medical Sciences Library(Block-4)",
+      "desks": 2
+    },
+    {
+      "master": "PEP (Centre for Professional Enhancement)",
+      "category": "Academic Benefit",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Boys Apartment",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Staff Apartment",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Boys Hostel-01",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Boys Hostel-02",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Boys Hostel-03",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Boys Hostel-04",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Boys Hostel-05",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Boys Hostel-06",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Girls Hostel-07",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Girls Hostel-01",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Girls Hostel-02",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Girls Hostel-03",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Girls Hostel-04",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Girls Hostel-05",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Girls Hostel-06",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Girls Studios-12",
+      "desks": 2
+    },
+    {
+      "master": "Residential Services",
+      "category": "Girls Studios 11",
+      "desks": 2
+    },
+    {
+      "master": "Security and Safety",
+      "category": "Sector-1 (Building 1 to 12 And 18 to 23)",
+      "desks": 2
+    },
+    {
+      "master": "Security and Safety",
+      "category": "Sector- 2 (Building 13 to 16 And 25 to 39)",
+      "desks": 2
+    },
+    {
+      "master": "Security and Safety",
+      "category": "Sector- 3 (Building 40 to 51)",
+      "desks": 2
+    },
+    {
+      "master": "Security and Safety",
+      "category": "Sector- 4 (Building 52 to 58)",
+      "desks": 2
+    },
+    {
+      "master": "Student Services",
+      "category": "Transport Services",
+      "desks": 2
+    },
+    {
+      "master": "Student Services",
+      "category": "House Keeping",
+      "desks": 2
+    },
+    {
+      "master": "Student Services",
+      "category": "Alumni Cell",
+      "desks": 2
+    },
+    {
+      "master": "Student Welfare (DSW)",
+      "category": "Department of Cultural Affairs",
+      "desks": 2
+    },
+    {
+      "master": "Student Welfare (DSW)",
+      "category": "Department of Sports",
+      "desks": 2
+    },
+    {
+      "master": "Student Welfare (DSW)",
+      "category": "Student Entrepreneurship Cell",
+      "desks": 2
+    },
+    {
+      "master": "Student Welfare (DSW)",
+      "category": "Student Organization Cell",
+      "desks": 2
+    },
+    {
+      "master": "Student Welfare (DSW)",
+      "category": "Y-TV Cell",
+      "desks": 2
+    },
+    {
+      "master": "Student Welfare (DSW)",
+      "category": "Department of Youth Capital",
+      "desks": 2
+    },
+    {
+      "master": "Student Welfare (DSW)",
+      "category": "Student Entertainment And Event Management Cell",
+      "desks": 2
+    },
+    {
+      "master": "Student Welfare (DSW)",
+      "category": "Student Reserch And Project Cell",
+      "desks": 2
+    }
+  ],
+  "catch_all_options": [
+    "aai/admissions/admissions/any-other-issue",
+    "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/internet-access-speed-any-other",
+    "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-software-issue-any-other",
+    "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/wi-fi-signals-connectivity-any-other",
+    "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/any-other-ph-d-queries",
+    "aai/residential-services/boys-apartment/any-other-issue",
+    "aai/residential-services/staff-apartment/any-other-issue",
+    "aai/residential-services/boys-hostel-01/any-other-issue",
+    "aai/residential-services/boys-hostel-02/any-other-issue",
+    "aai/residential-services/boys-hostel-03/any-other-issue",
+    "aai/residential-services/boys-hostel-04/any-other-issue",
+    "aai/residential-services/boys-hostel-05/any-other-issue",
+    "aai/residential-services/boys-hostel-06/any-other-issue",
+    "aai/residential-services/boys-hostel-07/any-other-issue",
+    "aai/residential-services/girls-hostel-07/any-other-issue",
+    "aai/residential-services/girls-hostel-01/any-other-issue",
+    "aai/residential-services/girls-hostel-02/any-other-issue",
+    "aai/residential-services/girls-hostel-03/any-other-issue",
+    "aai/residential-services/girls-hostel-04/any-other-issue",
+    "aai/residential-services/girls-hostel-05/any-other-issue",
+    "aai/residential-services/girls-hostel-06/any-other-issue",
+    "aai/residential-services/residential-services-hostel-allotment-transfer/any-other-issue",
+    "aai/residential-services/girls-studios-12/any-other-issue",
+    "aai/residential-services/girls-studios-11/any-other-issue",
+    "aai/residential-services/boys-studios-11/any-other-issue",
+    "aai/residential-services/boys-studios-12/any-other-issue",
+    "aai/residential-services/boys-studios-13/any-other-issue",
+    "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/any-other-issue",
+    "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/any-other-issue",
+    "aai/security-and-safety/sector-3-building-40-to-51/any-other-issue",
+    "aai/security-and-safety/sector-4-building-52-to-58/any-other-issue",
+    "aai/student-services/health-services/any-other-issue"
+  ],
+  "repeated_sub_category_names": {
+    "behaviour of staff": [
+      "Academics > Academics Concerns",
+      "Administrative Office(Students) > Concerns related to Faculty/Staff",
+      "Admissions > Admissions",
+      "Examination > Results/Seating Plan/UMC/Reappear/Improvement Registration",
+      "Fee and Accounts > Academic Fee",
+      "Fee and Accounts > Residential Fee",
+      "IT-Network/Internet/Wi-fi/UMS > IT-Network/Internet/Wi-fi/UMS",
+      "Library > Central Library(Block 37)",
+      "Library > Library of Mittal School of Business(Block-14)",
+      "Library > Library of Education(Block-18)",
+      "Library > Library of School of Law(Block-20)",
+      "Library > LIT (Pharmacy) Library(Block-4)",
+      "Library > Library of Architecture and Design(Block-6)",
+      "Library > Department of Pharmaceutical Sciences Library(Block-7)",
+      "Library > Library of Hotel Management and Tourism(Block-15B)",
+      "Library > Library of Mechanical/Civil/Poly(Block-57A)",
+      "Library > Library of Fashion Design(Block-1)",
+      "Library > Library of Physical Education(Block-18)",
+      "Library > Library of Agriculture(Block-57A)",
+      "Library > School of Allied Medical Sciences Library(Block-4)",
+      "PEP (Centre for Professional Enhancement) > Behaviour of Staff.",
+      "Ph.D - Centre for Research Degree Programmes > Ph.D - Centre for Research Degree Programmes",
+      "Ph.D - Research Degree Evaluation Cell > Ph.D - Research Degree Evaluation Cell",
+      "Placements (Career Services) > Behavior of Staff",
+      "Records and Certificates > Records and Certificates",
+      "Residential Services > Boys Apartment",
+      "Residential Services > Staff Apartment",
+      "Residential Services > Boys Hostel-01",
+      "Residential Services > Boys Hostel-02",
+      "Residential Services > Boys Hostel-03",
+      "Residential Services > Boys Hostel-04",
+      "Residential Services > Boys Hostel-05",
+      "Residential Services > Boys Hostel-06",
+      "Residential Services > Boys Hostel-07",
+      "Residential Services > Girls Hostel-07",
+      "Residential Services > Girls Hostel-01",
+      "Residential Services > Girls Hostel-02",
+      "Residential Services > Girls Hostel-03",
+      "Residential Services > Girls Hostel-04",
+      "Residential Services > Girls Hostel-05",
+      "Residential Services > Girls Hostel-06",
+      "Residential Services > Residential Services (Hostel Allotment/Transfer)",
+      "Residential Services > Girls Studios-12",
+      "Residential Services > Girls Studios 11",
+      "Residential Services > Boys Studios 11",
+      "Residential Services > Boys Studios 12",
+      "Residential Services > Boys Studios 13",
+      "Security and Safety > Sector-1 (Building 1 to 12 And 18 to 23)",
+      "Security and Safety > Sector- 2 (Building 13 to 16 And 25 to 39)",
+      "Security and Safety > Sector- 3 (Building 40 to 51)",
+      "Security and Safety > Sector- 4 (Building 52 to 58)",
+      "Student Relationship (DSR) > Behaviour of Staff",
+      "Student Services > Transport Services",
+      "Student Services > House Keeping",
+      "Student Services > Vendor and Contractor Management",
+      "Student Services > Health Services",
+      "Student Services > Alumni Cell",
+      "Student Welfare (DSW) > Community Service Cell",
+      "Student Welfare (DSW) > Department of Cultural Affairs",
+      "Student Welfare (DSW) > Department of Sports",
+      "Student Welfare (DSW) > Student Entrepreneurship Cell",
+      "Student Welfare (DSW) > Student Organization Cell",
+      "Student Welfare (DSW) > Y-TV Cell",
+      "Student Welfare (DSW) > Department of Youth Capital",
+      "Student Welfare (DSW) > Student Entertainment And Event Management Cell",
+      "Student Welfare (DSW) > Student Reserch And Project Cell"
+    ],
+    "any other issue": [
+      "Admissions > Admissions",
+      "Residential Services > Boys Apartment",
+      "Residential Services > Staff Apartment",
+      "Residential Services > Boys Hostel-01",
+      "Residential Services > Boys Hostel-02",
+      "Residential Services > Boys Hostel-03",
+      "Residential Services > Boys Hostel-04",
+      "Residential Services > Boys Hostel-05",
+      "Residential Services > Boys Hostel-06",
+      "Residential Services > Boys Hostel-07",
+      "Residential Services > Girls Hostel-07",
+      "Residential Services > Girls Hostel-01",
+      "Residential Services > Girls Hostel-02",
+      "Residential Services > Girls Hostel-03",
+      "Residential Services > Girls Hostel-04",
+      "Residential Services > Girls Hostel-05",
+      "Residential Services > Girls Hostel-06",
+      "Residential Services > Residential Services (Hostel Allotment/Transfer)",
+      "Residential Services > Girls Studios-12",
+      "Residential Services > Girls Studios 11",
+      "Residential Services > Boys Studios 11",
+      "Residential Services > Boys Studios 12",
+      "Residential Services > Boys Studios 13",
+      "Security and Safety > Sector-1 (Building 1 to 12 And 18 to 23)",
+      "Security and Safety > Sector- 2 (Building 13 to 16 And 25 to 39)",
+      "Security and Safety > Sector- 3 (Building 40 to 51)",
+      "Security and Safety > Sector- 4 (Building 52 to 58)",
+      "Student Services > Health Services"
+    ],
+    "cleanliness/housekeeping": [
+      "Residential Services > Boys Apartment",
+      "Residential Services > Staff Apartment",
+      "Residential Services > Boys Hostel-01",
+      "Residential Services > Boys Hostel-02",
+      "Residential Services > Boys Hostel-03",
+      "Residential Services > Boys Hostel-04",
+      "Residential Services > Boys Hostel-05",
+      "Residential Services > Boys Hostel-06",
+      "Residential Services > Boys Hostel-07",
+      "Residential Services > Girls Hostel-07",
+      "Residential Services > Girls Hostel-01",
+      "Residential Services > Girls Hostel-02",
+      "Residential Services > Girls Hostel-03",
+      "Residential Services > Girls Hostel-04",
+      "Residential Services > Girls Hostel-05",
+      "Residential Services > Girls Hostel-06",
+      "Residential Services > Girls Studios-12",
+      "Residential Services > Girls Studios 11",
+      "Residential Services > Boys Studios 11",
+      "Residential Services > Boys Studios 12",
+      "Residential Services > Boys Studios 13",
+      "Student Services > House Keeping"
+    ],
+    "mess": [
+      "Residential Services > Boys Apartment",
+      "Residential Services > Staff Apartment",
+      "Residential Services > Boys Hostel-01",
+      "Residential Services > Boys Hostel-02",
+      "Residential Services > Boys Hostel-03",
+      "Residential Services > Boys Hostel-04",
+      "Residential Services > Boys Hostel-05",
+      "Residential Services > Boys Hostel-06",
+      "Residential Services > Boys Hostel-07",
+      "Residential Services > Girls Hostel-07",
+      "Residential Services > Girls Hostel-01",
+      "Residential Services > Girls Hostel-02",
+      "Residential Services > Girls Hostel-03",
+      "Residential Services > Girls Hostel-04",
+      "Residential Services > Girls Hostel-05",
+      "Residential Services > Girls Hostel-06",
+      "Residential Services > Girls Studios-12",
+      "Residential Services > Girls Studios 11",
+      "Residential Services > Boys Studios 11",
+      "Residential Services > Boys Studios 12",
+      "Residential Services > Boys Studios 13",
+      "Student Services > Vendor and Contractor Management"
+    ],
+    "attendance/hostel leaves": [
+      "Residential Services > Boys Apartment",
+      "Residential Services > Staff Apartment",
+      "Residential Services > Boys Hostel-01",
+      "Residential Services > Boys Hostel-02",
+      "Residential Services > Boys Hostel-03",
+      "Residential Services > Boys Hostel-04",
+      "Residential Services > Boys Hostel-05",
+      "Residential Services > Boys Hostel-06",
+      "Residential Services > Boys Hostel-07",
+      "Residential Services > Girls Hostel-07",
+      "Residential Services > Girls Hostel-01",
+      "Residential Services > Girls Hostel-02",
+      "Residential Services > Girls Hostel-03",
+      "Residential Services > Girls Hostel-04",
+      "Residential Services > Girls Hostel-05",
+      "Residential Services > Girls Hostel-06",
+      "Residential Services > Girls Studios-12",
+      "Residential Services > Girls Studios 11",
+      "Residential Services > Boys Studios 11",
+      "Residential Services > Boys Studios 12",
+      "Residential Services > Boys Studios 13"
+    ],
+    "medical issues": [
+      "Residential Services > Boys Apartment",
+      "Residential Services > Staff Apartment",
+      "Residential Services > Boys Hostel-01",
+      "Residential Services > Boys Hostel-02",
+      "Residential Services > Boys Hostel-03",
+      "Residential Services > Boys Hostel-04",
+      "Residential Services > Boys Hostel-05",
+      "Residential Services > Boys Hostel-06",
+      "Residential Services > Boys Hostel-07",
+      "Residential Services > Girls Hostel-07",
+      "Residential Services > Girls Hostel-01",
+      "Residential Services > Girls Hostel-02",
+      "Residential Services > Girls Hostel-03",
+      "Residential Services > Girls Hostel-04",
+      "Residential Services > Girls Hostel-05",
+      "Residential Services > Girls Hostel-06",
+      "Residential Services > Girls Studios-12",
+      "Residential Services > Girls Studios 11",
+      "Residential Services > Boys Studios 11",
+      "Residential Services > Boys Studios 12",
+      "Residential Services > Boys Studios 13"
+    ],
+    "security/discipline": [
+      "Residential Services > Boys Apartment",
+      "Residential Services > Staff Apartment",
+      "Residential Services > Boys Hostel-01",
+      "Residential Services > Boys Hostel-02",
+      "Residential Services > Boys Hostel-03",
+      "Residential Services > Boys Hostel-04",
+      "Residential Services > Boys Hostel-05",
+      "Residential Services > Boys Hostel-06",
+      "Residential Services > Boys Hostel-07",
+      "Residential Services > Girls Hostel-07",
+      "Residential Services > Girls Hostel-01",
+      "Residential Services > Girls Hostel-02",
+      "Residential Services > Girls Hostel-03",
+      "Residential Services > Girls Hostel-04",
+      "Residential Services > Girls Hostel-05",
+      "Residential Services > Girls Hostel-06",
+      "Residential Services > Girls Studios-12",
+      "Residential Services > Girls Studios 11",
+      "Residential Services > Boys Studios 11",
+      "Residential Services > Boys Studios 12",
+      "Residential Services > Boys Studios 13"
+    ],
+    "washing/ironing": [
+      "Residential Services > Boys Apartment",
+      "Residential Services > Staff Apartment",
+      "Residential Services > Boys Hostel-01",
+      "Residential Services > Boys Hostel-02",
+      "Residential Services > Boys Hostel-03",
+      "Residential Services > Boys Hostel-04",
+      "Residential Services > Boys Hostel-05",
+      "Residential Services > Boys Hostel-06",
+      "Residential Services > Boys Hostel-07",
+      "Residential Services > Girls Hostel-07",
+      "Residential Services > Girls Hostel-01",
+      "Residential Services > Girls Hostel-02",
+      "Residential Services > Girls Hostel-03",
+      "Residential Services > Girls Hostel-04",
+      "Residential Services > Girls Hostel-05",
+      "Residential Services > Girls Hostel-06",
+      "Residential Services > Girls Studios-12",
+      "Residential Services > Girls Studios 11",
+      "Residential Services > Boys Studios 11",
+      "Residential Services > Boys Studios 12",
+      "Residential Services > Boys Studios 13"
+    ],
+    "library fines/issue & returns/no-dues clearance": [
+      "Library > Central Library(Block 37)",
+      "Library > Library of Mittal School of Business(Block-14)",
+      "Library > Library of Education(Block-18)",
+      "Library > Library of School of Law(Block-20)",
+      "Library > LIT (Pharmacy) Library(Block-4)",
+      "Library > Library of Architecture and Design(Block-6)",
+      "Library > Department of Pharmaceutical Sciences Library(Block-7)",
+      "Library > Library of Hotel Management and Tourism(Block-15B)",
+      "Library > Library of Mechanical/Civil/Poly(Block-57A)",
+      "Library > Library of Fashion Design(Block-1)",
+      "Library > Library of Physical Education(Block-18)",
+      "Library > Library of Agriculture(Block-57A)",
+      "Library > School of Allied Medical Sciences Library(Block-4)"
+    ],
+    "library resources(books/newspapers/journals/magazines/e-resources/computer center/plagiarism detection software)": [
+      "Library > Central Library(Block 37)",
+      "Library > Library of Mittal School of Business(Block-14)",
+      "Library > Library of Education(Block-18)",
+      "Library > Library of School of Law(Block-20)",
+      "Library > LIT (Pharmacy) Library(Block-4)",
+      "Library > Library of Architecture and Design(Block-6)",
+      "Library > Department of Pharmaceutical Sciences Library(Block-7)",
+      "Library > Library of Hotel Management and Tourism(Block-15B)",
+      "Library > Library of Mechanical/Civil/Poly(Block-57A)",
+      "Library > Library of Fashion Design(Block-1)",
+      "Library > Library of Physical Education(Block-18)",
+      "Library > Library of Agriculture(Block-57A)",
+      "Library > School of Allied Medical Sciences Library(Block-4)"
+    ],
+    "library timings/ library discipline /baggage counter": [
+      "Library > Central Library(Block 37)",
+      "Library > Library of Mittal School of Business(Block-14)",
+      "Library > Library of Education(Block-18)",
+      "Library > Library of School of Law(Block-20)",
+      "Library > LIT (Pharmacy) Library(Block-4)",
+      "Library > Library of Architecture and Design(Block-6)",
+      "Library > Department of Pharmaceutical Sciences Library(Block-7)",
+      "Library > Library of Hotel Management and Tourism(Block-15B)",
+      "Library > Library of Mechanical/Civil/Poly(Block-57A)",
+      "Library > Library of Fashion Design(Block-1)",
+      "Library > Library of Physical Education(Block-18)",
+      "Library > Library of Agriculture(Block-57A)",
+      "Library > School of Allied Medical Sciences Library(Block-4)"
+    ],
+    "(student's school)": [
+      "Academics > Course Registration Issues",
+      "Placements (Career Services) > OJT / Internship Request",
+      "Placements (Career Services) > Drive Registration / Results, Offer Letter / Joining Status",
+      "Placements (Career Services) > Exit from Placement Services",
+      "Placements (Career Services) > Summer Training / Internship (4-6 Weeks)",
+      "Placements (Career Services) > Change Of Career Pathway",
+      "Placements (Career Services) > Offer Rejection Request",
+      "Placements (Career Services) > Live Projects",
+      "Placements (Career Services) > OJT / Internship Cancellation",
+      "Placements (Career Services) > Reinstatement Fee / Fine"
+    ],
+    "eve teasing": [
+      "Security and Safety > Sector-1 (Building 1 to 12 And 18 to 23)",
+      "Security and Safety > Sector- 2 (Building 13 to 16 And 25 to 39)",
+      "Security and Safety > Sector- 3 (Building 40 to 51)",
+      "Security and Safety > Sector- 4 (Building 52 to 58)"
+    ],
+    "fighting": [
+      "Security and Safety > Sector-1 (Building 1 to 12 And 18 to 23)",
+      "Security and Safety > Sector- 2 (Building 13 to 16 And 25 to 39)",
+      "Security and Safety > Sector- 3 (Building 40 to 51)",
+      "Security and Safety > Sector- 4 (Building 52 to 58)"
+    ],
+    "miscellaneous issues": [
+      "Security and Safety > Sector-1 (Building 1 to 12 And 18 to 23)",
+      "Security and Safety > Sector- 2 (Building 13 to 16 And 25 to 39)",
+      "Security and Safety > Sector- 3 (Building 40 to 51)",
+      "Security and Safety > Sector- 4 (Building 52 to 58)"
+    ],
+    "misconduct": [
+      "Security and Safety > Sector-1 (Building 1 to 12 And 18 to 23)",
+      "Security and Safety > Sector- 2 (Building 13 to 16 And 25 to 39)",
+      "Security and Safety > Sector- 3 (Building 40 to 51)",
+      "Security and Safety > Sector- 4 (Building 52 to 58)"
+    ],
+    "receiving threatening calls/emails": [
+      "Security and Safety > Sector-1 (Building 1 to 12 And 18 to 23)",
+      "Security and Safety > Sector- 2 (Building 13 to 16 And 25 to 39)",
+      "Security and Safety > Sector- 3 (Building 40 to 51)",
+      "Security and Safety > Sector- 4 (Building 52 to 58)"
+    ],
+    "theft": [
+      "Security and Safety > Sector-1 (Building 1 to 12 And 18 to 23)",
+      "Security and Safety > Sector- 2 (Building 13 to 16 And 25 to 39)",
+      "Security and Safety > Sector- 3 (Building 40 to 51)",
+      "Security and Safety > Sector- 4 (Building 52 to 58)"
+    ],
+    "general queries": [
+      "Student Welfare (DSW) > Department of Cultural Affairs",
+      "Student Welfare (DSW) > Student Organization Cell",
+      "Student Welfare (DSW) > Student Reserch And Project Cell"
+    ],
+    "classes schedule": [
+      "PEP (Centre for Professional Enhancement) > PEP Classes",
+      "PEP (Centre for Professional Enhancement) > Skill Development Courses"
+    ],
+    "certificates": [
+      "PEP (Centre for Professional Enhancement) > Skill Development Courses",
+      "Ph.D - Research Degree Evaluation Cell > Ph.D - Research Degree Evaluation Cell"
+    ],
+    "almirah/rack repair": [
+      "Maintenance / Electrical > Carpentry.",
+      "Maintenance / Electrical > Gas Welder"
+    ],
+    "printer machine": [
+      "Maintenance / Electrical > Electricity",
+      "Maintenance / Electrical > Mason"
+    ]
+  },
+  "largest_categories": [
+    {
+      "master": "Academics",
+      "category": "Academics Concerns",
+      "sub_categories": 18
+    },
+    {
+      "master": "Admissions",
+      "category": "Admissions",
+      "sub_categories": 14
+    },
+    {
+      "master": "Examination",
+      "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+      "sub_categories": 14
+    },
+    {
+      "master": "Student Services",
+      "category": "Vendor and Contractor Management",
+      "sub_categories": 11
+    },
+    {
+      "master": "Maintenance / Electrical",
+      "category": "Carpentry.",
+      "sub_categories": 11
+    },
+    {
+      "master": "Maintenance / Electrical",
+      "category": "Electricity",
+      "sub_categories": 11
+    },
+    {
+      "master": "Ph.D - Centre for Research Degree Programmes",
+      "category": "Ph.D - Centre for Research Degree Programmes",
+      "sub_categories": 10
+    },
+    {
+      "master": "Ph.D - Research Degree Evaluation Cell",
+      "category": "Ph.D - Research Degree Evaluation Cell",
+      "sub_categories": 10
+    },
+    {
+      "master": "Maintenance / Electrical",
+      "category": "Plumbing",
+      "sub_categories": 10
+    },
+    {
+      "master": "IT-Network/Internet/Wi-fi/UMS",
+      "category": "IT-Network/Internet/Wi-fi/UMS",
+      "sub_categories": 9
+    }
+  ],
+  "blocks": 67,
+  "block_desks": 56,
+  "options_listed_twice": [
+    "Placements (Career Services) > Placement Drive Duty leaves > Placement Drive Duty Leaves"
+  ],
+  "options_tied_to_students_school": 11
+}

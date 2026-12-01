@@ -1,0 +1,1667 @@
+[
+  {
+    "topic_id": "aai/academics/academics-concerns/ai-literacy-course",
+    "title": "AI Literacy course problems",
+    "handles": "Likely: the university-wide AI Literacy course: enrolment, access to its content or platform, progress or completion not recorded, and its marks or credit not reflecting.",
+    "not_handles": [
+      {
+        "case": "MOOC / NPTEL / Coursera credit or grade not transferred",
+        "go_to": "aai/academics/edu-revolution-moocs-value-added-course-lab/moocs-hackthon"
+      },
+      {
+        "case": "Value added course or cohort lab enrolment",
+        "go_to": "aai/academics/edu-revolution-moocs-value-added-course-lab/values-added-courses-cohert-lab"
+      },
+      {
+        "case": "Cannot add a regular course in course registration",
+        "go_to": "aai/academics/course-registration-issues/student-s-school"
+      }
+    ],
+    "examples": [
+      "AI Literacy course progress not updating: I have completed all modules of the AI literacy course but my progress still shows incomplete on the portal.",
+      "Not able to access AI Literacy Course content: the course is visible in my registered courses but the content page does not open. Please help me start it.",
+      "ai literacy course marks nhi aaye, completed it already",
+      "AI literacy course ka certificate abhi tak generate nahi hua, saare modules aur quiz complete kar diye hain, kab tak milega?"
+    ],
+    "keywords": [
+      "ai literacy",
+      "ai literacy course",
+      "ai course",
+      "artificial intelligence course",
+      "ai literacy marks",
+      "ai literacy certificate",
+      "ai module",
+      "ai literacy quiz",
+      "ai litracy",
+      "ai course not completed",
+      "ai course credit",
+      "mandatory ai course"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/backlog-summer-term-registration",
+    "title": "Backlog or summer term course registration",
+    "handles": "Registering for backlog (failed or pending) courses and summer term courses: registration window, course not showing for selection, fee or seat for summer term, and summer term course allotment.",
+    "not_handles": [
+      {
+        "case": "Registering to reappear in an exam or improve grade / CA",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-improvement-registration-with-ca-improvement"
+      },
+      {
+        "case": "Registration blocked as pending (hold on registration status)",
+        "go_to": "aai/student-relationship-dsr/concern-related-to-pending-registration/concern-related-to-pending-registration"
+      },
+      {
+        "case": "Adding or dropping regular courses for the current term",
+        "go_to": "aai/academics/course-registration-issues/student-s-school"
+      }
+    ],
+    "examples": [
+      "Backlog course not showing in summer term registration: I have one backlog course from last term but it is not listed when I try to register for the summer term.",
+      "Request to open summer term registration: I missed the summer term registration window for my backlog subject and want to register now.",
+      "summer term regstration not opening for my backlog plz help",
+      "Mera backlog subject summer term mein register nahi ho raha, option hi nahi aa raha UMS pe, please check karo."
+    ],
+    "keywords": [
+      "backlog",
+      "backlog registration",
+      "summer term",
+      "summer term registration",
+      "summer semester",
+      "backlog course",
+      "back paper",
+      "failed subject registration",
+      "summer term course",
+      "backlog subject",
+      "summer term fee",
+      "bcklog",
+      "summer reg"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/behaviour-of-staff",
+    "title": "Teacher or academic staff behaviour",
+    "handles": "Complaints about the conduct of a teacher or academic department staff towards a student, such as rude language, unfair treatment, threats about marks or attendance, or harassment in the academic setting.",
+    "not_handles": [
+      {
+        "case": "Rude staff at an administrative office counter",
+        "go_to": "aai/administrative-office-students/concerns-related-to-faculty-staff/behaviour-of-staff"
+      },
+      {
+        "case": "Misbehaviour by an exam invigilator or examination staff",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/behaviour-of-staff"
+      },
+      {
+        "case": "Other students disturbing the class",
+        "go_to": "aai/academics/academics-concerns/classroom-discipline"
+      }
+    ],
+    "examples": [
+      "Complaint against faculty behaviour: our course teacher insults students in front of the class and uses abusive words when anyone asks a doubt.",
+      "Unfair treatment by teacher: the faculty is threatening to mark me absent and reduce my CA marks because I questioned a grading mistake.",
+      "teacher misbehaved with me today in class infront of everyone",
+      "Sir hamare class teacher bahut rude behave karte hain, students ko daantte hain bina wajah, please action lo."
+    ],
+    "keywords": [
+      "teacher behaviour",
+      "faculty behaviour",
+      "rude teacher",
+      "teacher misbehave",
+      "faculty misbehaviour",
+      "teacher insulting",
+      "partiality",
+      "teacher threatening",
+      "faculty rude",
+      "harassment by teacher",
+      "unfair treatment teacher",
+      "misbehave sir",
+      "mam rude"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/change-of-programme",
+    "title": "Switching to another programme or branch",
+    "handles": "Continuing students who want to change their programme, branch or specialisation within the university, and the status of a change-of-programme application.",
+    "not_handles": [
+      {
+        "case": "Newly admitted student wants a refund or programme transfer before classes start",
+        "go_to": "aai/admissions/admissions/refund-program-transfer-new-admissions"
+      },
+      {
+        "case": "Changing career pathway in placement services",
+        "go_to": "aai/placements-career-services/change-of-career-pathway/student-s-school"
+      },
+      {
+        "case": "Choosing an elective or specialisation through polling",
+        "go_to": "aai/academics/academics-concerns/elective-polling"
+      }
+    ],
+    "examples": [
+      "Request for change of programme: I am in the first year of B.Tech CSE and want to shift to B.Tech ECE. Please tell me the procedure and eligibility.",
+      "Status of programme change application: I applied for a change of programme last month and it still shows pending. Please update.",
+      "want to change my branch from cse pls guide",
+      "Mujhe apna programme change karna hai BCA se B.Tech mein, kya ye possible hai aur kahan apply karna hoga?"
+    ],
+    "keywords": [
+      "change of programme",
+      "programme change",
+      "program change",
+      "branch change",
+      "change branch",
+      "course change",
+      "shift programme",
+      "specialisation change",
+      "branch transfer",
+      "change of program",
+      "programe change",
+      "switch course"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/class-makeup-adjustment",
+    "title": "Makeup or adjusted classes",
+    "handles": "Likely: classes that were missed or cancelled and need a makeup or adjustment class, and problems with how such extra or rescheduled classes are scheduled or conducted.",
+    "not_handles": [
+      {
+        "case": "Extra remedial or recoup classes for weak students",
+        "go_to": "aai/student-relationship-dsr/academic-support/recoup-remedial-classes"
+      },
+      {
+        "case": "Clash or error in the regular timetable",
+        "go_to": "aai/academics/academics-concerns/time-table"
+      },
+      {
+        "case": "Attendance not marked for a class",
+        "go_to": "aai/academics/academics-concerns/student-attendance"
+      }
+    ],
+    "examples": [
+      "Makeup class request: our faculty was on leave for two weeks and many lectures were missed. Please arrange makeup classes before the exams.",
+      "Adjustment class scheduled at a clashing time: the adjustment class for one course is at the same time as another lecture, so we cannot attend both.",
+      "makeup class kab hogi?? 3 lectures missed, sir was on leave",
+      "Hamari classes cancel ho gayi thi holiday ki wajah se, makeup class ka schedule abhi tak nahi aaya, syllabus pending hai."
+    ],
+    "keywords": [
+      "makeup class",
+      "make up class",
+      "adjustment class",
+      "extra class",
+      "missed lecture",
+      "class cancelled",
+      "rescheduled class",
+      "compensation class",
+      "makeup lecture",
+      "class adjustment",
+      "makup class",
+      "substitute class"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/classroom-discipline",
+    "title": "Disturbance and discipline in the classroom",
+    "handles": "Discipline problems inside classrooms and labs, such as students making noise, misusing phones, disrupting lectures, or the class environment being unsuitable for study.",
+    "not_handles": [
+      {
+        "case": "Teacher's own behaviour is the problem",
+        "go_to": "aai/academics/academics-concerns/behaviour-of-staff"
+      },
+      {
+        "case": "Physical fight between students",
+        "go_to": "aai/security-and-safety/any-sector/fighting"
+      },
+      {
+        "case": "Serious misconduct or harassment by a student",
+        "go_to": "aai/security-and-safety/any-sector/misconduct"
+      }
+    ],
+    "examples": [
+      "Disturbance in class: a group of students sits at the back and keeps talking loudly during lectures, so the rest of us cannot follow.",
+      "Classroom discipline complaint: students use phones and play music during lab sessions and the lab environment is not suitable for work.",
+      "too much noise in class cant study, backbenchers disturbing daily",
+      "Class mein kuch students roz shor machate hain aur lecture disturb karte hain, koi action nahi hota."
+    ],
+    "keywords": [
+      "classroom discipline",
+      "class disturbance",
+      "noise in class",
+      "students disturbing",
+      "backbenchers",
+      "indiscipline",
+      "class environment",
+      "disrupting lecture",
+      "mobile in class",
+      "lab discipline",
+      "shor in class"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/classroom-teaching-feedback",
+    "title": "Feedback on teaching quality",
+    "handles": "Feedback or complaints about how a course is taught: teaching quality, pace, clarity, faculty not covering the syllabus, or not completing lectures properly.",
+    "not_handles": [
+      {
+        "case": "Teacher is rude or threatening, not just teaching badly",
+        "go_to": "aai/academics/academics-concerns/behaviour-of-staff"
+      },
+      {
+        "case": "Problems specific to online lectures",
+        "go_to": "aai/academics/academics-concerns/online-classes"
+      },
+      {
+        "case": "Missing syllabus document or instruction plan",
+        "go_to": "aai/academics/academics-concerns/scheme-syllabus-instruction-plan-lab-manual-academic-calendars"
+      }
+    ],
+    "examples": [
+      "Feedback about teaching of a course: the faculty reads directly from slides and does not explain concepts. Most of the class is unable to understand.",
+      "Syllabus not being covered: half the term is over and only two units have been taught. We are worried about the end term exam.",
+      "teaching is very fast in this subject nobody understands anything",
+      "Hamare subject ke sir padhate hi nahi, sirf PPT padh dete hain, concepts clear nahi hote, please koi dhyan do."
+    ],
+    "keywords": [
+      "teaching feedback",
+      "teaching quality",
+      "poor teaching",
+      "faculty feedback",
+      "not teaching properly",
+      "syllabus not covered",
+      "teaching pace",
+      "concepts not clear",
+      "lecture quality",
+      "change faculty",
+      "teacher not teaching",
+      "techer feedback"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/continuation-of-degree-degree-extension",
+    "title": "Continuing or extending degree duration",
+    "handles": "Likely: students who need extra time beyond the normal duration to finish their degree, or who want to resume and continue a degree after a gap, and the approval status of such requests.",
+    "not_handles": [
+      {
+        "case": "Taking a break of one term (term off)",
+        "go_to": "aai/academics/academics-concerns/term-off"
+      },
+      {
+        "case": "Marking the programme as complete after finishing all courses",
+        "go_to": "aai/academics/academics-concerns/programme-complete-mark"
+      },
+      {
+        "case": "Registering for reappear exams in pending courses",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-improvement-registration-with-ca-improvement"
+      }
+    ],
+    "examples": [
+      "Request for degree extension: I could not clear all my courses within the programme duration and want to continue my degree for one more term.",
+      "Continuation of degree after break: I discontinued my studies two years ago for family reasons and now want to resume and complete my degree.",
+      "need degree extension pls, 2 subjects still not cleared",
+      "Mera degree time khatam ho gaya hai par 2 subject clear nahi hue, degree extend karwani hai, process kya hai?"
+    ],
+    "keywords": [
+      "degree extension",
+      "continuation of degree",
+      "extend degree",
+      "resume studies",
+      "rejoin",
+      "readmission",
+      "programme duration",
+      "max duration",
+      "continue degree",
+      "degree continuation",
+      "gap in studies",
+      "extention"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/continuous-assessment-ca",
+    "title": "Continuous assessment (CA) marks and tests",
+    "handles": "Continuous assessment during the term: CA tests, assignments and quizzes, CA marks not uploaded or wrong on UMS, missed CA, and CA schedule questions.",
+    "not_handles": [
+      {
+        "case": "Registering for CA improvement or reappear",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-improvement-registration-with-ca-improvement"
+      },
+      {
+        "case": "End-term or ETP result is wrong",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/results-theory-etp-exams"
+      },
+      {
+        "case": "Missed mid-term (MTE) due to a placement drive",
+        "go_to": "aai/placements-career-services/proration-rescheduling-of-exams/proration-of-mte"
+      }
+    ],
+    "examples": [
+      "CA marks not uploaded: the second CA for one of my courses was conducted three weeks ago but marks are still not visible on UMS.",
+      "Missed CA due to illness: I could not appear in my CA test because I was hospitalised. Please allow a re-test, I have the medical certificate.",
+      "ca marks wrong on ums for ca2, pls correct",
+      "Mere CA ke marks galat chadh gaye hain, maine 25 mein se 22 liye the par UMS pe 12 dikh raha hai."
+    ],
+    "keywords": [
+      "ca",
+      "ca marks",
+      "continuous assessment",
+      "ca test",
+      "assignment marks",
+      "quiz marks",
+      "ca not uploaded",
+      "missed ca",
+      "ca retest",
+      "ca marks wrong",
+      "class test",
+      "ca 1",
+      "ca 2",
+      "best of ca",
+      "ca marks ums"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/elective-polling",
+    "title": "Elective or specialisation polling",
+    "handles": "Choosing electives, open minors or specialisations through the polling process: polling not opening, wrong elective allotted, seats full, or wanting to change a polled elective.",
+    "not_handles": [
+      {
+        "case": "Timetable clash after electives are allotted",
+        "go_to": "aai/academics/academics-concerns/time-table"
+      },
+      {
+        "case": "Section or group change, or course missing in registration",
+        "go_to": "aai/academics/course-registration-issues/student-s-school"
+      },
+      {
+        "case": "Change of the whole programme or branch",
+        "go_to": "aai/academics/academics-concerns/change-of-programme"
+      }
+    ],
+    "examples": [
+      "Elective polling not opening: the polling for open electives is supposed to be live but the option is not showing in my UMS.",
+      "Wrong elective allotted: I selected a different elective as my first preference but the system allotted me another one. Please change it.",
+      "elective polling missed due to net issue plz reopen it",
+      "Elective polling mein galat subject select ho gaya, change karna hai, kya polling dobara khul sakti hai?"
+    ],
+    "keywords": [
+      "elective polling",
+      "elective",
+      "open elective",
+      "polling",
+      "specialisation polling",
+      "minor polling",
+      "elective change",
+      "elective allotment",
+      "pathway elective",
+      "polling not open",
+      "electiv",
+      "department elective",
+      "open minor"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/guest-lecture-workshop-educational-visit",
+    "title": "Guest lectures, workshops and educational visits",
+    "handles": "Academic guest lectures, workshops and industrial or educational visits organised by the school or department: information, registration, permission, and attendance for these activities.",
+    "not_handles": [
+      {
+        "case": "PEP event, workshop or mock drive schedule",
+        "go_to": "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/schedule-venue"
+      },
+      {
+        "case": "Cultural or university fest events",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-queries"
+      },
+      {
+        "case": "Duty leave for an off-campus competition",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-duty-leave"
+      }
+    ],
+    "examples": [
+      "Industrial visit details: our department announced an industrial visit but we have not received details about the date, cost and permission form.",
+      "Attendance for guest lecture: I attended the guest lecture organised by the school during class hours but my attendance for that slot was marked absent.",
+      "dept workshop registration link not working, last date is tomorrow",
+      "Educational visit ke liye naam diya tha par list mein nahi aaya, kya abhi bhi jaa sakte hain?"
+    ],
+    "keywords": [
+      "guest lecture",
+      "workshop",
+      "industrial visit",
+      "educational visit",
+      "field visit",
+      "iv",
+      "industry visit",
+      "seminar",
+      "expert talk",
+      "department workshop",
+      "educational tour",
+      "gust lecture",
+      "visit permission"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/online-classes",
+    "title": "Online classes and recorded lectures",
+    "handles": "Problems with online lectures: class links, recorded lectures, the online class platform, online attendance, and timing or conduct of online sessions.",
+    "not_handles": [
+      {
+        "case": "UMS website or app not working in general",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-software-issue-any-other"
+      },
+      {
+        "case": "Internet or Wi-Fi too slow on campus",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/internet-access-speed-any-other"
+      },
+      {
+        "case": "Attendance not marked in regular offline classes",
+        "go_to": "aai/academics/academics-concerns/student-attendance"
+      }
+    ],
+    "examples": [
+      "Online class link not working: the link for today's online lecture shows an error and I could not join the class. Please share a working link.",
+      "Recorded lectures not uploaded: the recordings of last week's online classes are not available, so I cannot revise the topics.",
+      "online class not opening, link shows error every time today",
+      "Online class join karne ke baad bhi attendance absent aa rahi hai, poora lecture attend kiya tha."
+    ],
+    "keywords": [
+      "online class",
+      "online lecture",
+      "class link",
+      "recorded lecture",
+      "recording",
+      "live class",
+      "online attendance",
+      "zoom",
+      "google meet",
+      "online session",
+      "lecture video",
+      "onlin class"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/programme-complete-mark",
+    "title": "Programme completion status not marked",
+    "handles": "Likely: getting the programme marked as complete in the university records after finishing all courses and credits, which is needed before degree, final transcript or completion refund can be processed.",
+    "not_handles": [
+      {
+        "case": "Degree certificate or final transcript request",
+        "go_to": "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript"
+      },
+      {
+        "case": "Refund of fee or security after completing the programme",
+        "go_to": "aai/fee-and-accounts/academic-fee/refund-for-programme-complete"
+      },
+      {
+        "case": "Result of the last term not declared or wrong",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/results-theory-etp-exams"
+      }
+    ],
+    "examples": [
+      "Programme not marked complete: I have cleared all courses and earned all required credits but UMS still shows my programme as ongoing.",
+      "Request for programme completion status: my final result is declared but the programme complete mark is not updated, so I cannot apply for my degree.",
+      "program complete not showing even after all subjects cleared",
+      "Saare subject clear ho gaye hain par programme complete mark nahi hua, degree apply nahi ho rahi, please update karo."
+    ],
+    "keywords": [
+      "programme complete",
+      "program complete",
+      "programme completion",
+      "course completion",
+      "completion status",
+      "degree complete",
+      "programme complete mark",
+      "completed all credits",
+      "pass out",
+      "passout",
+      "final semester complete",
+      "programe complete"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/scheme-syllabus-instruction-plan-lab-manual-academic-calendars",
+    "title": "Syllabus, course scheme, lab manual or academic calendar",
+    "handles": "Questions about academic documents: programme scheme, course syllabus, instruction plan (IP), lab manuals, and the academic calendar, including when they are missing or out of date.",
+    "not_handles": [
+      {
+        "case": "Daily class timetable problems",
+        "go_to": "aai/academics/academics-concerns/time-table"
+      },
+      {
+        "case": "Books, e-resources or journals in the library",
+        "go_to": "aai/library/any-library/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+      },
+      {
+        "case": "Syllabus is not being covered in class",
+        "go_to": "aai/academics/academics-concerns/classroom-teaching-feedback"
+      }
+    ],
+    "examples": [
+      "Syllabus not available: the syllabus and instruction plan for one of my courses is not uploaded on UMS. Please make it available.",
+      "Academic calendar query: I need the academic calendar for this term to know the dates of term break and end term exams.",
+      "lab manual not uploaded for this sem, lab exam coming",
+      "Is semester ka scheme aur syllabus kahan milega? UMS pe purana wala dikh raha hai."
+    ],
+    "keywords": [
+      "syllabus",
+      "scheme",
+      "instruction plan",
+      "ip",
+      "lab manual",
+      "academic calendar",
+      "course outline",
+      "syllabus pdf",
+      "course scheme",
+      "programme scheme",
+      "calendar",
+      "sylabus",
+      "course content"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/semester-abroad-credit-tranfer",
+    "title": "Semester abroad and credit transfer",
+    "handles": "Semester exchange or study-abroad programmes and the transfer of credits earned at a partner or other university back into the student's LPU record.",
+    "not_handles": [
+      {
+        "case": "Ph.D. international co-supervision or research exchange",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/international-research-exchange-programme-international-co-supervision-programme"
+      },
+      {
+        "case": "MOOC or online course credit transfer",
+        "go_to": "aai/academics/edu-revolution-moocs-value-added-course-lab/moocs-hackthon"
+      },
+      {
+        "case": "Transcript needed for a foreign university application",
+        "go_to": "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript"
+      }
+    ],
+    "examples": [
+      "Credits from semester abroad not transferred: I completed a semester at a partner university abroad but those credits are not reflected in my UMS record.",
+      "Query about semester exchange programme: I want to apply for a semester abroad next year. Please share the eligibility and application process.",
+      "credit transfer still pending from my abroad sem, plz update",
+      "Semester abroad ke liye apply karna hai, kaunse universities hain aur credits transfer kaise honge?"
+    ],
+    "keywords": [
+      "semester abroad",
+      "credit transfer",
+      "student exchange",
+      "study abroad",
+      "exchange program",
+      "foreign university",
+      "partner university",
+      "international exchange",
+      "credit tranfer",
+      "sem abroad",
+      "transfer credits",
+      "global exposure"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/student-attendance",
+    "title": "Class attendance problems",
+    "handles": "Attendance in regular classes and labs: attendance not marked or wrongly marked, attendance shortage, and correction of attendance shown on UMS.",
+    "not_handles": [
+      {
+        "case": "Duty leave for a placement drive not reflected",
+        "go_to": "aai/placements-career-services/placement-drive-duty-leaves/placement-drive-duty-leaves"
+      },
+      {
+        "case": "Duty leave for a university event not approved",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-duty-leave-certificates"
+      },
+      {
+        "case": "Hostel attendance or hostel leave",
+        "go_to": "aai/residential-services/any-hostel/attendance-hostel-leaves"
+      }
+    ],
+    "examples": [
+      "Attendance marked absent wrongly: I was present in yesterday's lecture but UMS shows me absent. The faculty can confirm I was there.",
+      "Attendance shortage: my attendance in one course is below the required level because of a medical problem. Please guide me on what to do.",
+      "attendence not updated in ums since last week, was present",
+      "Mai class mein present tha phir bhi absent laga diya, attendance correct karwani hai."
+    ],
+    "keywords": [
+      "attendance",
+      "attendance shortage",
+      "absent marked",
+      "attendance not marked",
+      "attendance correction",
+      "short attendance",
+      "attendence",
+      "atendance",
+      "low attendance",
+      "attendance ums",
+      "proxy",
+      "medical leave attendance",
+      "detained"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/term-off",
+    "title": "Taking a term off (semester break)",
+    "handles": "Requests to take a break of a term or semester from studies, the approval status of a term-off request, and rejoining after the term off.",
+    "not_handles": [
+      {
+        "case": "Extending degree duration or resuming after a long gap",
+        "go_to": "aai/academics/academics-concerns/continuation-of-degree-degree-extension"
+      },
+      {
+        "case": "Refund of fee for a term not attended",
+        "go_to": "aai/fee-and-accounts/academic-fee/fee-refund-continuing-students-reimbursement"
+      },
+      {
+        "case": "Hostel deallocation while away",
+        "go_to": "aai/fee-and-accounts/residential-fee/deallocation-of-residential-mess-laundry"
+      }
+    ],
+    "examples": [
+      "Request for term off: due to a family medical emergency I cannot attend this term and want to take a term off. Please tell me the process.",
+      "Rejoining after term off: I took a term off last semester and now want to rejoin, but my registration for the new term is not open.",
+      "term off apply kaise kare, is sem nahi aa paunga",
+      "Mujhe is semester term off chahiye health issue ki wajah se, approval kahan se milega?"
+    ],
+    "keywords": [
+      "term off",
+      "semester break",
+      "sem drop",
+      "drop semester",
+      "break from studies",
+      "gap semester",
+      "term break",
+      "rejoin after term off",
+      "semester off",
+      "temporary withdrawal",
+      "termoff",
+      "leave semester"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/academics-concerns/time-table",
+    "title": "Class timetable problems",
+    "handles": "The regular class timetable: timetable not showing on UMS, clashes between classes, wrong room or slot, and too many classes in one day.",
+    "not_handles": [
+      {
+        "case": "Choosing or changing an elective",
+        "go_to": "aai/academics/academics-concerns/elective-polling"
+      },
+      {
+        "case": "Exam seating plan or exam date sheet",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-theory-etp-exams"
+      },
+      {
+        "case": "PEP class schedule",
+        "go_to": "aai/pep-centre-for-professional-enhancement/pep-classes/classes-schedule"
+      }
+    ],
+    "examples": [
+      "Timetable clash: two of my courses are scheduled at the same time on Tuesday, so I cannot attend both classes.",
+      "Timetable not showing on UMS: my timetable for the new term is blank even though my course registration is complete.",
+      "tt not updated, room wrong and two classes same slot",
+      "Mera time table galat aa raha hai, ek hi time pe do classes dikha raha hai, please sahi karo."
+    ],
+    "keywords": [
+      "timetable",
+      "time table",
+      "tt",
+      "class schedule",
+      "timetable clash",
+      "clash",
+      "room number",
+      "timetable not showing",
+      "lecture timing",
+      "class timing",
+      "slot",
+      "timtable",
+      "free slot"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/edu-revolution-moocs-value-added-course-lab/edu-revolution",
+    "title": "EDU Revolution programme queries",
+    "handles": "Likely: general queries about the EDU Revolution initiative (the umbrella for MOOCs, value added courses and labs), such as enrolment, platform access or credit, when the request does not fit MOOCs or value added courses specifically.",
+    "not_handles": [
+      {
+        "case": "A specific MOOC / NPTEL / hackathon credit issue",
+        "go_to": "aai/academics/edu-revolution-moocs-value-added-course-lab/moocs-hackthon"
+      },
+      {
+        "case": "A specific value added course or cohort lab",
+        "go_to": "aai/academics/edu-revolution-moocs-value-added-course-lab/values-added-courses-cohert-lab"
+      },
+      {
+        "case": "AI Literacy course issue",
+        "go_to": "aai/academics/academics-concerns/ai-literacy-course"
+      }
+    ],
+    "examples": [
+      "EDU Revolution enrolment issue: I registered under the EDU Revolution initiative but nothing is showing in my account and I do not know how to start.",
+      "Query about EDU Revolution credits: please tell me how courses taken under EDU Revolution are counted towards my degree credits.",
+      "edu revolution portal not opening, cant access my course",
+      "EDU Revolution mein enroll kiya tha par course access nahi mil raha, kya karna hoga?"
+    ],
+    "keywords": [
+      "edu revolution",
+      "edurevolution",
+      "edu revolution course",
+      "edu revolution credit",
+      "edu revolution portal",
+      "edu rev",
+      "education revolution",
+      "edu revolution registration",
+      "edu revolution lab"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/edu-revolution-moocs-value-added-course-lab/moocs-hackthon",
+    "title": "MOOCs and hackathons for credit",
+    "handles": "Online courses (MOOCs such as NPTEL, SWAYAM, Coursera) and hackathons counted for academic credit: registration, submitting certificates, and grades or credits not transferred to UMS.",
+    "not_handles": [
+      {
+        "case": "Duty leave for an off-campus hackathon or competition",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-duty-leave"
+      },
+      {
+        "case": "Regular end-term result or grade wrong",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/results-theory-etp-exams"
+      },
+      {
+        "case": "Value added course or cohort lab",
+        "go_to": "aai/academics/edu-revolution-moocs-value-added-course-lab/values-added-courses-cohert-lab"
+      }
+    ],
+    "examples": [
+      "MOOC grade not transferred: I completed an NPTEL course and uploaded the certificate but the grade is still not reflected in my UMS result.",
+      "Hackathon credit query: our team participated in a national hackathon. Can it be counted towards course credit, and how do we apply?",
+      "nptel marks not updated in result yet, certificate already uploaded",
+      "Coursera ka certificate upload kar diya tha, MOOC credit abhi tak result mein nahi aaya."
+    ],
+    "keywords": [
+      "mooc",
+      "moocs",
+      "nptel",
+      "swayam",
+      "coursera",
+      "hackathon",
+      "hackthon",
+      "mooc credit",
+      "mooc grade",
+      "online course certificate",
+      "nptel certificate",
+      "mooc registration",
+      "credit transfer mooc",
+      "mook"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/edu-revolution-moocs-value-added-course-lab/values-added-courses-cohert-lab",
+    "title": "Value added courses, cohorts and labs",
+    "handles": "Value added courses (VAC), cohort programmes and specialised labs under the EDU Revolution umbrella: enrolment, class schedule, access, completion and certificates.",
+    "not_handles": [
+      {
+        "case": "PEP skill development course schedule",
+        "go_to": "aai/pep-centre-for-professional-enhancement/skill-development-courses/classes-schedule"
+      },
+      {
+        "case": "PEP skill development course certificate",
+        "go_to": "aai/pep-centre-for-professional-enhancement/skill-development-courses/certificates"
+      },
+      {
+        "case": "MOOC / NPTEL credit",
+        "go_to": "aai/academics/edu-revolution-moocs-value-added-course-lab/moocs-hackthon"
+      }
+    ],
+    "examples": [
+      "Value added course enrolment: I registered for a value added course but I am not added to the cohort and have not received any class schedule.",
+      "VAC certificate not received: I completed the value added course last term but have not received the certificate yet.",
+      "vac class timing kya hai, schedule nahi aaya abhi",
+      "Value added course ka lab access nahi mila abhi tak, cohort mein naam add karwa do please."
+    ],
+    "keywords": [
+      "value added course",
+      "vac",
+      "cohort",
+      "cohort lab",
+      "value added",
+      "vac certificate",
+      "add on course",
+      "certification course",
+      "lab cohort",
+      "value addition course",
+      "cohert",
+      "vac registration"
+    ]
+  },
+  {
+    "topic_id": "aai/academics/course-registration-issues/student-s-school",
+    "title": "Course registration problems (your school)",
+    "handles": "Course registration for the current term through the student's own school: courses not showing, adding or dropping courses, credit limits, and section or group allotment in registration. The option shows the student's school name.",
+    "not_handles": [
+      {
+        "case": "Backlog or summer term course registration",
+        "go_to": "aai/academics/academics-concerns/backlog-summer-term-registration"
+      },
+      {
+        "case": "Registration on hold or pending (registration status issue)",
+        "go_to": "aai/student-relationship-dsr/concern-related-to-pending-registration/concern-related-to-pending-registration"
+      },
+      {
+        "case": "Choosing electives through polling",
+        "go_to": "aai/academics/academics-concerns/elective-polling"
+      }
+    ],
+    "examples": [
+      "Course not showing in registration: one of my core courses for this term is missing from the course registration page, so I cannot complete my registration.",
+      "Request to add a course: I want to add one more course this term but registration says I have reached the credit limit. Please help.",
+      "course reg not done, section issue showing, plz help asap",
+      "Course registration mein mera section galat aa gaya hai, apne purane section mein shift karwana hai."
+    ],
+    "keywords": [
+      "course registration",
+      "registration",
+      "course not showing",
+      "add course",
+      "drop course",
+      "section change",
+      "group change",
+      "credit limit",
+      "course reg",
+      "registraion",
+      "course allotment",
+      "section",
+      "subject registration"
+    ]
+  },
+  {
+    "topic_id": "aai/administrative-office-students/concerns-related-to-faculty-staff/behaviour-of-staff",
+    "title": "Staff behaviour at administrative offices",
+    "handles": "Likely: complaints about the conduct of faculty or staff at the students' administrative offices (front desks, counters, admin block) that do not belong to a specific department desk listed elsewhere.",
+    "not_handles": [
+      {
+        "case": "Teacher's behaviour in class",
+        "go_to": "aai/academics/academics-concerns/behaviour-of-staff"
+      },
+      {
+        "case": "Hostel warden or hostel staff behaviour",
+        "go_to": "aai/residential-services/any-hostel/behaviour-of-staff"
+      },
+      {
+        "case": "Security guard behaviour",
+        "go_to": "aai/security-and-safety/any-sector/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Rude behaviour at administrative office: the staff at the counter refused to listen and spoke rudely when I went to submit my form.",
+      "Complaint about office staff: I was made to wait for hours and then sent back without help. Please look into the staff conduct.",
+      "admin office staff very rude today, didnt even listen",
+      "Admin block ke counter pe staff ne bahut badtameezi se baat ki, koi help nahi ki."
+    ],
+    "keywords": [
+      "office staff behaviour",
+      "admin office",
+      "administrative office",
+      "rude staff",
+      "counter staff",
+      "staff misbehave",
+      "admin block",
+      "office staff rude",
+      "front desk",
+      "staff attitude",
+      "behaviour of staff"
+    ]
+  },
+  {
+    "topic_id": "aai/admissions/admissions/accomodation-disclosure-issues",
+    "title": "Accommodation choice declared at admission",
+    "handles": "Likely: newly admitted students whose accommodation status declared at admission (hosteller or day scholar) is wrong or needs changing, or whose hostel booking at admission is not reflected.",
+    "not_handles": [
+      {
+        "case": "Hostel room allotment for continuing students",
+        "go_to": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-allotment"
+      },
+      {
+        "case": "Residential fee paid but not updated",
+        "go_to": "aai/fee-and-accounts/residential-fee/residential-fee-not-updated"
+      },
+      {
+        "case": "Cancelling hostel, mess or laundry",
+        "go_to": "aai/fee-and-accounts/residential-fee/deallocation-of-residential-mess-laundry"
+      }
+    ],
+    "examples": [
+      "Wrong accommodation status: at admission I selected day scholar by mistake, but I want university hostel. Please update my accommodation status.",
+      "Hostel booking at admission not reflected: I opted for hostel while taking admission but my record still shows no accommodation.",
+      "hostel option galat select ho gaya admission time",
+      "Admission ke time day scholar likha gaya tha, ab hostel chahiye, accommodation change kaise hoga?"
+    ],
+    "keywords": [
+      "accommodation",
+      "accomodation",
+      "day scholar",
+      "hosteller",
+      "accommodation status",
+      "hostel at admission",
+      "accommodation disclosure",
+      "hostel option",
+      "residential status",
+      "change to day scholar",
+      "change to hosteller"
+    ]
+  },
+  {
+    "topic_id": "aai/admissions/admissions/admission-query",
+    "title": "General admission questions",
+    "handles": "Questions about getting admitted: admission process, eligibility, entrance test, admission status, documents needed at admission, and joining or reporting dates.",
+    "not_handles": [
+      {
+        "case": "New admit wants refund or a different programme",
+        "go_to": "aai/admissions/admissions/refund-program-transfer-new-admissions"
+      },
+      {
+        "case": "Continuing student wants to change programme",
+        "go_to": "aai/academics/academics-concerns/change-of-programme"
+      },
+      {
+        "case": "Documents shown pending after admission",
+        "go_to": "aai/admissions/admissions/pending-documents-new-admissions"
+      }
+    ],
+    "examples": [
+      "Admission status query: I applied for admission and paid the registration fee but my status still shows under process. When will it be confirmed?",
+      "Eligibility for admission: I have a diploma and want to take lateral entry into B.Tech. Please confirm eligibility and the process.",
+      "admission confirm hua ya nahi, status still under process",
+      "Admission ka process kya hai aur joining date kab hai? Offer letter mil gaya hai."
+    ],
+    "keywords": [
+      "admission",
+      "admission query",
+      "admission status",
+      "eligibility",
+      "lpunest",
+      "entrance test",
+      "offer letter",
+      "joining date",
+      "reporting date",
+      "lateral entry",
+      "admision",
+      "admission process",
+      "provisional admission"
+    ]
+  },
+  {
+    "topic_id": "aai/admissions/admissions/any-other-issue",
+    "title": "Other admission-related issues",
+    "handles": "Admission-office matters that do not fit any other Admissions option, for example a problem during the admission or joining process not covered by documents, payments, loans, refunds, scholarships or ID cards.",
+    "not_handles": [
+      {
+        "case": "General admission process question",
+        "go_to": "aai/admissions/admissions/admission-query"
+      },
+      {
+        "case": "Payment made at admission not reflected",
+        "go_to": "aai/admissions/admissions/pending-payments-new-admissions"
+      },
+      {
+        "case": "Admission office staff behaviour",
+        "go_to": "aai/admissions/admissions/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Issue in admission record: my admission details have an error that is not about documents or fees. Please tell me whom to contact in admissions.",
+      "Other admission concern: I was told at the admission desk that my case needs approval, but nobody has followed up for two weeks.",
+      "admission related issue pls help, nobody replying at admission desk",
+      "Admission time pe kuch problem hai jo kisi option mein fit nahi hoti, admission office se baat karni hai."
+    ],
+    "keywords": [
+      "admission issue",
+      "admission problem",
+      "admission office",
+      "other admission",
+      "admission desk",
+      "admission record",
+      "new admission",
+      "admission help",
+      "fresher admission",
+      "admisson"
+    ]
+  },
+  {
+    "topic_id": "aai/admissions/admissions/behaviour-of-staff",
+    "title": "Admission office staff behaviour",
+    "handles": "Complaints about the conduct of admission office staff or admission counsellors, such as rude behaviour, wrong information given, or not responding.",
+    "not_handles": [
+      {
+        "case": "Fee and accounts office staff behaviour",
+        "go_to": "aai/fee-and-accounts/academic-fee/behaviour-of-staff"
+      },
+      {
+        "case": "Records and certificates office staff behaviour",
+        "go_to": "aai/records-and-certificates/records-and-certificates/behaviour-of-staff"
+      },
+      {
+        "case": "Other administrative office staff behaviour",
+        "go_to": "aai/administrative-office-students/concerns-related-to-faculty-staff/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Complaint against admission counsellor: the counsellor gave me wrong information about scholarship during admission and now refuses to respond.",
+      "Rude behaviour at admission office: the staff at the admission desk shouted at my parents when we asked about documents.",
+      "admission staff misbehaved with my parents at the counter",
+      "Admission office wale staff ne sahi se baat nahi ki aur galat information di."
+    ],
+    "keywords": [
+      "admission staff",
+      "admission counsellor",
+      "counsellor behaviour",
+      "admission office rude",
+      "wrong information counsellor",
+      "staff misbehave admission",
+      "admission desk staff",
+      "counselor",
+      "admission staff rude"
+    ]
+  },
+  {
+    "topic_id": "aai/admissions/admissions/faculty-staff-dependent-fee-waiver",
+    "title": "Fee waiver for wards of LPU staff",
+    "handles": "Fee concession or waiver for students who are children, spouses or dependents of LPU faculty or staff: applying, eligibility, and the waiver not reflecting.",
+    "not_handles": [
+      {
+        "case": "LPU scholarship awarded at admission",
+        "go_to": "aai/admissions/admissions/scholarship-offered-by-lpu"
+      },
+      {
+        "case": "Fee paid but not updated in account",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-fee-not-updated"
+      },
+      {
+        "case": "Need-based financial aid",
+        "go_to": "aai/admissions/admissions/financial-aid"
+      }
+    ],
+    "examples": [
+      "Staff ward fee waiver not applied: my parent works at the university, but the dependent fee waiver is not reflecting in my fee statement.",
+      "Query about employee dependent concession: please tell me the documents needed to apply for the faculty or staff dependent fee waiver.",
+      "staff ward waiver not showing in my fee statement yet",
+      "Mere papa LPU mein staff hain, ward fee waiver abhi tak fee mein adjust nahi hua."
+    ],
+    "keywords": [
+      "fee waiver",
+      "staff ward",
+      "dependent fee waiver",
+      "employee ward",
+      "faculty ward",
+      "staff concession",
+      "ward concession",
+      "dependent waiver",
+      "employee dependent",
+      "staff child fee",
+      "waver"
+    ]
+  },
+  {
+    "topic_id": "aai/admissions/admissions/financial-aid",
+    "title": "Financial aid at admission",
+    "handles": "Likely: need-based financial aid or financial assistance offered through admissions, such as applying for aid, eligibility, and aid not being applied to the fee.",
+    "not_handles": [
+      {
+        "case": "LPU merit or entrance-based scholarship",
+        "go_to": "aai/admissions/admissions/scholarship-offered-by-lpu"
+      },
+      {
+        "case": "State or government scholarship verification",
+        "go_to": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/verification-and-eligibility-criteria-process-of-external-agency-scholarship-schemes-of-all-states-govt-private"
+      },
+      {
+        "case": "Education loan for a new admission",
+        "go_to": "aai/admissions/admissions/loan-issues-new-admissions"
+      }
+    ],
+    "examples": [
+      "Financial aid application: my family income is low and I want to apply for financial aid for my fee. Please guide me on eligibility and documents.",
+      "Financial aid not applied: I was told I would get financial assistance at admission but my fee statement shows the full amount.",
+      "financial aid status?? applied at admission, no update till now",
+      "Ghar ki financial condition theek nahi hai, kya financial aid mil sakti hai fee ke liye?"
+    ],
+    "keywords": [
+      "financial aid",
+      "financial assistance",
+      "need based aid",
+      "fee help",
+      "economically weak",
+      "low income",
+      "fee concession",
+      "financial support",
+      "aid application",
+      "finacial aid"
+    ]
+  },
+  {
+    "topic_id": "aai/admissions/admissions/id-card",
+    "title": "Student ID card",
+    "handles": "Student identity card: getting a new ID card, lost or damaged card, reprint, wrong details or photo on the card, and ID card not activated.",
+    "not_handles": [
+      {
+        "case": "Entry gate turnstile not accepting the card",
+        "go_to": "aai/admissions/admissions/turnstile"
+      },
+      {
+        "case": "Name or details wrong in university records",
+        "go_to": "aai/records-and-certificates/records-and-certificates/change-in-name-address-contact-no"
+      },
+      {
+        "case": "Mess QR code scanning not working",
+        "go_to": "aai/student-services/vendor-and-contractor-management/mess-qr-code-scanning"
+      }
+    ],
+    "examples": [
+      "Lost ID card: I lost my student ID card and need a duplicate. Please tell me the process and where to collect it.",
+      "Wrong photo on ID card: the photo printed on my new ID card is not mine. Please reprint it with the correct photo.",
+      "id card not received yet, joined one month back",
+      "Mera ID card kho gaya hai, naya kaise banega aur kitne din lagenge?"
+    ],
+    "keywords": [
+      "id card",
+      "identity card",
+      "lost id card",
+      "duplicate id card",
+      "id card reprint",
+      "new id card",
+      "id card not received",
+      "student card",
+      "i card",
+      "icard",
+      "id crd",
+      "damaged id card"
+    ]
+  },
+  {
+    "topic_id": "aai/admissions/admissions/loan-issues-new-admissions",
+    "title": "Education loan for new admissions",
+    "handles": "Education loan matters for newly admitted students: documents or letters the bank needs for a first loan, loan disbursement not reflected, and loan-related admission formalities.",
+    "not_handles": [
+      {
+        "case": "Loan letter or fee structure for continuing students",
+        "go_to": "aai/fee-and-accounts/academic-fee/fee-structure-document-loan-letter-continuing-students"
+      },
+      {
+        "case": "Demand letter for loan or tuition fee certificate",
+        "go_to": "aai/fee-and-accounts/academic-fee/demand-letter-for-loan-tuition-fee-certificates-for-tax-rebate"
+      },
+      {
+        "case": "Bihar Student Credit Card scheme",
+        "go_to": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/bihar-students-credit-card-scheme-documents-verification-and-other-queries"
+      }
+    ],
+    "examples": [
+      "Bank needs admission documents for loan: I am a new student and my bank is asking for an admission letter and fee details to sanction my education loan.",
+      "Loan amount not reflected: my education loan was disbursed to the university last week but my admission fee still shows pending.",
+      "loan letter chahiye new admission ke liye, bank asking urgently",
+      "Naya admission hai, bank loan ke liye university se letter chahiye, kahan apply karu?"
+    ],
+    "keywords": [
+      "education loan",
+      "loan",
+      "bank loan",
+      "loan letter",
+      "loan documents",
+      "loan disbursement",
+      "loan sanction",
+      "new admission loan",
+      "loan not reflected",
+      "bank letter",
+      "lone"
+    ]
+  },
+  {
+    "topic_id": "aai/admissions/admissions/pending-documents-new-admissions",
+    "title": "Pending admission documents",
+    "handles": "Documents that newly admitted students still have to submit or that show as pending in their record, such as mark sheets, migration certificate or eligibility documents, and verification of submitted documents.",
+    "not_handles": [
+      {
+        "case": "Degree, transcript or certificate from the university",
+        "go_to": "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript"
+      },
+      {
+        "case": "Documents for an external or state scholarship",
+        "go_to": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/scholarship-received-proof-submission-by-the-students-sanctioned-status"
+      },
+      {
+        "case": "Payment pending at admission",
+        "go_to": "aai/admissions/admissions/pending-payments-new-admissions"
+      }
+    ],
+    "examples": [
+      "Documents still showing pending: I submitted my 12th mark sheet and migration certificate at the admission desk but UMS still shows them pending.",
+      "Extension for document submission: my previous board has not issued my original mark sheet yet. Can I get more time to submit it?",
+      "pending docs not updated, submitted migration certificate last week",
+      "Maine saare documents jama kar diye the, phir bhi pending documents mein dikha raha hai."
+    ],
+    "keywords": [
+      "pending documents",
+      "documents pending",
+      "migration certificate",
+      "marksheet submission",
+      "document verification",
+      "original documents",
+      "eligibility documents",
+      "document submission",
+      "documents not updated",
+      "pending docs",
+      "docs pending",
+      "doucments"
+    ]
+  },
+  {
+    "topic_id": "aai/admissions/admissions/pending-payments-new-admissions",
+    "title": "Admission fee payment pending",
+    "handles": "Payments by newly admitted students: admission or first fee paid but not reflected, payment failed, dues shown at admission, and payment receipts.",
+    "not_handles": [
+      {
+        "case": "Continuing student's academic fee not updated",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-fee-not-updated"
+      },
+      {
+        "case": "Hostel or residential fee not updated",
+        "go_to": "aai/fee-and-accounts/residential-fee/residential-fee-not-updated"
+      },
+      {
+        "case": "Refund for a new admission",
+        "go_to": "aai/admissions/admissions/refund-program-transfer-new-admissions"
+      }
+    ],
+    "examples": [
+      "Admission fee not reflected: I paid my admission fee online three days ago and the amount was deducted, but my account still shows it pending.",
+      "Payment failed during admission: my payment failed while confirming admission but the money was debited. Please check and update.",
+      "admission fee paid but not showing, money already deducted",
+      "Admission fee bhar di thi par abhi bhi pending dikha raha hai, receipt bhi hai mere paas."
+    ],
+    "keywords": [
+      "admission fee",
+      "payment pending",
+      "fee not reflected",
+      "payment failed",
+      "amount deducted",
+      "pending payment",
+      "admission payment",
+      "fee receipt",
+      "fee paid not showing",
+      "new admission fee",
+      "paymnet"
+    ]
+  },
+  {
+    "topic_id": "aai/admissions/admissions/referral-policy-students",
+    "title": "Student referral reward",
+    "handles": "The student referral policy: referring a new student for admission, referral not recorded, and referral benefits not received.",
+    "not_handles": [
+      {
+        "case": "LPU scholarship at admission",
+        "go_to": "aai/admissions/admissions/scholarship-offered-by-lpu"
+      },
+      {
+        "case": "Fee or refund not updated in account",
+        "go_to": "aai/fee-and-accounts/academic-fee/fee-refund-continuing-students-reimbursement"
+      },
+      {
+        "case": "General admission question for the referred student",
+        "go_to": "aai/admissions/admissions/admission-query"
+      }
+    ],
+    "examples": [
+      "Referral benefit not received: a student I referred took admission this year, but I have not received the referral benefit yet.",
+      "Referral not recorded: my friend entered my details as referrer during admission but it is not showing in my referral record.",
+      "referral bonus kab milega, my friend took admission already",
+      "Maine apne cousin ko refer kiya tha, unka admission ho gaya, referral ka benefit abhi tak nahi mila."
+    ],
+    "keywords": [
+      "referral",
+      "refer a friend",
+      "referral bonus",
+      "referral benefit",
+      "referral policy",
+      "referral amount",
+      "referral reward",
+      "referred student",
+      "referal",
+      "refferal"
+    ]
+  },
+  {
+    "topic_id": "aai/admissions/admissions/refund-program-transfer-new-admissions",
+    "title": "Refund or programme transfer for new admits",
+    "handles": "Newly admitted students who want to withdraw and get a refund, or transfer to a different programme around the time of joining, and the status of such requests.",
+    "not_handles": [
+      {
+        "case": "Refund for continuing students",
+        "go_to": "aai/fee-and-accounts/academic-fee/fee-refund-continuing-students-reimbursement"
+      },
+      {
+        "case": "Refund after completing the programme",
+        "go_to": "aai/fee-and-accounts/academic-fee/refund-for-programme-complete"
+      },
+      {
+        "case": "Continuing student changing programme",
+        "go_to": "aai/academics/academics-concerns/change-of-programme"
+      }
+    ],
+    "examples": [
+      "Refund after admission withdrawal: I took admission this year but got a seat in another college. I want to withdraw and get my fee refunded.",
+      "Programme transfer for new admission: I joined BBA but want to transfer to B.Com before classes start. Please process the transfer.",
+      "refund status?? cancelled my admission last month, no update",
+      "Admission cancel karna hai aur refund chahiye, kitne din mein aayega?"
+    ],
+    "keywords": [
+      "refund",
+      "admission cancellation",
+      "cancel admission",
+      "withdraw admission",
+      "program transfer",
+      "programme transfer",
+      "refund status",
+      "seat cancel",
+      "admission withdrawal",
+      "refnd",
+      "new admission refund"
+    ]
+  },
+  {
+    "topic_id": "aai/admissions/admissions/scholarship-offered-by-lpu",
+    "title": "LPU scholarship awarded at admission",
+    "handles": "Scholarships given by LPU at admission (for example based on entrance test, qualifying marks or other categories): eligibility, scholarship not awarded, or wrong scholarship category at admission.",
+    "not_handles": [
+      {
+        "case": "Scholarship continuation or scholarship not adjusted in academic fee",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-scholarship-related-issues"
+      },
+      {
+        "case": "State or government scholarship",
+        "go_to": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/verification-and-eligibility-criteria-process-of-external-agency-scholarship-schemes-of-all-states-govt-private"
+      },
+      {
+        "case": "Scholarship for hostel, mess or laundry",
+        "go_to": "aai/fee-and-accounts/residential-fee/scholarship-edb-of-residential-mess-laundry-issues"
+      }
+    ],
+    "examples": [
+      "Scholarship not awarded at admission: my entrance test score qualifies for a scholarship category but my admission letter shows no scholarship.",
+      "Wrong scholarship category: I was eligible for a higher scholarship slab based on my 12th marks, but a lower one was given at admission.",
+      "lpunest scholarship not applied in my offer letter, plz check",
+      "Admission ke time scholarship ka bola tha par offer letter mein nahi aayi, check karo please."
+    ],
+    "keywords": [
+      "scholarship",
+      "lpu scholarship",
+      "lpunest scholarship",
+      "merit scholarship",
+      "scholarship at admission",
+      "scholarship category",
+      "scholarship slab",
+      "scholarship not applied",
+      "sports scholarship",
+      "scholership",
+      "scholarship eligibility"
+    ]
+  },
+  {
+    "topic_id": "aai/admissions/admissions/turnstile",
+    "title": "Campus entry turnstile gate",
+    "handles": "Likely: the turnstile gates at campus or block entry that open with the student ID card or face scan: card or face not accepted, entry blocked, or access not activated.",
+    "not_handles": [
+      {
+        "case": "Lost, damaged or wrong ID card",
+        "go_to": "aai/admissions/admissions/id-card"
+      },
+      {
+        "case": "Security or gate staff behaviour",
+        "go_to": "aai/security-and-safety/any-sector/behaviour-of-staff"
+      },
+      {
+        "case": "Hostel entry and hostel security",
+        "go_to": "aai/residential-services/any-hostel/security-discipline"
+      }
+    ],
+    "examples": [
+      "ID card not working at turnstile: my ID card is not being accepted at the main gate turnstile since yesterday, so I have to wait for manual entry every time.",
+      "Turnstile access blocked: the turnstile shows access denied for my card even though my fee is paid and I am a regular student.",
+      "turnstile not opening with my card at main gate today",
+      "Gate pe turnstile mera card accept nahi kar raha, roz guard se entry karwani padti hai."
+    ],
+    "keywords": [
+      "turnstile",
+      "turnstyle",
+      "gate entry",
+      "entry gate",
+      "card not working gate",
+      "access denied",
+      "main gate",
+      "face scan entry",
+      "entry blocked",
+      "gate access",
+      "barrier gate"
+    ]
+  },
+  {
+    "topic_id": "aai/records-and-certificates/records-and-certificates/behaviour-of-staff",
+    "title": "Records office staff behaviour",
+    "handles": "Complaints about the conduct of staff at the records and certificates office, such as rude behaviour, refusing to help, or not responding to certificate requests.",
+    "not_handles": [
+      {
+        "case": "Admission office staff behaviour",
+        "go_to": "aai/admissions/admissions/behaviour-of-staff"
+      },
+      {
+        "case": "Examination staff behaviour",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/behaviour-of-staff"
+      },
+      {
+        "case": "Other administrative office staff behaviour",
+        "go_to": "aai/administrative-office-students/concerns-related-to-faculty-staff/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Rude behaviour at records office: I went to collect my transcript and the staff spoke very rudely and asked me to come back without any reason.",
+      "Complaint against certificate section staff: my calls and emails to the records office have been ignored for weeks.",
+      "records office staff rude, keep saying come tomorrow every time",
+      "Certificate lene gaya tha, records office ke staff ne bahut rude behave kiya."
+    ],
+    "keywords": [
+      "records office",
+      "certificate section",
+      "records staff",
+      "staff rude",
+      "certificate staff",
+      "records office behaviour",
+      "staff misbehave",
+      "not responding records",
+      "records department"
+    ]
+  },
+  {
+    "topic_id": "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript",
+    "title": "Degree, transcript and certificates",
+    "handles": "Requests for official academic documents: degree, provisional degree, academic transcripts, and other certificates from the records office, including delays, errors or dispatch status.",
+    "not_handles": [
+      {
+        "case": "Online e-Sanad attestation for abroad",
+        "go_to": "aai/records-and-certificates/records-and-certificates/e-sanad"
+      },
+      {
+        "case": "Wrong marks or grade in the result itself",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/results-theory-etp-exams"
+      },
+      {
+        "case": "Programme not marked complete yet",
+        "go_to": "aai/academics/academics-concerns/programme-complete-mark"
+      }
+    ],
+    "examples": [
+      "Transcript request pending: I applied for my academic transcript for a foreign university application three weeks ago and it is still not issued.",
+      "Degree not received: I completed my programme and applied for the degree, but it has not been dispatched yet. Please tell me the status.",
+      "transcript kab milega, applied 3 weeks ago, still pending",
+      "Degree certificate abhi tak nahi aaya, convocation ho gayi hai, kab tak milegi?"
+    ],
+    "keywords": [
+      "degree",
+      "transcript",
+      "degree certificate",
+      "provisional degree",
+      "academic transcript",
+      "certificate",
+      "migration certificate",
+      "bonafide",
+      "character certificate",
+      "transcripts",
+      "wes transcript",
+      "degree dispatch",
+      "transcipt",
+      "provisional certificate"
+    ]
+  },
+  {
+    "topic_id": "aai/records-and-certificates/records-and-certificates/change-in-name-address-contact-no",
+    "title": "Correcting name, address or phone in records",
+    "handles": "Changing or correcting personal details in university records: name spelling, father's or mother's name, address, phone number or other contact details.",
+    "not_handles": [
+      {
+        "case": "Forgot UMS password or cannot log in",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-password"
+      },
+      {
+        "case": "LPU email password problem",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/lpu-email-password"
+      },
+      {
+        "case": "ID card printed with wrong details",
+        "go_to": "aai/admissions/admissions/id-card"
+      }
+    ],
+    "examples": [
+      "Name spelling wrong in records: my name is misspelled in UMS and on my documents. I have attached my 10th certificate with the correct spelling.",
+      "Update contact number: I changed my mobile number and need it updated in the university records so I get OTPs and messages.",
+      "address change in ums needed, shifted to new house recently",
+      "Mere father ka naam galat likha hai records mein, correct karwana hai, documents attach hain."
+    ],
+    "keywords": [
+      "name change",
+      "name correction",
+      "spelling mistake name",
+      "address change",
+      "change mobile number",
+      "contact number update",
+      "father name correction",
+      "update address",
+      "phone number change",
+      "personal details",
+      "name corection",
+      "dob correction"
+    ]
+  },
+  {
+    "topic_id": "aai/records-and-certificates/records-and-certificates/e-sanad",
+    "title": "e-Sanad document verification",
+    "handles": "e-Sanad: online verification and attestation of LPU-issued documents (degree, transcripts) for use abroad, including application status and verification delays.",
+    "not_handles": [
+      {
+        "case": "Getting the degree or transcript itself",
+        "go_to": "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript"
+      },
+      {
+        "case": "Letter of recommendation for study abroad",
+        "go_to": "aai/records-and-certificates/records-and-certificates/letter-of-recommendation-lor"
+      },
+      {
+        "case": "Semester abroad credit transfer",
+        "go_to": "aai/academics/academics-concerns/semester-abroad-credit-tranfer"
+      }
+    ],
+    "examples": [
+      "e-Sanad verification pending: I applied for e-Sanad verification of my degree for a work visa and the university has not verified it yet.",
+      "e-Sanad application query: please tell me how to get my transcripts verified through e-Sanad for admission abroad.",
+      "esanad pending from univ side for my degree, visa urgent",
+      "E-Sanad pe degree verify karwani hai abroad ke liye, university side se pending hai."
+    ],
+    "keywords": [
+      "e-sanad",
+      "esanad",
+      "e sanad",
+      "document verification",
+      "attestation",
+      "apostille",
+      "mea attestation",
+      "degree verification",
+      "abroad verification",
+      "verification pending",
+      "sanad"
+    ]
+  },
+  {
+    "topic_id": "aai/records-and-certificates/records-and-certificates/letter-of-recommendation-lor",
+    "title": "Letter of recommendation (LOR)",
+    "handles": "Getting a letter of recommendation from faculty or the university for higher studies, jobs or scholarships, and delays in receiving an LOR.",
+    "not_handles": [
+      {
+        "case": "Official transcript or degree",
+        "go_to": "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript"
+      },
+      {
+        "case": "Internship or OJT request letter",
+        "go_to": "aai/placements-career-services/ojt-internship-request/student-s-school"
+      },
+      {
+        "case": "e-Sanad verification for abroad",
+        "go_to": "aai/records-and-certificates/records-and-certificates/e-sanad"
+      }
+    ],
+    "examples": [
+      "LOR request for master's application: I am applying to universities abroad and need two letters of recommendation from faculty. Please guide me on the process.",
+      "LOR not received: I requested a letter of recommendation a month ago and my application deadline is near.",
+      "need lor urgent for ms application, deadline next week",
+      "MS ke liye LOR chahiye, faculty se kaise request karu aur kitne din lagenge?"
+    ],
+    "keywords": [
+      "lor",
+      "letter of recommendation",
+      "recommendation letter",
+      "reference letter",
+      "lor for ms",
+      "lor request",
+      "faculty lor",
+      "recomendation letter",
+      "lor pending",
+      "lor higher studies"
+    ]
+  },
+  {
+    "topic_id": "aai/uniform/uniform/uniform",
+    "title": "University uniform",
+    "handles": "Likely: the student uniform: buying or getting the uniform, size or quality problems, availability at the store, and dress code questions.",
+    "not_handles": [
+      {
+        "case": "Stitching or alteration by the campus tailor",
+        "go_to": "mec/maintenance-electrical/tailor/tailor-work"
+      },
+      {
+        "case": "Laundry or washing of clothes",
+        "go_to": "aai/student-services/vendor-and-contractor-management/laundry"
+      },
+      {
+        "case": "Student ID card",
+        "go_to": "aai/admissions/admissions/id-card"
+      }
+    ],
+    "examples": [
+      "Uniform size not available: the uniform store does not have my size in stock. Please tell me when it will be available.",
+      "Uniform quality complaint: the uniform I bought last month has already faded and the stitching has come off.",
+      "uniform kaha milegi campus mein, size wala store kaunsa hai",
+      "Uniform ka size galat mil gaya, exchange karna hai, kahan jaana hoga?"
+    ],
+    "keywords": [
+      "uniform",
+      "dress code",
+      "uniform size",
+      "uniform store",
+      "blazer",
+      "uniform shirt",
+      "uniform exchange",
+      "uniform quality",
+      "uniform not available",
+      "lab coat",
+      "uniforn"
+    ]
+  }
+]

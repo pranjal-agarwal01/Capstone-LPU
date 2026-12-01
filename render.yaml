@@ -1,0 +1,23 @@
+# Render blueprint: one free web service runs the API and serves the built React site.
+# In Render: New > Blueprint > pick this repository, then fill in the three FOUNDRY_* values.
+services:
+  - type: web
+    name: rms-routing
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt && python backend/ml_router.py && npm --prefix frontend ci && npm --prefix frontend run build
+    startCommand: cd backend && uvicorn app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/meta
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: NODE_VERSION
+        value: 20.18.0
+      - key: FOUNDRY_ENDPOINT
+        sync: false
+      - key: FOUNDRY_API_KEY
+        sync: false
+      - key: FOUNDRY_DEPLOYMENT
+        sync: false
+      - key: FOUNDRY_MAX_CALLS_PER_HOUR
+        value: "300"

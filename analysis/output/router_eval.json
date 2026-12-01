@@ -1,0 +1,334 @@
+{
+ "engine": "rules v0",
+ "route_cards": 305,
+ "real": {
+  "n": 31,
+  "top1": 0.645,
+  "top3": 0.677,
+  "master_top1": 0.71,
+  "no_keyword_matched": 0.0,
+  "by_confidence": {
+   "auto (>= 75%)": {
+    "n": 13,
+    "share": 0.419,
+    "top1": 1.0
+   },
+   "confirm (45-75%)": {
+    "n": 15,
+    "share": 0.484,
+    "top1": 0.467
+   },
+   "unsure (< 45%)": {
+    "n": 3,
+    "share": 0.097,
+    "top1": 0.0
+   }
+  },
+  "by_group": {
+   "academic & admin": {
+    "n": 13,
+    "top1": 0.231,
+    "top3": 0.308
+   },
+   "maintenance": {
+    "n": 18,
+    "top1": 0.944,
+    "top3": 0.944
+   }
+  },
+  "place_found": {
+   "n": 0,
+   "correct": null
+  },
+  "baseline": {
+   "students_own_pick_top1": 0.967,
+   "n": 30,
+   "caveat": "Rows the first desk solved are labelled with the student's own pick, so this baseline is biased upward. On the manually labelled rows alone it is 4/6."
+  }
+ },
+ "synthetic": {
+  "n": 100,
+  "top1": 0.83,
+  "top3": 0.94,
+  "master_top1": 0.89,
+  "no_keyword_matched": 0.0,
+  "by_confidence": {
+   "auto (>= 75%)": {
+    "n": 62,
+    "share": 0.62,
+    "top1": 0.952
+   },
+   "confirm (45-75%)": {
+    "n": 35,
+    "share": 0.35,
+    "top1": 0.629
+   },
+   "unsure (< 45%)": {
+    "n": 3,
+    "share": 0.03,
+    "top1": 0.667
+   }
+  },
+  "by_group": {
+   "formal": {
+    "n": 25,
+    "top1": 0.8,
+    "top3": 0.92
+   },
+   "hinglish": {
+    "n": 11,
+    "top1": 0.727,
+    "top3": 0.818
+   },
+   "informal": {
+    "n": 27,
+    "top1": 0.852,
+    "top3": 0.926
+   },
+   "misfiled_wording": {
+    "n": 8,
+    "top1": 0.75,
+    "top3": 1.0
+   },
+   "short": {
+    "n": 24,
+    "top1": 0.917,
+    "top3": 1.0
+   },
+   "two_issues": {
+    "n": 5,
+    "top1": 0.8,
+    "top3": 1.0
+   }
+  },
+  "place_found": {
+   "n": 35,
+   "correct": 0.943
+  },
+  "half": "odd test ids; even ids were used for tuning",
+  "master_grid": [
+   {
+    "actual": "Academics",
+    "predicted": "Academics",
+    "n": 6
+   },
+   {
+    "actual": "Administrative Office(Students)",
+    "predicted": "Administrative Office(Students)",
+    "n": 1
+   },
+   {
+    "actual": "Admissions",
+    "predicted": "Admissions",
+    "n": 3
+   },
+   {
+    "actual": "Admissions",
+    "predicted": "Fee and Accounts",
+    "n": 1
+   },
+   {
+    "actual": "Examination",
+    "predicted": "Examination",
+    "n": 5
+   },
+   {
+    "actual": "External Agency Scholarships and Credit Card Schemes",
+    "predicted": "External Agency Scholarships and Credit Card Schemes",
+    "n": 1
+   },
+   {
+    "actual": "Fee and Accounts",
+    "predicted": "Fee and Accounts",
+    "n": 6
+   },
+   {
+    "actual": "IT-Network/Internet/Wi-fi/UMS",
+    "predicted": "IT-Network/Internet/Wi-fi/UMS",
+    "n": 3
+   },
+   {
+    "actual": "Library",
+    "predicted": "Library",
+    "n": 2
+   },
+   {
+    "actual": "Maintenance / Electrical",
+    "predicted": "Maintenance / Electrical",
+    "n": 30
+   },
+   {
+    "actual": "PEP (Centre for Professional Enhancement)",
+    "predicted": "PEP (Centre for Professional Enhancement)",
+    "n": 2
+   },
+   {
+    "actual": "Ph.D - Centre for Research Degree Programmes",
+    "predicted": "Ph.D - Centre for Research Degree Programmes",
+    "n": 1
+   },
+   {
+    "actual": "Ph.D - Research Degree Evaluation Cell",
+    "predicted": "Ph.D - Research Degree Evaluation Cell",
+    "n": 1
+   },
+   {
+    "actual": "Placements (Career Services)",
+    "predicted": "Placements (Career Services)",
+    "n": 3
+   },
+   {
+    "actual": "Placements (Career Services)",
+    "predicted": "Student Relationship (DSR)",
+    "n": 1
+   },
+   {
+    "actual": "Records and Certificates",
+    "predicted": "Administrative Office(Students)",
+    "n": 1
+   },
+   {
+    "actual": "Residential Services",
+    "predicted": "Fee and Accounts",
+    "n": 1
+   },
+   {
+    "actual": "Residential Services",
+    "predicted": "Maintenance / Electrical",
+    "n": 1
+   },
+   {
+    "actual": "Residential Services",
+    "predicted": "Placements (Career Services)",
+    "n": 1
+   },
+   {
+    "actual": "Residential Services",
+    "predicted": "Residential Services",
+    "n": 15
+   },
+   {
+    "actual": "Residential Services",
+    "predicted": "Security and Safety",
+    "n": 1
+   },
+   {
+    "actual": "Residential Services",
+    "predicted": "Student Services",
+    "n": 1
+   },
+   {
+    "actual": "Security and Safety",
+    "predicted": "Admissions",
+    "n": 1
+   },
+   {
+    "actual": "Security and Safety",
+    "predicted": "Residential Services",
+    "n": 1
+   },
+   {
+    "actual": "Security and Safety",
+    "predicted": "Security and Safety",
+    "n": 1
+   },
+   {
+    "actual": "Student Relationship (DSR)",
+    "predicted": "Student Relationship (DSR)",
+    "n": 1
+   },
+   {
+    "actual": "Student Services",
+    "predicted": "Student Services",
+    "n": 6
+   },
+   {
+    "actual": "Student Welfare (DSW)",
+    "predicted": "Ph.D - Research Degree Evaluation Cell",
+    "n": 1
+   },
+   {
+    "actual": "Student Welfare (DSW)",
+    "predicted": "Student Welfare (DSW)",
+    "n": 2
+   }
+  ],
+  "top_topic_pairs": [
+   {
+    "actual": "mec/maintenance-electrical/desert-coolor-air-cooler-plumbing/desert-cooler-air-cooler",
+    "predicted": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-repair",
+    "n": 1
+   },
+   {
+    "actual": "mec/maintenance-electrical/water-cooler-drinking-water-electrical-issue/electrical-switch-board-problem",
+    "predicted": "mec/maintenance-electrical/water-cooler-drinking-water-cooling-issue/water-cooler-drinking-water-issue",
+    "n": 1
+   },
+   {
+    "actual": "mec/maintenance-electrical/electricity/tube-light-ceiling-lights-problem",
+    "predicted": "mec/maintenance-electrical/lift/light",
+    "n": 1
+   },
+   {
+    "actual": "aai/residential-services/any-hostel/cleanliness-housekeeping",
+    "predicted": "mec/maintenance-electrical/sewerage/main-sewer-line-or-rain-drain",
+    "n": 1
+   },
+   {
+    "actual": "aai/residential-services/any-hostel/behaviour-of-staff",
+    "predicted": "aai/fee-and-accounts/residential-fee/behaviour-of-staff",
+    "n": 1
+   },
+   {
+    "actual": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-allotment",
+    "predicted": "aai/residential-services/residential-services-hostel-allotment-transfer/residential-fee-related-issues",
+    "n": 1
+   },
+   {
+    "actual": "aai/residential-services/residential-services-hostel-allotment-transfer/any-other-issue",
+    "predicted": "aai/placements-career-services/summer-training-internship-4-6-weeks/student-s-school",
+    "n": 1
+   },
+   {
+    "actual": "aai/residential-services/any-hostel/security-discipline",
+    "predicted": "aai/security-and-safety/any-sector/misconduct",
+    "n": 1
+   },
+   {
+    "actual": "aai/residential-services/any-hostel/cleanliness-housekeeping",
+    "predicted": "aai/student-services/house-keeping/cleanliness-housekeeping",
+    "n": 1
+   },
+   {
+    "actual": "aai/residential-services/any-hostel/behaviour-of-staff",
+    "predicted": "aai/residential-services/any-hostel/security-discipline",
+    "n": 1
+   },
+   {
+    "actual": "aai/admissions/admissions/refund-program-transfer-new-admissions",
+    "predicted": "aai/fee-and-accounts/academic-fee/fee-refund-continuing-students-reimbursement",
+    "n": 1
+   },
+   {
+    "actual": "aai/placements-career-services/placement-drive-duty-leaves/placement-drive-duty-leaves",
+    "predicted": "aai/student-relationship-dsr/academic-support/recoup-remedial-classes",
+    "n": 1
+   },
+   {
+    "actual": "aai/placements-career-services/proration-rescheduling-of-exams/proration-of-mte",
+    "predicted": "aai/placements-career-services/drive-registration-results-offer-letter-joining-status/student-s-school",
+    "n": 1
+   },
+   {
+    "actual": "aai/records-and-certificates/records-and-certificates/behaviour-of-staff",
+    "predicted": "aai/administrative-office-students/concerns-related-to-faculty-staff/behaviour-of-staff",
+    "n": 1
+   },
+   {
+    "actual": "aai/security-and-safety/any-sector/behaviour-of-staff",
+    "predicted": "aai/admissions/admissions/turnstile",
+    "n": 1
+   }
+  ]
+ }
+}

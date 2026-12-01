@@ -1,0 +1,3375 @@
+[
+  {
+    "category_type": "Academic and Administrative Issues",
+    "masters": [
+      {
+        "name": "Academics",
+        "categories": [
+          {
+            "name": "Academics Concerns",
+            "sub_categories": [
+              {
+                "name": "AI Literacy Course",
+                "desk": "D01",
+                "route_id": "aai/academics/academics-concerns/ai-literacy-course"
+              },
+              {
+                "name": "Backlog / Summer Term Registration",
+                "desk": "D02",
+                "route_id": "aai/academics/academics-concerns/backlog-summer-term-registration"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/academics/academics-concerns/behaviour-of-staff"
+              },
+              {
+                "name": "Change of Programme",
+                "desk": "D04",
+                "route_id": "aai/academics/academics-concerns/change-of-programme"
+              },
+              {
+                "name": "Class Makeup / Adjustment",
+                "desk": "D05",
+                "route_id": "aai/academics/academics-concerns/class-makeup-adjustment"
+              },
+              {
+                "name": "Classroom Discipline",
+                "desk": "D01",
+                "route_id": "aai/academics/academics-concerns/classroom-discipline"
+              },
+              {
+                "name": "Classroom Teaching Feedback",
+                "desk": "D01",
+                "route_id": "aai/academics/academics-concerns/classroom-teaching-feedback"
+              },
+              {
+                "name": "Continuation of degree /Degree extension",
+                "desk": "D06",
+                "route_id": "aai/academics/academics-concerns/continuation-of-degree-degree-extension"
+              },
+              {
+                "name": "Continuous Assessment (CA)",
+                "desk": "D07",
+                "route_id": "aai/academics/academics-concerns/continuous-assessment-ca"
+              },
+              {
+                "name": "Elective Polling",
+                "desk": "D08",
+                "route_id": "aai/academics/academics-concerns/elective-polling"
+              },
+              {
+                "name": "Guest Lecture / Workshop / Educational Visit",
+                "desk": "D01",
+                "route_id": "aai/academics/academics-concerns/guest-lecture-workshop-educational-visit"
+              },
+              {
+                "name": "Online Classes",
+                "desk": "D09",
+                "route_id": "aai/academics/academics-concerns/online-classes"
+              },
+              {
+                "name": "Programme Complete Mark",
+                "desk": "D06",
+                "route_id": "aai/academics/academics-concerns/programme-complete-mark"
+              },
+              {
+                "name": "Scheme / Syllabus / Instruction Plan / Lab Manual / Academic Calendars",
+                "desk": "D01",
+                "route_id": "aai/academics/academics-concerns/scheme-syllabus-instruction-plan-lab-manual-academic-calendars"
+              },
+              {
+                "name": "Semester Abroad/ credit Tranfer",
+                "desk": "D10",
+                "route_id": "aai/academics/academics-concerns/semester-abroad-credit-tranfer"
+              },
+              {
+                "name": "Student Attendance",
+                "desk": "D11",
+                "route_id": "aai/academics/academics-concerns/student-attendance"
+              },
+              {
+                "name": "Term off",
+                "desk": "D06",
+                "route_id": "aai/academics/academics-concerns/term-off"
+              },
+              {
+                "name": "Time Table",
+                "desk": "D02",
+                "route_id": "aai/academics/academics-concerns/time-table"
+              }
+            ]
+          },
+          {
+            "name": "EDU Revolution (MOOCs / Value Added Course / Lab)",
+            "sub_categories": [
+              {
+                "name": "EDU Revolution",
+                "desk": "D12",
+                "route_id": "aai/academics/edu-revolution-moocs-value-added-course-lab/edu-revolution"
+              },
+              {
+                "name": "MOOCs / Hackthon",
+                "desk": "D12",
+                "route_id": "aai/academics/edu-revolution-moocs-value-added-course-lab/moocs-hackthon"
+              },
+              {
+                "name": "Values Added Courses / Cohert / Lab",
+                "desk": "D12",
+                "route_id": "aai/academics/edu-revolution-moocs-value-added-course-lab/values-added-courses-cohert-lab"
+              }
+            ]
+          },
+          {
+            "name": "Course Registration Issues",
+            "sub_categories": [
+              {
+                "name": "(student's school)",
+                "desk": "D13",
+                "route_id": "aai/academics/course-registration-issues/student-s-school"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Administrative Office(Students)",
+        "categories": [
+          {
+            "name": "Concerns related to Faculty/Staff",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/administrative-office-students/concerns-related-to-faculty-staff/behaviour-of-staff"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Admissions",
+        "categories": [
+          {
+            "name": "Admissions",
+            "sub_categories": [
+              {
+                "name": "Accomodation disclosure issues",
+                "desk": "D14",
+                "route_id": "aai/admissions/admissions/accomodation-disclosure-issues"
+              },
+              {
+                "name": "Admission Query",
+                "desk": "D15",
+                "route_id": "aai/admissions/admissions/admission-query"
+              },
+              {
+                "name": "Any other issue",
+                "desk": "D15",
+                "route_id": "aai/admissions/admissions/any-other-issue"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/admissions/admissions/behaviour-of-staff"
+              },
+              {
+                "name": "Faculty/Staff/Dependent Fee Waiver",
+                "desk": "D16",
+                "route_id": "aai/admissions/admissions/faculty-staff-dependent-fee-waiver"
+              },
+              {
+                "name": "Financial Aid",
+                "desk": "D17",
+                "route_id": "aai/admissions/admissions/financial-aid"
+              },
+              {
+                "name": "ID Card",
+                "desk": "D18",
+                "route_id": "aai/admissions/admissions/id-card"
+              },
+              {
+                "name": "Loan Issues (New Admissions)",
+                "desk": "D19",
+                "route_id": "aai/admissions/admissions/loan-issues-new-admissions"
+              },
+              {
+                "name": "Pending Documents (New Admissions)",
+                "desk": "D20",
+                "route_id": "aai/admissions/admissions/pending-documents-new-admissions"
+              },
+              {
+                "name": "Pending Payments (New admissions)",
+                "desk": "D21",
+                "route_id": "aai/admissions/admissions/pending-payments-new-admissions"
+              },
+              {
+                "name": "Referral Policy (Students)",
+                "desk": "D22",
+                "route_id": "aai/admissions/admissions/referral-policy-students"
+              },
+              {
+                "name": "Refund / Program Transfer (New Admissions)",
+                "desk": "D23",
+                "route_id": "aai/admissions/admissions/refund-program-transfer-new-admissions"
+              },
+              {
+                "name": "Scholarship offered by LPU",
+                "desk": "D20",
+                "route_id": "aai/admissions/admissions/scholarship-offered-by-lpu"
+              },
+              {
+                "name": "Turnstile",
+                "desk": "D18",
+                "route_id": "aai/admissions/admissions/turnstile"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Division of Research and Development",
+        "categories": [
+          {
+            "name": "Division of Research and Development",
+            "sub_categories": [
+              {
+                "name": "Status of Log Request and Incentives (Book and Book Chapter)",
+                "desk": "D24",
+                "route_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-book-and-book-chapter"
+              },
+              {
+                "name": "Status of Log Request and Incentives (Conference Papers)",
+                "desk": "D24",
+                "route_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-conference-papers"
+              },
+              {
+                "name": "Status of Log Request and Incentives (IPR)",
+                "desk": "D25",
+                "route_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-ipr"
+              },
+              {
+                "name": "Status of Log Request and Incentives (MOU/Collaboration)",
+                "desk": "D26",
+                "route_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-mou-collaboration"
+              },
+              {
+                "name": "Status of Log Request and Incentives (Research Grant)",
+                "desk": "D27",
+                "route_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-grant"
+              },
+              {
+                "name": "Status of Log Request and Incentives (Research Papers in Journal)",
+                "desk": "D28",
+                "route_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-papers-in-journal"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Examination",
+        "categories": [
+          {
+            "name": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/behaviour-of-staff"
+              },
+              {
+                "name": "Issues related to invigilation/proctoring",
+                "desk": "D29",
+                "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/issues-related-to-invigilation-proctoring"
+              },
+              {
+                "name": "Reappear Registration / Re-evaluation / Scrutiny",
+                "desk": "D30",
+                "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-registration-re-evaluation-scrutiny"
+              },
+              {
+                "name": "Reappear/Improvement Registration with CA improvement",
+                "desk": "D09",
+                "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-improvement-registration-with-ca-improvement"
+              },
+              {
+                "name": "Result- On Job Training (OJT)",
+                "desk": "D31",
+                "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/result-on-job-training-ojt"
+              },
+              {
+                "name": "Results - Theory/ETP Exams",
+                "desk": "D30",
+                "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/results-theory-etp-exams"
+              },
+              {
+                "name": "Seating Plan - On Job Training (OJT)",
+                "desk": "D32",
+                "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-on-job-training-ojt"
+              },
+              {
+                "name": "Seating Plan - Theory/ETP Exams",
+                "desk": "D30",
+                "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-theory-etp-exams"
+              },
+              {
+                "name": "Seating Plan/Result Community Development Project (CDP)",
+                "desk": "D33",
+                "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-community-development-project-cdp"
+              },
+              {
+                "name": "Seating Plan/Result- Capstone",
+                "desk": "D34",
+                "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-capstone"
+              },
+              {
+                "name": "Seating Plan/Result- Dissertation",
+                "desk": "D31",
+                "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-dissertation"
+              },
+              {
+                "name": "Seating Plan/Result-Summer Internship",
+                "desk": "D35",
+                "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-summer-internship"
+              },
+              {
+                "name": "Supervisor Allocation- Capstone/Dissertation",
+                "desk": "D36",
+                "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/supervisor-allocation-capstone-dissertation"
+              },
+              {
+                "name": "UMC cases",
+                "desk": "D37",
+                "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/umc-cases"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "External Agency Scholarships and Credit Card Schemes",
+        "categories": [
+          {
+            "name": "State Scholarship Information & Verification",
+            "sub_categories": [
+              {
+                "name": "Bihar Students Credit Card Scheme Documents Verification and other queries",
+                "desk": "D38",
+                "route_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/bihar-students-credit-card-scheme-documents-verification-and-other-queries"
+              },
+              {
+                "name": "Scholarship Received Proof Submission by the students / Sanctioned Status",
+                "desk": "D38",
+                "route_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/scholarship-received-proof-submission-by-the-students-sanctioned-status"
+              },
+              {
+                "name": "Verification and Eligibility Criteria / Process of External Agency Scholarship Schemes Of All States (Govt. / Private))",
+                "desk": "D38",
+                "route_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/verification-and-eligibility-criteria-process-of-external-agency-scholarship-schemes-of-all-states-govt-private"
+              },
+              {
+                "name": "West Bengal Students Credit Card Scheme Documents Verification and other queries",
+                "desk": "D38",
+                "route_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/west-bengal-students-credit-card-scheme-documents-verification-and-other-queries"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fee and Accounts",
+        "categories": [
+          {
+            "name": "Academic Fee",
+            "sub_categories": [
+              {
+                "name": "Academic Fee not updated",
+                "desk": "D39",
+                "route_id": "aai/fee-and-accounts/academic-fee/academic-fee-not-updated"
+              },
+              {
+                "name": "Academic Fee Schedule and Guidelines",
+                "desk": "D39",
+                "route_id": "aai/fee-and-accounts/academic-fee/academic-fee-schedule-and-guidelines"
+              },
+              {
+                "name": "Academic Scholarship Related Issues",
+                "desk": "D39",
+                "route_id": "aai/fee-and-accounts/academic-fee/academic-scholarship-related-issues"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/fee-and-accounts/academic-fee/behaviour-of-staff"
+              },
+              {
+                "name": "Demand Letter (for Loan) / Tuition Fee Certificates (for Tax Rebate)",
+                "desk": "D39",
+                "route_id": "aai/fee-and-accounts/academic-fee/demand-letter-for-loan-tuition-fee-certificates-for-tax-rebate"
+              },
+              {
+                "name": "Fee Refund (Continuing Students) / Reimbursement",
+                "desk": "D39",
+                "route_id": "aai/fee-and-accounts/academic-fee/fee-refund-continuing-students-reimbursement"
+              },
+              {
+                "name": "Fee Structure Document (Loan Letter - Continuing Students)",
+                "desk": "D40",
+                "route_id": "aai/fee-and-accounts/academic-fee/fee-structure-document-loan-letter-continuing-students"
+              },
+              {
+                "name": "Refund (for programme complete)",
+                "desk": "D41",
+                "route_id": "aai/fee-and-accounts/academic-fee/refund-for-programme-complete"
+              }
+            ]
+          },
+          {
+            "name": "Residential Fee",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/fee-and-accounts/residential-fee/behaviour-of-staff"
+              },
+              {
+                "name": "Deallocation of Residential/Mess/Laundry",
+                "desk": "D39",
+                "route_id": "aai/fee-and-accounts/residential-fee/deallocation-of-residential-mess-laundry"
+              },
+              {
+                "name": "Residential Electricity Charges",
+                "desk": "D39",
+                "route_id": "aai/fee-and-accounts/residential-fee/residential-electricity-charges"
+              },
+              {
+                "name": "Residential Fee not updated",
+                "desk": "D39",
+                "route_id": "aai/fee-and-accounts/residential-fee/residential-fee-not-updated"
+              },
+              {
+                "name": "Residential Fee Schedule and Guidelines",
+                "desk": "D39",
+                "route_id": "aai/fee-and-accounts/residential-fee/residential-fee-schedule-and-guidelines"
+              },
+              {
+                "name": "Scholarship/EDB of Residential/Mess/Laundry Issues",
+                "desk": "D39",
+                "route_id": "aai/fee-and-accounts/residential-fee/scholarship-edb-of-residential-mess-laundry-issues"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "International Affairs",
+        "categories": [
+          {
+            "name": "Visa / FRRO",
+            "sub_categories": []
+          }
+        ]
+      },
+      {
+        "name": "IT-Network/Internet/Wi-fi/UMS",
+        "categories": [
+          {
+            "name": "IT-Network/Internet/Wi-fi/UMS",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/behaviour-of-staff"
+              },
+              {
+                "name": "Internet Access/Speed/Any Other",
+                "desk": "D43",
+                "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/internet-access-speed-any-other"
+              },
+              {
+                "name": "LPU Email Password",
+                "desk": "D44",
+                "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/lpu-email-password"
+              },
+              {
+                "name": "Network Cabling Rectification (Network Nodes/LAN/IP Phone/Any other)",
+                "desk": "D45",
+                "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/network-cabling-rectification-network-nodes-lan-ip-phone-any-other"
+              },
+              {
+                "name": "Reliance Jio Wi-fi Setup",
+                "desk": "D46",
+                "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/reliance-jio-wi-fi-setup"
+              },
+              {
+                "name": "Special Access for Academic Purposes",
+                "desk": "D43",
+                "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/special-access-for-academic-purposes"
+              },
+              {
+                "name": "UMS Password",
+                "desk": "D44",
+                "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-password"
+              },
+              {
+                "name": "UMS/Software Issue/ Any Other",
+                "desk": "D47",
+                "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-software-issue-any-other"
+              },
+              {
+                "name": "Wi-Fi Signals/Connectivity/Any Other",
+                "desk": "D48",
+                "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/wi-fi-signals-connectivity-any-other"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Library",
+        "categories": [
+          {
+            "name": "Central Library(Block 37)",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/library/central-library-block-37/behaviour-of-staff"
+              },
+              {
+                "name": "Library Fines/Issue & Returns/NO-Dues Clearance",
+                "desk": "D49",
+                "route_id": "aai/library/central-library-block-37/library-fines-issue-returns-no-dues-clearance"
+              },
+              {
+                "name": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+                "desk": "D49",
+                "route_id": "aai/library/central-library-block-37/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+              },
+              {
+                "name": "Library Timings/ Library Discipline /Baggage Counter",
+                "desk": "D49",
+                "route_id": "aai/library/central-library-block-37/library-timings-library-discipline-baggage-counter"
+              }
+            ]
+          },
+          {
+            "name": "Library of Mittal School of Business(Block-14)",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/library/library-of-mittal-school-of-business-block-14/behaviour-of-staff"
+              },
+              {
+                "name": "Library Fines/Issue & Returns/NO-Dues Clearance",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-mittal-school-of-business-block-14/library-fines-issue-returns-no-dues-clearance"
+              },
+              {
+                "name": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-mittal-school-of-business-block-14/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+              },
+              {
+                "name": "Library Timings/ Library Discipline /Baggage Counter",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-mittal-school-of-business-block-14/library-timings-library-discipline-baggage-counter"
+              }
+            ]
+          },
+          {
+            "name": "Library of Education(Block-18)",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/library/library-of-education-block-18/behaviour-of-staff"
+              },
+              {
+                "name": "Library Fines/Issue & Returns/NO-Dues Clearance",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-education-block-18/library-fines-issue-returns-no-dues-clearance"
+              },
+              {
+                "name": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-education-block-18/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+              },
+              {
+                "name": "Library Timings/ Library Discipline /Baggage Counter",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-education-block-18/library-timings-library-discipline-baggage-counter"
+              }
+            ]
+          },
+          {
+            "name": "Library of School of Law(Block-20)",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/library/library-of-school-of-law-block-20/behaviour-of-staff"
+              },
+              {
+                "name": "Library Fines/Issue & Returns/NO-Dues Clearance",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-school-of-law-block-20/library-fines-issue-returns-no-dues-clearance"
+              },
+              {
+                "name": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-school-of-law-block-20/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+              },
+              {
+                "name": "Library Timings/ Library Discipline /Baggage Counter",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-school-of-law-block-20/library-timings-library-discipline-baggage-counter"
+              }
+            ]
+          },
+          {
+            "name": "LIT (Pharmacy) Library(Block-4)",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/library/lit-pharmacy-library-block-4/behaviour-of-staff"
+              },
+              {
+                "name": "Library Fines/Issue & Returns/NO-Dues Clearance",
+                "desk": "D49",
+                "route_id": "aai/library/lit-pharmacy-library-block-4/library-fines-issue-returns-no-dues-clearance"
+              },
+              {
+                "name": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+                "desk": "D49",
+                "route_id": "aai/library/lit-pharmacy-library-block-4/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+              },
+              {
+                "name": "Library Timings/ Library Discipline /Baggage Counter",
+                "desk": "D49",
+                "route_id": "aai/library/lit-pharmacy-library-block-4/library-timings-library-discipline-baggage-counter"
+              }
+            ]
+          },
+          {
+            "name": "Library of Architecture and Design(Block-6)",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/library/library-of-architecture-and-design-block-6/behaviour-of-staff"
+              },
+              {
+                "name": "Library Fines/Issue & Returns/NO-Dues Clearance",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-architecture-and-design-block-6/library-fines-issue-returns-no-dues-clearance"
+              },
+              {
+                "name": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-architecture-and-design-block-6/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+              },
+              {
+                "name": "Library Timings/ Library Discipline /Baggage Counter",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-architecture-and-design-block-6/library-timings-library-discipline-baggage-counter"
+              }
+            ]
+          },
+          {
+            "name": "Department of Pharmaceutical Sciences Library(Block-7)",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/library/department-of-pharmaceutical-sciences-library-block-7/behaviour-of-staff"
+              },
+              {
+                "name": "Library Fines/Issue & Returns/NO-Dues Clearance",
+                "desk": "D49",
+                "route_id": "aai/library/department-of-pharmaceutical-sciences-library-block-7/library-fines-issue-returns-no-dues-clearance"
+              },
+              {
+                "name": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+                "desk": "D49",
+                "route_id": "aai/library/department-of-pharmaceutical-sciences-library-block-7/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+              },
+              {
+                "name": "Library Timings/ Library Discipline /Baggage Counter",
+                "desk": "D49",
+                "route_id": "aai/library/department-of-pharmaceutical-sciences-library-block-7/library-timings-library-discipline-baggage-counter"
+              }
+            ]
+          },
+          {
+            "name": "Library of Hotel Management and Tourism(Block-15B)",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/library/library-of-hotel-management-and-tourism-block-15b/behaviour-of-staff"
+              },
+              {
+                "name": "Library Fines/Issue & Returns/NO-Dues Clearance",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-hotel-management-and-tourism-block-15b/library-fines-issue-returns-no-dues-clearance"
+              },
+              {
+                "name": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-hotel-management-and-tourism-block-15b/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+              },
+              {
+                "name": "Library Timings/ Library Discipline /Baggage Counter",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-hotel-management-and-tourism-block-15b/library-timings-library-discipline-baggage-counter"
+              }
+            ]
+          },
+          {
+            "name": "Library of Mechanical/Civil/Poly(Block-57A)",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/library/library-of-mechanical-civil-poly-block-57a/behaviour-of-staff"
+              },
+              {
+                "name": "Library Fines/Issue & Returns/NO-Dues Clearance",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-mechanical-civil-poly-block-57a/library-fines-issue-returns-no-dues-clearance"
+              },
+              {
+                "name": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-mechanical-civil-poly-block-57a/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+              },
+              {
+                "name": "Library Timings/ Library Discipline /Baggage Counter",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-mechanical-civil-poly-block-57a/library-timings-library-discipline-baggage-counter"
+              }
+            ]
+          },
+          {
+            "name": "Library of Fashion Design(Block-1)",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/library/library-of-fashion-design-block-1/behaviour-of-staff"
+              },
+              {
+                "name": "Library Fines/Issue & Returns/NO-Dues Clearance",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-fashion-design-block-1/library-fines-issue-returns-no-dues-clearance"
+              },
+              {
+                "name": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-fashion-design-block-1/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+              },
+              {
+                "name": "Library Timings/ Library Discipline /Baggage Counter",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-fashion-design-block-1/library-timings-library-discipline-baggage-counter"
+              }
+            ]
+          },
+          {
+            "name": "Library of Physical Education(Block-18)",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/library/library-of-physical-education-block-18/behaviour-of-staff"
+              },
+              {
+                "name": "Library Fines/Issue & Returns/NO-Dues Clearance",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-physical-education-block-18/library-fines-issue-returns-no-dues-clearance"
+              },
+              {
+                "name": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-physical-education-block-18/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+              },
+              {
+                "name": "Library Timings/ Library Discipline /Baggage Counter",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-physical-education-block-18/library-timings-library-discipline-baggage-counter"
+              }
+            ]
+          },
+          {
+            "name": "Library of Agriculture(Block-57A)",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/library/library-of-agriculture-block-57a/behaviour-of-staff"
+              },
+              {
+                "name": "Library Fines/Issue & Returns/NO-Dues Clearance",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-agriculture-block-57a/library-fines-issue-returns-no-dues-clearance"
+              },
+              {
+                "name": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-agriculture-block-57a/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+              },
+              {
+                "name": "Library Timings/ Library Discipline /Baggage Counter",
+                "desk": "D49",
+                "route_id": "aai/library/library-of-agriculture-block-57a/library-timings-library-discipline-baggage-counter"
+              }
+            ]
+          },
+          {
+            "name": "School of Allied Medical Sciences Library(Block-4)",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/library/school-of-allied-medical-sciences-library-block-4/behaviour-of-staff"
+              },
+              {
+                "name": "Library Fines/Issue & Returns/NO-Dues Clearance",
+                "desk": "D49",
+                "route_id": "aai/library/school-of-allied-medical-sciences-library-block-4/library-fines-issue-returns-no-dues-clearance"
+              },
+              {
+                "name": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+                "desk": "D49",
+                "route_id": "aai/library/school-of-allied-medical-sciences-library-block-4/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+              },
+              {
+                "name": "Library Timings/ Library Discipline /Baggage Counter",
+                "desk": "D49",
+                "route_id": "aai/library/school-of-allied-medical-sciences-library-block-4/library-timings-library-discipline-baggage-counter"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "PEP (Centre for Professional Enhancement)",
+        "categories": [
+          {
+            "name": "PEP Classes",
+            "sub_categories": [
+              {
+                "name": "Classes Schedule",
+                "desk": "D50",
+                "route_id": "aai/pep-centre-for-professional-enhancement/pep-classes/classes-schedule"
+              },
+              {
+                "name": "PEP Classes-Duty Leaves",
+                "desk": "D50",
+                "route_id": "aai/pep-centre-for-professional-enhancement/pep-classes/pep-classes-duty-leaves"
+              }
+            ]
+          },
+          {
+            "name": "Assessment Test",
+            "sub_categories": [
+              {
+                "name": "Test interface issue",
+                "desk": "D51",
+                "route_id": "aai/pep-centre-for-professional-enhancement/assessment-test/test-interface-issue"
+              }
+            ]
+          },
+          {
+            "name": "Practice Platform",
+            "sub_categories": [
+              {
+                "name": "Login Credential Issue",
+                "desk": "D52",
+                "route_id": "aai/pep-centre-for-professional-enhancement/practice-platform/login-credential-issue"
+              }
+            ]
+          },
+          {
+            "name": "Skill Development Courses",
+            "sub_categories": [
+              {
+                "name": "Certificates",
+                "desk": "D50",
+                "route_id": "aai/pep-centre-for-professional-enhancement/skill-development-courses/certificates"
+              },
+              {
+                "name": "Classes Schedule",
+                "desk": "D50",
+                "route_id": "aai/pep-centre-for-professional-enhancement/skill-development-courses/classes-schedule"
+              }
+            ]
+          },
+          {
+            "name": "Event/ Workshop/ Activities/ Mock Drives",
+            "sub_categories": [
+              {
+                "name": "Duty Leaves",
+                "desk": "D50",
+                "route_id": "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/duty-leaves"
+              },
+              {
+                "name": "Schedule / Venue",
+                "desk": "D50",
+                "route_id": "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/schedule-venue"
+              }
+            ]
+          },
+          {
+            "name": "Behaviour of Staff.",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/pep-centre-for-professional-enhancement/behaviour-of-staff/behaviour-of-staff"
+              }
+            ]
+          },
+          {
+            "name": "Academic Benefit",
+            "sub_categories": [
+              {
+                "name": "Competitive Exam",
+                "desk": "D53",
+                "route_id": "aai/pep-centre-for-professional-enhancement/academic-benefit/competitive-exam"
+              },
+              {
+                "name": "Placement/Internship",
+                "desk": "D50",
+                "route_id": "aai/pep-centre-for-professional-enhancement/academic-benefit/placement-internship"
+              }
+            ]
+          },
+          {
+            "name": "Career Campus Motivation",
+            "sub_categories": [
+              {
+                "name": "Mittal School of Business",
+                "desk": "D54",
+                "route_id": "aai/pep-centre-for-professional-enhancement/career-campus-motivation/mittal-school-of-business"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ph.D - Centre for Research Degree Programmes",
+        "categories": [
+          {
+            "name": "Ph.D - Centre for Research Degree Programmes",
+            "sub_categories": [
+              {
+                "name": "Any Other Ph.D Queries",
+                "desk": "D55",
+                "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/any-other-ph-d-queries"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/behaviour-of-staff"
+              },
+              {
+                "name": "Course Work",
+                "desk": "D56",
+                "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/course-work"
+              },
+              {
+                "name": "International Research Exchange Programme/International Co-Supervision Programme",
+                "desk": "D55",
+                "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/international-research-exchange-programme-international-co-supervision-programme"
+              },
+              {
+                "name": "Ph.D Scholarship / Fellowship Offered by Govt. Agency",
+                "desk": "D57",
+                "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-govt-agency"
+              },
+              {
+                "name": "Ph.D Scholarship / Fellowship Offered by LPU",
+                "desk": "D58",
+                "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-lpu"
+              },
+              {
+                "name": "Ph.D Term Registration",
+                "desk": "D55",
+                "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-term-registration"
+              },
+              {
+                "name": "Pre Submission/Final Thesis Submission",
+                "desk": "D59",
+                "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/pre-submission-final-thesis-submission"
+              },
+              {
+                "name": "Research Contingency Grant",
+                "desk": "D60",
+                "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/research-contingency-grant"
+              },
+              {
+                "name": "Supervisor (Interaction/Allocation)",
+                "desk": "D61",
+                "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/supervisor-interaction-allocation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ph.D - Research Degree Evaluation Cell",
+        "categories": [
+          {
+            "name": "Ph.D - Research Degree Evaluation Cell",
+            "sub_categories": [
+              {
+                "name": "Annual Seminar",
+                "desk": "D62",
+                "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/annual-seminar"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/behaviour-of-staff"
+              },
+              {
+                "name": "Certificates",
+                "desk": "D63",
+                "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/certificates"
+              },
+              {
+                "name": "ETP",
+                "desk": "D64",
+                "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/etp"
+              },
+              {
+                "name": "ETR",
+                "desk": "D64",
+                "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/etr"
+              },
+              {
+                "name": "PhD Certifcate Issuance",
+                "desk": "D63",
+                "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/phd-certifcate-issuance"
+              },
+              {
+                "name": "Pre-submission evaluation related",
+                "desk": "D65",
+                "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/pre-submission-evaluation-related"
+              },
+              {
+                "name": "SAS",
+                "desk": "D62",
+                "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/sas"
+              },
+              {
+                "name": "Thesis Evaluation related",
+                "desk": "D65",
+                "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/thesis-evaluation-related"
+              },
+              {
+                "name": "Title Objective Modification Seminar evaluation",
+                "desk": "D62",
+                "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/title-objective-modification-seminar-evaluation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Placements (Career Services)",
+        "categories": [
+          {
+            "name": "Career Services Policy Registration",
+            "sub_categories": [
+              {
+                "name": "Career Services Policy Registration",
+                "desk": "D66",
+                "route_id": "aai/placements-career-services/career-services-policy-registration/career-services-policy-registration"
+              }
+            ]
+          },
+          {
+            "name": "OJT / Internship Request",
+            "sub_categories": [
+              {
+                "name": "(student's school)",
+                "desk": "D67",
+                "route_id": "aai/placements-career-services/ojt-internship-request/student-s-school"
+              }
+            ]
+          },
+          {
+            "name": "Drive Registration / Results, Offer Letter / Joining Status",
+            "sub_categories": [
+              {
+                "name": "(student's school)",
+                "desk": "D68",
+                "route_id": "aai/placements-career-services/drive-registration-results-offer-letter-joining-status/student-s-school"
+              }
+            ]
+          },
+          {
+            "name": "Placement Drive Duty leaves",
+            "sub_categories": [
+              {
+                "name": "Placement Drive Duty Leaves",
+                "desk": "D69",
+                "route_id": "aai/placements-career-services/placement-drive-duty-leaves/placement-drive-duty-leaves"
+              }
+            ]
+          },
+          {
+            "name": "Behavior of Staff",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/placements-career-services/behavior-of-staff/behaviour-of-staff"
+              }
+            ]
+          },
+          {
+            "name": "Exit from Placement Services",
+            "sub_categories": [
+              {
+                "name": "(student's school)",
+                "desk": "D70",
+                "route_id": "aai/placements-career-services/exit-from-placement-services/student-s-school"
+              }
+            ]
+          },
+          {
+            "name": "Summer Training / Internship (4-6 Weeks)",
+            "sub_categories": [
+              {
+                "name": "(student's school)",
+                "desk": "D71",
+                "route_id": "aai/placements-career-services/summer-training-internship-4-6-weeks/student-s-school"
+              }
+            ]
+          },
+          {
+            "name": "Proration / Rescheduling of exams",
+            "sub_categories": [
+              {
+                "name": "Proration of MTE",
+                "desk": "D72",
+                "route_id": "aai/placements-career-services/proration-rescheduling-of-exams/proration-of-mte"
+              },
+              {
+                "name": "Rescheduling of ETE/ETP",
+                "desk": "D72",
+                "route_id": "aai/placements-career-services/proration-rescheduling-of-exams/rescheduling-of-ete-etp"
+              }
+            ]
+          },
+          {
+            "name": "Change Of Career Pathway",
+            "sub_categories": [
+              {
+                "name": "(student's school)",
+                "desk": "D70",
+                "route_id": "aai/placements-career-services/change-of-career-pathway/student-s-school"
+              }
+            ]
+          },
+          {
+            "name": "Offer Rejection Request",
+            "sub_categories": [
+              {
+                "name": "(student's school)",
+                "desk": "D68",
+                "route_id": "aai/placements-career-services/offer-rejection-request/student-s-school"
+              }
+            ]
+          },
+          {
+            "name": "Live Projects",
+            "sub_categories": [
+              {
+                "name": "(student's school)",
+                "desk": "D73",
+                "route_id": "aai/placements-career-services/live-projects/student-s-school"
+              }
+            ]
+          },
+          {
+            "name": "OJT / Internship Cancellation",
+            "sub_categories": [
+              {
+                "name": "(student's school)",
+                "desk": "D73",
+                "route_id": "aai/placements-career-services/ojt-internship-cancellation/student-s-school"
+              }
+            ]
+          },
+          {
+            "name": "Reinstatement Fee / Fine",
+            "sub_categories": [
+              {
+                "name": "(student's school)",
+                "desk": "D74",
+                "route_id": "aai/placements-career-services/reinstatement-fee-fine/student-s-school"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Records and Certificates",
+        "categories": [
+          {
+            "name": "Records and Certificates",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/records-and-certificates/records-and-certificates/behaviour-of-staff"
+              },
+              {
+                "name": "Certificates(S) / Degree / Academic Transcript",
+                "desk": "D40",
+                "route_id": "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript"
+              },
+              {
+                "name": "Change in Name / Address / Contact No.",
+                "desk": "D75",
+                "route_id": "aai/records-and-certificates/records-and-certificates/change-in-name-address-contact-no"
+              },
+              {
+                "name": "E-Sanad",
+                "desk": "D76",
+                "route_id": "aai/records-and-certificates/records-and-certificates/e-sanad"
+              },
+              {
+                "name": "Letter of Recommendation (LOR)",
+                "desk": "D75",
+                "route_id": "aai/records-and-certificates/records-and-certificates/letter-of-recommendation-lor"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Residential Services",
+        "categories": [
+          {
+            "name": "Boys Apartment",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D77",
+                "route_id": "aai/residential-services/boys-apartment/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D77",
+                "route_id": "aai/residential-services/boys-apartment/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/boys-apartment/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D77",
+                "route_id": "aai/residential-services/boys-apartment/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D77",
+                "route_id": "aai/residential-services/boys-apartment/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D77",
+                "route_id": "aai/residential-services/boys-apartment/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D77",
+                "route_id": "aai/residential-services/boys-apartment/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D77",
+                "route_id": "aai/residential-services/boys-apartment/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Staff Apartment",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D78",
+                "route_id": "aai/residential-services/staff-apartment/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D78",
+                "route_id": "aai/residential-services/staff-apartment/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/staff-apartment/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D78",
+                "route_id": "aai/residential-services/staff-apartment/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D78",
+                "route_id": "aai/residential-services/staff-apartment/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D78",
+                "route_id": "aai/residential-services/staff-apartment/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D78",
+                "route_id": "aai/residential-services/staff-apartment/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D78",
+                "route_id": "aai/residential-services/staff-apartment/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Boys Hostel-01",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D79",
+                "route_id": "aai/residential-services/boys-hostel-01/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D79",
+                "route_id": "aai/residential-services/boys-hostel-01/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/boys-hostel-01/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D79",
+                "route_id": "aai/residential-services/boys-hostel-01/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D79",
+                "route_id": "aai/residential-services/boys-hostel-01/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D79",
+                "route_id": "aai/residential-services/boys-hostel-01/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D79",
+                "route_id": "aai/residential-services/boys-hostel-01/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D79",
+                "route_id": "aai/residential-services/boys-hostel-01/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Boys Hostel-02",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D80",
+                "route_id": "aai/residential-services/boys-hostel-02/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D80",
+                "route_id": "aai/residential-services/boys-hostel-02/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/boys-hostel-02/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D80",
+                "route_id": "aai/residential-services/boys-hostel-02/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D80",
+                "route_id": "aai/residential-services/boys-hostel-02/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D80",
+                "route_id": "aai/residential-services/boys-hostel-02/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D80",
+                "route_id": "aai/residential-services/boys-hostel-02/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D80",
+                "route_id": "aai/residential-services/boys-hostel-02/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Boys Hostel-03",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D81",
+                "route_id": "aai/residential-services/boys-hostel-03/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D81",
+                "route_id": "aai/residential-services/boys-hostel-03/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/boys-hostel-03/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D81",
+                "route_id": "aai/residential-services/boys-hostel-03/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D81",
+                "route_id": "aai/residential-services/boys-hostel-03/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D81",
+                "route_id": "aai/residential-services/boys-hostel-03/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D81",
+                "route_id": "aai/residential-services/boys-hostel-03/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D81",
+                "route_id": "aai/residential-services/boys-hostel-03/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Boys Hostel-04",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D82",
+                "route_id": "aai/residential-services/boys-hostel-04/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D82",
+                "route_id": "aai/residential-services/boys-hostel-04/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/boys-hostel-04/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D82",
+                "route_id": "aai/residential-services/boys-hostel-04/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D82",
+                "route_id": "aai/residential-services/boys-hostel-04/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D82",
+                "route_id": "aai/residential-services/boys-hostel-04/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D82",
+                "route_id": "aai/residential-services/boys-hostel-04/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D82",
+                "route_id": "aai/residential-services/boys-hostel-04/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Boys Hostel-05",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D83",
+                "route_id": "aai/residential-services/boys-hostel-05/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D83",
+                "route_id": "aai/residential-services/boys-hostel-05/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/boys-hostel-05/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D83",
+                "route_id": "aai/residential-services/boys-hostel-05/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D83",
+                "route_id": "aai/residential-services/boys-hostel-05/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D83",
+                "route_id": "aai/residential-services/boys-hostel-05/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D83",
+                "route_id": "aai/residential-services/boys-hostel-05/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D83",
+                "route_id": "aai/residential-services/boys-hostel-05/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Boys Hostel-06",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D84",
+                "route_id": "aai/residential-services/boys-hostel-06/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D84",
+                "route_id": "aai/residential-services/boys-hostel-06/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/boys-hostel-06/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D84",
+                "route_id": "aai/residential-services/boys-hostel-06/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D84",
+                "route_id": "aai/residential-services/boys-hostel-06/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D84",
+                "route_id": "aai/residential-services/boys-hostel-06/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D84",
+                "route_id": "aai/residential-services/boys-hostel-06/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D84",
+                "route_id": "aai/residential-services/boys-hostel-06/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Boys Hostel-07",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D85",
+                "route_id": "aai/residential-services/boys-hostel-07/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D85",
+                "route_id": "aai/residential-services/boys-hostel-07/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D85",
+                "route_id": "aai/residential-services/boys-hostel-07/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D85",
+                "route_id": "aai/residential-services/boys-hostel-07/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D85",
+                "route_id": "aai/residential-services/boys-hostel-07/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D85",
+                "route_id": "aai/residential-services/boys-hostel-07/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D85",
+                "route_id": "aai/residential-services/boys-hostel-07/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D85",
+                "route_id": "aai/residential-services/boys-hostel-07/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Girls Hostel-07",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D86",
+                "route_id": "aai/residential-services/girls-hostel-07/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D86",
+                "route_id": "aai/residential-services/girls-hostel-07/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/girls-hostel-07/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D86",
+                "route_id": "aai/residential-services/girls-hostel-07/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D86",
+                "route_id": "aai/residential-services/girls-hostel-07/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D86",
+                "route_id": "aai/residential-services/girls-hostel-07/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D86",
+                "route_id": "aai/residential-services/girls-hostel-07/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D86",
+                "route_id": "aai/residential-services/girls-hostel-07/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Girls Hostel-01",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D87",
+                "route_id": "aai/residential-services/girls-hostel-01/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D87",
+                "route_id": "aai/residential-services/girls-hostel-01/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/girls-hostel-01/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D87",
+                "route_id": "aai/residential-services/girls-hostel-01/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D87",
+                "route_id": "aai/residential-services/girls-hostel-01/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D87",
+                "route_id": "aai/residential-services/girls-hostel-01/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D87",
+                "route_id": "aai/residential-services/girls-hostel-01/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D87",
+                "route_id": "aai/residential-services/girls-hostel-01/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Girls Hostel-02",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D88",
+                "route_id": "aai/residential-services/girls-hostel-02/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D88",
+                "route_id": "aai/residential-services/girls-hostel-02/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/girls-hostel-02/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D88",
+                "route_id": "aai/residential-services/girls-hostel-02/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D88",
+                "route_id": "aai/residential-services/girls-hostel-02/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D88",
+                "route_id": "aai/residential-services/girls-hostel-02/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D88",
+                "route_id": "aai/residential-services/girls-hostel-02/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D88",
+                "route_id": "aai/residential-services/girls-hostel-02/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Girls Hostel-03",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D89",
+                "route_id": "aai/residential-services/girls-hostel-03/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D89",
+                "route_id": "aai/residential-services/girls-hostel-03/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/girls-hostel-03/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D89",
+                "route_id": "aai/residential-services/girls-hostel-03/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D89",
+                "route_id": "aai/residential-services/girls-hostel-03/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D89",
+                "route_id": "aai/residential-services/girls-hostel-03/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D89",
+                "route_id": "aai/residential-services/girls-hostel-03/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D89",
+                "route_id": "aai/residential-services/girls-hostel-03/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Girls Hostel-04",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D90",
+                "route_id": "aai/residential-services/girls-hostel-04/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D90",
+                "route_id": "aai/residential-services/girls-hostel-04/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/girls-hostel-04/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D90",
+                "route_id": "aai/residential-services/girls-hostel-04/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D90",
+                "route_id": "aai/residential-services/girls-hostel-04/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D90",
+                "route_id": "aai/residential-services/girls-hostel-04/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D90",
+                "route_id": "aai/residential-services/girls-hostel-04/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D90",
+                "route_id": "aai/residential-services/girls-hostel-04/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Girls Hostel-05",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D91",
+                "route_id": "aai/residential-services/girls-hostel-05/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D91",
+                "route_id": "aai/residential-services/girls-hostel-05/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/girls-hostel-05/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D91",
+                "route_id": "aai/residential-services/girls-hostel-05/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D91",
+                "route_id": "aai/residential-services/girls-hostel-05/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D91",
+                "route_id": "aai/residential-services/girls-hostel-05/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D91",
+                "route_id": "aai/residential-services/girls-hostel-05/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D91",
+                "route_id": "aai/residential-services/girls-hostel-05/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Girls Hostel-06",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D92",
+                "route_id": "aai/residential-services/girls-hostel-06/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D92",
+                "route_id": "aai/residential-services/girls-hostel-06/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/girls-hostel-06/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D92",
+                "route_id": "aai/residential-services/girls-hostel-06/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D92",
+                "route_id": "aai/residential-services/girls-hostel-06/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D92",
+                "route_id": "aai/residential-services/girls-hostel-06/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D92",
+                "route_id": "aai/residential-services/girls-hostel-06/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D92",
+                "route_id": "aai/residential-services/girls-hostel-06/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Residential Services (Hostel Allotment/Transfer)",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D93",
+                "route_id": "aai/residential-services/residential-services-hostel-allotment-transfer/any-other-issue"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/residential-services-hostel-allotment-transfer/behaviour-of-staff"
+              },
+              {
+                "name": "Electricity Bills Issue",
+                "desk": "D94",
+                "route_id": "aai/residential-services/residential-services-hostel-allotment-transfer/electricity-bills-issue"
+              },
+              {
+                "name": "Hostel Allotment",
+                "desk": "D95",
+                "route_id": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-allotment"
+              },
+              {
+                "name": "Hostel Transfer",
+                "desk": "D95",
+                "route_id": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-transfer"
+              },
+              {
+                "name": "Residential Fee Related issues",
+                "desk": "D96",
+                "route_id": "aai/residential-services/residential-services-hostel-allotment-transfer/residential-fee-related-issues"
+              }
+            ]
+          },
+          {
+            "name": "Girls Studios-12",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D97",
+                "route_id": "aai/residential-services/girls-studios-12/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D97",
+                "route_id": "aai/residential-services/girls-studios-12/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/girls-studios-12/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D97",
+                "route_id": "aai/residential-services/girls-studios-12/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D97",
+                "route_id": "aai/residential-services/girls-studios-12/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D97",
+                "route_id": "aai/residential-services/girls-studios-12/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D97",
+                "route_id": "aai/residential-services/girls-studios-12/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D97",
+                "route_id": "aai/residential-services/girls-studios-12/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Girls Studios 11",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D98",
+                "route_id": "aai/residential-services/girls-studios-11/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D98",
+                "route_id": "aai/residential-services/girls-studios-11/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/residential-services/girls-studios-11/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D98",
+                "route_id": "aai/residential-services/girls-studios-11/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D98",
+                "route_id": "aai/residential-services/girls-studios-11/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D98",
+                "route_id": "aai/residential-services/girls-studios-11/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D98",
+                "route_id": "aai/residential-services/girls-studios-11/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D98",
+                "route_id": "aai/residential-services/girls-studios-11/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Boys Studios 11",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D99",
+                "route_id": "aai/residential-services/boys-studios-11/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D99",
+                "route_id": "aai/residential-services/boys-studios-11/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D99",
+                "route_id": "aai/residential-services/boys-studios-11/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D99",
+                "route_id": "aai/residential-services/boys-studios-11/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D99",
+                "route_id": "aai/residential-services/boys-studios-11/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D99",
+                "route_id": "aai/residential-services/boys-studios-11/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D99",
+                "route_id": "aai/residential-services/boys-studios-11/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D99",
+                "route_id": "aai/residential-services/boys-studios-11/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Boys Studios 12",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D100",
+                "route_id": "aai/residential-services/boys-studios-12/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D100",
+                "route_id": "aai/residential-services/boys-studios-12/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D100",
+                "route_id": "aai/residential-services/boys-studios-12/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D100",
+                "route_id": "aai/residential-services/boys-studios-12/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D100",
+                "route_id": "aai/residential-services/boys-studios-12/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D100",
+                "route_id": "aai/residential-services/boys-studios-12/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D100",
+                "route_id": "aai/residential-services/boys-studios-12/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D100",
+                "route_id": "aai/residential-services/boys-studios-12/washing-ironing"
+              }
+            ]
+          },
+          {
+            "name": "Boys Studios 13",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D101",
+                "route_id": "aai/residential-services/boys-studios-13/any-other-issue"
+              },
+              {
+                "name": "Attendance/Hostel Leaves",
+                "desk": "D101",
+                "route_id": "aai/residential-services/boys-studios-13/attendance-hostel-leaves"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D101",
+                "route_id": "aai/residential-services/boys-studios-13/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D101",
+                "route_id": "aai/residential-services/boys-studios-13/cleanliness-housekeeping"
+              },
+              {
+                "name": "Medical issues",
+                "desk": "D101",
+                "route_id": "aai/residential-services/boys-studios-13/medical-issues"
+              },
+              {
+                "name": "Mess",
+                "desk": "D101",
+                "route_id": "aai/residential-services/boys-studios-13/mess"
+              },
+              {
+                "name": "Security/Discipline",
+                "desk": "D101",
+                "route_id": "aai/residential-services/boys-studios-13/security-discipline"
+              },
+              {
+                "name": "Washing/Ironing",
+                "desk": "D101",
+                "route_id": "aai/residential-services/boys-studios-13/washing-ironing"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Security and Safety",
+        "categories": [
+          {
+            "name": "Sector-1 (Building 1 to 12 And 18 to 23)",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/any-other-issue"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/behaviour-of-staff"
+              },
+              {
+                "name": "Eve Teasing",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/eve-teasing"
+              },
+              {
+                "name": "Fighting",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/fighting"
+              },
+              {
+                "name": "Miscellaneous Issues",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/miscellaneous-issues"
+              },
+              {
+                "name": "Misconduct",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/misconduct"
+              },
+              {
+                "name": "Receiving threatening Calls/Emails",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/receiving-threatening-calls-emails"
+              },
+              {
+                "name": "Theft",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/theft"
+              }
+            ]
+          },
+          {
+            "name": "Sector- 2 (Building 13 to 16 And 25 to 39)",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/any-other-issue"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/behaviour-of-staff"
+              },
+              {
+                "name": "Eve Teasing",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/eve-teasing"
+              },
+              {
+                "name": "Fighting",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/fighting"
+              },
+              {
+                "name": "Miscellaneous Issues",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/miscellaneous-issues"
+              },
+              {
+                "name": "Misconduct",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/misconduct"
+              },
+              {
+                "name": "Receiving threatening Calls/Emails",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/receiving-threatening-calls-emails"
+              },
+              {
+                "name": "Theft",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/theft"
+              }
+            ]
+          },
+          {
+            "name": "Sector- 3 (Building 40 to 51)",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-3-building-40-to-51/any-other-issue"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/security-and-safety/sector-3-building-40-to-51/behaviour-of-staff"
+              },
+              {
+                "name": "Eve Teasing",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-3-building-40-to-51/eve-teasing"
+              },
+              {
+                "name": "Fighting",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-3-building-40-to-51/fighting"
+              },
+              {
+                "name": "Miscellaneous Issues",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-3-building-40-to-51/miscellaneous-issues"
+              },
+              {
+                "name": "Misconduct",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-3-building-40-to-51/misconduct"
+              },
+              {
+                "name": "Receiving threatening Calls/Emails",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-3-building-40-to-51/receiving-threatening-calls-emails"
+              },
+              {
+                "name": "Theft",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-3-building-40-to-51/theft"
+              }
+            ]
+          },
+          {
+            "name": "Sector- 4 (Building 52 to 58)",
+            "sub_categories": [
+              {
+                "name": "Any other issue",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-4-building-52-to-58/any-other-issue"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/security-and-safety/sector-4-building-52-to-58/behaviour-of-staff"
+              },
+              {
+                "name": "Eve Teasing",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-4-building-52-to-58/eve-teasing"
+              },
+              {
+                "name": "Fighting",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-4-building-52-to-58/fighting"
+              },
+              {
+                "name": "Miscellaneous Issues",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-4-building-52-to-58/miscellaneous-issues"
+              },
+              {
+                "name": "Misconduct",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-4-building-52-to-58/misconduct"
+              },
+              {
+                "name": "Receiving threatening Calls/Emails",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-4-building-52-to-58/receiving-threatening-calls-emails"
+              },
+              {
+                "name": "Theft",
+                "desk": "D102",
+                "route_id": "aai/security-and-safety/sector-4-building-52-to-58/theft"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Student Relationship (DSR)",
+        "categories": [
+          {
+            "name": "Behaviour of Staff",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/student-relationship-dsr/behaviour-of-staff/behaviour-of-staff"
+              }
+            ]
+          },
+          {
+            "name": "Academic Support",
+            "sub_categories": [
+              {
+                "name": "Additional tutoring classes",
+                "desk": "D103",
+                "route_id": "aai/student-relationship-dsr/academic-support/additional-tutoring-classes"
+              },
+              {
+                "name": "Recoup / Remedial Classes",
+                "desk": "D103",
+                "route_id": "aai/student-relationship-dsr/academic-support/recoup-remedial-classes"
+              },
+              {
+                "name": "Self Learning Material (SLM)",
+                "desk": "D103",
+                "route_id": "aai/student-relationship-dsr/academic-support/self-learning-material-slm"
+              }
+            ]
+          },
+          {
+            "name": "Mentorship",
+            "sub_categories": [
+              {
+                "name": "Mentorship",
+                "desk": "D104",
+                "route_id": "aai/student-relationship-dsr/mentorship/mentorship"
+              }
+            ]
+          },
+          {
+            "name": "Counselling and Happiness",
+            "sub_categories": [
+              {
+                "name": "Counselling and Happiness",
+                "desk": "D105",
+                "route_id": "aai/student-relationship-dsr/counselling-and-happiness/counselling-and-happiness"
+              },
+              {
+                "name": "Positive Counseling Cell",
+                "desk": "D105",
+                "route_id": "aai/student-relationship-dsr/counselling-and-happiness/positive-counseling-cell"
+              },
+              {
+                "name": "Workshop and Traning Cell",
+                "desk": "D105",
+                "route_id": "aai/student-relationship-dsr/counselling-and-happiness/workshop-and-traning-cell"
+              }
+            ]
+          },
+          {
+            "name": "Concern related to pending registration",
+            "sub_categories": [
+              {
+                "name": "Concern related to pending registration",
+                "desk": "D106",
+                "route_id": "aai/student-relationship-dsr/concern-related-to-pending-registration/concern-related-to-pending-registration"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Student Services",
+        "categories": [
+          {
+            "name": "Transport Services",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/student-services/transport-services/behaviour-of-staff"
+              },
+              {
+                "name": "Pick Up Point/Bus Stop",
+                "desk": "D107",
+                "route_id": "aai/student-services/transport-services/pick-up-point-bus-stop"
+              },
+              {
+                "name": "Schedule / Timing",
+                "desk": "D107",
+                "route_id": "aai/student-services/transport-services/schedule-timing"
+              },
+              {
+                "name": "Seat Allocation/ De Allocation",
+                "desk": "D107",
+                "route_id": "aai/student-services/transport-services/seat-allocation-de-allocation"
+              },
+              {
+                "name": "Transport Fee/Charges",
+                "desk": "D107",
+                "route_id": "aai/student-services/transport-services/transport-fee-charges"
+              }
+            ]
+          },
+          {
+            "name": "House Keeping",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/student-services/house-keeping/behaviour-of-staff"
+              },
+              {
+                "name": "Cleanliness/Housekeeping",
+                "desk": "D108",
+                "route_id": "aai/student-services/house-keeping/cleanliness-housekeeping"
+              },
+              {
+                "name": "Pest Control",
+                "desk": "D108",
+                "route_id": "aai/student-services/house-keeping/pest-control"
+              }
+            ]
+          },
+          {
+            "name": "Vendor and Contractor Management",
+            "sub_categories": [
+              {
+                "name": "Amusements Shops \u2013 Q Lounge ,Bowling Ally, Shooting Range",
+                "desk": "D109",
+                "route_id": "aai/student-services/vendor-and-contractor-management/amusements-shops-q-lounge-bowling-ally-shooting-range"
+              },
+              {
+                "name": "Banks and ATMs",
+                "desk": "D109",
+                "route_id": "aai/student-services/vendor-and-contractor-management/banks-and-atms"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/student-services/vendor-and-contractor-management/behaviour-of-staff"
+              },
+              {
+                "name": "Food Kiosk",
+                "desk": "D110",
+                "route_id": "aai/student-services/vendor-and-contractor-management/food-kiosk"
+              },
+              {
+                "name": "Hostel Vendors (Departmental stores, Canteen, Saloons and Beauty Parlors, Others)",
+                "desk": "D111",
+                "route_id": "aai/student-services/vendor-and-contractor-management/hostel-vendors-departmental-stores-canteen-saloons-and-beauty-parlors-others"
+              },
+              {
+                "name": "Laundry",
+                "desk": "D109",
+                "route_id": "aai/student-services/vendor-and-contractor-management/laundry"
+              },
+              {
+                "name": "Mess",
+                "desk": "D111",
+                "route_id": "aai/student-services/vendor-and-contractor-management/mess"
+              },
+              {
+                "name": "Mess QR Code Scanning",
+                "desk": "D112",
+                "route_id": "aai/student-services/vendor-and-contractor-management/mess-qr-code-scanning"
+              },
+              {
+                "name": "Terrace Cafe",
+                "desk": "D113",
+                "route_id": "aai/student-services/vendor-and-contractor-management/terrace-cafe"
+              },
+              {
+                "name": "Tuck Shops",
+                "desk": "D109",
+                "route_id": "aai/student-services/vendor-and-contractor-management/tuck-shops"
+              },
+              {
+                "name": "Unimall",
+                "desk": "D109",
+                "route_id": "aai/student-services/vendor-and-contractor-management/unimall"
+              }
+            ]
+          },
+          {
+            "name": "Health Services",
+            "sub_categories": [
+              {
+                "name": "Ambulance Services",
+                "desk": "D114",
+                "route_id": "aai/student-services/health-services/ambulance-services"
+              },
+              {
+                "name": "Any other issue",
+                "desk": "D115",
+                "route_id": "aai/student-services/health-services/any-other-issue"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/student-services/health-services/behaviour-of-staff"
+              },
+              {
+                "name": "Medical Lab Services",
+                "desk": "D115",
+                "route_id": "aai/student-services/health-services/medical-lab-services"
+              },
+              {
+                "name": "OPD / Hygiene / Chemist / Medicine",
+                "desk": "D115",
+                "route_id": "aai/student-services/health-services/opd-hygiene-chemist-medicine"
+              }
+            ]
+          },
+          {
+            "name": "Alumni Cell",
+            "sub_categories": [
+              {
+                "name": "Alumni Related Query",
+                "desk": "D116",
+                "route_id": "aai/student-services/alumni-cell/alumni-related-query"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/student-services/alumni-cell/behaviour-of-staff"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Student Welfare (DSW)",
+        "categories": [
+          {
+            "name": "Community Service Cell",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/student-welfare-dsw/community-service-cell/behaviour-of-staff"
+              },
+              {
+                "name": "NCC",
+                "desk": "D117",
+                "route_id": "aai/student-welfare-dsw/community-service-cell/ncc"
+              },
+              {
+                "name": "NSS",
+                "desk": "D118",
+                "route_id": "aai/student-welfare-dsw/community-service-cell/nss"
+              }
+            ]
+          },
+          {
+            "name": "Department of Cultural Affairs",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/student-welfare-dsw/department-of-cultural-affairs/behaviour-of-staff"
+              },
+              {
+                "name": "Cultural clubs related queries (e.g Music, Dance, Theatre,Fine Arts & Literary)",
+                "desk": "D119",
+                "route_id": "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-clubs-related-queries-e-g-music-dance-theatre-fine-arts-literary"
+              },
+              {
+                "name": "Cultural Performances/Activities",
+                "desk": "D119",
+                "route_id": "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-performances-activities"
+              },
+              {
+                "name": "Events Certificates (Spectra/ One India/One World etc)",
+                "desk": "D119",
+                "route_id": "aai/student-welfare-dsw/department-of-cultural-affairs/events-certificates-spectra-one-india-one-world-etc"
+              },
+              {
+                "name": "General Queries",
+                "desk": "D119",
+                "route_id": "aai/student-welfare-dsw/department-of-cultural-affairs/general-queries"
+              }
+            ]
+          },
+          {
+            "name": "Department of Sports",
+            "sub_categories": [
+              {
+                "name": "Availability of Coaches",
+                "desk": "D120",
+                "route_id": "aai/student-welfare-dsw/department-of-sports/availability-of-coaches"
+              },
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/student-welfare-dsw/department-of-sports/behaviour-of-staff"
+              },
+              {
+                "name": "Duty Leave facility",
+                "desk": "D120",
+                "route_id": "aai/student-welfare-dsw/department-of-sports/duty-leave-facility"
+              },
+              {
+                "name": "Equipment Facility",
+                "desk": "D120",
+                "route_id": "aai/student-welfare-dsw/department-of-sports/equipment-facility"
+              },
+              {
+                "name": "Play Ground Facility (In Campus)",
+                "desk": "D120",
+                "route_id": "aai/student-welfare-dsw/department-of-sports/play-ground-facility-in-campus"
+              },
+              {
+                "name": "Sports certificates and Medals",
+                "desk": "D120",
+                "route_id": "aai/student-welfare-dsw/department-of-sports/sports-certificates-and-medals"
+              }
+            ]
+          },
+          {
+            "name": "Student Entrepreneurship Cell",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/student-welfare-dsw/student-entrepreneurship-cell/behaviour-of-staff"
+              },
+              {
+                "name": "Entrepreneurship Projects",
+                "desk": "D121",
+                "route_id": "aai/student-welfare-dsw/student-entrepreneurship-cell/entrepreneurship-projects"
+              }
+            ]
+          },
+          {
+            "name": "Student Organization Cell",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/student-welfare-dsw/student-organization-cell/behaviour-of-staff"
+              },
+              {
+                "name": "General Queries",
+                "desk": "D122",
+                "route_id": "aai/student-welfare-dsw/student-organization-cell/general-queries"
+              },
+              {
+                "name": "Student Employment (Continuing)",
+                "desk": "D122",
+                "route_id": "aai/student-welfare-dsw/student-organization-cell/student-employment-continuing"
+              },
+              {
+                "name": "Student Organization",
+                "desk": "D122",
+                "route_id": "aai/student-welfare-dsw/student-organization-cell/student-organization"
+              }
+            ]
+          },
+          {
+            "name": "Y-TV Cell",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/student-welfare-dsw/y-tv-cell/behaviour-of-staff"
+              },
+              {
+                "name": "Y- TV Video Packages",
+                "desk": "D123",
+                "route_id": "aai/student-welfare-dsw/y-tv-cell/y-tv-video-packages"
+              }
+            ]
+          },
+          {
+            "name": "Department of Youth Capital",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/student-welfare-dsw/department-of-youth-capital/behaviour-of-staff"
+              },
+              {
+                "name": "Concoction",
+                "desk": "D124",
+                "route_id": "aai/student-welfare-dsw/department-of-youth-capital/concoction"
+              },
+              {
+                "name": "Magnitude",
+                "desk": "D124",
+                "route_id": "aai/student-welfare-dsw/department-of-youth-capital/magnitude"
+              },
+              {
+                "name": "Off Campus Participation - Duty Leave",
+                "desk": "D124",
+                "route_id": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-duty-leave"
+              },
+              {
+                "name": "Off Campus Participation - Reimbursements",
+                "desk": "D124",
+                "route_id": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-reimbursements"
+              },
+              {
+                "name": "Youth Vibe \u2013 LPU Global Youth Fest",
+                "desk": "D124",
+                "route_id": "aai/student-welfare-dsw/department-of-youth-capital/youth-vibe-lpu-global-youth-fest"
+              }
+            ]
+          },
+          {
+            "name": "Student Entertainment And Event Management Cell",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/behaviour-of-staff"
+              },
+              {
+                "name": "Event Duty Leave & Certificates",
+                "desk": "D125",
+                "route_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-duty-leave-certificates"
+              },
+              {
+                "name": "Event queries",
+                "desk": "D125",
+                "route_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-queries"
+              },
+              {
+                "name": "Event Volunteering Facility",
+                "desk": "D125",
+                "route_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-volunteering-facility"
+              }
+            ]
+          },
+          {
+            "name": "Student Reserch And Project Cell",
+            "sub_categories": [
+              {
+                "name": "Behaviour of Staff",
+                "desk": "D03",
+                "route_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/behaviour-of-staff"
+              },
+              {
+                "name": "Duty Leaves and reimbursement",
+                "desk": "D126",
+                "route_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/duty-leaves-and-reimbursement"
+              },
+              {
+                "name": "General Queries",
+                "desk": "D126",
+                "route_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/general-queries"
+              },
+              {
+                "name": "Project Allocation",
+                "desk": "D126",
+                "route_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/project-allocation"
+              },
+              {
+                "name": "Project Idea Proposal & Processing",
+                "desk": "D126",
+                "route_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/project-idea-proposal-processing"
+              },
+              {
+                "name": "Space Allocation",
+                "desk": "D126",
+                "route_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/space-allocation"
+              },
+              {
+                "name": "Tools and Lab Source",
+                "desk": "D126",
+                "route_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/tools-and-lab-source"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Uniform",
+        "categories": [
+          {
+            "name": "Uniform",
+            "sub_categories": [
+              {
+                "name": "Uniform.",
+                "desk": "D42",
+                "route_id": "aai/uniform/uniform/uniform"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category_type": "Maintenance / Electrical Complaints",
+    "masters": [
+      {
+        "name": "Maintenance / Electrical",
+        "categories": [
+          {
+            "name": "Air Conditioner",
+            "sub_categories": [
+              {
+                "name": "Split A.C not working",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/air-conditioner/split-a-c-not-working"
+              },
+              {
+                "name": "Window AC not working",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/air-conditioner/window-ac-not-working"
+              }
+            ]
+          },
+          {
+            "name": "Carpentry.",
+            "sub_categories": [
+              {
+                "name": "Almirah/Rack repair",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/carpentry/almirah-rack-repair"
+              },
+              {
+                "name": "Bed Repair",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/carpentry/bed-repair"
+              },
+              {
+                "name": "Carpentry work in rooms",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/carpentry/carpentry-work-in-rooms"
+              },
+              {
+                "name": "Computer /office table",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/carpentry/computer-office-table"
+              },
+              {
+                "name": "Door Problem",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/carpentry/door-problem"
+              },
+              {
+                "name": "Float glass",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/carpentry/float-glass"
+              },
+              {
+                "name": "Looking glass",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/carpentry/looking-glass"
+              },
+              {
+                "name": "New Door fitting",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/carpentry/new-door-fitting"
+              },
+              {
+                "name": "Revolving chair/ Chair",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/carpentry/revolving-chair-chair"
+              },
+              {
+                "name": "Study table repair",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/carpentry/study-table-repair"
+              },
+              {
+                "name": "Three seater repair",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/carpentry/three-seater-repair"
+              }
+            ]
+          },
+          {
+            "name": "Desert Cooler/Air Cooler (Electrical)",
+            "sub_categories": [
+              {
+                "name": "Desert Cooler Repair",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-repair"
+              },
+              {
+                "name": "Desert cooler Replacement",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-replacement"
+              }
+            ]
+          },
+          {
+            "name": "Desert Coolor/Air Cooler (Plumbing)",
+            "sub_categories": [
+              {
+                "name": "Desert cooler/Air Cooler",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/desert-coolor-air-cooler-plumbing/desert-cooler-air-cooler"
+              }
+            ]
+          },
+          {
+            "name": "Electricity",
+            "sub_categories": [
+              {
+                "name": "Electric Shock",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/electricity/electric-shock"
+              },
+              {
+                "name": "Electrical Shaft",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/electricity/electrical-shaft"
+              },
+              {
+                "name": "Fan Problem",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/electricity/fan-problem"
+              },
+              {
+                "name": "Geyser Repair",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/electricity/geyser-repair"
+              },
+              {
+                "name": "Hot Case",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/electricity/hot-case"
+              },
+              {
+                "name": "MCB Box",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/electricity/mcb-box"
+              },
+              {
+                "name": "No Power Supply",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/electricity/no-power-supply"
+              },
+              {
+                "name": "Printer Machine",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/electricity/printer-machine"
+              },
+              {
+                "name": "Short circuit",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/electricity/short-circuit"
+              },
+              {
+                "name": "Switch /Socket room Problem",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/electricity/switch-socket-room-problem"
+              },
+              {
+                "name": "Tube Light/Ceiling lights Problem",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/electricity/tube-light-ceiling-lights-problem"
+              }
+            ]
+          },
+          {
+            "name": "Energy Meter",
+            "sub_categories": [
+              {
+                "name": "Energy Meter problem",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/energy-meter/energy-meter-problem"
+              }
+            ]
+          },
+          {
+            "name": "Gas Welder",
+            "sub_categories": [
+              {
+                "name": "Almirah/Rack repair",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/gas-welder/almirah-rack-repair"
+              },
+              {
+                "name": "Railing Repair",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/gas-welder/railing-repair"
+              },
+              {
+                "name": "Three Seater / Computer chair /Revolving Chair",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/gas-welder/three-seater-computer-chair-revolving-chair"
+              },
+              {
+                "name": "Water Cooler",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/gas-welder/water-cooler"
+              }
+            ]
+          },
+          {
+            "name": "Lift",
+            "sub_categories": [
+              {
+                "name": "Door",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/lift/door"
+              },
+              {
+                "name": "Fan",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/lift/fan"
+              },
+              {
+                "name": "Light",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/lift/light"
+              },
+              {
+                "name": "Safe probelm",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/lift/safe-probelm"
+              },
+              {
+                "name": "Supply",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/lift/supply"
+              },
+              {
+                "name": "Switch",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/lift/switch"
+              }
+            ]
+          },
+          {
+            "name": "Marking",
+            "sub_categories": [
+              {
+                "name": "Marker Required",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/marking/marker-required"
+              }
+            ]
+          },
+          {
+            "name": "Mason",
+            "sub_categories": [
+              {
+                "name": "Brick Work",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/mason/brick-work"
+              },
+              {
+                "name": "Cement work",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/mason/cement-work"
+              },
+              {
+                "name": "Concrete work",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/mason/concrete-work"
+              },
+              {
+                "name": "Grouting in washroom",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/mason/grouting-in-washroom"
+              },
+              {
+                "name": "Inter locking",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/mason/inter-locking"
+              },
+              {
+                "name": "Printer machine",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/mason/printer-machine"
+              },
+              {
+                "name": "Tile Work",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/mason/tile-work"
+              }
+            ]
+          },
+          {
+            "name": "Plumbing",
+            "sub_categories": [
+              {
+                "name": "CI pipe repair",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/plumbing/ci-pipe-repair"
+              },
+              {
+                "name": "Flush problem",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/plumbing/flush-problem"
+              },
+              {
+                "name": "Geyser problem",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/plumbing/geyser-problem"
+              },
+              {
+                "name": "GI pipe",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/plumbing/gi-pipe"
+              },
+              {
+                "name": "Roof leakage",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/plumbing/roof-leakage"
+              },
+              {
+                "name": "Shower",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/plumbing/shower"
+              },
+              {
+                "name": "Tap problem",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/plumbing/tap-problem"
+              },
+              {
+                "name": "Urinal pot",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/plumbing/urinal-pot"
+              },
+              {
+                "name": "Washbasin",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/plumbing/washbasin"
+              },
+              {
+                "name": "Water Tank",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/plumbing/water-tank"
+              }
+            ]
+          },
+          {
+            "name": "(student's school)",
+            "sub_categories": []
+          },
+          {
+            "name": "Sewerage",
+            "sub_categories": [
+              {
+                "name": "CI pipe blockage",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/sewerage/ci-pipe-blockage"
+              },
+              {
+                "name": "Main sewer line or Rain drain",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/sewerage/main-sewer-line-or-rain-drain"
+              },
+              {
+                "name": "Terrace",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/sewerage/terrace"
+              },
+              {
+                "name": "Washroom blockage",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/sewerage/washroom-blockage"
+              },
+              {
+                "name": "Water cooler blockage",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/sewerage/water-cooler-blockage"
+              }
+            ]
+          },
+          {
+            "name": "Tailor",
+            "sub_categories": [
+              {
+                "name": "Tailor work",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/tailor/tailor-work"
+              }
+            ]
+          },
+          {
+            "name": "Water Cooler/Drinking water(Cooling Issue)",
+            "sub_categories": [
+              {
+                "name": "Water Cooler/Drinking water Issue",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/water-cooler-drinking-water-cooling-issue/water-cooler-drinking-water-issue"
+              }
+            ]
+          },
+          {
+            "name": "Water Cooler/Drinking water(Electrical Issue)",
+            "sub_categories": [
+              {
+                "name": "Electrical Switch board problem",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/water-cooler-drinking-water-electrical-issue/electrical-switch-board-problem"
+              }
+            ]
+          },
+          {
+            "name": "Water Cooler/Drinking water(Plumbing Issue)",
+            "sub_categories": [
+              {
+                "name": "Plumbing Issue",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/water-cooler-drinking-water-plumbing-issue/plumbing-issue"
+              }
+            ]
+          },
+          {
+            "name": "Water Purifier / RO System",
+            "sub_categories": [
+              {
+                "name": "Water Purifier / RO System",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/water-purifier-ro-system/water-purifier-ro-system"
+              }
+            ]
+          },
+          {
+            "name": "Welding",
+            "sub_categories": [
+              {
+                "name": "Angle frame",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/welding/angle-frame"
+              },
+              {
+                "name": "Door/Window repair",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/welding/door-window-repair"
+              },
+              {
+                "name": "Main M S Gate Welding",
+                "desk": "",
+                "route_id": "mec/maintenance-electrical/welding/main-m-s-gate-welding"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+node_modules/
+frontend/dist/
+__pycache__/
+backend/tickets.json
+.env
+data/raw/
+backend/rms_demo.db
+backend/.env
+backend/ml_model.joblib
+reports/

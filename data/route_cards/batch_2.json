@@ -1,0 +1,1747 @@
+[
+  {
+    "topic_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-book-and-book-chapter",
+    "title": "Research incentive for a book or book chapter",
+    "handles": "Likely: checking the status of a logged claim, or the research incentive due, for a published book or book chapter. Covers pending, rejected or unpaid incentive claims for books and chapters only.",
+    "not_handles": [
+      {
+        "case": "Incentive claim for a journal research paper",
+        "go_to": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-papers-in-journal"
+      },
+      {
+        "case": "Incentive claim for a paper presented at a conference",
+        "go_to": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-conference-papers"
+      },
+      {
+        "case": "Plagiarism report or library e-resources needed for writing the book",
+        "go_to": "aai/library/any-library/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+      }
+    ],
+    "examples": [
+      "Book chapter incentive status pending - I logged the incentive request for my published book chapter months ago but the status still shows pending on UMS.",
+      "Book publication incentive not received - My edited book was published and the claim was approved, but the incentive amount has not been credited yet.",
+      "book chapter incentive kab milega, status not updating",
+      "Mera book chapter publish ho gaya tha, DRD me log request daali thi par abhi tak incentive approve nahi hua."
+    ],
+    "keywords": [
+      "book chapter incentive",
+      "book publication incentive",
+      "drd",
+      "log request status",
+      "isbn",
+      "edited book",
+      "book chapter published",
+      "research incentive",
+      "incentive claim pending",
+      "book incentive not credited",
+      "publication claim"
+    ]
+  },
+  {
+    "topic_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-conference-papers",
+    "title": "Research incentive for conference papers",
+    "handles": "Likely: status of a logged claim or incentive for a paper presented or published at a conference (proceedings). Covers pending approval, rejection reasons and unpaid conference-paper incentives.",
+    "not_handles": [
+      {
+        "case": "Incentive for a paper published in a journal (not a conference)",
+        "go_to": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-papers-in-journal"
+      },
+      {
+        "case": "Duty leave or reimbursement for attending an off-campus event or competition",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-reimbursements"
+      },
+      {
+        "case": "Duty leave or reimbursement for a DSW student research project",
+        "go_to": "aai/student-welfare-dsw/student-reserch-and-project-cell/duty-leaves-and-reimbursement"
+      }
+    ],
+    "examples": [
+      "Conference paper incentive status - I presented a paper at an international conference and logged the claim with DRD, but the status has not changed for weeks.",
+      "Incentive rejected for Scopus conference proceedings - My conference paper claim was rejected without a clear reason; please tell me what document is missing.",
+      "conf paper incentive pending since 2 months plz check status",
+      "Conference paper ka incentive claim kiya tha DRD pe, abhi tak status pending dikha raha hai, kya karna hoga?"
+    ],
+    "keywords": [
+      "conference paper incentive",
+      "conference proceedings",
+      "scopus conference",
+      "ieee conference",
+      "paper presented",
+      "drd",
+      "log request",
+      "incentive status",
+      "conf paper",
+      "research incentive",
+      "registration fee reimbursement conference"
+    ]
+  },
+  {
+    "topic_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-ipr",
+    "title": "Patent / IPR filing and incentive status",
+    "handles": "Likely: status of a logged request or incentive for intellectual property work such as a patent, design or copyright filed through the university. Covers filing status, publication status and pending IPR incentives.",
+    "not_handles": [
+      {
+        "case": "Incentive for a research paper in a journal",
+        "go_to": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-papers-in-journal"
+      },
+      {
+        "case": "Help developing a startup or entrepreneurship idea",
+        "go_to": "aai/student-welfare-dsw/student-entrepreneurship-cell/entrepreneurship-projects"
+      },
+      {
+        "case": "Submitting a new student project idea or proposal",
+        "go_to": "aai/student-welfare-dsw/student-reserch-and-project-cell/project-idea-proposal-processing"
+      }
+    ],
+    "examples": [
+      "Patent filing status - I submitted my patent draft through DRD and want to know whether it has been filed and when it will be published.",
+      "Copyright incentive pending - Our copyright was registered last semester but the IPR incentive request still shows under process.",
+      "patent status kya hai?? no update from drd since long",
+      "Humne design patent ke liye IPR log request daali thi, abhi tak koi update nahi aaya, please status batao."
+    ],
+    "keywords": [
+      "patent",
+      "patent filing",
+      "patent published",
+      "ipr",
+      "ipr incentive",
+      "copyright",
+      "design patent",
+      "patent grant",
+      "drd",
+      "log request",
+      "patant",
+      "intellectual property"
+    ]
+  },
+  {
+    "topic_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-mou-collaboration",
+    "title": "MOU or research collaboration request status",
+    "handles": "Likely: status of a logged request for an MOU or research collaboration with an outside institution or industry partner, and any related incentive. Covers proposals for tie-ups and follow-up on their approval.",
+    "not_handles": [
+      {
+        "case": "Semester abroad or credit transfer to a partner university",
+        "go_to": "aai/academics/academics-concerns/semester-abroad-credit-tranfer"
+      },
+      {
+        "case": "PhD international research exchange or co-supervision",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/international-research-exchange-programme-international-co-supervision-programme"
+      },
+      {
+        "case": "Getting an internship or OJT with a company",
+        "go_to": "aai/placements-career-services/ojt-internship-request/student-s-school"
+      }
+    ],
+    "examples": [
+      "MOU proposal status - I submitted a proposal for an MOU with a research lab for joint work and want to know if DRD has approved it.",
+      "Collaboration request pending - Our department logged a research collaboration request with an industry partner; please share the current status.",
+      "mou request status pending since long, nobody replying to mail",
+      "Ek foreign university ke saath collaboration ka MOU request daala tha, uska status kya hai bata do."
+    ],
+    "keywords": [
+      "mou",
+      "mou status",
+      "collaboration",
+      "research collaboration",
+      "industry tie up",
+      "memorandum of understanding",
+      "joint research",
+      "drd",
+      "log request",
+      "mou incentive",
+      "partner university"
+    ]
+  },
+  {
+    "topic_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-grant",
+    "title": "Research grant / funded project status",
+    "handles": "Likely: status of a logged research grant application or funded project (internal seed grant or external agency grant) and any grant-related incentive. Covers proposal approval, fund release and grant claim follow-up.",
+    "not_handles": [
+      {
+        "case": "PhD research contingency grant",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/research-contingency-grant"
+      },
+      {
+        "case": "PhD scholarship or fellowship from a government agency",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-govt-agency"
+      },
+      {
+        "case": "Funds, tools or lab space for a DSW student project",
+        "go_to": "aai/student-welfare-dsw/student-reserch-and-project-cell/tools-and-lab-source"
+      }
+    ],
+    "examples": [
+      "Research grant proposal status - I submitted a seed grant proposal through DRD and have not heard back about approval or fund release.",
+      "External grant incentive - Our funded project was sanctioned by a government agency; I logged the incentive request but the status has not moved.",
+      "grant status?? seed money still not released, plz update asap",
+      "Research grant ka proposal submit kiya tha, abhi tak approve hua ya nahi kuch pata nahi chal raha."
+    ],
+    "keywords": [
+      "research grant",
+      "seed grant",
+      "seed money",
+      "funded project",
+      "grant proposal",
+      "project sanction",
+      "dst",
+      "serb",
+      "grant incentive",
+      "drd",
+      "log request",
+      "fund release"
+    ]
+  },
+  {
+    "topic_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-papers-in-journal",
+    "title": "Research incentive for journal papers",
+    "handles": "Likely: status of a logged claim or incentive for a research paper published in a journal (e.g., Scopus, SCI, UGC-listed). Covers pending, rejected or unpaid journal-paper incentives.",
+    "not_handles": [
+      {
+        "case": "Incentive for a paper at a conference",
+        "go_to": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-conference-papers"
+      },
+      {
+        "case": "Incentive for a book or book chapter",
+        "go_to": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-book-and-book-chapter"
+      },
+      {
+        "case": "Plagiarism check or journal access from the library",
+        "go_to": "aai/library/any-library/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+      }
+    ],
+    "examples": [
+      "Journal paper incentive pending - My research paper was published in a Scopus-indexed journal and I logged the incentive claim, but it is still under review.",
+      "Wrong incentive category for journal paper - The DRD approval shows my SCI paper under a lower category; please recheck the indexing.",
+      "research paper incentive not credited yet, approved long back plz chk",
+      "Mera paper Scopus journal me publish hua, DRD pe incentive ka request kiya tha par paisa abhi tak nahi aaya."
+    ],
+    "keywords": [
+      "research paper incentive",
+      "journal paper",
+      "scopus",
+      "sci journal",
+      "ugc care",
+      "publication incentive",
+      "impact factor",
+      "drd",
+      "log request",
+      "paper published",
+      "incentive status",
+      "reserch paper"
+    ]
+  },
+  {
+    "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/behaviour-of-staff",
+    "title": "Rude behaviour by examination office staff",
+    "handles": "Complaints about the conduct of examination department / exam cell staff, such as rude replies, refusing help or misbehaviour at the exam counter. Not about the exam's content or result.",
+    "not_handles": [
+      {
+        "case": "Invigilator misbehaved or harassed students inside the exam hall",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/issues-related-to-invigilation-proctoring"
+      },
+      {
+        "case": "Rude staff at the fee or accounts counter",
+        "go_to": "aai/fee-and-accounts/academic-fee/behaviour-of-staff"
+      },
+      {
+        "case": "Rude faculty member in class or department",
+        "go_to": "aai/academics/academics-concerns/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Misbehaviour at exam cell counter - I went to the examination office about my reappear form and the staff member shouted at me and refused to listen.",
+      "Complaint against examination staff - The person at the exam help desk was very rude and asked me to leave without checking my query.",
+      "exam cell staff v rude, didnt help at all",
+      "Examination department wale sir ne bahut badtameezi se baat ki jab main result ki query lekar gaya."
+    ],
+    "keywords": [
+      "exam cell staff rude",
+      "examination office behaviour",
+      "exam department misbehave",
+      "exam counter",
+      "rude staff exam",
+      "complaint against exam staff",
+      "coe office",
+      "exam branch",
+      "misbehaviour",
+      "examination staff"
+    ]
+  },
+  {
+    "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/issues-related-to-invigilation-proctoring",
+    "title": "Invigilator or online proctoring problems in exams",
+    "handles": "Problems during an exam with invigilators or online proctoring: invigilator conduct, disturbance in the hall, extra time not given, wrong question paper given, or proctoring software flagging/kicking a student out.",
+    "not_handles": [
+      {
+        "case": "Booked as an unfair means (copying/cheating) case",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/umc-cases"
+      },
+      {
+        "case": "Can't find exam room, seat or exam date",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-theory-etp-exams"
+      },
+      {
+        "case": "PEP assessment test interface not working",
+        "go_to": "aai/pep-centre-for-professional-enhancement/assessment-test/test-interface-issue"
+      }
+    ],
+    "examples": [
+      "Invigilator disturbed students during exam - The invigilator kept talking loudly on the phone during the end term exam and we lost focus.",
+      "Online proctored exam auto submitted - My online proctored test closed by itself saying face not detected even though I was in front of the camera.",
+      "proctor kicked me out of exam, pls help",
+      "Exam ke time invigilator ne mera paper 10 minute pehle hi le liya, time pura nahi mila."
+    ],
+    "keywords": [
+      "invigilator",
+      "invigilation",
+      "proctoring",
+      "proctored exam",
+      "online exam",
+      "auto submitted",
+      "face not detected",
+      "exam hall",
+      "extra time",
+      "question paper wrong",
+      "invigilater",
+      "proctor"
+    ]
+  },
+  {
+    "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-registration-re-evaluation-scrutiny",
+    "title": "Reappear registration, re-evaluation or scrutiny",
+    "handles": "Registering or paying for a reappear (backlog) exam, and applying for re-evaluation or scrutiny (rechecking) of an answer sheet, including status of these requests.",
+    "not_handles": [
+      {
+        "case": "Reappear/improvement exam along with improving CA marks",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-improvement-registration-with-ca-improvement"
+      },
+      {
+        "case": "Registering for a backlog course in the summer term (classes)",
+        "go_to": "aai/academics/academics-concerns/backlog-summer-term-registration"
+      },
+      {
+        "case": "Result not declared or showing wrong grade (no rechecking applied)",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/results-theory-etp-exams"
+      }
+    ],
+    "examples": [
+      "Re-evaluation result not updated - I applied for re-evaluation of my end term paper but the revised marks are still not showing on UMS.",
+      "Unable to register for reappear exam - The reappear registration link is not showing my failed course even though I got an F grade.",
+      "reappear form not opening plz help last date is near",
+      "Maine scrutiny ke liye apply kiya tha, fees bhi bhar di, par abhi tak result nahi aaya."
+    ],
+    "keywords": [
+      "reappear",
+      "reappear registration",
+      "re-evaluation",
+      "reevaluation",
+      "scrutiny",
+      "rechecking",
+      "backlog exam",
+      "reapear",
+      "re appear",
+      "answer sheet recheck",
+      "f grade",
+      "supplementary exam"
+    ]
+  },
+  {
+    "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-improvement-registration-with-ca-improvement",
+    "title": "Reappear/improvement exam with CA improvement",
+    "handles": "Likely: registering for a reappear or grade-improvement exam where the continuous assessment (CA) marks are also to be improved/re-taken, and queries about how the CA part will be counted.",
+    "not_handles": [
+      {
+        "case": "Plain reappear registration, re-evaluation or scrutiny",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-registration-re-evaluation-scrutiny"
+      },
+      {
+        "case": "Regular CA marks wrong or missing during the term",
+        "go_to": "aai/academics/academics-concerns/continuous-assessment-ca"
+      },
+      {
+        "case": "Backlog course classes in summer term",
+        "go_to": "aai/academics/academics-concerns/backlog-summer-term-registration"
+      }
+    ],
+    "examples": [
+      "Improvement registration with CA - I want to register for grade improvement and also improve my CA marks; the option is not visible on UMS.",
+      "CA improvement marks not counted - I appeared in the improvement exam with CA improvement but my old CA marks are still used in the result.",
+      "ca improvement option missing in reappear form, what to do",
+      "Improvement ke saath CA bhi improve karna hai, uska registration kahan se hoga samajh nahi aa raha."
+    ],
+    "keywords": [
+      "ca improvement",
+      "improvement exam",
+      "grade improvement",
+      "improvement registration",
+      "reappear with ca",
+      "ca marks improve",
+      "improvment",
+      "continuous assessment improvement",
+      "improve cgpa",
+      "reappear"
+    ]
+  },
+  {
+    "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/result-on-job-training-ojt",
+    "title": "OJT (on-job training) result",
+    "handles": "Results and grades for the On Job Training (OJT) course: result not declared, wrong or missing OJT marks/grade, or OJT evaluation not reflected.",
+    "not_handles": [
+      {
+        "case": "Getting or approving an OJT/internship company",
+        "go_to": "aai/placements-career-services/ojt-internship-request/student-s-school"
+      },
+      {
+        "case": "Date, venue or seating for the OJT evaluation/viva",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-on-job-training-ojt"
+      },
+      {
+        "case": "Result of a 4-6 week summer internship",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-summer-internship"
+      }
+    ],
+    "examples": [
+      "OJT result not declared - My on job training evaluation was completed last month but the OJT result is still not visible on UMS.",
+      "Wrong OJT grade - I received a lower grade in OJT than what my industry mentor's evaluation shows; please verify the marks.",
+      "ojt result nahi aya, all my friends got it plz check",
+      "OJT ka result pending dikha raha hai jabki report aur viva dono ho chuke hain."
+    ],
+    "keywords": [
+      "ojt result",
+      "on job training result",
+      "ojt grade",
+      "ojt marks",
+      "ojt evaluation",
+      "ojt pending",
+      "internship result ojt",
+      "on-job training",
+      "ojt viva result"
+    ]
+  },
+  {
+    "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/results-theory-etp-exams",
+    "title": "Theory or practical (ETP) exam results",
+    "handles": "Results of regular theory exams and end term practicals (ETP): result not declared, marks/grade missing or wrong, TGPA/CGPA calculation, result withheld.",
+    "not_handles": [
+      {
+        "case": "MOOC / online course grade not transferred",
+        "go_to": "aai/academics/edu-revolution-moocs-value-added-course-lab/moocs-hackthon"
+      },
+      {
+        "case": "Applying for rechecking or reappear after the result",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-registration-re-evaluation-scrutiny"
+      },
+      {
+        "case": "Internal CA or attendance marks wrong",
+        "go_to": "aai/academics/academics-concerns/continuous-assessment-ca"
+      }
+    ],
+    "examples": [
+      "Result not showing on UMS - The end term results are declared for my section but my result page shows result withheld.",
+      "Wrong grade in ETP - I scored well in the end term practical but my grade sheet shows an F; please recheck the ETP marks.",
+      "result not showing plz chk, says withheld for no reason",
+      "Mera result abhi tak nahi aaya, baaki sabka aa gaya, cgpa bhi galat dikha raha hai."
+    ],
+    "keywords": [
+      "result",
+      "result not showing",
+      "result withheld",
+      "etp result",
+      "ete result",
+      "theory result",
+      "grade wrong",
+      "cgpa",
+      "tgpa",
+      "marks missing",
+      "reslt",
+      "end term result",
+      "grade sheet"
+    ]
+  },
+  {
+    "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-on-job-training-ojt",
+    "title": "OJT evaluation schedule and venue",
+    "handles": "Likely: seating plan, date, venue or schedule for the OJT (on-job training) evaluation, presentation or viva.",
+    "not_handles": [
+      {
+        "case": "OJT result or grade",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/result-on-job-training-ojt"
+      },
+      {
+        "case": "Seating plan for regular theory/ETP exams",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-theory-etp-exams"
+      },
+      {
+        "case": "OJT/internship cancellation",
+        "go_to": "aai/placements-career-services/ojt-internship-cancellation/student-s-school"
+      }
+    ],
+    "examples": [
+      "OJT viva date not announced - My OJT ends soon and I don't know the date or venue for the OJT evaluation and presentation.",
+      "OJT evaluation clashes with joining - My OJT viva is scheduled on a day I need to be at the company; can it be done online?",
+      "ojt viva kab hai?? nothing in seating plan, plz tell",
+      "OJT evaluation ka seating plan UMS pe nahi dikh raha, kaunse room me jaana hai?"
+    ],
+    "keywords": [
+      "ojt seating plan",
+      "ojt viva",
+      "ojt evaluation date",
+      "ojt presentation",
+      "ojt venue",
+      "on job training evaluation",
+      "ojt schedule",
+      "ojt exam"
+    ]
+  },
+  {
+    "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-theory-etp-exams",
+    "title": "Exam seating plan and date sheet",
+    "handles": "Seating plan, room, seat number, exam date and timing for theory exams and end term practicals (ETP), including clashes or missing courses in the seating plan.",
+    "not_handles": [
+      {
+        "case": "Rescheduling an exam because of a placement drive",
+        "go_to": "aai/placements-career-services/proration-rescheduling-of-exams/rescheduling-of-ete-etp"
+      },
+      {
+        "case": "Problem with the invigilator during the exam",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/issues-related-to-invigilation-proctoring"
+      },
+      {
+        "case": "Regular class time table problem",
+        "go_to": "aai/academics/academics-concerns/time-table"
+      }
+    ],
+    "examples": [
+      "Course missing in seating plan - One of my registered courses is not shown in my end term seating plan on UMS.",
+      "Two exams at the same time - My ETP and a theory exam are scheduled in the same slot; please resolve the clash.",
+      "seating plan not showing in ums n exam is tmrw",
+      "Kal exam hai par mera seating plan generate nahi hua, room number kaise pata chalega?"
+    ],
+    "keywords": [
+      "seating plan",
+      "seat plan",
+      "exam room",
+      "date sheet",
+      "datesheet",
+      "exam schedule",
+      "etp date",
+      "ete date",
+      "exam clash",
+      "sitting plan",
+      "exam timing",
+      "admit card"
+    ]
+  },
+  {
+    "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-community-development-project-cdp",
+    "title": "Community Development Project (CDP) evaluation and result",
+    "handles": "Evaluation schedule, seating plan and result/grade for the Community Development Project (CDP) course.",
+    "not_handles": [
+      {
+        "case": "NSS activities or certificates",
+        "go_to": "aai/student-welfare-dsw/community-service-cell/nss"
+      },
+      {
+        "case": "Summer internship result",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-summer-internship"
+      },
+      {
+        "case": "Capstone project result",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-capstone"
+      }
+    ],
+    "examples": [
+      "CDP result not declared - I submitted my community development project report but the CDP grade is still not updated.",
+      "CDP evaluation date - Please tell me the date and venue for the community development project viva.",
+      "cdp marks missing in result, report submitted on time plz check",
+      "CDP ka evaluation kab hoga aur result kab aayega, kuch bataya nahi gaya."
+    ],
+    "keywords": [
+      "cdp",
+      "community development project",
+      "cdp result",
+      "cdp grade",
+      "cdp viva",
+      "cdp evaluation",
+      "cdp seating plan",
+      "community project",
+      "cdp marks"
+    ]
+  },
+  {
+    "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-capstone",
+    "title": "Capstone project evaluation and result",
+    "handles": "Capstone project evaluation schedule, seating plan/venue, and capstone marks or result (missing, wrong or not declared).",
+    "not_handles": [
+      {
+        "case": "Capstone supervisor/mentor not allotted or change of supervisor",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/supervisor-allocation-capstone-dissertation"
+      },
+      {
+        "case": "Dissertation (thesis-type) evaluation or result",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-dissertation"
+      },
+      {
+        "case": "Placement-related rescheduling of evaluations",
+        "go_to": "aai/placements-career-services/proration-rescheduling-of-exams/rescheduling-of-ete-etp"
+      }
+    ],
+    "examples": [
+      "Capstone result not updated - Our capstone project final evaluation was done but the marks are not reflected in the result.",
+      "Capstone viva schedule - The capstone evaluation date and room are not shown in my seating plan; please share the schedule.",
+      "capstone marks missing in result sir plz update it soon",
+      "Capstone ka final evaluation ho gaya, par result me grade nahi aaya abhi tak."
+    ],
+    "keywords": [
+      "capstone",
+      "capstone result",
+      "capstone marks",
+      "capstone viva",
+      "capstone evaluation",
+      "capstone seating plan",
+      "project evaluation",
+      "capston",
+      "final year project result"
+    ]
+  },
+  {
+    "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-dissertation",
+    "title": "Dissertation evaluation and result",
+    "handles": "Dissertation viva/evaluation schedule, venue and dissertation marks or result for UG/PG (non-PhD) programmes.",
+    "not_handles": [
+      {
+        "case": "Dissertation supervisor not allotted",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/supervisor-allocation-capstone-dissertation"
+      },
+      {
+        "case": "PhD thesis evaluation",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/thesis-evaluation-related"
+      },
+      {
+        "case": "Capstone project result",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-capstone"
+      }
+    ],
+    "examples": [
+      "Dissertation result pending - I completed my dissertation viva but the result still shows pending on UMS.",
+      "Dissertation viva date - Please inform the date and room for the dissertation evaluation as nothing is shown in the seating plan.",
+      "dissertation grade not came yet, viva done last month itself",
+      "Dissertation submit kar diya tha, viva bhi ho gaya, result kab tak aayega?"
+    ],
+    "keywords": [
+      "dissertation",
+      "dissertation result",
+      "dissertation viva",
+      "dissertation marks",
+      "dissertation evaluation",
+      "thesis viva",
+      "pg dissertation",
+      "disertation",
+      "mtech dissertation"
+    ]
+  },
+  {
+    "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-summer-internship",
+    "title": "Summer internship evaluation and result",
+    "handles": "Evaluation schedule, venue and result/grade for the summer internship / summer training course after it is completed.",
+    "not_handles": [
+      {
+        "case": "Getting approval or a company for summer internship/training",
+        "go_to": "aai/placements-career-services/summer-training-internship-4-6-weeks/student-s-school"
+      },
+      {
+        "case": "OJT (long internship) result",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/result-on-job-training-ojt"
+      },
+      {
+        "case": "CDP evaluation or result",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-community-development-project-cdp"
+      }
+    ],
+    "examples": [
+      "Summer internship result not declared - I submitted my summer training report and certificate but the result is not showing.",
+      "Summer training viva date - My summer internship presentation date is not mentioned in my seating plan.",
+      "summer training marks not updated, certificate already uploaded plz check",
+      "Summer internship ka grade galat aaya hai, report ke hisaab se marks kam lag rahe hain."
+    ],
+    "keywords": [
+      "summer internship result",
+      "summer training",
+      "summer training result",
+      "internship viva",
+      "internship marks",
+      "summer internship grade",
+      "training report evaluation",
+      "summer intership"
+    ]
+  },
+  {
+    "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/supervisor-allocation-capstone-dissertation",
+    "title": "Capstone/dissertation supervisor allocation",
+    "handles": "Allotment or change of supervisor/mentor for a capstone project or dissertation, or supervisor not shown on UMS.",
+    "not_handles": [
+      {
+        "case": "PhD supervisor allocation",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/supervisor-interaction-allocation"
+      },
+      {
+        "case": "Project allocation in the DSW student research/project cell",
+        "go_to": "aai/student-welfare-dsw/student-reserch-and-project-cell/project-allocation"
+      },
+      {
+        "case": "Capstone evaluation or result",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-capstone"
+      }
+    ],
+    "examples": [
+      "Capstone supervisor not allotted - Our group has not been assigned a capstone supervisor yet and the work cannot start.",
+      "Change of dissertation supervisor - My dissertation supervisor has left the university; please allot a new one.",
+      "no mentor assigned for capstone yet, group already made plz allot",
+      "Capstone ke liye guide allot nahi hua, group bana liya hai par mentor ka naam UMS me nahi aa raha."
+    ],
+    "keywords": [
+      "supervisor allocation",
+      "capstone supervisor",
+      "dissertation supervisor",
+      "mentor allotment",
+      "guide allotment",
+      "change supervisor",
+      "capstone group",
+      "supervisor not assigned",
+      "project guide"
+    ]
+  },
+  {
+    "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/umc-cases",
+    "title": "Unfair means (cheating) cases in exams",
+    "handles": "Likely: UMC means Unfair Means Case: a student booked for copying, carrying chits/phone or other malpractice in an exam, and queries about the hearing, penalty or result withheld because of it.",
+    "not_handles": [
+      {
+        "case": "Invigilator behaviour or proctoring glitch during exam",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/issues-related-to-invigilation-proctoring"
+      },
+      {
+        "case": "Result withheld for no stated reason",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/results-theory-etp-exams"
+      },
+      {
+        "case": "Misconduct or discipline outside exams",
+        "go_to": "aai/security-and-safety/any-sector/misconduct"
+      }
+    ],
+    "examples": [
+      "UMC case hearing date - I was booked under UMC in the mid term exam and have not been told when the committee hearing will be held.",
+      "Result withheld due to UMC - My result is withheld because of an unfair means case; please tell me the decision and next steps.",
+      "umc case lag gaya, phone tha bag me",
+      "Mere upar UMC case bana hai galti se, mujhe apni baat rakhni hai committee ke saamne."
+    ],
+    "keywords": [
+      "umc",
+      "umc case",
+      "unfair means",
+      "cheating case",
+      "copying",
+      "malpractice",
+      "mobile in exam",
+      "chit",
+      "result withheld umc",
+      "umc hearing",
+      "booked in exam"
+    ]
+  },
+  {
+    "topic_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/bihar-students-credit-card-scheme-documents-verification-and-other-queries",
+    "title": "Bihar Student Credit Card scheme queries",
+    "handles": "Document verification and other queries for the Bihar Student Credit Card (BSCC) education loan scheme, such as forms, university documents needed and verification status.",
+    "not_handles": [
+      {
+        "case": "West Bengal Student Credit Card scheme",
+        "go_to": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/west-bengal-students-credit-card-scheme-documents-verification-and-other-queries"
+      },
+      {
+        "case": "Bank education loan demand letter for a continuing student",
+        "go_to": "aai/fee-and-accounts/academic-fee/demand-letter-for-loan-tuition-fee-certificates-for-tax-rebate"
+      },
+      {
+        "case": "Loan issues at the time of new admission",
+        "go_to": "aai/admissions/admissions/loan-issues-new-admissions"
+      }
+    ],
+    "examples": [
+      "BSCC documents verification - I need the university to verify my documents for the Bihar Student Credit Card scheme; whom should I submit them to?",
+      "Bihar credit card disbursement pending - My BSCC loan installment is not released because university verification is pending.",
+      "bscc verification pending from univ side, bank not releasing loan",
+      "Bihar Student Credit Card ke liye college se documents verify karwane hain, process kya hai?"
+    ],
+    "keywords": [
+      "bihar student credit card",
+      "bscc",
+      "bihar credit card",
+      "student credit card bihar",
+      "drcc",
+      "bscc verification",
+      "bscc documents",
+      "bihar loan",
+      "credit card scheme"
+    ]
+  },
+  {
+    "topic_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/scholarship-received-proof-submission-by-the-students-sanctioned-status",
+    "title": "Submit proof of external scholarship received",
+    "handles": "Submitting proof that an external (state/government/private) scholarship was sanctioned or received, and updating its sanctioned status with the university.",
+    "not_handles": [
+      {
+        "case": "Eligibility or verification process for an external scholarship",
+        "go_to": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/verification-and-eligibility-criteria-process-of-external-agency-scholarship-schemes-of-all-states-govt-private"
+      },
+      {
+        "case": "LPU's own scholarship not applied to fee",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-scholarship-related-issues"
+      },
+      {
+        "case": "Scholarship from LPU at admission time",
+        "go_to": "aai/admissions/admissions/scholarship-offered-by-lpu"
+      }
+    ],
+    "examples": [
+      "Uploading scholarship received proof - My state scholarship has been credited and I need to submit the proof; where do I upload it?",
+      "Sanctioned status not updated - I submitted my external scholarship sanction letter but the status is still pending on UMS.",
+      "scholarship proof uplod kaha kare, option not visible on ums",
+      "Post matric scholarship mil gayi hai, uska proof submit karna hai university me, kaise karu?"
+    ],
+    "keywords": [
+      "scholarship proof",
+      "scholarship received",
+      "sanction letter",
+      "sanctioned status",
+      "post matric scholarship",
+      "state scholarship received",
+      "external scholarship proof",
+      "nsp scholarship",
+      "scholarship credited",
+      "schlorship proof"
+    ]
+  },
+  {
+    "topic_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/verification-and-eligibility-criteria-process-of-external-agency-scholarship-schemes-of-all-states-govt-private",
+    "title": "External/state scholarship eligibility and verification",
+    "handles": "Eligibility, application process and institute verification for external scholarship schemes of any state or private agency (e.g., post-matric or portal-based schemes), other than the Bihar/West Bengal credit card schemes.",
+    "not_handles": [
+      {
+        "case": "Bihar Student Credit Card scheme",
+        "go_to": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/bihar-students-credit-card-scheme-documents-verification-and-other-queries"
+      },
+      {
+        "case": "LPU's own academic scholarship on fee",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-scholarship-related-issues"
+      },
+      {
+        "case": "PhD fellowship from a government agency",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-govt-agency"
+      }
+    ],
+    "examples": [
+      "State scholarship verification pending - My application on the state scholarship portal is waiting for institute verification.",
+      "Eligibility for external scholarship - Am I eligible to apply for my home state's post-matric scholarship while studying at LPU?",
+      "nsp form verify nahi hua, institute verification still pending plz",
+      "Mere state ki scholarship ka form bhara hai, college se verification chahiye, kisse contact karu?"
+    ],
+    "keywords": [
+      "state scholarship",
+      "external scholarship",
+      "scholarship verification",
+      "nsp",
+      "national scholarship portal",
+      "post matric",
+      "scholarship eligibility",
+      "institute verification",
+      "govt scholarship",
+      "private scholarship",
+      "scholarship portal"
+    ]
+  },
+  {
+    "topic_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/west-bengal-students-credit-card-scheme-documents-verification-and-other-queries",
+    "title": "West Bengal Student Credit Card scheme queries",
+    "handles": "Document verification and other queries for the West Bengal Student Credit Card (WBSCC) education loan scheme, such as required university documents and verification status.",
+    "not_handles": [
+      {
+        "case": "Bihar Student Credit Card scheme",
+        "go_to": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/bihar-students-credit-card-scheme-documents-verification-and-other-queries"
+      },
+      {
+        "case": "Fee structure document for a bank loan",
+        "go_to": "aai/fee-and-accounts/academic-fee/fee-structure-document-loan-letter-continuing-students"
+      },
+      {
+        "case": "Other state scholarship verification",
+        "go_to": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/verification-and-eligibility-criteria-process-of-external-agency-scholarship-schemes-of-all-states-govt-private"
+      }
+    ],
+    "examples": [
+      "WBSCC documents verification - I need university verification of my documents for the West Bengal Student Credit Card scheme.",
+      "WB credit card installment not released - The bank says my next installment is pending because the university has not verified my documents.",
+      "wbscc verify plz, bank asking for univ documents urgently",
+      "West Bengal student credit card ke liye documents chahiye university se, kaun dega?"
+    ],
+    "keywords": [
+      "west bengal student credit card",
+      "wbscc",
+      "wb credit card",
+      "wb student credit card",
+      "credit card scheme",
+      "wbscc verification",
+      "wbscc documents",
+      "bengal loan"
+    ]
+  },
+  {
+    "topic_id": "aai/fee-and-accounts/academic-fee/academic-fee-not-updated",
+    "title": "Paid tuition fee not showing in UMS",
+    "handles": "Academic (tuition) fee paid but not reflected or updated in UMS, payment deducted but showing pending, or wrong balance/fine due to an unposted payment.",
+    "not_handles": [
+      {
+        "case": "Hostel, mess or laundry fee paid but not updated",
+        "go_to": "aai/fee-and-accounts/residential-fee/residential-fee-not-updated"
+      },
+      {
+        "case": "Scholarship not applied to academic fee",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-scholarship-related-issues"
+      },
+      {
+        "case": "Payment pending for a newly admitted student",
+        "go_to": "aai/admissions/admissions/pending-payments-new-admissions"
+      }
+    ],
+    "examples": [
+      "Fee paid but not updated - I paid my semester fee online and money was deducted from my account, but UMS still shows the fee as due.",
+      "Fine charged although fee paid on time - My tuition fee payment is not posted, so UMS is showing a late fine.",
+      "fee not updated in ums, paid 3 days back",
+      "Mera fee update nahi hua abhi tak, paisa bank se kat gaya hai par UMS me balance pending hai."
+    ],
+    "keywords": [
+      "fee not updated",
+      "fee paid not showing",
+      "amount deducted",
+      "payment pending",
+      "tuition fee",
+      "semester fee",
+      "fee not reflected",
+      "ums fee",
+      "fee balance",
+      "late fine",
+      "fees not updated",
+      "transaction failed"
+    ]
+  },
+  {
+    "topic_id": "aai/fee-and-accounts/academic-fee/academic-fee-schedule-and-guidelines",
+    "title": "Tuition fee due dates and payment guidelines",
+    "handles": "Questions about academic fee schedule, installment due dates, how and where to pay, and general fee payment guidelines.",
+    "not_handles": [
+      {
+        "case": "Hostel/mess fee schedule",
+        "go_to": "aai/fee-and-accounts/residential-fee/residential-fee-schedule-and-guidelines"
+      },
+      {
+        "case": "Transport/bus fee",
+        "go_to": "aai/student-services/transport-services/transport-fee-charges"
+      },
+      {
+        "case": "Fee structure document needed for a bank loan",
+        "go_to": "aai/fee-and-accounts/academic-fee/fee-structure-document-loan-letter-continuing-students"
+      }
+    ],
+    "examples": [
+      "Last date for semester fee - Please tell me the due date for the next academic fee installment and whether late fee applies.",
+      "How to pay fee in installments - Can I pay the tuition fee in parts, and what is the process on UMS?",
+      "fee last date kab hai?? cant find it on ums",
+      "Is semester ki fees kab tak jama karni hai aur installment me de sakte hain kya?"
+    ],
+    "keywords": [
+      "fee due date",
+      "fee last date",
+      "fee schedule",
+      "installment",
+      "fee guidelines",
+      "how to pay fee",
+      "academic fee",
+      "tuition fee",
+      "fee payment mode",
+      "fee deadline",
+      "semester fee"
+    ]
+  },
+  {
+    "topic_id": "aai/fee-and-accounts/academic-fee/academic-scholarship-related-issues",
+    "title": "LPU scholarship not applied on tuition fee",
+    "handles": "Issues with LPU academic scholarship/fee concession on tuition fee for continuing students: scholarship not applied, reduced, discontinued, or wrongly calculated in the fee.",
+    "not_handles": [
+      {
+        "case": "Scholarship or concession on hostel/mess/laundry fee",
+        "go_to": "aai/fee-and-accounts/residential-fee/scholarship-edb-of-residential-mess-laundry-issues"
+      },
+      {
+        "case": "State or government (external) scholarship",
+        "go_to": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/verification-and-eligibility-criteria-process-of-external-agency-scholarship-schemes-of-all-states-govt-private"
+      },
+      {
+        "case": "Scholarship promised at admission time",
+        "go_to": "aai/admissions/admissions/scholarship-offered-by-lpu"
+      }
+    ],
+    "examples": [
+      "Scholarship not applied this semester - My academic scholarship was applied last semester but the current fee shows the full amount.",
+      "Scholarship discontinued due to CGPA - My scholarship was removed; please explain the criteria used for continuation.",
+      "scholarship not reflecting in fee this sem, full amount showing",
+      "Meri scholarship is semester fee me nahi lagi, poori fees dikha raha hai UMS me."
+    ],
+    "keywords": [
+      "scholarship",
+      "academic scholarship",
+      "scholarship not applied",
+      "scholarship discontinued",
+      "fee concession",
+      "scholarship cgpa",
+      "scholarship continuation",
+      "lpunest scholarship",
+      "scholarhip",
+      "scholarship removed"
+    ]
+  },
+  {
+    "topic_id": "aai/fee-and-accounts/academic-fee/behaviour-of-staff",
+    "title": "Rude behaviour at the accounts/fee counter",
+    "handles": "Complaints about the conduct of Fee and Accounts staff dealing with academic fee, such as rude behaviour or refusal to help at the accounts counter.",
+    "not_handles": [
+      {
+        "case": "Rude staff dealing with hostel/residential fee",
+        "go_to": "aai/fee-and-accounts/residential-fee/behaviour-of-staff"
+      },
+      {
+        "case": "Rude staff at the admissions office",
+        "go_to": "aai/admissions/admissions/behaviour-of-staff"
+      },
+      {
+        "case": "Rude staff in the examination office",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Misbehaviour at accounts office - The staff at the fee counter spoke rudely and refused to check my payment receipt.",
+      "Complaint against accounts staff - I was made to wait for hours and then told to come back without any help.",
+      "accounts staff v rude today, didnt even check my receipt",
+      "Accounts office me fees ke baare me poocha toh staff ne bahut rude reply diya."
+    ],
+    "keywords": [
+      "accounts staff rude",
+      "fee counter",
+      "accounts office",
+      "cash counter",
+      "rude behaviour accounts",
+      "fee department staff",
+      "misbehave accounts",
+      "accounts branch",
+      "finance staff"
+    ]
+  },
+  {
+    "topic_id": "aai/fee-and-accounts/academic-fee/demand-letter-for-loan-tuition-fee-certificates-for-tax-rebate",
+    "title": "Loan demand letter or fee certificate for tax",
+    "handles": "Requests for a fee demand letter for a bank education loan installment, or a tuition fee paid certificate for income tax rebate (e.g., parents claiming deduction).",
+    "not_handles": [
+      {
+        "case": "Full programme fee structure document for loan sanction",
+        "go_to": "aai/fee-and-accounts/academic-fee/fee-structure-document-loan-letter-continuing-students"
+      },
+      {
+        "case": "Bihar/West Bengal student credit card loan",
+        "go_to": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/bihar-students-credit-card-scheme-documents-verification-and-other-queries"
+      },
+      {
+        "case": "Degree, transcript or other academic certificates",
+        "go_to": "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript"
+      }
+    ],
+    "examples": [
+      "Demand letter for education loan - My bank needs a fee demand letter for this semester to release the loan installment.",
+      "Tuition fee certificate for income tax - My parents need a certificate of tuition fee paid this financial year for tax rebate.",
+      "need demand letter for bank asap, loan installment stuck",
+      "Bank loan ke liye demand letter chahiye, aur papa ko tax ke liye fee certificate bhi chahiye."
+    ],
+    "keywords": [
+      "demand letter",
+      "loan demand letter",
+      "fee certificate",
+      "tuition fee certificate",
+      "tax rebate",
+      "income tax certificate",
+      "80c",
+      "fee paid certificate",
+      "bank loan letter",
+      "fee receipt certificate"
+    ]
+  },
+  {
+    "topic_id": "aai/fee-and-accounts/academic-fee/fee-refund-continuing-students-reimbursement",
+    "title": "Fee refund or reimbursement (continuing students)",
+    "handles": "Refund or reimbursement of excess or wrongly charged fee for students who are still studying, e.g., double payment, excess amount paid or fee adjustment.",
+    "not_handles": [
+      {
+        "case": "Refund of security/balance after completing the programme",
+        "go_to": "aai/fee-and-accounts/academic-fee/refund-for-programme-complete"
+      },
+      {
+        "case": "Refund after leaving or transferring at admission time",
+        "go_to": "aai/admissions/admissions/refund-program-transfer-new-admissions"
+      },
+      {
+        "case": "Reimbursement for off-campus event participation",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-reimbursements"
+      }
+    ],
+    "examples": [
+      "Double fee payment refund - I paid the semester fee twice by mistake and want the extra amount refunded.",
+      "Excess fee adjustment - My scholarship was approved after I paid the full fee; please refund or adjust the excess amount.",
+      "refund status?? paid extra fee by mistake last month",
+      "Galti se do baar fees pay ho gayi, extra paisa wapas kab milega?"
+    ],
+    "keywords": [
+      "fee refund",
+      "refund",
+      "excess fee",
+      "double payment",
+      "reimbursement",
+      "refund status",
+      "fee adjustment",
+      "extra fee paid",
+      "refund pending",
+      "rifund"
+    ]
+  },
+  {
+    "topic_id": "aai/fee-and-accounts/academic-fee/fee-structure-document-loan-letter-continuing-students",
+    "title": "Fee structure letter for a bank loan",
+    "handles": "Requests from continuing students for an official fee structure document / loan letter showing programme fees, usually needed to get an education loan sanctioned.",
+    "not_handles": [
+      {
+        "case": "Semester demand letter or tax-rebate fee certificate",
+        "go_to": "aai/fee-and-accounts/academic-fee/demand-letter-for-loan-tuition-fee-certificates-for-tax-rebate"
+      },
+      {
+        "case": "Loan documents at the time of new admission",
+        "go_to": "aai/admissions/admissions/loan-issues-new-admissions"
+      },
+      {
+        "case": "Fee due dates and how to pay",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-fee-schedule-and-guidelines"
+      }
+    ],
+    "examples": [
+      "Fee structure for education loan - My bank needs the complete fee structure of my remaining programme to sanction the loan.",
+      "Loan letter with hostel fee - Please issue a fee structure document that also mentions hostel charges for my loan application.",
+      "fee structure letter chahiye loan ke liye, bank asking urgently",
+      "Bank loan ke liye poore course ka fee structure document chahiye, kaise milega?"
+    ],
+    "keywords": [
+      "fee structure",
+      "fee structure document",
+      "loan letter",
+      "education loan",
+      "bank loan",
+      "fee structure for loan",
+      "loan sanction",
+      "course fee details",
+      "fee breakup"
+    ]
+  },
+  {
+    "topic_id": "aai/fee-and-accounts/academic-fee/refund-for-programme-complete",
+    "title": "Refund after completing the programme",
+    "handles": "Refund of security deposit, caution money or remaining balance after a student has completed (passed out of) the programme.",
+    "not_handles": [
+      {
+        "case": "Refund while still studying (excess/double payment)",
+        "go_to": "aai/fee-and-accounts/academic-fee/fee-refund-continuing-students-reimbursement"
+      },
+      {
+        "case": "Library no-dues needed before final clearance",
+        "go_to": "aai/library/any-library/library-fines-issue-returns-no-dues-clearance"
+      },
+      {
+        "case": "Marking the programme as complete",
+        "go_to": "aai/academics/academics-concerns/programme-complete-mark"
+      }
+    ],
+    "examples": [
+      "Security refund after degree completion - I completed my programme last term and want my security deposit refunded.",
+      "Pass-out refund pending - I submitted bank details for my final refund but have not received it yet.",
+      "security refund kab aayega, course completed 3 months ago",
+      "Course complete ho gaya hai, ab security money aur bacha hua balance refund karna hai."
+    ],
+    "keywords": [
+      "security refund",
+      "caution money",
+      "programme complete refund",
+      "pass out refund",
+      "final refund",
+      "security deposit",
+      "balance refund",
+      "course completed refund",
+      "alumni refund"
+    ]
+  },
+  {
+    "topic_id": "aai/fee-and-accounts/residential-fee/behaviour-of-staff",
+    "title": "Rude staff handling hostel fee",
+    "handles": "Complaints about the conduct of accounts staff dealing with residential (hostel, mess, laundry) fees.",
+    "not_handles": [
+      {
+        "case": "Rude hostel warden or hostel staff",
+        "go_to": "aai/residential-services/any-hostel/behaviour-of-staff"
+      },
+      {
+        "case": "Rude staff at the academic fee counter",
+        "go_to": "aai/fee-and-accounts/academic-fee/behaviour-of-staff"
+      },
+      {
+        "case": "Rude hostel allotment office staff",
+        "go_to": "aai/residential-services/residential-services-hostel-allotment-transfer/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Rude behaviour at residential fee counter - The staff handling hostel fee shouted at me when I asked about my payment.",
+      "Complaint against residential accounts staff - My hostel fee query was ignored and I was spoken to rudely.",
+      "hostel fee counter staff rude, shouted at me for no reason",
+      "Hostel fees ke counter pe staff ne theek se baat nahi ki, help bhi nahi ki."
+    ],
+    "keywords": [
+      "hostel fee staff rude",
+      "residential fee counter",
+      "residential accounts",
+      "hostel fee office",
+      "rude behaviour",
+      "misbehave hostel fee",
+      "residential fee staff",
+      "hostel accounts staff"
+    ]
+  },
+  {
+    "topic_id": "aai/fee-and-accounts/residential-fee/deallocation-of-residential-mess-laundry",
+    "title": "Leaving hostel, mess or laundry service",
+    "handles": "Requests to de-allocate (leave or stop) hostel accommodation, mess or laundry service and stop the related fee charges.",
+    "not_handles": [
+      {
+        "case": "Changing hostel or room",
+        "go_to": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-transfer"
+      },
+      {
+        "case": "Getting a hostel allotted",
+        "go_to": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-allotment"
+      },
+      {
+        "case": "Bus seat de-allocation",
+        "go_to": "aai/student-services/transport-services/seat-allocation-de-allocation"
+      }
+    ],
+    "examples": [
+      "Hostel deallocation request - I am shifting to day scholar from next semester and want my hostel and mess de-allocated.",
+      "Laundry service deallocation - I do not use the laundry facility and want it removed so I am not charged.",
+      "mess deallocate karna hai, not eating there anymore plz",
+      "Main hostel chhod raha hoon, hostel aur mess deallocate kar do taki fees na lage."
+    ],
+    "keywords": [
+      "deallocation",
+      "de-allocation",
+      "hostel deallocation",
+      "leave hostel",
+      "mess deallocation",
+      "laundry deallocation",
+      "day scholar",
+      "hostel vacate",
+      "dealocation",
+      "stop mess"
+    ]
+  },
+  {
+    "topic_id": "aai/fee-and-accounts/residential-fee/residential-electricity-charges",
+    "title": "Hostel electricity charges on fee account",
+    "handles": "Likely: electricity charges billed to a student's residential fee account: wrong amount charged, payment not updated, or how the charges are applied.",
+    "not_handles": [
+      {
+        "case": "Hostel electricity bill dispute handled by the hostel office",
+        "go_to": "aai/residential-services/residential-services-hostel-allotment-transfer/electricity-bills-issue"
+      },
+      {
+        "case": "Room energy meter faulty",
+        "go_to": "mec/maintenance-electrical/energy-meter/energy-meter-problem"
+      },
+      {
+        "case": "No power supply in the room",
+        "go_to": "mec/maintenance-electrical/electricity/no-power-supply"
+      }
+    ],
+    "examples": [
+      "Excess electricity charges - My residential account shows very high electricity charges for my room this month.",
+      "Electricity charges paid but pending - I paid the hostel electricity dues but UMS still shows them unpaid.",
+      "light bill too high in hostel this month, plz recheck",
+      "Hostel room ka bijli ka charge bahut zyada lag gaya hai fees me, check karo please."
+    ],
+    "keywords": [
+      "electricity charges",
+      "hostel electricity",
+      "light bill",
+      "electricity bill",
+      "bijli bill",
+      "room electricity",
+      "electricity dues",
+      "ac electricity charges",
+      "units charged"
+    ]
+  },
+  {
+    "topic_id": "aai/fee-and-accounts/residential-fee/residential-fee-not-updated",
+    "title": "Paid hostel/mess fee not showing",
+    "handles": "Residential (hostel, mess, laundry) fee paid but not reflected or updated in UMS, or showing a wrong pending balance.",
+    "not_handles": [
+      {
+        "case": "Academic/tuition fee not updated",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-fee-not-updated"
+      },
+      {
+        "case": "Hostel fee issue tied to room allotment or room type",
+        "go_to": "aai/residential-services/residential-services-hostel-allotment-transfer/residential-fee-related-issues"
+      },
+      {
+        "case": "Scholarship on hostel/mess fee not applied",
+        "go_to": "aai/fee-and-accounts/residential-fee/scholarship-edb-of-residential-mess-laundry-issues"
+      }
+    ],
+    "examples": [
+      "Hostel fee paid but not updated - I paid my hostel fee last week, but UMS still shows it pending and my room is not confirmed.",
+      "Mess fee showing due after payment - My mess fee payment is not reflecting and a fine has been added.",
+      "hostel fee not updated, paid already still showing due",
+      "Hostel ki fees bhar di thi par UMS me abhi bhi pending dikha raha hai."
+    ],
+    "keywords": [
+      "hostel fee not updated",
+      "residential fee",
+      "mess fee",
+      "laundry fee",
+      "hostel fee paid",
+      "hostel fee pending",
+      "residential fee not reflected",
+      "hostel payment",
+      "hostel fees"
+    ]
+  },
+  {
+    "topic_id": "aai/fee-and-accounts/residential-fee/residential-fee-schedule-and-guidelines",
+    "title": "Hostel fee due dates and guidelines",
+    "handles": "Questions about residential (hostel, mess, laundry) fee schedule, due dates, installments and how to pay.",
+    "not_handles": [
+      {
+        "case": "Tuition fee due dates",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-fee-schedule-and-guidelines"
+      },
+      {
+        "case": "Hostel allotment process",
+        "go_to": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-allotment"
+      },
+      {
+        "case": "Electricity charges on hostel account",
+        "go_to": "aai/fee-and-accounts/residential-fee/residential-electricity-charges"
+      }
+    ],
+    "examples": [
+      "Hostel fee due date - What is the last date to pay the residential fee for the coming semester?",
+      "Hostel fee for different room types - Where can I see the residential fee guidelines for AC and non-AC rooms?",
+      "hostel fee last date?? for next sem, plz tell",
+      "Hostel aur mess ki fees kab tak bharni hai aur kaise bharni hai?"
+    ],
+    "keywords": [
+      "hostel fee due date",
+      "hostel fee last date",
+      "residential fee schedule",
+      "mess fee schedule",
+      "hostel fee guidelines",
+      "hostel installment",
+      "room fee",
+      "ac room fee",
+      "hostel fees"
+    ]
+  },
+  {
+    "topic_id": "aai/fee-and-accounts/residential-fee/scholarship-edb-of-residential-mess-laundry-issues",
+    "title": "Scholarship/discount on hostel, mess, laundry fee",
+    "handles": "Likely: scholarship, concession or EDB (likely an early-deposit or similar discount benefit) not applied or wrongly applied on hostel, mess or laundry fees.",
+    "not_handles": [
+      {
+        "case": "Scholarship on academic/tuition fee",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-scholarship-related-issues"
+      },
+      {
+        "case": "Hostel fee paid but not updated",
+        "go_to": "aai/fee-and-accounts/residential-fee/residential-fee-not-updated"
+      },
+      {
+        "case": "Faculty/staff dependent fee waiver",
+        "go_to": "aai/admissions/admissions/faculty-staff-dependent-fee-waiver"
+      }
+    ],
+    "examples": [
+      "Hostel scholarship not applied - My scholarship should cover part of the hostel fee, but the full residential fee is showing.",
+      "EDB not applied on hostel fee - I paid the hostel fee early but the discount benefit is not reflected.",
+      "edb not applied on hostel fee, paid early still full amount",
+      "Hostel fees me scholarship/discount nahi laga, poora amount maang rahe hain."
+    ],
+    "keywords": [
+      "edb",
+      "hostel scholarship",
+      "residential scholarship",
+      "mess discount",
+      "hostel discount",
+      "early deposit benefit",
+      "hostel concession",
+      "laundry fee discount",
+      "scholarship hostel fee"
+    ]
+  },
+  {
+    "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/behaviour-of-staff",
+    "title": "Rude behaviour by IT/network staff",
+    "handles": "Complaints about the conduct of IT, network or UMS support staff, such as rude behaviour or refusal to help.",
+    "not_handles": [
+      {
+        "case": "Wi-Fi still not working (technical problem)",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/wi-fi-signals-connectivity-any-other"
+      },
+      {
+        "case": "Rude hostel staff",
+        "go_to": "aai/residential-services/any-hostel/behaviour-of-staff"
+      },
+      {
+        "case": "Rude library or computer centre staff",
+        "go_to": "aai/library/any-library/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Rude behaviour at IT help desk - The IT support staff refused to look at my laptop Wi-Fi issue and spoke rudely.",
+      "Complaint against network team - The technician who came to fix the LAN behaved badly and left without fixing it.",
+      "it helpdesk staff rude, didnt even listen to my problem",
+      "IT department wale bhaiya ne bahut rude behave kiya jab main password reset ke liye gaya."
+    ],
+    "keywords": [
+      "it staff rude",
+      "it helpdesk",
+      "network team behaviour",
+      "it support",
+      "technician rude",
+      "computer centre staff",
+      "misbehave it",
+      "it department"
+    ]
+  },
+  {
+    "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/internet-access-speed-any-other",
+    "title": "Slow or no internet access",
+    "handles": "Internet access problems not specific to Wi-Fi signal: very slow speed, websites not loading, internet blocked or not working on the network.",
+    "not_handles": [
+      {
+        "case": "Wi-Fi signal weak or can't connect to Wi-Fi",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/wi-fi-signals-connectivity-any-other"
+      },
+      {
+        "case": "Need a blocked site or software unblocked for study",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/special-access-for-academic-purposes"
+      },
+      {
+        "case": "LAN port or cable not working",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/network-cabling-rectification-network-nodes-lan-ip-phone-any-other"
+      }
+    ],
+    "examples": [
+      "Internet very slow in block - The internet speed has been extremely slow for a week and online classes keep buffering.",
+      "No internet after login - I connect to the network and log in, but no website opens.",
+      "net bahut slow hai, cant even open a single site",
+      "Internet chal hi nahi raha, connect toh hai par koi site open nahi ho rahi."
+    ],
+    "keywords": [
+      "internet slow",
+      "slow speed",
+      "no internet",
+      "net not working",
+      "internet speed",
+      "websites not opening",
+      "net slow",
+      "buffering",
+      "internet access",
+      "bandwidth",
+      "intrnet"
+    ]
+  },
+  {
+    "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/lpu-email-password",
+    "title": "LPU email account password or login",
+    "handles": "Forgotten password, reset or login problems for the student's official LPU email account.",
+    "not_handles": [
+      {
+        "case": "Forgot UMS password or locked out of UMS",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-password"
+      },
+      {
+        "case": "PEP practice platform login problem",
+        "go_to": "aai/pep-centre-for-professional-enhancement/practice-platform/login-credential-issue"
+      },
+      {
+        "case": "Change registered phone, email or address in records",
+        "go_to": "aai/records-and-certificates/records-and-certificates/change-in-name-address-contact-no"
+      }
+    ],
+    "examples": [
+      "LPU email password reset - I forgot my LPU email password and cannot reset it because the recovery number is old.",
+      "Cannot log in to university email - My official email says account disabled; I need it for course notifications.",
+      "lpu mail pass forgot, reset link not coming plz help",
+      "LPU email ka password bhool gaya hoon, reset kaise karu?"
+    ],
+    "keywords": [
+      "lpu email",
+      "email password",
+      "official email",
+      "lpu mail",
+      "outlook",
+      "email login",
+      "email reset",
+      "mail id password",
+      "lpu gmail",
+      "email locked",
+      "email account disabled"
+    ]
+  },
+  {
+    "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/network-cabling-rectification-network-nodes-lan-ip-phone-any-other",
+    "title": "LAN port, cable or IP phone repair",
+    "handles": "Physical network faults: LAN port/node not working, damaged network cable, IP phone not working, or a new network point needed.",
+    "not_handles": [
+      {
+        "case": "Wi-Fi signal or connection problem",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/wi-fi-signals-connectivity-any-other"
+      },
+      {
+        "case": "Electrical socket or switch not working",
+        "go_to": "mec/maintenance-electrical/electricity/switch-socket-room-problem"
+      },
+      {
+        "case": "Slow internet speed overall",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/internet-access-speed-any-other"
+      }
+    ],
+    "examples": [
+      "LAN port not working in room - The LAN port in my room is not giving any connection; please check the cable.",
+      "IP phone dead in lab - The IP phone in our lab is not working and shows no line.",
+      "lan wire broken in room pls fix, no net since days",
+      "Room ka LAN port kaam nahi kar raha, cable bhi toot gayi hai."
+    ],
+    "keywords": [
+      "lan",
+      "lan port",
+      "lan cable",
+      "ethernet",
+      "network cable",
+      "rj45",
+      "network node",
+      "ip phone",
+      "cabling",
+      "wired internet",
+      "lan not working"
+    ]
+  },
+  {
+    "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/reliance-jio-wi-fi-setup",
+    "title": "Reliance Jio Wi-Fi setup and login",
+    "handles": "Likely: setting up, registering for or logging in to the Reliance Jio-provided Wi-Fi service (commonly in hostels), including plan, OTP or device registration issues.",
+    "not_handles": [
+      {
+        "case": "University (LPU) Wi-Fi signal or connection problem",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/wi-fi-signals-connectivity-any-other"
+      },
+      {
+        "case": "Slow internet in general",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/internet-access-speed-any-other"
+      },
+      {
+        "case": "Hostel room electrical problem",
+        "go_to": "mec/maintenance-electrical/electricity/switch-socket-room-problem"
+      }
+    ],
+    "examples": [
+      "Jio Wi-Fi not activating - I registered for Jio Wi-Fi in the hostel but the login page keeps saying invalid user.",
+      "Jio Wi-Fi OTP not received - I am trying to set up Jio Wi-Fi on my laptop and the OTP never arrives.",
+      "jio wifi not working in hostel, login page not opening",
+      "Hostel me Jio wifi ka setup nahi ho raha, login karne pe error aa raha hai."
+    ],
+    "keywords": [
+      "jio wifi",
+      "reliance jio",
+      "jio wifi setup",
+      "jio login",
+      "jio otp",
+      "jionet",
+      "hostel wifi jio",
+      "jio wifi plan",
+      "jio wi-fi"
+    ]
+  },
+  {
+    "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/special-access-for-academic-purposes",
+    "title": "Unblock a website or software for studies",
+    "handles": "Likely: requests for special network access needed for academic work, such as unblocking a website, port, tool or software that is blocked on the university network.",
+    "not_handles": [
+      {
+        "case": "Internet slow or not working at all",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/internet-access-speed-any-other"
+      },
+      {
+        "case": "Access to library e-resources or plagiarism software",
+        "go_to": "aai/library/any-library/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+      },
+      {
+        "case": "Lab tools or resources for a student project",
+        "go_to": "aai/student-welfare-dsw/student-reserch-and-project-cell/tools-and-lab-source"
+      }
+    ],
+    "examples": [
+      "Website blocked needed for project - GitHub downloads are blocked on campus network and I need them for my project; please unblock.",
+      "Special access for research software - I need a port opened to use a cloud tool for my academic research work.",
+      "site blocked plz unblock for study, need it for project",
+      "Project ke liye ek website chahiye par LPU wifi pe blocked hai, access de do please."
+    ],
+    "keywords": [
+      "website blocked",
+      "unblock site",
+      "special access",
+      "port blocked",
+      "access for project",
+      "blocked on wifi",
+      "software blocked",
+      "academic access",
+      "vpn",
+      "firewall",
+      "site blocked"
+    ]
+  },
+  {
+    "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-password",
+    "title": "UMS login password reset",
+    "handles": "Forgotten UMS password, account locked, OTP not received, or unable to log in to UMS / the UMS app.",
+    "not_handles": [
+      {
+        "case": "UMS opens but shows wrong data or a page error",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-software-issue-any-other"
+      },
+      {
+        "case": "LPU email password",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/lpu-email-password"
+      },
+      {
+        "case": "PEP practice platform login",
+        "go_to": "aai/pep-centre-for-professional-enhancement/practice-platform/login-credential-issue"
+      }
+    ],
+    "examples": [
+      "UMS password reset not working - I forgot my UMS password and the reset OTP is going to an old mobile number.",
+      "UMS account locked - My UMS account got locked after wrong attempts and I can't see my seating plan.",
+      "ums pasword bhul gya, otp nahi aa raha plz reset",
+      "UMS ka password reset nahi ho raha, OTP hi nahi aa raha mobile pe."
+    ],
+    "keywords": [
+      "ums password",
+      "ums login",
+      "forgot password",
+      "password reset",
+      "ums locked",
+      "otp not received",
+      "cant login ums",
+      "ums pasword",
+      "ums id password",
+      "account locked"
+    ]
+  },
+  {
+    "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-software-issue-any-other",
+    "title": "UMS page or app not working",
+    "handles": "Technical problems in UMS or other university software after logging in: pages not loading, errors, buttons or forms not working, app crashing.",
+    "not_handles": [
+      {
+        "case": "Cannot log in / forgot UMS password",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-password"
+      },
+      {
+        "case": "Fee paid but UMS shows it pending",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-fee-not-updated"
+      },
+      {
+        "case": "Result missing or wrong in UMS",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/results-theory-etp-exams"
+      }
+    ],
+    "examples": [
+      "UMS page showing error - When I open the course registration page on UMS it shows a server error.",
+      "UMS app crashing - The UMS mobile app closes as soon as I open the attendance section.",
+      "ums not opening error 500 since morning on every page",
+      "UMS pe form submit nahi ho raha, button dabane pe kuch nahi hota."
+    ],
+    "keywords": [
+      "ums error",
+      "ums not working",
+      "ums app",
+      "ums not opening",
+      "page not loading",
+      "server error",
+      "ums crash",
+      "software issue",
+      "ums bug",
+      "ums down",
+      "ums glitch"
+    ]
+  },
+  {
+    "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/wi-fi-signals-connectivity-any-other",
+    "title": "Campus Wi-Fi signal or connection problem",
+    "handles": "LPU Wi-Fi problems: weak or no signal, cannot connect or authenticate, frequent disconnects, device registration for Wi-Fi, in classrooms, blocks or hostels.",
+    "not_handles": [
+      {
+        "case": "Jio Wi-Fi setup or login",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/reliance-jio-wi-fi-setup"
+      },
+      {
+        "case": "Connected but internet very slow",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/internet-access-speed-any-other"
+      },
+      {
+        "case": "LAN cable or port fault",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/network-cabling-rectification-network-nodes-lan-ip-phone-any-other"
+      }
+    ],
+    "examples": [
+      "No Wi-Fi signal in classroom - The Wi-Fi signal is very weak in our block and I cannot connect during lab sessions.",
+      "Wi-Fi keeps disconnecting - My laptop connects to campus Wi-Fi but disconnects every few minutes.",
+      "wifi not connectng in my block, signal full but no connection",
+      "Room me wifi ke signal hi nahi aa rahe, connect hi nahi ho raha."
+    ],
+    "keywords": [
+      "wifi",
+      "wi-fi",
+      "wifi not working",
+      "no signal",
+      "weak signal",
+      "wifi disconnect",
+      "cant connect wifi",
+      "wifi login",
+      "lpu wifi",
+      "wify",
+      "hostel wifi",
+      "device registration"
+    ]
+  }
+]

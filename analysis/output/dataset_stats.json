@@ -1,0 +1,37 @@
+{
+  "requests": 32,
+  "contributors": 1,
+  "period": [
+    "2023-09",
+    "2026-07"
+  ],
+  "by_category_type": {
+    "Maintenance / Electrical Complaints": 18,
+    "Academic and Administrative Issues": 14
+  },
+  "by_picked_master": {
+    "Maintenance / Electrical": 18,
+    "Residential Services": 6,
+    "Academics": 3,
+    "(not matched)": 2,
+    "Fee and Accounts": 2,
+    "Examination": 1
+  },
+  "matched_to_current_list": 0.938,
+  "left_first_desk": {
+    "all": 0.188,
+    "non_maintenance": 0.429
+  },
+  "labels": {
+    "first-desk": 25,
+    "manual": 6,
+    "excluded": 1
+  },
+  "misrouted": {
+    "yes": 1,
+    "no": 29,
+    "not_yet_known": 2
+  },
+  "first_responder_on_a_known_desk": 0.406,
+  "repeats_dropped": 0
+}

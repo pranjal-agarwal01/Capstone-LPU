@@ -1,0 +1,1679 @@
+[
+  {
+    "topic_id": "aai/placements-career-services/career-services-policy-registration/career-services-policy-registration",
+    "title": "Registering for placement services",
+    "handles": "Enrolling in the university's placement (career services) programme under the Career Services Policy: registration form, registration status, eligibility to register and questions about the policy itself.",
+    "not_handles": [
+      {
+        "case": "Applying for a specific company's placement drive",
+        "go_to": "aai/placements-career-services/drive-registration-results-offer-letter-joining-status/student-s-school"
+      },
+      {
+        "case": "Wanting to opt out of placement services altogether",
+        "go_to": "aai/placements-career-services/exit-from-placement-services/student-s-school"
+      },
+      {
+        "case": "Paying a fine to get placement registration restored after debarment",
+        "go_to": "aai/placements-career-services/reinstatement-fee-fine/student-s-school"
+      }
+    ],
+    "examples": [
+      "Placement registration not done - I filled the career services policy registration form last week but UMS still shows me as not registered for placements.",
+      "Query regarding career services policy - please clarify whether students with a backlog are eligible to register for placement services this year.",
+      "plcement registration link not opening, last date kab hai??",
+      "Career services policy registration ka option UMS pe dikh hi nahi raha, mujhe placement ke liye register karna hai."
+    ],
+    "keywords": [
+      "placement registration",
+      "career services policy",
+      "csp registration",
+      "register for placements",
+      "placement policy",
+      "placement eligibility",
+      "registration for placement",
+      "plcement registration",
+      "career services registration",
+      "placement form",
+      "cs policy",
+      "placement enrolment"
+    ]
+  },
+  {
+    "topic_id": "aai/placements-career-services/ojt-internship-request/student-s-school",
+    "title": "Requesting OJT or semester-long internship",
+    "handles": "Likely: requests to go on On Job Training (OJT) or a long, semester-long internship instead of on-campus classes, including approval of a self-arranged company, submitting the offer and getting the permission letter or NOC.",
+    "not_handles": [
+      {
+        "case": "Cancelling an OJT or internship that was already approved",
+        "go_to": "aai/placements-career-services/ojt-internship-cancellation/student-s-school"
+      },
+      {
+        "case": "Short 4-6 week summer training",
+        "go_to": "aai/placements-career-services/summer-training-internship-4-6-weeks/student-s-school"
+      },
+      {
+        "case": "OJT marks or result not uploaded",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/result-on-job-training-ojt"
+      }
+    ],
+    "examples": [
+      "Request for OJT approval - I have received a six month internship offer from a company and want permission to join it in my final semester.",
+      "NOC required for internship - the company has asked for a no objection certificate from the university before my joining date, please issue it.",
+      "ojt request pending since 2 weeks pls approve",
+      "Self arranged internship ka OJT request daala tha, abhi tak school se approve nahi hua, joining date paas aa rahi hai."
+    ],
+    "keywords": [
+      "ojt",
+      "ojt request",
+      "on job training",
+      "internship request",
+      "semester internship",
+      "6 month internship",
+      "internship approval",
+      "noc for internship",
+      "self arranged internship",
+      "internship permission",
+      "ojt approval",
+      "internship letter",
+      "ojt noc"
+    ]
+  },
+  {
+    "topic_id": "aai/placements-career-services/drive-registration-results-offer-letter-joining-status/student-s-school",
+    "title": "Placement drive registration, results and offer letters",
+    "handles": "Registering for a company's placement drive, drive shortlist and final results, receiving the offer letter, and updating or checking joining status after selection.",
+    "not_handles": [
+      {
+        "case": "Duty leave not marked for the day of a placement drive",
+        "go_to": "aai/placements-career-services/placement-drive-duty-leaves/placement-drive-duty-leaves"
+      },
+      {
+        "case": "Wanting to decline an offer already received",
+        "go_to": "aai/placements-career-services/offer-rejection-request/student-s-school"
+      },
+      {
+        "case": "Practice mock drive conducted by PEP",
+        "go_to": "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/schedule-venue"
+      }
+    ],
+    "examples": [
+      "Offer letter not received - I was selected in last month's campus drive but the offer letter has not been shared yet. Please update.",
+      "Unable to register for placement drive - the apply button for the upcoming company drive is disabled even though I meet the eligibility criteria.",
+      "drive result kab aayega?? interview was 10 days back",
+      "Selected hone ke baad bhi joining status update nahi hua, company ne joining date de di hai, UMS pe abhi bhi pending dikha raha hai."
+    ],
+    "keywords": [
+      "placement drive",
+      "drive registration",
+      "offer letter",
+      "drive result",
+      "joining status",
+      "campus drive",
+      "selected",
+      "shortlist",
+      "placement result",
+      "company drive",
+      "apply for drive",
+      "joining letter",
+      "ppo",
+      "drive apply"
+    ]
+  },
+  {
+    "topic_id": "aai/placements-career-services/placement-drive-duty-leaves/placement-drive-duty-leaves",
+    "title": "Duty leave for placement drives",
+    "handles": "Duty leave (DL) for classes missed while attending a placement drive, interview, pre-placement talk or KYC session run by Career Services: DL not applied, not approved or not punched in attendance.",
+    "not_handles": [
+      {
+        "case": "Ordinary attendance shortage or wrong attendance with no placement activity involved",
+        "go_to": "aai/academics/academics-concerns/student-attendance"
+      },
+      {
+        "case": "Duty leave for PEP workshops, events or mock drives",
+        "go_to": "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/duty-leaves"
+      },
+      {
+        "case": "Duty leave for cultural events or fests",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-duty-leave-certificates"
+      }
+    ],
+    "examples": [
+      "Duty leave not marked for placement drive - I attended a company's drive on campus for the whole day but my attendance shows absent in all lectures.",
+      "DL request for KYC session - I was in the KYC session organised by career services during class hours; please approve the duty leave.",
+      "drive dl not punched yet, attendance dropping pls help",
+      "Drive ka DL abhi tak punch nahi hua, interview pura din chala tha aur attendance 75 se neeche aa gayi hai."
+    ],
+    "keywords": [
+      "drive dl",
+      "placement dl",
+      "duty leave",
+      "dl not marked",
+      "dl not punched",
+      "kyc session",
+      "kyc dl",
+      "interview duty leave",
+      "placement drive attendance",
+      "dl for drive",
+      "pre placement talk",
+      "ppt dl",
+      "dl pending",
+      "duty leave placement"
+    ]
+  },
+  {
+    "topic_id": "aai/placements-career-services/behavior-of-staff/behaviour-of-staff",
+    "title": "Complaint about placement office staff",
+    "handles": "Complaints or feedback about the conduct, rudeness or unhelpfulness of Career Services (placement) staff and coordinators.",
+    "not_handles": [
+      {
+        "case": "Behaviour of a PEP trainer or PEP staff member",
+        "go_to": "aai/pep-centre-for-professional-enhancement/behaviour-of-staff/behaviour-of-staff"
+      },
+      {
+        "case": "Behaviour of a teacher in regular classes",
+        "go_to": "aai/academics/academics-concerns/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Complaint against placement coordinator - the coordinator spoke rudely and refused to answer my question about drive eligibility at the career services office.",
+      "Unprofessional behaviour of career services staff - my queries about the offer letter were ignored repeatedly and I was asked to leave the counter.",
+      "placement office staff very rude today, no one helped",
+      "Placement cell wale sir ne bahut badtameezi se baat ki jab maine offer letter ke baare mein poocha."
+    ],
+    "keywords": [
+      "placement staff",
+      "placement coordinator",
+      "career services staff",
+      "rude behaviour",
+      "misbehave",
+      "placement office",
+      "complaint against staff",
+      "unprofessional",
+      "cdc staff",
+      "placement cell staff"
+    ]
+  },
+  {
+    "topic_id": "aai/placements-career-services/exit-from-placement-services/student-s-school",
+    "title": "Opting out of placement services",
+    "handles": "Likely: requests to exit or opt out of university placement services (for example for higher studies, own business or family reasons) and the status of such an exit request.",
+    "not_handles": [
+      {
+        "case": "Declining one specific job offer but staying in placements",
+        "go_to": "aai/placements-career-services/offer-rejection-request/student-s-school"
+      },
+      {
+        "case": "Switching to a different career track instead of leaving placements",
+        "go_to": "aai/placements-career-services/change-of-career-pathway/student-s-school"
+      },
+      {
+        "case": "Coming back into placements after being debarred",
+        "go_to": "aai/placements-career-services/reinstatement-fee-fine/student-s-school"
+      }
+    ],
+    "examples": [
+      "Request to exit placement services - I am preparing for higher studies abroad and do not wish to sit in campus placements anymore.",
+      "Status of placement opt-out request - I submitted my exit request a month ago but my name still appears in the eligible list for drives.",
+      "want to opt out from placements, how to do it",
+      "Mujhe placement se exit lena hai kyunki family business join karna hai, form kahan bharna hai?"
+    ],
+    "keywords": [
+      "exit placement",
+      "opt out",
+      "opt-out of placement",
+      "placement exit",
+      "leave placement services",
+      "not interested in placement",
+      "higher studies",
+      "withdraw from placement",
+      "exit request",
+      "placement optout"
+    ]
+  },
+  {
+    "topic_id": "aai/placements-career-services/summer-training-internship-4-6-weeks/student-s-school",
+    "title": "Summer training or 4-6 week internship",
+    "handles": "Arranging or getting approval for the short summer training or internship (about 4-6 weeks) done during the summer break, including company approval and training letters.",
+    "not_handles": [
+      {
+        "case": "Summer internship report, viva or result marks",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-summer-internship"
+      },
+      {
+        "case": "Semester-long OJT or internship",
+        "go_to": "aai/placements-career-services/ojt-internship-request/student-s-school"
+      },
+      {
+        "case": "Summer term classes to clear a backlog",
+        "go_to": "aai/academics/academics-concerns/backlog-summer-term-registration"
+      }
+    ],
+    "examples": [
+      "Summer training approval required - I have found a six week training at a private firm; please approve it for my summer internship requirement.",
+      "Training letter for summer internship - the company needs a letter from the university addressed to them before I can start my summer training.",
+      "summer traning company not approved yet, what to do",
+      "Summer internship ke liye company ka approval chahiye, 4 week ki training hai, kis se baat karun?"
+    ],
+    "keywords": [
+      "summer training",
+      "summer internship",
+      "4 week internship",
+      "6 week training",
+      "summer traning",
+      "training letter",
+      "industrial training",
+      "internship approval",
+      "summer intern",
+      "training company",
+      "summer training noc",
+      "vacation training"
+    ]
+  },
+  {
+    "topic_id": "aai/placements-career-services/proration-rescheduling-of-exams/proration-of-mte",
+    "title": "MTE marks proration for placement activity",
+    "handles": "Likely: requests to get mid-term exam (MTE) marks prorated (calculated from other marks) because the student missed the MTE due to a placement drive, interview, OJT or internship.",
+    "not_handles": [
+      {
+        "case": "Missed end-term exam or practical because of a placement drive",
+        "go_to": "aai/placements-career-services/proration-rescheduling-of-exams/rescheduling-of-ete-etp"
+      },
+      {
+        "case": "Wrong marks in a published result",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/results-theory-etp-exams"
+      },
+      {
+        "case": "Continuous assessment marks or CA tests",
+        "go_to": "aai/academics/academics-concerns/continuous-assessment-ca"
+      }
+    ],
+    "examples": [
+      "Request for MTE proration - I missed two mid-term exams because I was attending a company's final interview round off campus; please prorate the marks.",
+      "MTE proration not reflected - my proration was approved for the placement drive date but the marks still show absent in UMS.",
+      "missed mte bcoz of drive yesterday, is proration possible??",
+      "Drive ki wajah se MTE chhoot gaya tha, proration ki request daali thi, marks abhi tak update nahi hue."
+    ],
+    "keywords": [
+      "mte proration",
+      "proration",
+      "prorate",
+      "missed mte",
+      "mid term",
+      "mte missed due to drive",
+      "midterm marks",
+      "proration request",
+      "mte absent",
+      "mte placement",
+      "proration of mte"
+    ]
+  },
+  {
+    "topic_id": "aai/placements-career-services/proration-rescheduling-of-exams/rescheduling-of-ete-etp",
+    "title": "Rescheduling end-term exams due to placement",
+    "handles": "Likely: requests to reschedule end-term theory (ETE) or practical (ETP) exams that clash with a placement drive, interview, OJT or internship joining.",
+    "not_handles": [
+      {
+        "case": "Missed mid-term exam because of placement activity",
+        "go_to": "aai/placements-career-services/proration-rescheduling-of-exams/proration-of-mte"
+      },
+      {
+        "case": "Finding the exam room, seat or date sheet for end-term exams",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-theory-etp-exams"
+      },
+      {
+        "case": "Registering to reappear in a failed course",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-registration-re-evaluation-scrutiny"
+      }
+    ],
+    "examples": [
+      "Request to reschedule ETE - my end-term exam clashes with the company's joining date for my internship; please allow me to take it on another date.",
+      "ETP rescheduling for placement drive - the final round of a drive falls on my practical exam day, kindly reschedule my practical.",
+      "ete clash with drive date, can exam be shifted",
+      "OJT joining aur ETP same din hai, exam reschedule karwana hai, kahan apply karun?"
+    ],
+    "keywords": [
+      "ete rescheduling",
+      "etp rescheduling",
+      "reschedule exam",
+      "exam clash",
+      "end term",
+      "ete",
+      "etp",
+      "exam clash with drive",
+      "exam postpone",
+      "rescheduling",
+      "practical exam reschedule",
+      "exam date change"
+    ]
+  },
+  {
+    "topic_id": "aai/placements-career-services/change-of-career-pathway/student-s-school",
+    "title": "Changing your career pathway or track",
+    "handles": "Likely: requests to change the career pathway or track chosen under Career Services (for example from placements to higher studies, entrepreneurship or competitive exams), which decides which training and drives apply to the student.",
+    "not_handles": [
+      {
+        "case": "Changing degree programme or branch",
+        "go_to": "aai/academics/academics-concerns/change-of-programme"
+      },
+      {
+        "case": "Leaving placement services completely",
+        "go_to": "aai/placements-career-services/exit-from-placement-services/student-s-school"
+      },
+      {
+        "case": "Academic benefit for clearing a competitive exam",
+        "go_to": "aai/pep-centre-for-professional-enhancement/academic-benefit/competitive-exam"
+      }
+    ],
+    "examples": [
+      "Change of career pathway - I selected the placement track earlier but now want to switch to the higher studies pathway; please update my choice.",
+      "Career pathway not updated - I submitted a request to move to the entrepreneurship pathway but UMS still shows my old selection.",
+      "how to change my career pathway in ums now??",
+      "Mujhe career pathway placement se government exams pe change karna hai, option kahan milega?"
+    ],
+    "keywords": [
+      "career pathway",
+      "change pathway",
+      "pathway change",
+      "career track",
+      "higher studies pathway",
+      "entrepreneurship pathway",
+      "change of pathway",
+      "career path",
+      "pathway selection",
+      "carrer pathway"
+    ]
+  },
+  {
+    "topic_id": "aai/placements-career-services/offer-rejection-request/student-s-school",
+    "title": "Declining a placement offer",
+    "handles": "Requests to reject or decline a job offer received through campus placement, permission to decline, and how declining affects further drive eligibility.",
+    "not_handles": [
+      {
+        "case": "Offer letter not received or joining status not updated",
+        "go_to": "aai/placements-career-services/drive-registration-results-offer-letter-joining-status/student-s-school"
+      },
+      {
+        "case": "Leaving placement services completely",
+        "go_to": "aai/placements-career-services/exit-from-placement-services/student-s-school"
+      },
+      {
+        "case": "Cancelling an ongoing OJT or internship",
+        "go_to": "aai/placements-career-services/ojt-internship-cancellation/student-s-school"
+      }
+    ],
+    "examples": [
+      "Offer rejection request - I have been selected by two companies and want to decline one offer; please process my rejection.",
+      "Permission to decline placement offer - the job location offered is not feasible for me for family reasons; kindly allow me to reject the offer.",
+      "want to reject offer, will i be blocked from next drives?",
+      "Offer reject karna hai kyunki dusri company mein better package mila, request kaise daalun?"
+    ],
+    "keywords": [
+      "offer rejection",
+      "reject offer",
+      "decline offer",
+      "offer decline",
+      "rejecting offer letter",
+      "offer reject",
+      "not joining company",
+      "dual offer",
+      "second offer",
+      "offer withdrawal"
+    ]
+  },
+  {
+    "topic_id": "aai/placements-career-services/live-projects/student-s-school",
+    "title": "Live projects with companies",
+    "handles": "Likely: industry live projects arranged through Career Services: registration, allocation to a company project, progress issues and completion certificates.",
+    "not_handles": [
+      {
+        "case": "Research or innovation project allocation through the student project cell",
+        "go_to": "aai/student-welfare-dsw/student-reserch-and-project-cell/project-allocation"
+      },
+      {
+        "case": "Capstone project evaluation or result",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-capstone"
+      },
+      {
+        "case": "Semester-long internship at a company",
+        "go_to": "aai/placements-career-services/ojt-internship-request/student-s-school"
+      }
+    ],
+    "examples": [
+      "Live project allocation pending - I registered for an industry live project through career services but have not been assigned a company yet.",
+      "Live project certificate not received - I completed the live project last semester and the company mentor approved it, but no certificate was issued.",
+      "live projct registration open hai kya?? link nahi mila",
+      "Live project mein mentor response hi nahi de raha, project kaise complete karun?"
+    ],
+    "keywords": [
+      "live project",
+      "live projects",
+      "industry project",
+      "live projct",
+      "company project",
+      "live project certificate",
+      "project allocation",
+      "industry mentor",
+      "live project registration",
+      "corporate project"
+    ]
+  },
+  {
+    "topic_id": "aai/placements-career-services/ojt-internship-cancellation/student-s-school",
+    "title": "Cancelling an OJT or internship",
+    "handles": "Cancelling an approved OJT or internship (student withdraws, company withdraws or the internship ends early) and the steps to rejoin regular classes afterwards.",
+    "not_handles": [
+      {
+        "case": "Asking for a new OJT or internship approval",
+        "go_to": "aai/placements-career-services/ojt-internship-request/student-s-school"
+      },
+      {
+        "case": "Changing or dropping short summer training",
+        "go_to": "aai/placements-career-services/summer-training-internship-4-6-weeks/student-s-school"
+      },
+      {
+        "case": "Declining a placement job offer",
+        "go_to": "aai/placements-career-services/offer-rejection-request/student-s-school"
+      }
+    ],
+    "examples": [
+      "OJT cancellation request - the company has withdrawn my internship before joining; please cancel my OJT so I can attend regular classes.",
+      "Internship cancelled by company - my internship ended after one month due to company restructuring. What should I do about my OJT status?",
+      "pls cancel my ojt, want to come back to campus",
+      "Internship cancel karni hai, company ka kaam theek nahi hai, OJT cancellation ka process kya hai?"
+    ],
+    "keywords": [
+      "ojt cancellation",
+      "cancel ojt",
+      "internship cancellation",
+      "cancel internship",
+      "ojt cancel",
+      "internship withdrawn",
+      "rejoin classes",
+      "company withdrew internship",
+      "internship ended early",
+      "intership cancel"
+    ]
+  },
+  {
+    "topic_id": "aai/placements-career-services/reinstatement-fee-fine/student-s-school",
+    "title": "Placement reinstatement fine or fee",
+    "handles": "Likely: the fine or fee charged to be reinstated in placement services after being debarred (for example for skipping a drive or breaking placement rules): paying it, getting it updated, or asking for a waiver.",
+    "not_handles": [
+      {
+        "case": "Semester tuition fee paid but not showing",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-fee-not-updated"
+      },
+      {
+        "case": "Library fine or no-dues clearance",
+        "go_to": "aai/library/any-library/library-fines-issue-returns-no-dues-clearance"
+      },
+      {
+        "case": "Refund of extra fee paid to the university",
+        "go_to": "aai/fee-and-accounts/academic-fee/fee-refund-continuing-students-reimbursement"
+      }
+    ],
+    "examples": [
+      "Reinstatement fine paid but not updated - I paid the placement reinstatement fine three days ago but I am still blocked from registering for drives.",
+      "Request for waiver of placement fine - I missed the drive due to a medical emergency and have documents; please waive the reinstatement fine.",
+      "placement fine paid 2 days back, still debarred, plz check",
+      "Drive skip karne ka fine bhar diya, phir bhi reinstatement nahi hua, drive ke liye apply nahi ho raha."
+    ],
+    "keywords": [
+      "reinstatement fine",
+      "reinstatement fee",
+      "placement fine",
+      "debarred",
+      "placement debar",
+      "fine waiver",
+      "fine paid not updated",
+      "blocked from drives",
+      "penalty placement",
+      "reinstate",
+      "placement penalty",
+      "fine for skipping drive"
+    ]
+  },
+  {
+    "topic_id": "aai/pep-centre-for-professional-enhancement/pep-classes/classes-schedule",
+    "title": "PEP class timetable and schedule",
+    "handles": "Schedule of regular PEP (professional enhancement / soft skills and aptitude) classes: timings, clashes with other classes, section or batch allocation and missing PEP slots in the timetable.",
+    "not_handles": [
+      {
+        "case": "Regular academic course timetable or clashes",
+        "go_to": "aai/academics/academics-concerns/time-table"
+      },
+      {
+        "case": "Schedule of PEP skill development courses",
+        "go_to": "aai/pep-centre-for-professional-enhancement/skill-development-courses/classes-schedule"
+      },
+      {
+        "case": "Date or venue of a PEP mock drive or workshop",
+        "go_to": "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/schedule-venue"
+      }
+    ],
+    "examples": [
+      "PEP class clash with lab - my PEP aptitude class is scheduled at the same time as my practical lab; please change my PEP batch.",
+      "PEP schedule not showing - the PEP classes are not appearing in my timetable this term though my friends in the same section have them.",
+      "pep class timing kya hai this week? no update anywhere",
+      "PEP ki class aur major course ki class same slot mein aa rahi hai, kaunsi attend karun?"
+    ],
+    "keywords": [
+      "pep class",
+      "pep schedule",
+      "pep timetable",
+      "pep timing",
+      "pep clash",
+      "pep batch",
+      "aptitude class",
+      "soft skills class",
+      "pep section",
+      "professional enhancement",
+      "pep slot",
+      "pep lecture"
+    ]
+  },
+  {
+    "topic_id": "aai/pep-centre-for-professional-enhancement/pep-classes/pep-classes-duty-leaves",
+    "title": "Duty leave and attendance in PEP classes",
+    "handles": "Likely: duty leave and attendance problems in PEP classes, such as DL not applied to a missed PEP class or PEP attendance marked wrongly.",
+    "not_handles": [
+      {
+        "case": "Duty leave for a placement drive or interview",
+        "go_to": "aai/placements-career-services/placement-drive-duty-leaves/placement-drive-duty-leaves"
+      },
+      {
+        "case": "Duty leave for PEP workshops, events or mock drives",
+        "go_to": "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/duty-leaves"
+      },
+      {
+        "case": "Attendance in regular academic classes",
+        "go_to": "aai/academics/academics-concerns/student-attendance"
+      }
+    ],
+    "examples": [
+      "PEP class duty leave not approved - I was on official university duty during my PEP class but the DL has not been applied to that class.",
+      "Wrong PEP attendance - I attended all PEP classes this week but the attendance shows absent for two of them.",
+      "pep dl not marked, attendance low in pep",
+      "PEP class ka DL abhi tak lag nahi raha, attendance kam ho gayi hai PEP mein."
+    ],
+    "keywords": [
+      "pep dl",
+      "pep duty leave",
+      "pep attendance",
+      "dl in pep class",
+      "pep absent",
+      "pep attendance wrong",
+      "pep class dl",
+      "duty leave pep",
+      "pep attendence",
+      "pep leave"
+    ]
+  },
+  {
+    "topic_id": "aai/pep-centre-for-professional-enhancement/assessment-test/test-interface-issue",
+    "title": "PEP assessment test platform problems",
+    "handles": "Technical problems during PEP assessment tests: test not loading, freezing, auto-submitting, answers not saved or score not shown.",
+    "not_handles": [
+      {
+        "case": "Cannot log in to the PEP practice platform",
+        "go_to": "aai/pep-centre-for-professional-enhancement/practice-platform/login-credential-issue"
+      },
+      {
+        "case": "University exam seating plan or date sheet",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-theory-etp-exams"
+      },
+      {
+        "case": "General UMS website error",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-software-issue-any-other"
+      }
+    ],
+    "examples": [
+      "PEP test auto submitted - my PEP assessment test submitted automatically after ten minutes even though I had time left; please allow a retest.",
+      "Assessment test not loading - the PEP aptitude test page keeps showing a blank screen on every browser I try.",
+      "pep test got stuck midway, score 0 now",
+      "PEP ka test beech mein hang ho gaya aur marks zero dikha rahe hain, dobara dene do please."
+    ],
+    "keywords": [
+      "pep test",
+      "assessment test",
+      "test interface",
+      "test not loading",
+      "auto submit",
+      "test stuck",
+      "test hang",
+      "retest",
+      "pep score",
+      "aptitude test",
+      "online test issue",
+      "test crashed"
+    ]
+  },
+  {
+    "topic_id": "aai/pep-centre-for-professional-enhancement/practice-platform/login-credential-issue",
+    "title": "PEP practice platform login problem",
+    "handles": "Login and credential problems on the PEP practice platform used for aptitude and coding practice: credentials not received, wrong password, account locked.",
+    "not_handles": [
+      {
+        "case": "UMS password reset",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-password"
+      },
+      {
+        "case": "PEP assessment test crashing or not loading",
+        "go_to": "aai/pep-centre-for-professional-enhancement/assessment-test/test-interface-issue"
+      },
+      {
+        "case": "LPU email password problem",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/lpu-email-password"
+      }
+    ],
+    "examples": [
+      "Practice platform credentials not received - I have not received login details for the PEP practice platform though classes started two weeks ago.",
+      "Unable to login to PEP practice portal - it says invalid username or password even after I reset the password.",
+      "pep practise portal login nahi ho raha since yesterday, pls fix",
+      "Practice platform ka password bhool gaya, reset link bhi nahi aa raha mail pe."
+    ],
+    "keywords": [
+      "practice platform",
+      "pep login",
+      "login credentials",
+      "practice portal",
+      "invalid password",
+      "credentials not received",
+      "account locked",
+      "practise platform",
+      "pep portal login",
+      "coding platform login",
+      "aptitude portal"
+    ]
+  },
+  {
+    "topic_id": "aai/pep-centre-for-professional-enhancement/skill-development-courses/certificates",
+    "title": "Certificates for PEP skill development courses",
+    "handles": "Certificates for skill development courses run by PEP: certificate not issued, wrong name or details, or how to download it.",
+    "not_handles": [
+      {
+        "case": "Degree, transcript or academic certificates",
+        "go_to": "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript"
+      },
+      {
+        "case": "MOOC or value-added course certificates",
+        "go_to": "aai/academics/edu-revolution-moocs-value-added-course-lab/values-added-courses-cohert-lab"
+      },
+      {
+        "case": "Certificates for cultural events",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/events-certificates-spectra-one-india-one-world-etc"
+      }
+    ],
+    "examples": [
+      "Skill development course certificate not issued - I completed the PEP skill course last term and passed the assessment but have not received my certificate.",
+      "Wrong name on PEP certificate - the spelling of my name on the skill development course certificate is incorrect; please reissue it.",
+      "skill course certificate kab milega?? completed it last month",
+      "Skill development course complete ho gaya par certificate download ka option nahi aa raha."
+    ],
+    "keywords": [
+      "skill development certificate",
+      "pep certificate",
+      "skill course certificate",
+      "certificate not received",
+      "course completion certificate",
+      "wrong name certificate",
+      "certificate download",
+      "skill development course",
+      "certifcate",
+      "pep course certificate"
+    ]
+  },
+  {
+    "topic_id": "aai/pep-centre-for-professional-enhancement/skill-development-courses/classes-schedule",
+    "title": "Schedule of PEP skill development courses",
+    "handles": "Timings, batches and clashes for skill development course classes run by PEP, separate from regular PEP classes.",
+    "not_handles": [
+      {
+        "case": "Regular PEP class timetable",
+        "go_to": "aai/pep-centre-for-professional-enhancement/pep-classes/classes-schedule"
+      },
+      {
+        "case": "Value-added courses offered by academics",
+        "go_to": "aai/academics/edu-revolution-moocs-value-added-course-lab/values-added-courses-cohert-lab"
+      },
+      {
+        "case": "Main academic timetable",
+        "go_to": "aai/academics/academics-concerns/time-table"
+      }
+    ],
+    "examples": [
+      "Skill development course schedule - I enrolled in a PEP skill development course but have not been told the class timings or venue.",
+      "Skill course class clash - the skill development course is scheduled during my regular lectures; is there another batch I can join?",
+      "skill dev classes start kab honge, no schedule recieved yet",
+      "Skill development course ki class ka time table kahan milega, koi update nahi aaya."
+    ],
+    "keywords": [
+      "skill development course",
+      "skill course schedule",
+      "skill dev class",
+      "skill course timing",
+      "skill course batch",
+      "skill course clash",
+      "certification course schedule",
+      "pep skill course",
+      "skill development timetable",
+      "skill class venue"
+    ]
+  },
+  {
+    "topic_id": "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/duty-leaves",
+    "title": "Duty leave for PEP events and mock drives",
+    "handles": "Duty leave for classes missed while attending or volunteering in PEP events, workshops, activities or mock placement drives.",
+    "not_handles": [
+      {
+        "case": "Duty leave for a real company placement drive",
+        "go_to": "aai/placements-career-services/placement-drive-duty-leaves/placement-drive-duty-leaves"
+      },
+      {
+        "case": "Duty leave for missed PEP classes",
+        "go_to": "aai/pep-centre-for-professional-enhancement/pep-classes/pep-classes-duty-leaves"
+      },
+      {
+        "case": "Duty leave for DSW cultural or fest events",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-duty-leave-certificates"
+      }
+    ],
+    "examples": [
+      "Duty leave for mock drive - I attended the PEP mock placement drive during class hours but my duty leave has not been approved.",
+      "DL pending for PEP workshop - I volunteered at the PEP workshop for two days and my attendance still shows absent.",
+      "mock drive ka dl nhi aaya abhi tak, plz check",
+      "PEP workshop mein volunteer kiya tha, DL abhi tak punch nahi hua, attendance gir rahi hai."
+    ],
+    "keywords": [
+      "mock drive dl",
+      "pep workshop dl",
+      "pep event duty leave",
+      "mock drive",
+      "workshop duty leave",
+      "pep activity dl",
+      "dl for mock interview",
+      "volunteer dl",
+      "event dl pep",
+      "mock placement"
+    ]
+  },
+  {
+    "topic_id": "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/schedule-venue",
+    "title": "Schedule and venue of PEP events",
+    "handles": "Dates, timings and venues of PEP events, workshops, activities and mock drives, and how to register for them.",
+    "not_handles": [
+      {
+        "case": "Registering for a real company placement drive",
+        "go_to": "aai/placements-career-services/drive-registration-results-offer-letter-joining-status/student-s-school"
+      },
+      {
+        "case": "Guest lectures or workshops arranged by your department",
+        "go_to": "aai/academics/academics-concerns/guest-lecture-workshop-educational-visit"
+      },
+      {
+        "case": "Cultural or fest events run by student welfare",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-queries"
+      }
+    ],
+    "examples": [
+      "Mock drive schedule - when is the next PEP mock placement drive and which block will it be held in?",
+      "PEP workshop venue changed - the venue for today's resume workshop was changed without notice and many of us missed it.",
+      "next mock interview kab hai and kahan?? no notice seen",
+      "PEP ka group discussion workshop kis room mein hai aur registration kaise karna hai?"
+    ],
+    "keywords": [
+      "mock drive schedule",
+      "pep workshop",
+      "pep event",
+      "mock interview",
+      "venue",
+      "workshop schedule",
+      "group discussion",
+      "resume workshop",
+      "mock test drive",
+      "pep activity",
+      "event registration pep"
+    ]
+  },
+  {
+    "topic_id": "aai/pep-centre-for-professional-enhancement/behaviour-of-staff/behaviour-of-staff",
+    "title": "Complaint about PEP trainers or staff",
+    "handles": "Complaints or feedback about the conduct of PEP trainers, faculty or staff.",
+    "not_handles": [
+      {
+        "case": "Behaviour of placement (Career Services) staff",
+        "go_to": "aai/placements-career-services/behavior-of-staff/behaviour-of-staff"
+      },
+      {
+        "case": "Behaviour of a regular course teacher",
+        "go_to": "aai/academics/academics-concerns/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Complaint against PEP trainer - the trainer insults students in front of the class and refuses to clear doubts during PEP sessions.",
+      "Misbehaviour by PEP staff - when I asked about my test score the staff member shouted at me and asked me to leave.",
+      "pep trainer behaviour very bad, pls look into it",
+      "PEP wale sir class mein students ko bahut demotivate karte hain aur rude baat karte hain."
+    ],
+    "keywords": [
+      "pep trainer",
+      "pep staff",
+      "pep faculty",
+      "trainer behaviour",
+      "rude trainer",
+      "misbehaviour",
+      "complaint against trainer",
+      "pep teacher",
+      "soft skills trainer",
+      "aptitude trainer"
+    ]
+  },
+  {
+    "topic_id": "aai/pep-centre-for-professional-enhancement/academic-benefit/competitive-exam",
+    "title": "Academic benefit for clearing a competitive exam",
+    "handles": "Likely: claims for academic benefit (such as credit or exemption in PEP courses) for students who have cleared a competitive exam like GATE, CAT, GRE or a government recruitment exam.",
+    "not_handles": [
+      {
+        "case": "Academic benefit for getting placed or an internship",
+        "go_to": "aai/pep-centre-for-professional-enhancement/academic-benefit/placement-internship"
+      },
+      {
+        "case": "Switching your career pathway to competitive exams",
+        "go_to": "aai/placements-career-services/change-of-career-pathway/student-s-school"
+      }
+    ],
+    "examples": [
+      "Academic benefit for GATE qualification - I have qualified GATE this year and submitted my scorecard; please grant the academic benefit in my PEP course.",
+      "Competitive exam benefit not updated - my CAT score was verified last month but the benefit is still not reflected in my marks.",
+      "cleared gate this year, how to claim pep benefit??",
+      "Government exam clear kiya hai, academic benefit ke liye scorecard kahan upload karun?"
+    ],
+    "keywords": [
+      "academic benefit",
+      "competitive exam",
+      "gate",
+      "cat",
+      "gre",
+      "scorecard",
+      "exemption",
+      "pep benefit",
+      "qualified exam",
+      "benefit not updated",
+      "govt exam cleared",
+      "competitive exam benefit"
+    ]
+  },
+  {
+    "topic_id": "aai/pep-centre-for-professional-enhancement/academic-benefit/placement-internship",
+    "title": "Academic benefit for placement or internship",
+    "handles": "Likely: claims for academic benefit (such as credit or exemption in PEP courses) after getting placed or securing an internship.",
+    "not_handles": [
+      {
+        "case": "Academic benefit for clearing a competitive exam",
+        "go_to": "aai/pep-centre-for-professional-enhancement/academic-benefit/competitive-exam"
+      },
+      {
+        "case": "Offer letter or joining status not updated after placement",
+        "go_to": "aai/placements-career-services/drive-registration-results-offer-letter-joining-status/student-s-school"
+      },
+      {
+        "case": "Getting an OJT or internship approved",
+        "go_to": "aai/placements-career-services/ojt-internship-request/student-s-school"
+      }
+    ],
+    "examples": [
+      "Academic benefit after placement - I have been placed through campus placements; please grant the academic benefit in my PEP course.",
+      "Internship benefit not given - I completed an internship and submitted the offer letter but the academic benefit has not been applied.",
+      "got placed last month, pep academic benefit kab milega??",
+      "Placement ho gayi hai, PEP course mein academic benefit ka status pending dikha raha hai."
+    ],
+    "keywords": [
+      "academic benefit",
+      "placement benefit",
+      "internship benefit",
+      "pep exemption",
+      "placed student benefit",
+      "benefit not applied",
+      "offer letter benefit",
+      "pep credit",
+      "benefit for internship",
+      "academic benifit"
+    ]
+  },
+  {
+    "topic_id": "aai/pep-centre-for-professional-enhancement/career-campus-motivation/mittal-school-of-business",
+    "title": "Career motivation programme for business students",
+    "handles": "Likely: career and campus motivation sessions run by PEP for Mittal School of Business (BBA/MBA) students: session schedules, attendance and related queries.",
+    "not_handles": [
+      {
+        "case": "Regular PEP class timetable",
+        "go_to": "aai/pep-centre-for-professional-enhancement/pep-classes/classes-schedule"
+      },
+      {
+        "case": "Applying for a company placement drive",
+        "go_to": "aai/placements-career-services/drive-registration-results-offer-letter-joining-status/student-s-school"
+      }
+    ],
+    "examples": [
+      "Career motivation session for MBA students - when is the next career campus motivation session for Mittal School of Business students?",
+      "Attendance for career motivation programme - I attended the session for business school students but my attendance was not marked.",
+      "msob career session kab hai bta do, mba 1st yr",
+      "Mittal School of Business ke career motivation programme ki details kahan milengi?"
+    ],
+    "keywords": [
+      "mittal school of business",
+      "msob",
+      "mba",
+      "bba",
+      "career motivation",
+      "campus motivation",
+      "career session",
+      "business school",
+      "motivation programme",
+      "career campus motivation"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/any-other-ph-d-queries",
+    "title": "Other Ph.D administration questions",
+    "handles": "General Ph.D programme questions for the research degree office that do not fit another Ph.D option, such as rules, documents or status of an application.",
+    "not_handles": [
+      {
+        "case": "Thesis examiner reports or viva",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/thesis-evaluation-related"
+      },
+      {
+        "case": "Final Ph.D degree certificate",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/phd-certifcate-issuance"
+      },
+      {
+        "case": "Ph.D fellowship given by the university",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-lpu"
+      }
+    ],
+    "examples": [
+      "Query regarding Ph.D guidelines - I want to know the procedure to switch from full-time to part-time Ph.D mode.",
+      "Ph.D document verification pending - my documents were submitted to the research degree office but verification is still pending.",
+      "phd query, whom to contact for mode change",
+      "PhD ke rules ke baare mein ek doubt hai, kis office se poochna chahiye?"
+    ],
+    "keywords": [
+      "phd query",
+      "ph.d",
+      "phd",
+      "research degree",
+      "phd rules",
+      "phd guidelines",
+      "full time part time",
+      "phd mode change",
+      "crdp",
+      "phd office",
+      "research scholar"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/behaviour-of-staff",
+    "title": "Complaint about Ph.D office staff",
+    "handles": "Complaints about the conduct of staff at the Centre for Research Degree Programmes (Ph.D administration office).",
+    "not_handles": [
+      {
+        "case": "Behaviour of Research Degree Evaluation Cell staff",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/behaviour-of-staff"
+      },
+      {
+        "case": "Problems with your Ph.D supervisor",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/supervisor-interaction-allocation"
+      }
+    ],
+    "examples": [
+      "Complaint against Ph.D office staff - the staff at the research degree office refused to accept my documents and were rude.",
+      "Unhelpful behaviour at CRDP - I have visited the Ph.D office several times about my registration and no one gives a clear answer.",
+      "phd office staff not cooperating at all, very frustrating experience",
+      "PhD office mein staff ne theek se baat nahi ki, documents lene se mana kar diya."
+    ],
+    "keywords": [
+      "phd office staff",
+      "crdp staff",
+      "research office staff",
+      "rude staff",
+      "misbehaviour",
+      "staff behaviour",
+      "phd section",
+      "unhelpful staff",
+      "complaint against staff",
+      "research degree office"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/course-work",
+    "title": "Ph.D coursework classes and registration",
+    "handles": "Ph.D coursework: registration for coursework subjects, classes, schedule, attendance and completion requirements.",
+    "not_handles": [
+      {
+        "case": "Coursework end-term practical or exam evaluation",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/etp"
+      },
+      {
+        "case": "Semester or term registration for Ph.D",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-term-registration"
+      }
+    ],
+    "examples": [
+      "Ph.D coursework schedule - I have joined the Ph.D programme this session but have not received the coursework class timetable.",
+      "Coursework subject not registered - one of my mandatory coursework subjects is missing from my registration; please add it.",
+      "phd coursework classes kab se start hongi, no mail yet",
+      "Coursework ki classes weekend pe hongi ya weekdays pe, part time scholar hun."
+    ],
+    "keywords": [
+      "coursework",
+      "course work",
+      "phd coursework",
+      "research methodology",
+      "coursework classes",
+      "coursework registration",
+      "coursework schedule",
+      "coursework subject",
+      "phd classes",
+      "coursework attendance"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/international-research-exchange-programme-international-co-supervision-programme",
+    "title": "International research exchange or co-supervisor",
+    "handles": "Ph.D international research exchange visits and international co-supervision: applying, approvals, finding a foreign co-supervisor and status of the application.",
+    "not_handles": [
+      {
+        "case": "Semester abroad or credit transfer for undergraduate students",
+        "go_to": "aai/academics/academics-concerns/semester-abroad-credit-tranfer"
+      },
+      {
+        "case": "Allocation or change of your main Ph.D supervisor",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/supervisor-interaction-allocation"
+      },
+      {
+        "case": "Government fellowship to fund research",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-govt-agency"
+      }
+    ],
+    "examples": [
+      "International co-supervision request - a professor at a foreign university has agreed to co-supervise my thesis; please guide me on the approval process.",
+      "Research exchange programme status - I applied for the international research exchange visit two months ago and have not heard back.",
+      "foreign co supervisor kaise add kare phd me",
+      "International research exchange ke liye application kahan submit karni hai, deadline kya hai?"
+    ],
+    "keywords": [
+      "international research exchange",
+      "co-supervision",
+      "co supervisor",
+      "foreign supervisor",
+      "research exchange",
+      "international co-supervisor",
+      "abroad research visit",
+      "joint supervision",
+      "exchange programme",
+      "international collaboration phd"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-govt-agency",
+    "title": "Government Ph.D fellowships (UGC, CSIR etc.)",
+    "handles": "Ph.D fellowships and scholarships from government agencies (such as UGC-JRF, CSIR or other government schemes): documents, verification, forwarding and stipend status.",
+    "not_handles": [
+      {
+        "case": "Fellowship or stipend given by the university itself",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-lpu"
+      },
+      {
+        "case": "State government scholarship for undergraduate students",
+        "go_to": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/verification-and-eligibility-criteria-process-of-external-agency-scholarship-schemes-of-all-states-govt-private"
+      },
+      {
+        "case": "Contingency grant for research expenses",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/research-contingency-grant"
+      }
+    ],
+    "examples": [
+      "JRF fellowship documents - I have qualified UGC-NET JRF and need the joining report forwarded to the agency to start my fellowship.",
+      "Government fellowship stipend pending - my CSIR fellowship has not been released for three months; please check whether the university has sent the documents.",
+      "jrf joining report aur hra forms kahan submit karu?",
+      "UGC fellowship ka joining report aur certificate abhi tak forward nahi hua, stipend ruka hua hai."
+    ],
+    "keywords": [
+      "jrf",
+      "srf",
+      "ugc net jrf",
+      "csir",
+      "government fellowship",
+      "govt fellowship",
+      "fellowship stipend",
+      "joining report",
+      "phd scholarship govt",
+      "inspire fellowship",
+      "fellowship documents",
+      "hra"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-lpu",
+    "title": "University Ph.D fellowship and stipend",
+    "handles": "Ph.D scholarships, fellowships and stipends given by the university: eligibility, application, fee concession for scholars and delayed stipend.",
+    "not_handles": [
+      {
+        "case": "Fellowship from UGC, CSIR or another government agency",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-govt-agency"
+      },
+      {
+        "case": "Contingency grant for research expenses",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/research-contingency-grant"
+      },
+      {
+        "case": "Undergraduate scholarship not applied to fee",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-scholarship-related-issues"
+      }
+    ],
+    "examples": [
+      "University fellowship stipend not credited - my Ph.D fellowship stipend for the last two months has not been credited to my account.",
+      "Eligibility for LPU Ph.D fellowship - I joined as a full-time scholar; please tell me how to apply for the university fellowship.",
+      "phd stipend late again this month, no info from anyone",
+      "LPU fellowship ka paisa abhi tak nahi aaya, kis department se check karun?"
+    ],
+    "keywords": [
+      "lpu fellowship",
+      "phd stipend",
+      "university fellowship",
+      "phd scholarship",
+      "stipend not credited",
+      "fellowship eligibility",
+      "teaching assistantship",
+      "research fellowship",
+      "stipend delay",
+      "full time scholar"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-term-registration",
+    "title": "Ph.D semester or term registration",
+    "handles": "Registering for each Ph.D term or semester: registration not done, blocked, late registration or registration status.",
+    "not_handles": [
+      {
+        "case": "Course registration for undergraduate or postgraduate classes",
+        "go_to": "aai/academics/course-registration-issues/student-s-school"
+      },
+      {
+        "case": "Fee paid but not updated, blocking registration",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-fee-not-updated"
+      },
+      {
+        "case": "Choosing or registering coursework subjects",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/course-work"
+      }
+    ],
+    "examples": [
+      "Ph.D term registration not done - I paid the semester fee but my Ph.D term registration still shows pending in UMS.",
+      "Late term registration for Ph.D - I missed the registration window due to fieldwork; please allow late registration.",
+      "phd term reg blocked, why?? fee already paid last week",
+      "PhD ka term registration nahi ho raha, UMS pe error aa raha hai."
+    ],
+    "keywords": [
+      "term registration",
+      "phd registration",
+      "semester registration",
+      "registration pending",
+      "late registration",
+      "registration blocked",
+      "phd term",
+      "re-registration",
+      "phd reg",
+      "term reg"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/pre-submission-final-thesis-submission",
+    "title": "Submitting Ph.D pre-submission or final thesis",
+    "handles": "The process of submitting the Ph.D pre-submission documents and the final thesis: required documents, eligibility to submit, submission status.",
+    "not_handles": [
+      {
+        "case": "Pre-submission seminar evaluation or its result",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/pre-submission-evaluation-related"
+      },
+      {
+        "case": "Examiner reports or viva after thesis submission",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/thesis-evaluation-related"
+      },
+      {
+        "case": "Plagiarism check software access",
+        "go_to": "aai/library/any-library/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+      }
+    ],
+    "examples": [
+      "Final thesis submission process - please share the checklist of documents needed to submit my final Ph.D thesis.",
+      "Pre-submission documents not accepted - my pre-submission file was returned without any reason; please let me know what is missing.",
+      "final thesis submit karne ka process kya hai, pls share",
+      "Pre-submission ke liye kaunse documents chahiye, aur kitni copies jama karni hain?"
+    ],
+    "keywords": [
+      "thesis submission",
+      "final thesis",
+      "pre-submission",
+      "pre submission",
+      "submit thesis",
+      "thesis documents",
+      "synopsis submission",
+      "thesis copies",
+      "thesis checklist",
+      "phd submission"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/research-contingency-grant",
+    "title": "Research contingency grant for Ph.D scholars",
+    "handles": "Contingency grant for Ph.D research expenses (materials, travel, lab costs): applying, reimbursement claims and release status.",
+    "not_handles": [
+      {
+        "case": "Monthly fellowship or stipend from the university",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-lpu"
+      },
+      {
+        "case": "Incentive for publishing a research paper",
+        "go_to": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-papers-in-journal"
+      }
+    ],
+    "examples": [
+      "Contingency grant reimbursement - I submitted bills for chemicals purchased for my research but the contingency grant has not been reimbursed.",
+      "How to apply for research contingency grant - please share the procedure and form to claim the contingency grant for this year.",
+      "contingency grant kab release hoga? bills submitted 2 months back",
+      "Conference travel ke bills contingency grant mein claim kiye the, abhi tak paisa nahi aaya."
+    ],
+    "keywords": [
+      "contingency grant",
+      "research grant",
+      "contingency",
+      "reimbursement",
+      "research expenses",
+      "bills claim",
+      "grant release",
+      "contigency",
+      "phd grant",
+      "travel grant"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/supervisor-interaction-allocation",
+    "title": "Ph.D supervisor allocation or problems",
+    "handles": "Getting a Ph.D supervisor allocated, changing supervisor, adding a co-supervisor at the university, or problems interacting with the supervisor.",
+    "not_handles": [
+      {
+        "case": "Supervisor for an undergraduate capstone or dissertation",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/supervisor-allocation-capstone-dissertation"
+      },
+      {
+        "case": "Foreign co-supervisor under the international programme",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/international-research-exchange-programme-international-co-supervision-programme"
+      },
+      {
+        "case": "Changing the thesis title or objectives",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/title-objective-modification-seminar-evaluation"
+      }
+    ],
+    "examples": [
+      "Supervisor not allocated - it has been three months since my Ph.D admission and I have not been assigned a supervisor.",
+      "Request for change of supervisor - my supervisor has left the university; please allot a new supervisor in my research area.",
+      "my guide not responding to mails since weeks, what to do",
+      "PhD guide change karna hai, research area match nahi ho raha, process kya hai?"
+    ],
+    "keywords": [
+      "supervisor",
+      "supervisor allocation",
+      "change supervisor",
+      "guide",
+      "phd guide",
+      "co-supervisor",
+      "supervisor not responding",
+      "supervisor change",
+      "allot supervisor",
+      "guide change"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/annual-seminar",
+    "title": "Ph.D annual progress seminar",
+    "handles": "The Ph.D annual (progress) seminar: scheduling, panel, evaluation result and rescheduling.",
+    "not_handles": [
+      {
+        "case": "Seminar to change thesis title or objectives",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/title-objective-modification-seminar-evaluation"
+      },
+      {
+        "case": "Pre-submission seminar evaluation",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/pre-submission-evaluation-related"
+      }
+    ],
+    "examples": [
+      "Annual seminar date not scheduled - my annual progress seminar is due this month but no date has been allotted yet.",
+      "Annual seminar result pending - I presented my annual seminar last month and the evaluation result is still not updated.",
+      "annual seminar reschedule possible? i am out of station that week",
+      "Annual seminar ka panel kab decide hoga, date abhi tak nahi aayi."
+    ],
+    "keywords": [
+      "annual seminar",
+      "progress seminar",
+      "annual progress report",
+      "seminar date",
+      "seminar result",
+      "phd seminar",
+      "annual review",
+      "seminar reschedule",
+      "progress presentation",
+      "drc seminar"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/behaviour-of-staff",
+    "title": "Complaint about Ph.D evaluation cell staff",
+    "handles": "Complaints about the conduct of staff at the Research Degree Evaluation Cell (seminars, thesis evaluation, certificates).",
+    "not_handles": [
+      {
+        "case": "Behaviour of Ph.D administration office (CRDP) staff",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/behaviour-of-staff"
+      },
+      {
+        "case": "Problems with your Ph.D supervisor",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/supervisor-interaction-allocation"
+      }
+    ],
+    "examples": [
+      "Complaint against evaluation cell staff - the staff refused to tell me the status of my thesis evaluation and spoke rudely.",
+      "Unprofessional behaviour at research evaluation cell - my repeated calls and visits about the seminar result were ignored.",
+      "evaluation cell staff rude, no reply to my emails at all",
+      "Evaluation cell mein staff ne seedha mana kar diya status batane se, bahut rude tha."
+    ],
+    "keywords": [
+      "evaluation cell staff",
+      "rdec staff",
+      "rude staff",
+      "misbehaviour",
+      "staff behaviour",
+      "evaluation office",
+      "complaint against staff",
+      "unhelpful staff",
+      "research evaluation cell",
+      "thesis office staff"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/certificates",
+    "title": "Ph.D evaluation certificates and letters",
+    "handles": "Likely: certificates and letters from the evaluation cell other than the final degree, such as coursework completion, seminar completion or Ph.D status/thesis-submitted certificates.",
+    "not_handles": [
+      {
+        "case": "Final Ph.D degree or provisional degree certificate",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/phd-certifcate-issuance"
+      },
+      {
+        "case": "Undergraduate degree, transcript or migration certificate",
+        "go_to": "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript"
+      }
+    ],
+    "examples": [
+      "Coursework completion certificate - I passed my Ph.D coursework and need the completion certificate for my fellowship documents.",
+      "Thesis submitted certificate required - I need a certificate stating that my thesis has been submitted to apply for a job.",
+      "phd status certificate chahiye urgent for job application, how to apply",
+      "Coursework pass ho gaya, completion certificate kab tak milega?"
+    ],
+    "keywords": [
+      "coursework certificate",
+      "completion certificate",
+      "phd status certificate",
+      "thesis submitted certificate",
+      "certificate",
+      "seminar certificate",
+      "pursuing certificate",
+      "bonafide phd",
+      "certifcate",
+      "phd letter"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/etp",
+    "title": "Ph.D coursework end-term practical (ETP)",
+    "handles": "Likely: the ETP (end-term practical/presentation) evaluation in Ph.D coursework: schedule, marks and result.",
+    "not_handles": [
+      {
+        "case": "Coursework classes or subject registration",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/course-work"
+      },
+      {
+        "case": "ETR evaluation",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/etr"
+      },
+      {
+        "case": "End-term practical for undergraduate courses",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/results-theory-etp-exams"
+      }
+    ],
+    "examples": [
+      "Ph.D ETP schedule - please share the date of the end-term practical for my Ph.D coursework subject.",
+      "ETP marks not updated - I appeared in the coursework ETP last month but my marks are still not uploaded.",
+      "phd coursework etp result kab aayega? exam was last month",
+      "Coursework ka ETP kab hoga, notice nahi aaya abhi tak."
+    ],
+    "keywords": [
+      "etp",
+      "phd etp",
+      "end term practical",
+      "coursework practical",
+      "etp marks",
+      "etp result",
+      "etp date",
+      "coursework exam",
+      "practical evaluation",
+      "end term presentation"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/etr",
+    "title": "Ph.D ETR evaluation",
+    "handles": "Likely: the ETR (end-term report/research evaluation) for Ph.D coursework or research progress: submission, schedule and result.",
+    "not_handles": [
+      {
+        "case": "ETP (end-term practical) evaluation",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/etp"
+      },
+      {
+        "case": "Annual progress seminar",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/annual-seminar"
+      }
+    ],
+    "examples": [
+      "ETR result pending - I submitted my ETR for the coursework term but the result has not been declared yet.",
+      "ETR submission date - please confirm the last date and format for submitting my Ph.D ETR.",
+      "etr marks missing in ums even after evaluation was done",
+      "ETR ka evaluation kab hoga aur report kis format mein deni hai?"
+    ],
+    "keywords": [
+      "etr",
+      "phd etr",
+      "etr result",
+      "etr submission",
+      "end term report",
+      "etr marks",
+      "etr evaluation",
+      "research report",
+      "coursework report",
+      "etr date"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/phd-certifcate-issuance",
+    "title": "Getting your final Ph.D degree certificate",
+    "handles": "Issue of the Ph.D degree or provisional degree certificate after the viva: status, delays and corrections.",
+    "not_handles": [
+      {
+        "case": "Other Ph.D certificates (coursework completion, status letter)",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/certificates"
+      },
+      {
+        "case": "Thesis evaluation or viva not yet complete",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/thesis-evaluation-related"
+      },
+      {
+        "case": "Undergraduate degree or transcripts",
+        "go_to": "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript"
+      }
+    ],
+    "examples": [
+      "Ph.D provisional certificate not issued - my viva was completed two months ago but the provisional degree certificate has not been issued.",
+      "Correction in Ph.D degree certificate - my thesis title is misspelt on the Ph.D degree certificate; please correct it.",
+      "phd degree kab milegi after viva? viva done 2 months ago",
+      "Viva ho gaya hai, PhD ki provisional degree ke liye apply kaise karun?"
+    ],
+    "keywords": [
+      "phd degree",
+      "phd certificate",
+      "provisional certificate",
+      "degree certificate",
+      "after viva",
+      "phd degree issuance",
+      "notification of award",
+      "degree correction",
+      "phd certifcate",
+      "provisional degree"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/pre-submission-evaluation-related",
+    "title": "Ph.D pre-submission seminar evaluation",
+    "handles": "Evaluation of the Ph.D pre-submission seminar: scheduling, panel, result and corrections asked by the panel.",
+    "not_handles": [
+      {
+        "case": "Documents and procedure for submitting pre-submission or final thesis",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/pre-submission-final-thesis-submission"
+      },
+      {
+        "case": "Examiner reports or viva of the final thesis",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/thesis-evaluation-related"
+      }
+    ],
+    "examples": [
+      "Pre-submission seminar not scheduled - I submitted my pre-submission documents a month ago but the seminar date has not been fixed.",
+      "Pre-submission evaluation result - the panel evaluated my pre-submission seminar last week; when will the result be communicated?",
+      "presubmission seminar date plz, documents submitted long time back",
+      "Pre-submission ka evaluation ho gaya, panel ne jo corrections bole the unka approval kaise milega?"
+    ],
+    "keywords": [
+      "pre-submission seminar",
+      "pre submission evaluation",
+      "presubmission",
+      "pre-submission result",
+      "seminar panel",
+      "pre submission date",
+      "corrections",
+      "pre-submission",
+      "pre thesis seminar",
+      "evaluation panel"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/sas",
+    "title": "Ph.D SAS evaluation",
+    "handles": "Likely: the SAS (possibly the synopsis approval seminar) for Ph.D research proposals: scheduling, panel and result.",
+    "not_handles": [
+      {
+        "case": "Annual progress seminar",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/annual-seminar"
+      },
+      {
+        "case": "Seminar to modify title or objectives",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/title-objective-modification-seminar-evaluation"
+      }
+    ],
+    "examples": [
+      "SAS date not allotted - I have completed my coursework and submitted my synopsis but the SAS date has not been allotted.",
+      "SAS result pending - I presented in the SAS last month and my result has not been updated in UMS.",
+      "sas kab hoga meri batch ka, synopsis ready hai",
+      "SAS ke liye synopsis kitne pages ka hona chahiye aur kab submit karna hai?"
+    ],
+    "keywords": [
+      "sas",
+      "synopsis",
+      "synopsis approval",
+      "sas date",
+      "sas result",
+      "research proposal",
+      "proposal seminar",
+      "synopsis seminar",
+      "sas panel",
+      "phd sas"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/thesis-evaluation-related",
+    "title": "Ph.D thesis evaluation and viva",
+    "handles": "Evaluation of the submitted Ph.D thesis: examiner reports, revisions asked by examiners, and scheduling of the viva voce.",
+    "not_handles": [
+      {
+        "case": "How to submit the thesis and required documents",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/pre-submission-final-thesis-submission"
+      },
+      {
+        "case": "Degree certificate after a successful viva",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/phd-certifcate-issuance"
+      },
+      {
+        "case": "Pre-submission seminar evaluation",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/pre-submission-evaluation-related"
+      }
+    ],
+    "examples": [
+      "Thesis evaluation status - I submitted my Ph.D thesis six months ago and have not received any update on the examiner reports.",
+      "Viva voce scheduling - both examiner reports have been received; please schedule my viva at the earliest.",
+      "thesis reports aaye kya? viva kab hoga, 8 months ho gaye",
+      "Examiner ne thesis mein revision bola hai, revised thesis kahan submit karni hai?"
+    ],
+    "keywords": [
+      "thesis evaluation",
+      "examiner report",
+      "viva",
+      "viva voce",
+      "thesis status",
+      "thesis revision",
+      "external examiner",
+      "evaluation status",
+      "viva date",
+      "thesis report"
+    ]
+  },
+  {
+    "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/title-objective-modification-seminar-evaluation",
+    "title": "Changing Ph.D title or objectives",
+    "handles": "The seminar and evaluation needed to modify the Ph.D thesis title or research objectives: applying, scheduling and result.",
+    "not_handles": [
+      {
+        "case": "Changing your Ph.D supervisor",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/supervisor-interaction-allocation"
+      },
+      {
+        "case": "Annual progress seminar",
+        "go_to": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/annual-seminar"
+      }
+    ],
+    "examples": [
+      "Title modification seminar - I need to slightly change my thesis title; please schedule the title and objective modification seminar.",
+      "Objective modification result pending - I presented the objective modification seminar last month but the approval has not been issued.",
+      "title change in phd how? supervisor agreed to new title",
+      "PhD ka title change karna hai, uske liye seminar kab hoga?"
+    ],
+    "keywords": [
+      "title modification",
+      "objective modification",
+      "change title",
+      "title change",
+      "thesis title",
+      "modify objectives",
+      "modification seminar",
+      "title objective",
+      "research objectives",
+      "title change seminar"
+    ]
+  }
+]

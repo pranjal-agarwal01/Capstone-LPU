@@ -1,0 +1,5200 @@
+[
+ {
+  "topic_id": "aai/academics/academics-concerns/ai-literacy-course",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "AI Literacy Course",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/ai-literacy-course",
+    "desk": "D01"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/backlog-summer-term-registration",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Backlog / Summer Term Registration",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/backlog-summer-term-registration",
+    "desk": "D02"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/change-of-programme",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Change of Programme",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/change-of-programme",
+    "desk": "D04"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/class-makeup-adjustment",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Class Makeup / Adjustment",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/class-makeup-adjustment",
+    "desk": "D05"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/classroom-discipline",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Classroom Discipline",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/classroom-discipline",
+    "desk": "D01"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/classroom-teaching-feedback",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Classroom Teaching Feedback",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/classroom-teaching-feedback",
+    "desk": "D01"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/continuation-of-degree-degree-extension",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Continuation of degree /Degree extension",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/continuation-of-degree-degree-extension",
+    "desk": "D06"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/continuous-assessment-ca",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Continuous Assessment (CA)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/continuous-assessment-ca",
+    "desk": "D07"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/elective-polling",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Elective Polling",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/elective-polling",
+    "desk": "D08"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/guest-lecture-workshop-educational-visit",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Guest Lecture / Workshop / Educational Visit",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/guest-lecture-workshop-educational-visit",
+    "desk": "D01"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/online-classes",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Online Classes",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/online-classes",
+    "desk": "D09"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/programme-complete-mark",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Programme Complete Mark",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/programme-complete-mark",
+    "desk": "D06"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/scheme-syllabus-instruction-plan-lab-manual-academic-calendars",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Scheme / Syllabus / Instruction Plan / Lab Manual / Academic Calendars",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/scheme-syllabus-instruction-plan-lab-manual-academic-calendars",
+    "desk": "D01"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/semester-abroad-credit-tranfer",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Semester Abroad/ credit Tranfer",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/semester-abroad-credit-tranfer",
+    "desk": "D10"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/student-attendance",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Student Attendance",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/student-attendance",
+    "desk": "D11"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/term-off",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Term off",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/term-off",
+    "desk": "D06"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/academics-concerns/time-table",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Academics Concerns",
+  "sub_category": "Time Table",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/academics-concerns/time-table",
+    "desk": "D02"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/edu-revolution-moocs-value-added-course-lab/edu-revolution",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "EDU Revolution (MOOCs / Value Added Course / Lab)",
+  "sub_category": "EDU Revolution",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/edu-revolution-moocs-value-added-course-lab/edu-revolution",
+    "desk": "D12"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/edu-revolution-moocs-value-added-course-lab/moocs-hackthon",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "EDU Revolution (MOOCs / Value Added Course / Lab)",
+  "sub_category": "MOOCs / Hackthon",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/edu-revolution-moocs-value-added-course-lab/moocs-hackthon",
+    "desk": "D12"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/edu-revolution-moocs-value-added-course-lab/values-added-courses-cohert-lab",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "EDU Revolution (MOOCs / Value Added Course / Lab)",
+  "sub_category": "Values Added Courses / Cohert / Lab",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/edu-revolution-moocs-value-added-course-lab/values-added-courses-cohert-lab",
+    "desk": "D12"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/academics/course-registration-issues/student-s-school",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Academics",
+  "category": "Course Registration Issues",
+  "sub_category": "(student's school)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/academics/course-registration-issues/student-s-school",
+    "desk": "D13"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/administrative-office-students/concerns-related-to-faculty-staff/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Administrative Office(Students)",
+  "category": "Concerns related to Faculty/Staff",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/administrative-office-students/concerns-related-to-faculty-staff/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/admissions/admissions/accomodation-disclosure-issues",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Admissions",
+  "category": "Admissions",
+  "sub_category": "Accomodation disclosure issues",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/admissions/admissions/accomodation-disclosure-issues",
+    "desk": "D14"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/admissions/admissions/admission-query",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Admissions",
+  "category": "Admissions",
+  "sub_category": "Admission Query",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/admissions/admissions/admission-query",
+    "desk": "D15"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/admissions/admissions/any-other-issue",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Admissions",
+  "category": "Admissions",
+  "sub_category": "Any other issue",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/admissions/admissions/any-other-issue",
+    "desk": "D15"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/admissions/admissions/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Admissions",
+  "category": "Admissions",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/admissions/admissions/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/admissions/admissions/faculty-staff-dependent-fee-waiver",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Admissions",
+  "category": "Admissions",
+  "sub_category": "Faculty/Staff/Dependent Fee Waiver",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/admissions/admissions/faculty-staff-dependent-fee-waiver",
+    "desk": "D16"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/admissions/admissions/financial-aid",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Admissions",
+  "category": "Admissions",
+  "sub_category": "Financial Aid",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/admissions/admissions/financial-aid",
+    "desk": "D17"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/admissions/admissions/id-card",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Admissions",
+  "category": "Admissions",
+  "sub_category": "ID Card",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/admissions/admissions/id-card",
+    "desk": "D18"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/admissions/admissions/loan-issues-new-admissions",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Admissions",
+  "category": "Admissions",
+  "sub_category": "Loan Issues (New Admissions)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/admissions/admissions/loan-issues-new-admissions",
+    "desk": "D19"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/admissions/admissions/pending-documents-new-admissions",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Admissions",
+  "category": "Admissions",
+  "sub_category": "Pending Documents (New Admissions)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/admissions/admissions/pending-documents-new-admissions",
+    "desk": "D20"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/admissions/admissions/pending-payments-new-admissions",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Admissions",
+  "category": "Admissions",
+  "sub_category": "Pending Payments (New admissions)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/admissions/admissions/pending-payments-new-admissions",
+    "desk": "D21"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/admissions/admissions/referral-policy-students",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Admissions",
+  "category": "Admissions",
+  "sub_category": "Referral Policy (Students)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/admissions/admissions/referral-policy-students",
+    "desk": "D22"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/admissions/admissions/refund-program-transfer-new-admissions",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Admissions",
+  "category": "Admissions",
+  "sub_category": "Refund / Program Transfer (New Admissions)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/admissions/admissions/refund-program-transfer-new-admissions",
+    "desk": "D23"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/admissions/admissions/scholarship-offered-by-lpu",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Admissions",
+  "category": "Admissions",
+  "sub_category": "Scholarship offered by LPU",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/admissions/admissions/scholarship-offered-by-lpu",
+    "desk": "D20"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/admissions/admissions/turnstile",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Admissions",
+  "category": "Admissions",
+  "sub_category": "Turnstile",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/admissions/admissions/turnstile",
+    "desk": "D18"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-book-and-book-chapter",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Division of Research and Development",
+  "category": "Division of Research and Development",
+  "sub_category": "Status of Log Request and Incentives (Book and Book Chapter)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-book-and-book-chapter",
+    "desk": "D24"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-conference-papers",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Division of Research and Development",
+  "category": "Division of Research and Development",
+  "sub_category": "Status of Log Request and Incentives (Conference Papers)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-conference-papers",
+    "desk": "D24"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-ipr",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Division of Research and Development",
+  "category": "Division of Research and Development",
+  "sub_category": "Status of Log Request and Incentives (IPR)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-ipr",
+    "desk": "D25"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-mou-collaboration",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Division of Research and Development",
+  "category": "Division of Research and Development",
+  "sub_category": "Status of Log Request and Incentives (MOU/Collaboration)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-mou-collaboration",
+    "desk": "D26"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-grant",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Division of Research and Development",
+  "category": "Division of Research and Development",
+  "sub_category": "Status of Log Request and Incentives (Research Grant)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-grant",
+    "desk": "D27"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-papers-in-journal",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Division of Research and Development",
+  "category": "Division of Research and Development",
+  "sub_category": "Status of Log Request and Incentives (Research Papers in Journal)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-papers-in-journal",
+    "desk": "D28"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Examination",
+  "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/issues-related-to-invigilation-proctoring",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Examination",
+  "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+  "sub_category": "Issues related to invigilation/proctoring",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/issues-related-to-invigilation-proctoring",
+    "desk": "D29"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-registration-re-evaluation-scrutiny",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Examination",
+  "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+  "sub_category": "Reappear Registration / Re-evaluation / Scrutiny",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-registration-re-evaluation-scrutiny",
+    "desk": "D30"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-improvement-registration-with-ca-improvement",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Examination",
+  "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+  "sub_category": "Reappear/Improvement Registration with CA improvement",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-improvement-registration-with-ca-improvement",
+    "desk": "D09"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/result-on-job-training-ojt",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Examination",
+  "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+  "sub_category": "Result- On Job Training (OJT)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/result-on-job-training-ojt",
+    "desk": "D31"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/results-theory-etp-exams",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Examination",
+  "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+  "sub_category": "Results - Theory/ETP Exams",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/results-theory-etp-exams",
+    "desk": "D30"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-on-job-training-ojt",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Examination",
+  "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+  "sub_category": "Seating Plan - On Job Training (OJT)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-on-job-training-ojt",
+    "desk": "D32"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-theory-etp-exams",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Examination",
+  "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+  "sub_category": "Seating Plan - Theory/ETP Exams",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-theory-etp-exams",
+    "desk": "D30"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-community-development-project-cdp",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Examination",
+  "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+  "sub_category": "Seating Plan/Result Community Development Project (CDP)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-community-development-project-cdp",
+    "desk": "D33"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-capstone",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Examination",
+  "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+  "sub_category": "Seating Plan/Result- Capstone",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-capstone",
+    "desk": "D34"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-dissertation",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Examination",
+  "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+  "sub_category": "Seating Plan/Result- Dissertation",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-dissertation",
+    "desk": "D31"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-summer-internship",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Examination",
+  "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+  "sub_category": "Seating Plan/Result-Summer Internship",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-summer-internship",
+    "desk": "D35"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/supervisor-allocation-capstone-dissertation",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Examination",
+  "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+  "sub_category": "Supervisor Allocation- Capstone/Dissertation",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/supervisor-allocation-capstone-dissertation",
+    "desk": "D36"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/umc-cases",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Examination",
+  "category": "Results/Seating Plan/UMC/Reappear/Improvement Registration",
+  "sub_category": "UMC cases",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/umc-cases",
+    "desk": "D37"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/bihar-students-credit-card-scheme-documents-verification-and-other-queries",
+  "category_type": "Academic and Administrative Issues",
+  "master": "External Agency Scholarships and Credit Card Schemes",
+  "category": "State Scholarship Information & Verification",
+  "sub_category": "Bihar Students Credit Card Scheme Documents Verification and other queries",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/bihar-students-credit-card-scheme-documents-verification-and-other-queries",
+    "desk": "D38"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/scholarship-received-proof-submission-by-the-students-sanctioned-status",
+  "category_type": "Academic and Administrative Issues",
+  "master": "External Agency Scholarships and Credit Card Schemes",
+  "category": "State Scholarship Information & Verification",
+  "sub_category": "Scholarship Received Proof Submission by the students / Sanctioned Status",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/scholarship-received-proof-submission-by-the-students-sanctioned-status",
+    "desk": "D38"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/verification-and-eligibility-criteria-process-of-external-agency-scholarship-schemes-of-all-states-govt-private",
+  "category_type": "Academic and Administrative Issues",
+  "master": "External Agency Scholarships and Credit Card Schemes",
+  "category": "State Scholarship Information & Verification",
+  "sub_category": "Verification and Eligibility Criteria / Process of External Agency Scholarship Schemes Of All States (Govt. / Private))",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/verification-and-eligibility-criteria-process-of-external-agency-scholarship-schemes-of-all-states-govt-private",
+    "desk": "D38"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/west-bengal-students-credit-card-scheme-documents-verification-and-other-queries",
+  "category_type": "Academic and Administrative Issues",
+  "master": "External Agency Scholarships and Credit Card Schemes",
+  "category": "State Scholarship Information & Verification",
+  "sub_category": "West Bengal Students Credit Card Scheme Documents Verification and other queries",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/west-bengal-students-credit-card-scheme-documents-verification-and-other-queries",
+    "desk": "D38"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/fee-and-accounts/academic-fee/academic-fee-not-updated",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Fee and Accounts",
+  "category": "Academic Fee",
+  "sub_category": "Academic Fee not updated",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/fee-and-accounts/academic-fee/academic-fee-not-updated",
+    "desk": "D39"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/fee-and-accounts/academic-fee/academic-fee-schedule-and-guidelines",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Fee and Accounts",
+  "category": "Academic Fee",
+  "sub_category": "Academic Fee Schedule and Guidelines",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/fee-and-accounts/academic-fee/academic-fee-schedule-and-guidelines",
+    "desk": "D39"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/fee-and-accounts/academic-fee/academic-scholarship-related-issues",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Fee and Accounts",
+  "category": "Academic Fee",
+  "sub_category": "Academic Scholarship Related Issues",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/fee-and-accounts/academic-fee/academic-scholarship-related-issues",
+    "desk": "D39"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/fee-and-accounts/academic-fee/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Fee and Accounts",
+  "category": "Academic Fee",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/fee-and-accounts/academic-fee/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/fee-and-accounts/academic-fee/demand-letter-for-loan-tuition-fee-certificates-for-tax-rebate",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Fee and Accounts",
+  "category": "Academic Fee",
+  "sub_category": "Demand Letter (for Loan) / Tuition Fee Certificates (for Tax Rebate)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/fee-and-accounts/academic-fee/demand-letter-for-loan-tuition-fee-certificates-for-tax-rebate",
+    "desk": "D39"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/fee-and-accounts/academic-fee/fee-refund-continuing-students-reimbursement",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Fee and Accounts",
+  "category": "Academic Fee",
+  "sub_category": "Fee Refund (Continuing Students) / Reimbursement",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/fee-and-accounts/academic-fee/fee-refund-continuing-students-reimbursement",
+    "desk": "D39"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/fee-and-accounts/academic-fee/fee-structure-document-loan-letter-continuing-students",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Fee and Accounts",
+  "category": "Academic Fee",
+  "sub_category": "Fee Structure Document (Loan Letter - Continuing Students)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/fee-and-accounts/academic-fee/fee-structure-document-loan-letter-continuing-students",
+    "desk": "D40"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/fee-and-accounts/academic-fee/refund-for-programme-complete",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Fee and Accounts",
+  "category": "Academic Fee",
+  "sub_category": "Refund (for programme complete)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/fee-and-accounts/academic-fee/refund-for-programme-complete",
+    "desk": "D41"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/fee-and-accounts/residential-fee/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Fee and Accounts",
+  "category": "Residential Fee",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/fee-and-accounts/residential-fee/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/fee-and-accounts/residential-fee/deallocation-of-residential-mess-laundry",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Fee and Accounts",
+  "category": "Residential Fee",
+  "sub_category": "Deallocation of Residential/Mess/Laundry",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/fee-and-accounts/residential-fee/deallocation-of-residential-mess-laundry",
+    "desk": "D39"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/fee-and-accounts/residential-fee/residential-electricity-charges",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Fee and Accounts",
+  "category": "Residential Fee",
+  "sub_category": "Residential Electricity Charges",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/fee-and-accounts/residential-fee/residential-electricity-charges",
+    "desk": "D39"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/fee-and-accounts/residential-fee/residential-fee-not-updated",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Fee and Accounts",
+  "category": "Residential Fee",
+  "sub_category": "Residential Fee not updated",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/fee-and-accounts/residential-fee/residential-fee-not-updated",
+    "desk": "D39"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/fee-and-accounts/residential-fee/residential-fee-schedule-and-guidelines",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Fee and Accounts",
+  "category": "Residential Fee",
+  "sub_category": "Residential Fee Schedule and Guidelines",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/fee-and-accounts/residential-fee/residential-fee-schedule-and-guidelines",
+    "desk": "D39"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/fee-and-accounts/residential-fee/scholarship-edb-of-residential-mess-laundry-issues",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Fee and Accounts",
+  "category": "Residential Fee",
+  "sub_category": "Scholarship/EDB of Residential/Mess/Laundry Issues",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/fee-and-accounts/residential-fee/scholarship-edb-of-residential-mess-laundry-issues",
+    "desk": "D39"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "IT-Network/Internet/Wi-fi/UMS",
+  "category": "IT-Network/Internet/Wi-fi/UMS",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/internet-access-speed-any-other",
+  "category_type": "Academic and Administrative Issues",
+  "master": "IT-Network/Internet/Wi-fi/UMS",
+  "category": "IT-Network/Internet/Wi-fi/UMS",
+  "sub_category": "Internet Access/Speed/Any Other",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/internet-access-speed-any-other",
+    "desk": "D43"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/lpu-email-password",
+  "category_type": "Academic and Administrative Issues",
+  "master": "IT-Network/Internet/Wi-fi/UMS",
+  "category": "IT-Network/Internet/Wi-fi/UMS",
+  "sub_category": "LPU Email Password",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/lpu-email-password",
+    "desk": "D44"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/network-cabling-rectification-network-nodes-lan-ip-phone-any-other",
+  "category_type": "Academic and Administrative Issues",
+  "master": "IT-Network/Internet/Wi-fi/UMS",
+  "category": "IT-Network/Internet/Wi-fi/UMS",
+  "sub_category": "Network Cabling Rectification (Network Nodes/LAN/IP Phone/Any other)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/network-cabling-rectification-network-nodes-lan-ip-phone-any-other",
+    "desk": "D45"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/reliance-jio-wi-fi-setup",
+  "category_type": "Academic and Administrative Issues",
+  "master": "IT-Network/Internet/Wi-fi/UMS",
+  "category": "IT-Network/Internet/Wi-fi/UMS",
+  "sub_category": "Reliance Jio Wi-fi Setup",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/reliance-jio-wi-fi-setup",
+    "desk": "D46"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/special-access-for-academic-purposes",
+  "category_type": "Academic and Administrative Issues",
+  "master": "IT-Network/Internet/Wi-fi/UMS",
+  "category": "IT-Network/Internet/Wi-fi/UMS",
+  "sub_category": "Special Access for Academic Purposes",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/special-access-for-academic-purposes",
+    "desk": "D43"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-password",
+  "category_type": "Academic and Administrative Issues",
+  "master": "IT-Network/Internet/Wi-fi/UMS",
+  "category": "IT-Network/Internet/Wi-fi/UMS",
+  "sub_category": "UMS Password",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-password",
+    "desk": "D44"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-software-issue-any-other",
+  "category_type": "Academic and Administrative Issues",
+  "master": "IT-Network/Internet/Wi-fi/UMS",
+  "category": "IT-Network/Internet/Wi-fi/UMS",
+  "sub_category": "UMS/Software Issue/ Any Other",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-software-issue-any-other",
+    "desk": "D47"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/wi-fi-signals-connectivity-any-other",
+  "category_type": "Academic and Administrative Issues",
+  "master": "IT-Network/Internet/Wi-fi/UMS",
+  "category": "IT-Network/Internet/Wi-fi/UMS",
+  "sub_category": "Wi-Fi Signals/Connectivity/Any Other",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/wi-fi-signals-connectivity-any-other",
+    "desk": "D48"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/library/any-library/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Library",
+  "category": "(any library)",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "library",
+  "routes": {
+   "Central Library(Block 37)": {
+    "route_id": "aai/library/central-library-block-37/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Library of Mittal School of Business(Block-14)": {
+    "route_id": "aai/library/library-of-mittal-school-of-business-block-14/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Library of Education(Block-18)": {
+    "route_id": "aai/library/library-of-education-block-18/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Library of School of Law(Block-20)": {
+    "route_id": "aai/library/library-of-school-of-law-block-20/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "LIT (Pharmacy) Library(Block-4)": {
+    "route_id": "aai/library/lit-pharmacy-library-block-4/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Library of Architecture and Design(Block-6)": {
+    "route_id": "aai/library/library-of-architecture-and-design-block-6/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Department of Pharmaceutical Sciences Library(Block-7)": {
+    "route_id": "aai/library/department-of-pharmaceutical-sciences-library-block-7/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Library of Hotel Management and Tourism(Block-15B)": {
+    "route_id": "aai/library/library-of-hotel-management-and-tourism-block-15b/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Library of Mechanical/Civil/Poly(Block-57A)": {
+    "route_id": "aai/library/library-of-mechanical-civil-poly-block-57a/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Library of Fashion Design(Block-1)": {
+    "route_id": "aai/library/library-of-fashion-design-block-1/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Library of Physical Education(Block-18)": {
+    "route_id": "aai/library/library-of-physical-education-block-18/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Library of Agriculture(Block-57A)": {
+    "route_id": "aai/library/library-of-agriculture-block-57a/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "School of Allied Medical Sciences Library(Block-4)": {
+    "route_id": "aai/library/school-of-allied-medical-sciences-library-block-4/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/library/any-library/library-fines-issue-returns-no-dues-clearance",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Library",
+  "category": "(any library)",
+  "sub_category": "Library Fines/Issue & Returns/NO-Dues Clearance",
+  "place_kind": "library",
+  "routes": {
+   "Central Library(Block 37)": {
+    "route_id": "aai/library/central-library-block-37/library-fines-issue-returns-no-dues-clearance",
+    "desk": "D49"
+   },
+   "Library of Mittal School of Business(Block-14)": {
+    "route_id": "aai/library/library-of-mittal-school-of-business-block-14/library-fines-issue-returns-no-dues-clearance",
+    "desk": "D49"
+   },
+   "Library of Education(Block-18)": {
+    "route_id": "aai/library/library-of-education-block-18/library-fines-issue-returns-no-dues-clearance",
+    "desk": "D49"
+   },
+   "Library of School of Law(Block-20)": {
+    "route_id": "aai/library/library-of-school-of-law-block-20/library-fines-issue-returns-no-dues-clearance",
+    "desk": "D49"
+   },
+   "LIT (Pharmacy) Library(Block-4)": {
+    "route_id": "aai/library/lit-pharmacy-library-block-4/library-fines-issue-returns-no-dues-clearance",
+    "desk": "D49"
+   },
+   "Library of Architecture and Design(Block-6)": {
+    "route_id": "aai/library/library-of-architecture-and-design-block-6/library-fines-issue-returns-no-dues-clearance",
+    "desk": "D49"
+   },
+   "Department of Pharmaceutical Sciences Library(Block-7)": {
+    "route_id": "aai/library/department-of-pharmaceutical-sciences-library-block-7/library-fines-issue-returns-no-dues-clearance",
+    "desk": "D49"
+   },
+   "Library of Hotel Management and Tourism(Block-15B)": {
+    "route_id": "aai/library/library-of-hotel-management-and-tourism-block-15b/library-fines-issue-returns-no-dues-clearance",
+    "desk": "D49"
+   },
+   "Library of Mechanical/Civil/Poly(Block-57A)": {
+    "route_id": "aai/library/library-of-mechanical-civil-poly-block-57a/library-fines-issue-returns-no-dues-clearance",
+    "desk": "D49"
+   },
+   "Library of Fashion Design(Block-1)": {
+    "route_id": "aai/library/library-of-fashion-design-block-1/library-fines-issue-returns-no-dues-clearance",
+    "desk": "D49"
+   },
+   "Library of Physical Education(Block-18)": {
+    "route_id": "aai/library/library-of-physical-education-block-18/library-fines-issue-returns-no-dues-clearance",
+    "desk": "D49"
+   },
+   "Library of Agriculture(Block-57A)": {
+    "route_id": "aai/library/library-of-agriculture-block-57a/library-fines-issue-returns-no-dues-clearance",
+    "desk": "D49"
+   },
+   "School of Allied Medical Sciences Library(Block-4)": {
+    "route_id": "aai/library/school-of-allied-medical-sciences-library-block-4/library-fines-issue-returns-no-dues-clearance",
+    "desk": "D49"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/library/any-library/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Library",
+  "category": "(any library)",
+  "sub_category": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+  "place_kind": "library",
+  "routes": {
+   "Central Library(Block 37)": {
+    "route_id": "aai/library/central-library-block-37/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software",
+    "desk": "D49"
+   },
+   "Library of Mittal School of Business(Block-14)": {
+    "route_id": "aai/library/library-of-mittal-school-of-business-block-14/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software",
+    "desk": "D49"
+   },
+   "Library of Education(Block-18)": {
+    "route_id": "aai/library/library-of-education-block-18/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software",
+    "desk": "D49"
+   },
+   "Library of School of Law(Block-20)": {
+    "route_id": "aai/library/library-of-school-of-law-block-20/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software",
+    "desk": "D49"
+   },
+   "LIT (Pharmacy) Library(Block-4)": {
+    "route_id": "aai/library/lit-pharmacy-library-block-4/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software",
+    "desk": "D49"
+   },
+   "Library of Architecture and Design(Block-6)": {
+    "route_id": "aai/library/library-of-architecture-and-design-block-6/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software",
+    "desk": "D49"
+   },
+   "Department of Pharmaceutical Sciences Library(Block-7)": {
+    "route_id": "aai/library/department-of-pharmaceutical-sciences-library-block-7/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software",
+    "desk": "D49"
+   },
+   "Library of Hotel Management and Tourism(Block-15B)": {
+    "route_id": "aai/library/library-of-hotel-management-and-tourism-block-15b/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software",
+    "desk": "D49"
+   },
+   "Library of Mechanical/Civil/Poly(Block-57A)": {
+    "route_id": "aai/library/library-of-mechanical-civil-poly-block-57a/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software",
+    "desk": "D49"
+   },
+   "Library of Fashion Design(Block-1)": {
+    "route_id": "aai/library/library-of-fashion-design-block-1/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software",
+    "desk": "D49"
+   },
+   "Library of Physical Education(Block-18)": {
+    "route_id": "aai/library/library-of-physical-education-block-18/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software",
+    "desk": "D49"
+   },
+   "Library of Agriculture(Block-57A)": {
+    "route_id": "aai/library/library-of-agriculture-block-57a/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software",
+    "desk": "D49"
+   },
+   "School of Allied Medical Sciences Library(Block-4)": {
+    "route_id": "aai/library/school-of-allied-medical-sciences-library-block-4/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software",
+    "desk": "D49"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/library/any-library/library-timings-library-discipline-baggage-counter",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Library",
+  "category": "(any library)",
+  "sub_category": "Library Timings/ Library Discipline /Baggage Counter",
+  "place_kind": "library",
+  "routes": {
+   "Central Library(Block 37)": {
+    "route_id": "aai/library/central-library-block-37/library-timings-library-discipline-baggage-counter",
+    "desk": "D49"
+   },
+   "Library of Mittal School of Business(Block-14)": {
+    "route_id": "aai/library/library-of-mittal-school-of-business-block-14/library-timings-library-discipline-baggage-counter",
+    "desk": "D49"
+   },
+   "Library of Education(Block-18)": {
+    "route_id": "aai/library/library-of-education-block-18/library-timings-library-discipline-baggage-counter",
+    "desk": "D49"
+   },
+   "Library of School of Law(Block-20)": {
+    "route_id": "aai/library/library-of-school-of-law-block-20/library-timings-library-discipline-baggage-counter",
+    "desk": "D49"
+   },
+   "LIT (Pharmacy) Library(Block-4)": {
+    "route_id": "aai/library/lit-pharmacy-library-block-4/library-timings-library-discipline-baggage-counter",
+    "desk": "D49"
+   },
+   "Library of Architecture and Design(Block-6)": {
+    "route_id": "aai/library/library-of-architecture-and-design-block-6/library-timings-library-discipline-baggage-counter",
+    "desk": "D49"
+   },
+   "Department of Pharmaceutical Sciences Library(Block-7)": {
+    "route_id": "aai/library/department-of-pharmaceutical-sciences-library-block-7/library-timings-library-discipline-baggage-counter",
+    "desk": "D49"
+   },
+   "Library of Hotel Management and Tourism(Block-15B)": {
+    "route_id": "aai/library/library-of-hotel-management-and-tourism-block-15b/library-timings-library-discipline-baggage-counter",
+    "desk": "D49"
+   },
+   "Library of Mechanical/Civil/Poly(Block-57A)": {
+    "route_id": "aai/library/library-of-mechanical-civil-poly-block-57a/library-timings-library-discipline-baggage-counter",
+    "desk": "D49"
+   },
+   "Library of Fashion Design(Block-1)": {
+    "route_id": "aai/library/library-of-fashion-design-block-1/library-timings-library-discipline-baggage-counter",
+    "desk": "D49"
+   },
+   "Library of Physical Education(Block-18)": {
+    "route_id": "aai/library/library-of-physical-education-block-18/library-timings-library-discipline-baggage-counter",
+    "desk": "D49"
+   },
+   "Library of Agriculture(Block-57A)": {
+    "route_id": "aai/library/library-of-agriculture-block-57a/library-timings-library-discipline-baggage-counter",
+    "desk": "D49"
+   },
+   "School of Allied Medical Sciences Library(Block-4)": {
+    "route_id": "aai/library/school-of-allied-medical-sciences-library-block-4/library-timings-library-discipline-baggage-counter",
+    "desk": "D49"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/pep-centre-for-professional-enhancement/pep-classes/classes-schedule",
+  "category_type": "Academic and Administrative Issues",
+  "master": "PEP (Centre for Professional Enhancement)",
+  "category": "PEP Classes",
+  "sub_category": "Classes Schedule",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/pep-centre-for-professional-enhancement/pep-classes/classes-schedule",
+    "desk": "D50"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/pep-centre-for-professional-enhancement/pep-classes/pep-classes-duty-leaves",
+  "category_type": "Academic and Administrative Issues",
+  "master": "PEP (Centre for Professional Enhancement)",
+  "category": "PEP Classes",
+  "sub_category": "PEP Classes-Duty Leaves",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/pep-centre-for-professional-enhancement/pep-classes/pep-classes-duty-leaves",
+    "desk": "D50"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/pep-centre-for-professional-enhancement/assessment-test/test-interface-issue",
+  "category_type": "Academic and Administrative Issues",
+  "master": "PEP (Centre for Professional Enhancement)",
+  "category": "Assessment Test",
+  "sub_category": "Test interface issue",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/pep-centre-for-professional-enhancement/assessment-test/test-interface-issue",
+    "desk": "D51"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/pep-centre-for-professional-enhancement/practice-platform/login-credential-issue",
+  "category_type": "Academic and Administrative Issues",
+  "master": "PEP (Centre for Professional Enhancement)",
+  "category": "Practice Platform",
+  "sub_category": "Login Credential Issue",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/pep-centre-for-professional-enhancement/practice-platform/login-credential-issue",
+    "desk": "D52"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/pep-centre-for-professional-enhancement/skill-development-courses/certificates",
+  "category_type": "Academic and Administrative Issues",
+  "master": "PEP (Centre for Professional Enhancement)",
+  "category": "Skill Development Courses",
+  "sub_category": "Certificates",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/pep-centre-for-professional-enhancement/skill-development-courses/certificates",
+    "desk": "D50"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/pep-centre-for-professional-enhancement/skill-development-courses/classes-schedule",
+  "category_type": "Academic and Administrative Issues",
+  "master": "PEP (Centre for Professional Enhancement)",
+  "category": "Skill Development Courses",
+  "sub_category": "Classes Schedule",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/pep-centre-for-professional-enhancement/skill-development-courses/classes-schedule",
+    "desk": "D50"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/duty-leaves",
+  "category_type": "Academic and Administrative Issues",
+  "master": "PEP (Centre for Professional Enhancement)",
+  "category": "Event/ Workshop/ Activities/ Mock Drives",
+  "sub_category": "Duty Leaves",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/duty-leaves",
+    "desk": "D50"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/schedule-venue",
+  "category_type": "Academic and Administrative Issues",
+  "master": "PEP (Centre for Professional Enhancement)",
+  "category": "Event/ Workshop/ Activities/ Mock Drives",
+  "sub_category": "Schedule / Venue",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/schedule-venue",
+    "desk": "D50"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/pep-centre-for-professional-enhancement/behaviour-of-staff/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "PEP (Centre for Professional Enhancement)",
+  "category": "Behaviour of Staff.",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/pep-centre-for-professional-enhancement/behaviour-of-staff/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/pep-centre-for-professional-enhancement/academic-benefit/competitive-exam",
+  "category_type": "Academic and Administrative Issues",
+  "master": "PEP (Centre for Professional Enhancement)",
+  "category": "Academic Benefit",
+  "sub_category": "Competitive Exam",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/pep-centre-for-professional-enhancement/academic-benefit/competitive-exam",
+    "desk": "D53"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/pep-centre-for-professional-enhancement/academic-benefit/placement-internship",
+  "category_type": "Academic and Administrative Issues",
+  "master": "PEP (Centre for Professional Enhancement)",
+  "category": "Academic Benefit",
+  "sub_category": "Placement/Internship",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/pep-centre-for-professional-enhancement/academic-benefit/placement-internship",
+    "desk": "D50"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/pep-centre-for-professional-enhancement/career-campus-motivation/mittal-school-of-business",
+  "category_type": "Academic and Administrative Issues",
+  "master": "PEP (Centre for Professional Enhancement)",
+  "category": "Career Campus Motivation",
+  "sub_category": "Mittal School of Business",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/pep-centre-for-professional-enhancement/career-campus-motivation/mittal-school-of-business",
+    "desk": "D54"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/any-other-ph-d-queries",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Centre for Research Degree Programmes",
+  "category": "Ph.D - Centre for Research Degree Programmes",
+  "sub_category": "Any Other Ph.D Queries",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/any-other-ph-d-queries",
+    "desk": "D55"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Centre for Research Degree Programmes",
+  "category": "Ph.D - Centre for Research Degree Programmes",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/course-work",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Centre for Research Degree Programmes",
+  "category": "Ph.D - Centre for Research Degree Programmes",
+  "sub_category": "Course Work",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/course-work",
+    "desk": "D56"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/international-research-exchange-programme-international-co-supervision-programme",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Centre for Research Degree Programmes",
+  "category": "Ph.D - Centre for Research Degree Programmes",
+  "sub_category": "International Research Exchange Programme/International Co-Supervision Programme",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/international-research-exchange-programme-international-co-supervision-programme",
+    "desk": "D55"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-govt-agency",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Centre for Research Degree Programmes",
+  "category": "Ph.D - Centre for Research Degree Programmes",
+  "sub_category": "Ph.D Scholarship / Fellowship Offered by Govt. Agency",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-govt-agency",
+    "desk": "D57"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-lpu",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Centre for Research Degree Programmes",
+  "category": "Ph.D - Centre for Research Degree Programmes",
+  "sub_category": "Ph.D Scholarship / Fellowship Offered by LPU",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-lpu",
+    "desk": "D58"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-term-registration",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Centre for Research Degree Programmes",
+  "category": "Ph.D - Centre for Research Degree Programmes",
+  "sub_category": "Ph.D Term Registration",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-term-registration",
+    "desk": "D55"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/pre-submission-final-thesis-submission",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Centre for Research Degree Programmes",
+  "category": "Ph.D - Centre for Research Degree Programmes",
+  "sub_category": "Pre Submission/Final Thesis Submission",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/pre-submission-final-thesis-submission",
+    "desk": "D59"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/research-contingency-grant",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Centre for Research Degree Programmes",
+  "category": "Ph.D - Centre for Research Degree Programmes",
+  "sub_category": "Research Contingency Grant",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/research-contingency-grant",
+    "desk": "D60"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/supervisor-interaction-allocation",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Centre for Research Degree Programmes",
+  "category": "Ph.D - Centre for Research Degree Programmes",
+  "sub_category": "Supervisor (Interaction/Allocation)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/supervisor-interaction-allocation",
+    "desk": "D61"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/annual-seminar",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Research Degree Evaluation Cell",
+  "category": "Ph.D - Research Degree Evaluation Cell",
+  "sub_category": "Annual Seminar",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/annual-seminar",
+    "desk": "D62"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Research Degree Evaluation Cell",
+  "category": "Ph.D - Research Degree Evaluation Cell",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/certificates",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Research Degree Evaluation Cell",
+  "category": "Ph.D - Research Degree Evaluation Cell",
+  "sub_category": "Certificates",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/certificates",
+    "desk": "D63"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/etp",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Research Degree Evaluation Cell",
+  "category": "Ph.D - Research Degree Evaluation Cell",
+  "sub_category": "ETP",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/etp",
+    "desk": "D64"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/etr",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Research Degree Evaluation Cell",
+  "category": "Ph.D - Research Degree Evaluation Cell",
+  "sub_category": "ETR",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/etr",
+    "desk": "D64"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/phd-certifcate-issuance",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Research Degree Evaluation Cell",
+  "category": "Ph.D - Research Degree Evaluation Cell",
+  "sub_category": "PhD Certifcate Issuance",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/phd-certifcate-issuance",
+    "desk": "D63"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/pre-submission-evaluation-related",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Research Degree Evaluation Cell",
+  "category": "Ph.D - Research Degree Evaluation Cell",
+  "sub_category": "Pre-submission evaluation related",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/pre-submission-evaluation-related",
+    "desk": "D65"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/sas",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Research Degree Evaluation Cell",
+  "category": "Ph.D - Research Degree Evaluation Cell",
+  "sub_category": "SAS",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/sas",
+    "desk": "D62"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/thesis-evaluation-related",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Research Degree Evaluation Cell",
+  "category": "Ph.D - Research Degree Evaluation Cell",
+  "sub_category": "Thesis Evaluation related",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/thesis-evaluation-related",
+    "desk": "D65"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/title-objective-modification-seminar-evaluation",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Ph.D - Research Degree Evaluation Cell",
+  "category": "Ph.D - Research Degree Evaluation Cell",
+  "sub_category": "Title Objective Modification Seminar evaluation",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/title-objective-modification-seminar-evaluation",
+    "desk": "D62"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/placements-career-services/career-services-policy-registration/career-services-policy-registration",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Placements (Career Services)",
+  "category": "Career Services Policy Registration",
+  "sub_category": "Career Services Policy Registration",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/placements-career-services/career-services-policy-registration/career-services-policy-registration",
+    "desk": "D66"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/placements-career-services/ojt-internship-request/student-s-school",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Placements (Career Services)",
+  "category": "OJT / Internship Request",
+  "sub_category": "(student's school)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/placements-career-services/ojt-internship-request/student-s-school",
+    "desk": "D67"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/placements-career-services/drive-registration-results-offer-letter-joining-status/student-s-school",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Placements (Career Services)",
+  "category": "Drive Registration / Results, Offer Letter / Joining Status",
+  "sub_category": "(student's school)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/placements-career-services/drive-registration-results-offer-letter-joining-status/student-s-school",
+    "desk": "D68"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/placements-career-services/placement-drive-duty-leaves/placement-drive-duty-leaves",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Placements (Career Services)",
+  "category": "Placement Drive Duty leaves",
+  "sub_category": "Placement Drive Duty Leaves",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/placements-career-services/placement-drive-duty-leaves/placement-drive-duty-leaves",
+    "desk": "D69"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/placements-career-services/behavior-of-staff/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Placements (Career Services)",
+  "category": "Behavior of Staff",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/placements-career-services/behavior-of-staff/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/placements-career-services/exit-from-placement-services/student-s-school",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Placements (Career Services)",
+  "category": "Exit from Placement Services",
+  "sub_category": "(student's school)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/placements-career-services/exit-from-placement-services/student-s-school",
+    "desk": "D70"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/placements-career-services/summer-training-internship-4-6-weeks/student-s-school",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Placements (Career Services)",
+  "category": "Summer Training / Internship (4-6 Weeks)",
+  "sub_category": "(student's school)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/placements-career-services/summer-training-internship-4-6-weeks/student-s-school",
+    "desk": "D71"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/placements-career-services/proration-rescheduling-of-exams/proration-of-mte",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Placements (Career Services)",
+  "category": "Proration / Rescheduling of exams",
+  "sub_category": "Proration of MTE",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/placements-career-services/proration-rescheduling-of-exams/proration-of-mte",
+    "desk": "D72"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/placements-career-services/proration-rescheduling-of-exams/rescheduling-of-ete-etp",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Placements (Career Services)",
+  "category": "Proration / Rescheduling of exams",
+  "sub_category": "Rescheduling of ETE/ETP",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/placements-career-services/proration-rescheduling-of-exams/rescheduling-of-ete-etp",
+    "desk": "D72"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/placements-career-services/change-of-career-pathway/student-s-school",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Placements (Career Services)",
+  "category": "Change Of Career Pathway",
+  "sub_category": "(student's school)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/placements-career-services/change-of-career-pathway/student-s-school",
+    "desk": "D70"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/placements-career-services/offer-rejection-request/student-s-school",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Placements (Career Services)",
+  "category": "Offer Rejection Request",
+  "sub_category": "(student's school)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/placements-career-services/offer-rejection-request/student-s-school",
+    "desk": "D68"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/placements-career-services/live-projects/student-s-school",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Placements (Career Services)",
+  "category": "Live Projects",
+  "sub_category": "(student's school)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/placements-career-services/live-projects/student-s-school",
+    "desk": "D73"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/placements-career-services/ojt-internship-cancellation/student-s-school",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Placements (Career Services)",
+  "category": "OJT / Internship Cancellation",
+  "sub_category": "(student's school)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/placements-career-services/ojt-internship-cancellation/student-s-school",
+    "desk": "D73"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/placements-career-services/reinstatement-fee-fine/student-s-school",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Placements (Career Services)",
+  "category": "Reinstatement Fee / Fine",
+  "sub_category": "(student's school)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/placements-career-services/reinstatement-fee-fine/student-s-school",
+    "desk": "D74"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/records-and-certificates/records-and-certificates/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Records and Certificates",
+  "category": "Records and Certificates",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/records-and-certificates/records-and-certificates/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Records and Certificates",
+  "category": "Records and Certificates",
+  "sub_category": "Certificates(S) / Degree / Academic Transcript",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript",
+    "desk": "D40"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/records-and-certificates/records-and-certificates/change-in-name-address-contact-no",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Records and Certificates",
+  "category": "Records and Certificates",
+  "sub_category": "Change in Name / Address / Contact No.",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/records-and-certificates/records-and-certificates/change-in-name-address-contact-no",
+    "desk": "D75"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/records-and-certificates/records-and-certificates/e-sanad",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Records and Certificates",
+  "category": "Records and Certificates",
+  "sub_category": "E-Sanad",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/records-and-certificates/records-and-certificates/e-sanad",
+    "desk": "D76"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/records-and-certificates/records-and-certificates/letter-of-recommendation-lor",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Records and Certificates",
+  "category": "Records and Certificates",
+  "sub_category": "Letter of Recommendation (LOR)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/records-and-certificates/records-and-certificates/letter-of-recommendation-lor",
+    "desk": "D75"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/residential-services/any-hostel/any-other-issue",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Residential Services",
+  "category": "(any hostel)",
+  "sub_category": "Any other issue",
+  "place_kind": "hostel",
+  "routes": {
+   "Boys Apartment": {
+    "route_id": "aai/residential-services/boys-apartment/any-other-issue",
+    "desk": "D77"
+   },
+   "Staff Apartment": {
+    "route_id": "aai/residential-services/staff-apartment/any-other-issue",
+    "desk": "D78"
+   },
+   "Boys Hostel-01": {
+    "route_id": "aai/residential-services/boys-hostel-01/any-other-issue",
+    "desk": "D79"
+   },
+   "Boys Hostel-02": {
+    "route_id": "aai/residential-services/boys-hostel-02/any-other-issue",
+    "desk": "D80"
+   },
+   "Boys Hostel-03": {
+    "route_id": "aai/residential-services/boys-hostel-03/any-other-issue",
+    "desk": "D81"
+   },
+   "Boys Hostel-04": {
+    "route_id": "aai/residential-services/boys-hostel-04/any-other-issue",
+    "desk": "D82"
+   },
+   "Boys Hostel-05": {
+    "route_id": "aai/residential-services/boys-hostel-05/any-other-issue",
+    "desk": "D83"
+   },
+   "Boys Hostel-06": {
+    "route_id": "aai/residential-services/boys-hostel-06/any-other-issue",
+    "desk": "D84"
+   },
+   "Boys Hostel-07": {
+    "route_id": "aai/residential-services/boys-hostel-07/any-other-issue",
+    "desk": "D85"
+   },
+   "Girls Hostel-07": {
+    "route_id": "aai/residential-services/girls-hostel-07/any-other-issue",
+    "desk": "D86"
+   },
+   "Girls Hostel-01": {
+    "route_id": "aai/residential-services/girls-hostel-01/any-other-issue",
+    "desk": "D87"
+   },
+   "Girls Hostel-02": {
+    "route_id": "aai/residential-services/girls-hostel-02/any-other-issue",
+    "desk": "D88"
+   },
+   "Girls Hostel-03": {
+    "route_id": "aai/residential-services/girls-hostel-03/any-other-issue",
+    "desk": "D89"
+   },
+   "Girls Hostel-04": {
+    "route_id": "aai/residential-services/girls-hostel-04/any-other-issue",
+    "desk": "D90"
+   },
+   "Girls Hostel-05": {
+    "route_id": "aai/residential-services/girls-hostel-05/any-other-issue",
+    "desk": "D91"
+   },
+   "Girls Hostel-06": {
+    "route_id": "aai/residential-services/girls-hostel-06/any-other-issue",
+    "desk": "D92"
+   },
+   "Girls Studios-12": {
+    "route_id": "aai/residential-services/girls-studios-12/any-other-issue",
+    "desk": "D97"
+   },
+   "Girls Studios 11": {
+    "route_id": "aai/residential-services/girls-studios-11/any-other-issue",
+    "desk": "D98"
+   },
+   "Boys Studios 11": {
+    "route_id": "aai/residential-services/boys-studios-11/any-other-issue",
+    "desk": "D99"
+   },
+   "Boys Studios 12": {
+    "route_id": "aai/residential-services/boys-studios-12/any-other-issue",
+    "desk": "D100"
+   },
+   "Boys Studios 13": {
+    "route_id": "aai/residential-services/boys-studios-13/any-other-issue",
+    "desk": "D101"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/residential-services/any-hostel/attendance-hostel-leaves",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Residential Services",
+  "category": "(any hostel)",
+  "sub_category": "Attendance/Hostel Leaves",
+  "place_kind": "hostel",
+  "routes": {
+   "Boys Apartment": {
+    "route_id": "aai/residential-services/boys-apartment/attendance-hostel-leaves",
+    "desk": "D77"
+   },
+   "Staff Apartment": {
+    "route_id": "aai/residential-services/staff-apartment/attendance-hostel-leaves",
+    "desk": "D78"
+   },
+   "Boys Hostel-01": {
+    "route_id": "aai/residential-services/boys-hostel-01/attendance-hostel-leaves",
+    "desk": "D79"
+   },
+   "Boys Hostel-02": {
+    "route_id": "aai/residential-services/boys-hostel-02/attendance-hostel-leaves",
+    "desk": "D80"
+   },
+   "Boys Hostel-03": {
+    "route_id": "aai/residential-services/boys-hostel-03/attendance-hostel-leaves",
+    "desk": "D81"
+   },
+   "Boys Hostel-04": {
+    "route_id": "aai/residential-services/boys-hostel-04/attendance-hostel-leaves",
+    "desk": "D82"
+   },
+   "Boys Hostel-05": {
+    "route_id": "aai/residential-services/boys-hostel-05/attendance-hostel-leaves",
+    "desk": "D83"
+   },
+   "Boys Hostel-06": {
+    "route_id": "aai/residential-services/boys-hostel-06/attendance-hostel-leaves",
+    "desk": "D84"
+   },
+   "Boys Hostel-07": {
+    "route_id": "aai/residential-services/boys-hostel-07/attendance-hostel-leaves",
+    "desk": "D85"
+   },
+   "Girls Hostel-07": {
+    "route_id": "aai/residential-services/girls-hostel-07/attendance-hostel-leaves",
+    "desk": "D86"
+   },
+   "Girls Hostel-01": {
+    "route_id": "aai/residential-services/girls-hostel-01/attendance-hostel-leaves",
+    "desk": "D87"
+   },
+   "Girls Hostel-02": {
+    "route_id": "aai/residential-services/girls-hostel-02/attendance-hostel-leaves",
+    "desk": "D88"
+   },
+   "Girls Hostel-03": {
+    "route_id": "aai/residential-services/girls-hostel-03/attendance-hostel-leaves",
+    "desk": "D89"
+   },
+   "Girls Hostel-04": {
+    "route_id": "aai/residential-services/girls-hostel-04/attendance-hostel-leaves",
+    "desk": "D90"
+   },
+   "Girls Hostel-05": {
+    "route_id": "aai/residential-services/girls-hostel-05/attendance-hostel-leaves",
+    "desk": "D91"
+   },
+   "Girls Hostel-06": {
+    "route_id": "aai/residential-services/girls-hostel-06/attendance-hostel-leaves",
+    "desk": "D92"
+   },
+   "Girls Studios-12": {
+    "route_id": "aai/residential-services/girls-studios-12/attendance-hostel-leaves",
+    "desk": "D97"
+   },
+   "Girls Studios 11": {
+    "route_id": "aai/residential-services/girls-studios-11/attendance-hostel-leaves",
+    "desk": "D98"
+   },
+   "Boys Studios 11": {
+    "route_id": "aai/residential-services/boys-studios-11/attendance-hostel-leaves",
+    "desk": "D99"
+   },
+   "Boys Studios 12": {
+    "route_id": "aai/residential-services/boys-studios-12/attendance-hostel-leaves",
+    "desk": "D100"
+   },
+   "Boys Studios 13": {
+    "route_id": "aai/residential-services/boys-studios-13/attendance-hostel-leaves",
+    "desk": "D101"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/residential-services/any-hostel/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Residential Services",
+  "category": "(any hostel)",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "hostel",
+  "routes": {
+   "Boys Apartment": {
+    "route_id": "aai/residential-services/boys-apartment/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Staff Apartment": {
+    "route_id": "aai/residential-services/staff-apartment/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Boys Hostel-01": {
+    "route_id": "aai/residential-services/boys-hostel-01/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Boys Hostel-02": {
+    "route_id": "aai/residential-services/boys-hostel-02/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Boys Hostel-03": {
+    "route_id": "aai/residential-services/boys-hostel-03/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Boys Hostel-04": {
+    "route_id": "aai/residential-services/boys-hostel-04/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Boys Hostel-05": {
+    "route_id": "aai/residential-services/boys-hostel-05/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Boys Hostel-06": {
+    "route_id": "aai/residential-services/boys-hostel-06/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Boys Hostel-07": {
+    "route_id": "aai/residential-services/boys-hostel-07/behaviour-of-staff",
+    "desk": "D85"
+   },
+   "Girls Hostel-07": {
+    "route_id": "aai/residential-services/girls-hostel-07/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Girls Hostel-01": {
+    "route_id": "aai/residential-services/girls-hostel-01/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Girls Hostel-02": {
+    "route_id": "aai/residential-services/girls-hostel-02/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Girls Hostel-03": {
+    "route_id": "aai/residential-services/girls-hostel-03/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Girls Hostel-04": {
+    "route_id": "aai/residential-services/girls-hostel-04/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Girls Hostel-05": {
+    "route_id": "aai/residential-services/girls-hostel-05/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Girls Hostel-06": {
+    "route_id": "aai/residential-services/girls-hostel-06/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Girls Studios-12": {
+    "route_id": "aai/residential-services/girls-studios-12/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Girls Studios 11": {
+    "route_id": "aai/residential-services/girls-studios-11/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Boys Studios 11": {
+    "route_id": "aai/residential-services/boys-studios-11/behaviour-of-staff",
+    "desk": "D99"
+   },
+   "Boys Studios 12": {
+    "route_id": "aai/residential-services/boys-studios-12/behaviour-of-staff",
+    "desk": "D100"
+   },
+   "Boys Studios 13": {
+    "route_id": "aai/residential-services/boys-studios-13/behaviour-of-staff",
+    "desk": "D101"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/residential-services/any-hostel/cleanliness-housekeeping",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Residential Services",
+  "category": "(any hostel)",
+  "sub_category": "Cleanliness/Housekeeping",
+  "place_kind": "hostel",
+  "routes": {
+   "Boys Apartment": {
+    "route_id": "aai/residential-services/boys-apartment/cleanliness-housekeeping",
+    "desk": "D77"
+   },
+   "Staff Apartment": {
+    "route_id": "aai/residential-services/staff-apartment/cleanliness-housekeeping",
+    "desk": "D78"
+   },
+   "Boys Hostel-01": {
+    "route_id": "aai/residential-services/boys-hostel-01/cleanliness-housekeeping",
+    "desk": "D79"
+   },
+   "Boys Hostel-02": {
+    "route_id": "aai/residential-services/boys-hostel-02/cleanliness-housekeeping",
+    "desk": "D80"
+   },
+   "Boys Hostel-03": {
+    "route_id": "aai/residential-services/boys-hostel-03/cleanliness-housekeeping",
+    "desk": "D81"
+   },
+   "Boys Hostel-04": {
+    "route_id": "aai/residential-services/boys-hostel-04/cleanliness-housekeeping",
+    "desk": "D82"
+   },
+   "Boys Hostel-05": {
+    "route_id": "aai/residential-services/boys-hostel-05/cleanliness-housekeeping",
+    "desk": "D83"
+   },
+   "Boys Hostel-06": {
+    "route_id": "aai/residential-services/boys-hostel-06/cleanliness-housekeeping",
+    "desk": "D84"
+   },
+   "Boys Hostel-07": {
+    "route_id": "aai/residential-services/boys-hostel-07/cleanliness-housekeeping",
+    "desk": "D85"
+   },
+   "Girls Hostel-07": {
+    "route_id": "aai/residential-services/girls-hostel-07/cleanliness-housekeeping",
+    "desk": "D86"
+   },
+   "Girls Hostel-01": {
+    "route_id": "aai/residential-services/girls-hostel-01/cleanliness-housekeeping",
+    "desk": "D87"
+   },
+   "Girls Hostel-02": {
+    "route_id": "aai/residential-services/girls-hostel-02/cleanliness-housekeeping",
+    "desk": "D88"
+   },
+   "Girls Hostel-03": {
+    "route_id": "aai/residential-services/girls-hostel-03/cleanliness-housekeeping",
+    "desk": "D89"
+   },
+   "Girls Hostel-04": {
+    "route_id": "aai/residential-services/girls-hostel-04/cleanliness-housekeeping",
+    "desk": "D90"
+   },
+   "Girls Hostel-05": {
+    "route_id": "aai/residential-services/girls-hostel-05/cleanliness-housekeeping",
+    "desk": "D91"
+   },
+   "Girls Hostel-06": {
+    "route_id": "aai/residential-services/girls-hostel-06/cleanliness-housekeeping",
+    "desk": "D92"
+   },
+   "Girls Studios-12": {
+    "route_id": "aai/residential-services/girls-studios-12/cleanliness-housekeeping",
+    "desk": "D97"
+   },
+   "Girls Studios 11": {
+    "route_id": "aai/residential-services/girls-studios-11/cleanliness-housekeeping",
+    "desk": "D98"
+   },
+   "Boys Studios 11": {
+    "route_id": "aai/residential-services/boys-studios-11/cleanliness-housekeeping",
+    "desk": "D99"
+   },
+   "Boys Studios 12": {
+    "route_id": "aai/residential-services/boys-studios-12/cleanliness-housekeeping",
+    "desk": "D100"
+   },
+   "Boys Studios 13": {
+    "route_id": "aai/residential-services/boys-studios-13/cleanliness-housekeeping",
+    "desk": "D101"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/residential-services/any-hostel/medical-issues",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Residential Services",
+  "category": "(any hostel)",
+  "sub_category": "Medical issues",
+  "place_kind": "hostel",
+  "routes": {
+   "Boys Apartment": {
+    "route_id": "aai/residential-services/boys-apartment/medical-issues",
+    "desk": "D77"
+   },
+   "Staff Apartment": {
+    "route_id": "aai/residential-services/staff-apartment/medical-issues",
+    "desk": "D78"
+   },
+   "Boys Hostel-01": {
+    "route_id": "aai/residential-services/boys-hostel-01/medical-issues",
+    "desk": "D79"
+   },
+   "Boys Hostel-02": {
+    "route_id": "aai/residential-services/boys-hostel-02/medical-issues",
+    "desk": "D80"
+   },
+   "Boys Hostel-03": {
+    "route_id": "aai/residential-services/boys-hostel-03/medical-issues",
+    "desk": "D81"
+   },
+   "Boys Hostel-04": {
+    "route_id": "aai/residential-services/boys-hostel-04/medical-issues",
+    "desk": "D82"
+   },
+   "Boys Hostel-05": {
+    "route_id": "aai/residential-services/boys-hostel-05/medical-issues",
+    "desk": "D83"
+   },
+   "Boys Hostel-06": {
+    "route_id": "aai/residential-services/boys-hostel-06/medical-issues",
+    "desk": "D84"
+   },
+   "Boys Hostel-07": {
+    "route_id": "aai/residential-services/boys-hostel-07/medical-issues",
+    "desk": "D85"
+   },
+   "Girls Hostel-07": {
+    "route_id": "aai/residential-services/girls-hostel-07/medical-issues",
+    "desk": "D86"
+   },
+   "Girls Hostel-01": {
+    "route_id": "aai/residential-services/girls-hostel-01/medical-issues",
+    "desk": "D87"
+   },
+   "Girls Hostel-02": {
+    "route_id": "aai/residential-services/girls-hostel-02/medical-issues",
+    "desk": "D88"
+   },
+   "Girls Hostel-03": {
+    "route_id": "aai/residential-services/girls-hostel-03/medical-issues",
+    "desk": "D89"
+   },
+   "Girls Hostel-04": {
+    "route_id": "aai/residential-services/girls-hostel-04/medical-issues",
+    "desk": "D90"
+   },
+   "Girls Hostel-05": {
+    "route_id": "aai/residential-services/girls-hostel-05/medical-issues",
+    "desk": "D91"
+   },
+   "Girls Hostel-06": {
+    "route_id": "aai/residential-services/girls-hostel-06/medical-issues",
+    "desk": "D92"
+   },
+   "Girls Studios-12": {
+    "route_id": "aai/residential-services/girls-studios-12/medical-issues",
+    "desk": "D97"
+   },
+   "Girls Studios 11": {
+    "route_id": "aai/residential-services/girls-studios-11/medical-issues",
+    "desk": "D98"
+   },
+   "Boys Studios 11": {
+    "route_id": "aai/residential-services/boys-studios-11/medical-issues",
+    "desk": "D99"
+   },
+   "Boys Studios 12": {
+    "route_id": "aai/residential-services/boys-studios-12/medical-issues",
+    "desk": "D100"
+   },
+   "Boys Studios 13": {
+    "route_id": "aai/residential-services/boys-studios-13/medical-issues",
+    "desk": "D101"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/residential-services/any-hostel/mess",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Residential Services",
+  "category": "(any hostel)",
+  "sub_category": "Mess",
+  "place_kind": "hostel",
+  "routes": {
+   "Boys Apartment": {
+    "route_id": "aai/residential-services/boys-apartment/mess",
+    "desk": "D77"
+   },
+   "Staff Apartment": {
+    "route_id": "aai/residential-services/staff-apartment/mess",
+    "desk": "D78"
+   },
+   "Boys Hostel-01": {
+    "route_id": "aai/residential-services/boys-hostel-01/mess",
+    "desk": "D79"
+   },
+   "Boys Hostel-02": {
+    "route_id": "aai/residential-services/boys-hostel-02/mess",
+    "desk": "D80"
+   },
+   "Boys Hostel-03": {
+    "route_id": "aai/residential-services/boys-hostel-03/mess",
+    "desk": "D81"
+   },
+   "Boys Hostel-04": {
+    "route_id": "aai/residential-services/boys-hostel-04/mess",
+    "desk": "D82"
+   },
+   "Boys Hostel-05": {
+    "route_id": "aai/residential-services/boys-hostel-05/mess",
+    "desk": "D83"
+   },
+   "Boys Hostel-06": {
+    "route_id": "aai/residential-services/boys-hostel-06/mess",
+    "desk": "D84"
+   },
+   "Boys Hostel-07": {
+    "route_id": "aai/residential-services/boys-hostel-07/mess",
+    "desk": "D85"
+   },
+   "Girls Hostel-07": {
+    "route_id": "aai/residential-services/girls-hostel-07/mess",
+    "desk": "D86"
+   },
+   "Girls Hostel-01": {
+    "route_id": "aai/residential-services/girls-hostel-01/mess",
+    "desk": "D87"
+   },
+   "Girls Hostel-02": {
+    "route_id": "aai/residential-services/girls-hostel-02/mess",
+    "desk": "D88"
+   },
+   "Girls Hostel-03": {
+    "route_id": "aai/residential-services/girls-hostel-03/mess",
+    "desk": "D89"
+   },
+   "Girls Hostel-04": {
+    "route_id": "aai/residential-services/girls-hostel-04/mess",
+    "desk": "D90"
+   },
+   "Girls Hostel-05": {
+    "route_id": "aai/residential-services/girls-hostel-05/mess",
+    "desk": "D91"
+   },
+   "Girls Hostel-06": {
+    "route_id": "aai/residential-services/girls-hostel-06/mess",
+    "desk": "D92"
+   },
+   "Girls Studios-12": {
+    "route_id": "aai/residential-services/girls-studios-12/mess",
+    "desk": "D97"
+   },
+   "Girls Studios 11": {
+    "route_id": "aai/residential-services/girls-studios-11/mess",
+    "desk": "D98"
+   },
+   "Boys Studios 11": {
+    "route_id": "aai/residential-services/boys-studios-11/mess",
+    "desk": "D99"
+   },
+   "Boys Studios 12": {
+    "route_id": "aai/residential-services/boys-studios-12/mess",
+    "desk": "D100"
+   },
+   "Boys Studios 13": {
+    "route_id": "aai/residential-services/boys-studios-13/mess",
+    "desk": "D101"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/residential-services/any-hostel/security-discipline",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Residential Services",
+  "category": "(any hostel)",
+  "sub_category": "Security/Discipline",
+  "place_kind": "hostel",
+  "routes": {
+   "Boys Apartment": {
+    "route_id": "aai/residential-services/boys-apartment/security-discipline",
+    "desk": "D77"
+   },
+   "Staff Apartment": {
+    "route_id": "aai/residential-services/staff-apartment/security-discipline",
+    "desk": "D78"
+   },
+   "Boys Hostel-01": {
+    "route_id": "aai/residential-services/boys-hostel-01/security-discipline",
+    "desk": "D79"
+   },
+   "Boys Hostel-02": {
+    "route_id": "aai/residential-services/boys-hostel-02/security-discipline",
+    "desk": "D80"
+   },
+   "Boys Hostel-03": {
+    "route_id": "aai/residential-services/boys-hostel-03/security-discipline",
+    "desk": "D81"
+   },
+   "Boys Hostel-04": {
+    "route_id": "aai/residential-services/boys-hostel-04/security-discipline",
+    "desk": "D82"
+   },
+   "Boys Hostel-05": {
+    "route_id": "aai/residential-services/boys-hostel-05/security-discipline",
+    "desk": "D83"
+   },
+   "Boys Hostel-06": {
+    "route_id": "aai/residential-services/boys-hostel-06/security-discipline",
+    "desk": "D84"
+   },
+   "Boys Hostel-07": {
+    "route_id": "aai/residential-services/boys-hostel-07/security-discipline",
+    "desk": "D85"
+   },
+   "Girls Hostel-07": {
+    "route_id": "aai/residential-services/girls-hostel-07/security-discipline",
+    "desk": "D86"
+   },
+   "Girls Hostel-01": {
+    "route_id": "aai/residential-services/girls-hostel-01/security-discipline",
+    "desk": "D87"
+   },
+   "Girls Hostel-02": {
+    "route_id": "aai/residential-services/girls-hostel-02/security-discipline",
+    "desk": "D88"
+   },
+   "Girls Hostel-03": {
+    "route_id": "aai/residential-services/girls-hostel-03/security-discipline",
+    "desk": "D89"
+   },
+   "Girls Hostel-04": {
+    "route_id": "aai/residential-services/girls-hostel-04/security-discipline",
+    "desk": "D90"
+   },
+   "Girls Hostel-05": {
+    "route_id": "aai/residential-services/girls-hostel-05/security-discipline",
+    "desk": "D91"
+   },
+   "Girls Hostel-06": {
+    "route_id": "aai/residential-services/girls-hostel-06/security-discipline",
+    "desk": "D92"
+   },
+   "Girls Studios-12": {
+    "route_id": "aai/residential-services/girls-studios-12/security-discipline",
+    "desk": "D97"
+   },
+   "Girls Studios 11": {
+    "route_id": "aai/residential-services/girls-studios-11/security-discipline",
+    "desk": "D98"
+   },
+   "Boys Studios 11": {
+    "route_id": "aai/residential-services/boys-studios-11/security-discipline",
+    "desk": "D99"
+   },
+   "Boys Studios 12": {
+    "route_id": "aai/residential-services/boys-studios-12/security-discipline",
+    "desk": "D100"
+   },
+   "Boys Studios 13": {
+    "route_id": "aai/residential-services/boys-studios-13/security-discipline",
+    "desk": "D101"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/residential-services/any-hostel/washing-ironing",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Residential Services",
+  "category": "(any hostel)",
+  "sub_category": "Washing/Ironing",
+  "place_kind": "hostel",
+  "routes": {
+   "Boys Apartment": {
+    "route_id": "aai/residential-services/boys-apartment/washing-ironing",
+    "desk": "D77"
+   },
+   "Staff Apartment": {
+    "route_id": "aai/residential-services/staff-apartment/washing-ironing",
+    "desk": "D78"
+   },
+   "Boys Hostel-01": {
+    "route_id": "aai/residential-services/boys-hostel-01/washing-ironing",
+    "desk": "D79"
+   },
+   "Boys Hostel-02": {
+    "route_id": "aai/residential-services/boys-hostel-02/washing-ironing",
+    "desk": "D80"
+   },
+   "Boys Hostel-03": {
+    "route_id": "aai/residential-services/boys-hostel-03/washing-ironing",
+    "desk": "D81"
+   },
+   "Boys Hostel-04": {
+    "route_id": "aai/residential-services/boys-hostel-04/washing-ironing",
+    "desk": "D82"
+   },
+   "Boys Hostel-05": {
+    "route_id": "aai/residential-services/boys-hostel-05/washing-ironing",
+    "desk": "D83"
+   },
+   "Boys Hostel-06": {
+    "route_id": "aai/residential-services/boys-hostel-06/washing-ironing",
+    "desk": "D84"
+   },
+   "Boys Hostel-07": {
+    "route_id": "aai/residential-services/boys-hostel-07/washing-ironing",
+    "desk": "D85"
+   },
+   "Girls Hostel-07": {
+    "route_id": "aai/residential-services/girls-hostel-07/washing-ironing",
+    "desk": "D86"
+   },
+   "Girls Hostel-01": {
+    "route_id": "aai/residential-services/girls-hostel-01/washing-ironing",
+    "desk": "D87"
+   },
+   "Girls Hostel-02": {
+    "route_id": "aai/residential-services/girls-hostel-02/washing-ironing",
+    "desk": "D88"
+   },
+   "Girls Hostel-03": {
+    "route_id": "aai/residential-services/girls-hostel-03/washing-ironing",
+    "desk": "D89"
+   },
+   "Girls Hostel-04": {
+    "route_id": "aai/residential-services/girls-hostel-04/washing-ironing",
+    "desk": "D90"
+   },
+   "Girls Hostel-05": {
+    "route_id": "aai/residential-services/girls-hostel-05/washing-ironing",
+    "desk": "D91"
+   },
+   "Girls Hostel-06": {
+    "route_id": "aai/residential-services/girls-hostel-06/washing-ironing",
+    "desk": "D92"
+   },
+   "Girls Studios-12": {
+    "route_id": "aai/residential-services/girls-studios-12/washing-ironing",
+    "desk": "D97"
+   },
+   "Girls Studios 11": {
+    "route_id": "aai/residential-services/girls-studios-11/washing-ironing",
+    "desk": "D98"
+   },
+   "Boys Studios 11": {
+    "route_id": "aai/residential-services/boys-studios-11/washing-ironing",
+    "desk": "D99"
+   },
+   "Boys Studios 12": {
+    "route_id": "aai/residential-services/boys-studios-12/washing-ironing",
+    "desk": "D100"
+   },
+   "Boys Studios 13": {
+    "route_id": "aai/residential-services/boys-studios-13/washing-ironing",
+    "desk": "D101"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/residential-services/residential-services-hostel-allotment-transfer/any-other-issue",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Residential Services",
+  "category": "Residential Services (Hostel Allotment/Transfer)",
+  "sub_category": "Any other issue",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/residential-services/residential-services-hostel-allotment-transfer/any-other-issue",
+    "desk": "D93"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/residential-services/residential-services-hostel-allotment-transfer/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Residential Services",
+  "category": "Residential Services (Hostel Allotment/Transfer)",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/residential-services/residential-services-hostel-allotment-transfer/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/residential-services/residential-services-hostel-allotment-transfer/electricity-bills-issue",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Residential Services",
+  "category": "Residential Services (Hostel Allotment/Transfer)",
+  "sub_category": "Electricity Bills Issue",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/residential-services/residential-services-hostel-allotment-transfer/electricity-bills-issue",
+    "desk": "D94"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-allotment",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Residential Services",
+  "category": "Residential Services (Hostel Allotment/Transfer)",
+  "sub_category": "Hostel Allotment",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-allotment",
+    "desk": "D95"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-transfer",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Residential Services",
+  "category": "Residential Services (Hostel Allotment/Transfer)",
+  "sub_category": "Hostel Transfer",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-transfer",
+    "desk": "D95"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/residential-services/residential-services-hostel-allotment-transfer/residential-fee-related-issues",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Residential Services",
+  "category": "Residential Services (Hostel Allotment/Transfer)",
+  "sub_category": "Residential Fee Related issues",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/residential-services/residential-services-hostel-allotment-transfer/residential-fee-related-issues",
+    "desk": "D96"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/security-and-safety/any-sector/any-other-issue",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Security and Safety",
+  "category": "(any sector)",
+  "sub_category": "Any other issue",
+  "place_kind": "sector",
+  "routes": {
+   "Sector-1 (Building 1 to 12 And 18 to 23)": {
+    "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/any-other-issue",
+    "desk": "D102"
+   },
+   "Sector- 2 (Building 13 to 16 And 25 to 39)": {
+    "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/any-other-issue",
+    "desk": "D102"
+   },
+   "Sector- 3 (Building 40 to 51)": {
+    "route_id": "aai/security-and-safety/sector-3-building-40-to-51/any-other-issue",
+    "desk": "D102"
+   },
+   "Sector- 4 (Building 52 to 58)": {
+    "route_id": "aai/security-and-safety/sector-4-building-52-to-58/any-other-issue",
+    "desk": "D102"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/security-and-safety/any-sector/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Security and Safety",
+  "category": "(any sector)",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "sector",
+  "routes": {
+   "Sector-1 (Building 1 to 12 And 18 to 23)": {
+    "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Sector- 2 (Building 13 to 16 And 25 to 39)": {
+    "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Sector- 3 (Building 40 to 51)": {
+    "route_id": "aai/security-and-safety/sector-3-building-40-to-51/behaviour-of-staff",
+    "desk": "D03"
+   },
+   "Sector- 4 (Building 52 to 58)": {
+    "route_id": "aai/security-and-safety/sector-4-building-52-to-58/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/security-and-safety/any-sector/eve-teasing",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Security and Safety",
+  "category": "(any sector)",
+  "sub_category": "Eve Teasing",
+  "place_kind": "sector",
+  "routes": {
+   "Sector-1 (Building 1 to 12 And 18 to 23)": {
+    "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/eve-teasing",
+    "desk": "D102"
+   },
+   "Sector- 2 (Building 13 to 16 And 25 to 39)": {
+    "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/eve-teasing",
+    "desk": "D102"
+   },
+   "Sector- 3 (Building 40 to 51)": {
+    "route_id": "aai/security-and-safety/sector-3-building-40-to-51/eve-teasing",
+    "desk": "D102"
+   },
+   "Sector- 4 (Building 52 to 58)": {
+    "route_id": "aai/security-and-safety/sector-4-building-52-to-58/eve-teasing",
+    "desk": "D102"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/security-and-safety/any-sector/fighting",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Security and Safety",
+  "category": "(any sector)",
+  "sub_category": "Fighting",
+  "place_kind": "sector",
+  "routes": {
+   "Sector-1 (Building 1 to 12 And 18 to 23)": {
+    "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/fighting",
+    "desk": "D102"
+   },
+   "Sector- 2 (Building 13 to 16 And 25 to 39)": {
+    "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/fighting",
+    "desk": "D102"
+   },
+   "Sector- 3 (Building 40 to 51)": {
+    "route_id": "aai/security-and-safety/sector-3-building-40-to-51/fighting",
+    "desk": "D102"
+   },
+   "Sector- 4 (Building 52 to 58)": {
+    "route_id": "aai/security-and-safety/sector-4-building-52-to-58/fighting",
+    "desk": "D102"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/security-and-safety/any-sector/miscellaneous-issues",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Security and Safety",
+  "category": "(any sector)",
+  "sub_category": "Miscellaneous Issues",
+  "place_kind": "sector",
+  "routes": {
+   "Sector-1 (Building 1 to 12 And 18 to 23)": {
+    "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/miscellaneous-issues",
+    "desk": "D102"
+   },
+   "Sector- 2 (Building 13 to 16 And 25 to 39)": {
+    "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/miscellaneous-issues",
+    "desk": "D102"
+   },
+   "Sector- 3 (Building 40 to 51)": {
+    "route_id": "aai/security-and-safety/sector-3-building-40-to-51/miscellaneous-issues",
+    "desk": "D102"
+   },
+   "Sector- 4 (Building 52 to 58)": {
+    "route_id": "aai/security-and-safety/sector-4-building-52-to-58/miscellaneous-issues",
+    "desk": "D102"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/security-and-safety/any-sector/misconduct",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Security and Safety",
+  "category": "(any sector)",
+  "sub_category": "Misconduct",
+  "place_kind": "sector",
+  "routes": {
+   "Sector-1 (Building 1 to 12 And 18 to 23)": {
+    "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/misconduct",
+    "desk": "D102"
+   },
+   "Sector- 2 (Building 13 to 16 And 25 to 39)": {
+    "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/misconduct",
+    "desk": "D102"
+   },
+   "Sector- 3 (Building 40 to 51)": {
+    "route_id": "aai/security-and-safety/sector-3-building-40-to-51/misconduct",
+    "desk": "D102"
+   },
+   "Sector- 4 (Building 52 to 58)": {
+    "route_id": "aai/security-and-safety/sector-4-building-52-to-58/misconduct",
+    "desk": "D102"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/security-and-safety/any-sector/receiving-threatening-calls-emails",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Security and Safety",
+  "category": "(any sector)",
+  "sub_category": "Receiving threatening Calls/Emails",
+  "place_kind": "sector",
+  "routes": {
+   "Sector-1 (Building 1 to 12 And 18 to 23)": {
+    "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/receiving-threatening-calls-emails",
+    "desk": "D102"
+   },
+   "Sector- 2 (Building 13 to 16 And 25 to 39)": {
+    "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/receiving-threatening-calls-emails",
+    "desk": "D102"
+   },
+   "Sector- 3 (Building 40 to 51)": {
+    "route_id": "aai/security-and-safety/sector-3-building-40-to-51/receiving-threatening-calls-emails",
+    "desk": "D102"
+   },
+   "Sector- 4 (Building 52 to 58)": {
+    "route_id": "aai/security-and-safety/sector-4-building-52-to-58/receiving-threatening-calls-emails",
+    "desk": "D102"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/security-and-safety/any-sector/theft",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Security and Safety",
+  "category": "(any sector)",
+  "sub_category": "Theft",
+  "place_kind": "sector",
+  "routes": {
+   "Sector-1 (Building 1 to 12 And 18 to 23)": {
+    "route_id": "aai/security-and-safety/sector-1-building-1-to-12-and-18-to-23/theft",
+    "desk": "D102"
+   },
+   "Sector- 2 (Building 13 to 16 And 25 to 39)": {
+    "route_id": "aai/security-and-safety/sector-2-building-13-to-16-and-25-to-39/theft",
+    "desk": "D102"
+   },
+   "Sector- 3 (Building 40 to 51)": {
+    "route_id": "aai/security-and-safety/sector-3-building-40-to-51/theft",
+    "desk": "D102"
+   },
+   "Sector- 4 (Building 52 to 58)": {
+    "route_id": "aai/security-and-safety/sector-4-building-52-to-58/theft",
+    "desk": "D102"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-relationship-dsr/behaviour-of-staff/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Relationship (DSR)",
+  "category": "Behaviour of Staff",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-relationship-dsr/behaviour-of-staff/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-relationship-dsr/academic-support/additional-tutoring-classes",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Relationship (DSR)",
+  "category": "Academic Support",
+  "sub_category": "Additional tutoring classes",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-relationship-dsr/academic-support/additional-tutoring-classes",
+    "desk": "D103"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-relationship-dsr/academic-support/recoup-remedial-classes",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Relationship (DSR)",
+  "category": "Academic Support",
+  "sub_category": "Recoup / Remedial Classes",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-relationship-dsr/academic-support/recoup-remedial-classes",
+    "desk": "D103"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-relationship-dsr/academic-support/self-learning-material-slm",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Relationship (DSR)",
+  "category": "Academic Support",
+  "sub_category": "Self Learning Material (SLM)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-relationship-dsr/academic-support/self-learning-material-slm",
+    "desk": "D103"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-relationship-dsr/mentorship/mentorship",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Relationship (DSR)",
+  "category": "Mentorship",
+  "sub_category": "Mentorship",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-relationship-dsr/mentorship/mentorship",
+    "desk": "D104"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-relationship-dsr/counselling-and-happiness/counselling-and-happiness",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Relationship (DSR)",
+  "category": "Counselling and Happiness",
+  "sub_category": "Counselling and Happiness",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-relationship-dsr/counselling-and-happiness/counselling-and-happiness",
+    "desk": "D105"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-relationship-dsr/counselling-and-happiness/positive-counseling-cell",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Relationship (DSR)",
+  "category": "Counselling and Happiness",
+  "sub_category": "Positive Counseling Cell",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-relationship-dsr/counselling-and-happiness/positive-counseling-cell",
+    "desk": "D105"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-relationship-dsr/counselling-and-happiness/workshop-and-traning-cell",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Relationship (DSR)",
+  "category": "Counselling and Happiness",
+  "sub_category": "Workshop and Traning Cell",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-relationship-dsr/counselling-and-happiness/workshop-and-traning-cell",
+    "desk": "D105"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-relationship-dsr/concern-related-to-pending-registration/concern-related-to-pending-registration",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Relationship (DSR)",
+  "category": "Concern related to pending registration",
+  "sub_category": "Concern related to pending registration",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-relationship-dsr/concern-related-to-pending-registration/concern-related-to-pending-registration",
+    "desk": "D106"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/transport-services/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Transport Services",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/transport-services/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/transport-services/pick-up-point-bus-stop",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Transport Services",
+  "sub_category": "Pick Up Point/Bus Stop",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/transport-services/pick-up-point-bus-stop",
+    "desk": "D107"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/transport-services/schedule-timing",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Transport Services",
+  "sub_category": "Schedule / Timing",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/transport-services/schedule-timing",
+    "desk": "D107"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/transport-services/seat-allocation-de-allocation",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Transport Services",
+  "sub_category": "Seat Allocation/ De Allocation",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/transport-services/seat-allocation-de-allocation",
+    "desk": "D107"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/transport-services/transport-fee-charges",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Transport Services",
+  "sub_category": "Transport Fee/Charges",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/transport-services/transport-fee-charges",
+    "desk": "D107"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/house-keeping/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "House Keeping",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/house-keeping/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/house-keeping/cleanliness-housekeeping",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "House Keeping",
+  "sub_category": "Cleanliness/Housekeeping",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/house-keeping/cleanliness-housekeeping",
+    "desk": "D108"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/house-keeping/pest-control",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "House Keeping",
+  "sub_category": "Pest Control",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/house-keeping/pest-control",
+    "desk": "D108"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/vendor-and-contractor-management/amusements-shops-q-lounge-bowling-ally-shooting-range",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Vendor and Contractor Management",
+  "sub_category": "Amusements Shops – Q Lounge ,Bowling Ally, Shooting Range",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/vendor-and-contractor-management/amusements-shops-q-lounge-bowling-ally-shooting-range",
+    "desk": "D109"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/vendor-and-contractor-management/banks-and-atms",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Vendor and Contractor Management",
+  "sub_category": "Banks and ATMs",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/vendor-and-contractor-management/banks-and-atms",
+    "desk": "D109"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/vendor-and-contractor-management/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Vendor and Contractor Management",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/vendor-and-contractor-management/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/vendor-and-contractor-management/food-kiosk",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Vendor and Contractor Management",
+  "sub_category": "Food Kiosk",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/vendor-and-contractor-management/food-kiosk",
+    "desk": "D110"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/vendor-and-contractor-management/hostel-vendors-departmental-stores-canteen-saloons-and-beauty-parlors-others",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Vendor and Contractor Management",
+  "sub_category": "Hostel Vendors (Departmental stores, Canteen, Saloons and Beauty Parlors, Others)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/vendor-and-contractor-management/hostel-vendors-departmental-stores-canteen-saloons-and-beauty-parlors-others",
+    "desk": "D111"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/vendor-and-contractor-management/laundry",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Vendor and Contractor Management",
+  "sub_category": "Laundry",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/vendor-and-contractor-management/laundry",
+    "desk": "D109"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/vendor-and-contractor-management/mess",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Vendor and Contractor Management",
+  "sub_category": "Mess",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/vendor-and-contractor-management/mess",
+    "desk": "D111"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/vendor-and-contractor-management/mess-qr-code-scanning",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Vendor and Contractor Management",
+  "sub_category": "Mess QR Code Scanning",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/vendor-and-contractor-management/mess-qr-code-scanning",
+    "desk": "D112"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/vendor-and-contractor-management/terrace-cafe",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Vendor and Contractor Management",
+  "sub_category": "Terrace Cafe",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/vendor-and-contractor-management/terrace-cafe",
+    "desk": "D113"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/vendor-and-contractor-management/tuck-shops",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Vendor and Contractor Management",
+  "sub_category": "Tuck Shops",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/vendor-and-contractor-management/tuck-shops",
+    "desk": "D109"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/vendor-and-contractor-management/unimall",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Vendor and Contractor Management",
+  "sub_category": "Unimall",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/vendor-and-contractor-management/unimall",
+    "desk": "D109"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/health-services/ambulance-services",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Health Services",
+  "sub_category": "Ambulance Services",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/health-services/ambulance-services",
+    "desk": "D114"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/health-services/any-other-issue",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Health Services",
+  "sub_category": "Any other issue",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/health-services/any-other-issue",
+    "desk": "D115"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/health-services/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Health Services",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/health-services/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/health-services/medical-lab-services",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Health Services",
+  "sub_category": "Medical Lab Services",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/health-services/medical-lab-services",
+    "desk": "D115"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/health-services/opd-hygiene-chemist-medicine",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Health Services",
+  "sub_category": "OPD / Hygiene / Chemist / Medicine",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/health-services/opd-hygiene-chemist-medicine",
+    "desk": "D115"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/alumni-cell/alumni-related-query",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Alumni Cell",
+  "sub_category": "Alumni Related Query",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/alumni-cell/alumni-related-query",
+    "desk": "D116"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-services/alumni-cell/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Services",
+  "category": "Alumni Cell",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-services/alumni-cell/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/community-service-cell/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Community Service Cell",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/community-service-cell/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/community-service-cell/ncc",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Community Service Cell",
+  "sub_category": "NCC",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/community-service-cell/ncc",
+    "desk": "D117"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/community-service-cell/nss",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Community Service Cell",
+  "sub_category": "NSS",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/community-service-cell/nss",
+    "desk": "D118"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-cultural-affairs/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Cultural Affairs",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-cultural-affairs/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-clubs-related-queries-e-g-music-dance-theatre-fine-arts-literary",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Cultural Affairs",
+  "sub_category": "Cultural clubs related queries (e.g Music, Dance, Theatre,Fine Arts & Literary)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-clubs-related-queries-e-g-music-dance-theatre-fine-arts-literary",
+    "desk": "D119"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-performances-activities",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Cultural Affairs",
+  "sub_category": "Cultural Performances/Activities",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-performances-activities",
+    "desk": "D119"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-cultural-affairs/events-certificates-spectra-one-india-one-world-etc",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Cultural Affairs",
+  "sub_category": "Events Certificates (Spectra/ One India/One World etc)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-cultural-affairs/events-certificates-spectra-one-india-one-world-etc",
+    "desk": "D119"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-cultural-affairs/general-queries",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Cultural Affairs",
+  "sub_category": "General Queries",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-cultural-affairs/general-queries",
+    "desk": "D119"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-sports/availability-of-coaches",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Sports",
+  "sub_category": "Availability of Coaches",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-sports/availability-of-coaches",
+    "desk": "D120"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-sports/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Sports",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-sports/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-sports/duty-leave-facility",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Sports",
+  "sub_category": "Duty Leave facility",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-sports/duty-leave-facility",
+    "desk": "D120"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-sports/equipment-facility",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Sports",
+  "sub_category": "Equipment Facility",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-sports/equipment-facility",
+    "desk": "D120"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-sports/play-ground-facility-in-campus",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Sports",
+  "sub_category": "Play Ground Facility (In Campus)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-sports/play-ground-facility-in-campus",
+    "desk": "D120"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-sports/sports-certificates-and-medals",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Sports",
+  "sub_category": "Sports certificates and Medals",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-sports/sports-certificates-and-medals",
+    "desk": "D120"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-entrepreneurship-cell/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Entrepreneurship Cell",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-entrepreneurship-cell/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-entrepreneurship-cell/entrepreneurship-projects",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Entrepreneurship Cell",
+  "sub_category": "Entrepreneurship Projects",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-entrepreneurship-cell/entrepreneurship-projects",
+    "desk": "D121"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-organization-cell/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Organization Cell",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-organization-cell/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-organization-cell/general-queries",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Organization Cell",
+  "sub_category": "General Queries",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-organization-cell/general-queries",
+    "desk": "D122"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-organization-cell/student-employment-continuing",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Organization Cell",
+  "sub_category": "Student Employment (Continuing)",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-organization-cell/student-employment-continuing",
+    "desk": "D122"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-organization-cell/student-organization",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Organization Cell",
+  "sub_category": "Student Organization",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-organization-cell/student-organization",
+    "desk": "D122"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/y-tv-cell/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Y-TV Cell",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/y-tv-cell/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/y-tv-cell/y-tv-video-packages",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Y-TV Cell",
+  "sub_category": "Y- TV Video Packages",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/y-tv-cell/y-tv-video-packages",
+    "desk": "D123"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-youth-capital/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Youth Capital",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-youth-capital/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-youth-capital/concoction",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Youth Capital",
+  "sub_category": "Concoction",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-youth-capital/concoction",
+    "desk": "D124"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-youth-capital/magnitude",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Youth Capital",
+  "sub_category": "Magnitude",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-youth-capital/magnitude",
+    "desk": "D124"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-duty-leave",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Youth Capital",
+  "sub_category": "Off Campus Participation - Duty Leave",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-duty-leave",
+    "desk": "D124"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-reimbursements",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Youth Capital",
+  "sub_category": "Off Campus Participation - Reimbursements",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-reimbursements",
+    "desk": "D124"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/department-of-youth-capital/youth-vibe-lpu-global-youth-fest",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Department of Youth Capital",
+  "sub_category": "Youth Vibe – LPU Global Youth Fest",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/department-of-youth-capital/youth-vibe-lpu-global-youth-fest",
+    "desk": "D124"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Entertainment And Event Management Cell",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-duty-leave-certificates",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Entertainment And Event Management Cell",
+  "sub_category": "Event Duty Leave & Certificates",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-duty-leave-certificates",
+    "desk": "D125"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-queries",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Entertainment And Event Management Cell",
+  "sub_category": "Event queries",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-queries",
+    "desk": "D125"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-volunteering-facility",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Entertainment And Event Management Cell",
+  "sub_category": "Event Volunteering Facility",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-volunteering-facility",
+    "desk": "D125"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/behaviour-of-staff",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Reserch And Project Cell",
+  "sub_category": "Behaviour of Staff",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/behaviour-of-staff",
+    "desk": "D03"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/duty-leaves-and-reimbursement",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Reserch And Project Cell",
+  "sub_category": "Duty Leaves and reimbursement",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/duty-leaves-and-reimbursement",
+    "desk": "D126"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/general-queries",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Reserch And Project Cell",
+  "sub_category": "General Queries",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/general-queries",
+    "desk": "D126"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/project-allocation",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Reserch And Project Cell",
+  "sub_category": "Project Allocation",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/project-allocation",
+    "desk": "D126"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/project-idea-proposal-processing",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Reserch And Project Cell",
+  "sub_category": "Project Idea Proposal & Processing",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/project-idea-proposal-processing",
+    "desk": "D126"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/space-allocation",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Reserch And Project Cell",
+  "sub_category": "Space Allocation",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/space-allocation",
+    "desk": "D126"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/tools-and-lab-source",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Student Welfare (DSW)",
+  "category": "Student Reserch And Project Cell",
+  "sub_category": "Tools and Lab Source",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/tools-and-lab-source",
+    "desk": "D126"
+   }
+  }
+ },
+ {
+  "topic_id": "aai/uniform/uniform/uniform",
+  "category_type": "Academic and Administrative Issues",
+  "master": "Uniform",
+  "category": "Uniform",
+  "sub_category": "Uniform.",
+  "place_kind": "",
+  "routes": {
+   "": {
+    "route_id": "aai/uniform/uniform/uniform",
+    "desk": "D42"
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/air-conditioner/split-a-c-not-working",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Air Conditioner",
+  "sub_category": "Split A.C not working",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/air-conditioner/split-a-c-not-working",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/air-conditioner/window-ac-not-working",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Air Conditioner",
+  "sub_category": "Window AC not working",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/air-conditioner/window-ac-not-working",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/carpentry/almirah-rack-repair",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Carpentry.",
+  "sub_category": "Almirah/Rack repair",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/carpentry/almirah-rack-repair",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/carpentry/bed-repair",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Carpentry.",
+  "sub_category": "Bed Repair",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/carpentry/bed-repair",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/carpentry/carpentry-work-in-rooms",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Carpentry.",
+  "sub_category": "Carpentry work in rooms",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/carpentry/carpentry-work-in-rooms",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/carpentry/computer-office-table",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Carpentry.",
+  "sub_category": "Computer /office table",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/carpentry/computer-office-table",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/carpentry/door-problem",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Carpentry.",
+  "sub_category": "Door Problem",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/carpentry/door-problem",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/carpentry/float-glass",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Carpentry.",
+  "sub_category": "Float glass",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/carpentry/float-glass",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/carpentry/looking-glass",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Carpentry.",
+  "sub_category": "Looking glass",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/carpentry/looking-glass",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/carpentry/new-door-fitting",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Carpentry.",
+  "sub_category": "New Door fitting",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/carpentry/new-door-fitting",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/carpentry/revolving-chair-chair",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Carpentry.",
+  "sub_category": "Revolving chair/ Chair",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/carpentry/revolving-chair-chair",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/carpentry/study-table-repair",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Carpentry.",
+  "sub_category": "Study table repair",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/carpentry/study-table-repair",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/carpentry/three-seater-repair",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Carpentry.",
+  "sub_category": "Three seater repair",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/carpentry/three-seater-repair",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-repair",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Desert Cooler/Air Cooler (Electrical)",
+  "sub_category": "Desert Cooler Repair",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-repair",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-replacement",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Desert Cooler/Air Cooler (Electrical)",
+  "sub_category": "Desert cooler Replacement",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-replacement",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/desert-coolor-air-cooler-plumbing/desert-cooler-air-cooler",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Desert Coolor/Air Cooler (Plumbing)",
+  "sub_category": "Desert cooler/Air Cooler",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/desert-coolor-air-cooler-plumbing/desert-cooler-air-cooler",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/electricity/electric-shock",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Electricity",
+  "sub_category": "Electric Shock",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/electricity/electric-shock",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/electricity/electrical-shaft",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Electricity",
+  "sub_category": "Electrical Shaft",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/electricity/electrical-shaft",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/electricity/fan-problem",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Electricity",
+  "sub_category": "Fan Problem",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/electricity/fan-problem",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/electricity/geyser-repair",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Electricity",
+  "sub_category": "Geyser Repair",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/electricity/geyser-repair",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/electricity/hot-case",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Electricity",
+  "sub_category": "Hot Case",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/electricity/hot-case",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/electricity/mcb-box",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Electricity",
+  "sub_category": "MCB Box",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/electricity/mcb-box",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/electricity/no-power-supply",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Electricity",
+  "sub_category": "No Power Supply",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/electricity/no-power-supply",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/electricity/printer-machine",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Electricity",
+  "sub_category": "Printer Machine",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/electricity/printer-machine",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/electricity/short-circuit",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Electricity",
+  "sub_category": "Short circuit",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/electricity/short-circuit",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/electricity/switch-socket-room-problem",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Electricity",
+  "sub_category": "Switch /Socket room Problem",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/electricity/switch-socket-room-problem",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/electricity/tube-light-ceiling-lights-problem",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Electricity",
+  "sub_category": "Tube Light/Ceiling lights Problem",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/electricity/tube-light-ceiling-lights-problem",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/energy-meter/energy-meter-problem",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Energy Meter",
+  "sub_category": "Energy Meter problem",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/energy-meter/energy-meter-problem",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/gas-welder/almirah-rack-repair",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Gas Welder",
+  "sub_category": "Almirah/Rack repair",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/gas-welder/almirah-rack-repair",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/gas-welder/railing-repair",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Gas Welder",
+  "sub_category": "Railing Repair",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/gas-welder/railing-repair",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/gas-welder/three-seater-computer-chair-revolving-chair",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Gas Welder",
+  "sub_category": "Three Seater / Computer chair /Revolving Chair",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/gas-welder/three-seater-computer-chair-revolving-chair",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/gas-welder/water-cooler",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Gas Welder",
+  "sub_category": "Water Cooler",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/gas-welder/water-cooler",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/lift/door",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Lift",
+  "sub_category": "Door",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/lift/door",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/lift/fan",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Lift",
+  "sub_category": "Fan",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/lift/fan",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/lift/light",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Lift",
+  "sub_category": "Light",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/lift/light",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/lift/safe-probelm",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Lift",
+  "sub_category": "Safe probelm",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/lift/safe-probelm",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/lift/supply",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Lift",
+  "sub_category": "Supply",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/lift/supply",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/lift/switch",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Lift",
+  "sub_category": "Switch",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/lift/switch",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/marking/marker-required",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Marking",
+  "sub_category": "Marker Required",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/marking/marker-required",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/mason/brick-work",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Mason",
+  "sub_category": "Brick Work",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/mason/brick-work",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/mason/cement-work",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Mason",
+  "sub_category": "Cement work",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/mason/cement-work",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/mason/concrete-work",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Mason",
+  "sub_category": "Concrete work",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/mason/concrete-work",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/mason/grouting-in-washroom",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Mason",
+  "sub_category": "Grouting in washroom",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/mason/grouting-in-washroom",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/mason/inter-locking",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Mason",
+  "sub_category": "Inter locking",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/mason/inter-locking",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/mason/printer-machine",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Mason",
+  "sub_category": "Printer machine",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/mason/printer-machine",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/mason/tile-work",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Mason",
+  "sub_category": "Tile Work",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/mason/tile-work",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/plumbing/ci-pipe-repair",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Plumbing",
+  "sub_category": "CI pipe repair",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/plumbing/ci-pipe-repair",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/plumbing/flush-problem",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Plumbing",
+  "sub_category": "Flush problem",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/plumbing/flush-problem",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/plumbing/geyser-problem",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Plumbing",
+  "sub_category": "Geyser problem",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/plumbing/geyser-problem",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/plumbing/gi-pipe",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Plumbing",
+  "sub_category": "GI pipe",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/plumbing/gi-pipe",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/plumbing/roof-leakage",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Plumbing",
+  "sub_category": "Roof leakage",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/plumbing/roof-leakage",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/plumbing/shower",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Plumbing",
+  "sub_category": "Shower",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/plumbing/shower",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/plumbing/tap-problem",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Plumbing",
+  "sub_category": "Tap problem",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/plumbing/tap-problem",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/plumbing/urinal-pot",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Plumbing",
+  "sub_category": "Urinal pot",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/plumbing/urinal-pot",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/plumbing/washbasin",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Plumbing",
+  "sub_category": "Washbasin",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/plumbing/washbasin",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/plumbing/water-tank",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Plumbing",
+  "sub_category": "Water Tank",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/plumbing/water-tank",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/sewerage/ci-pipe-blockage",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Sewerage",
+  "sub_category": "CI pipe blockage",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/sewerage/ci-pipe-blockage",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/sewerage/main-sewer-line-or-rain-drain",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Sewerage",
+  "sub_category": "Main sewer line or Rain drain",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/sewerage/main-sewer-line-or-rain-drain",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/sewerage/terrace",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Sewerage",
+  "sub_category": "Terrace",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/sewerage/terrace",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/sewerage/washroom-blockage",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Sewerage",
+  "sub_category": "Washroom blockage",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/sewerage/washroom-blockage",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/sewerage/water-cooler-blockage",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Sewerage",
+  "sub_category": "Water cooler blockage",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/sewerage/water-cooler-blockage",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/tailor/tailor-work",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Tailor",
+  "sub_category": "Tailor work",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/tailor/tailor-work",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/water-cooler-drinking-water-cooling-issue/water-cooler-drinking-water-issue",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Water Cooler/Drinking water(Cooling Issue)",
+  "sub_category": "Water Cooler/Drinking water Issue",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/water-cooler-drinking-water-cooling-issue/water-cooler-drinking-water-issue",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/water-cooler-drinking-water-electrical-issue/electrical-switch-board-problem",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Water Cooler/Drinking water(Electrical Issue)",
+  "sub_category": "Electrical Switch board problem",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/water-cooler-drinking-water-electrical-issue/electrical-switch-board-problem",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/water-cooler-drinking-water-plumbing-issue/plumbing-issue",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Water Cooler/Drinking water(Plumbing Issue)",
+  "sub_category": "Plumbing Issue",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/water-cooler-drinking-water-plumbing-issue/plumbing-issue",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/water-purifier-ro-system/water-purifier-ro-system",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Water Purifier / RO System",
+  "sub_category": "Water Purifier / RO System",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/water-purifier-ro-system/water-purifier-ro-system",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/welding/angle-frame",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Welding",
+  "sub_category": "Angle frame",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/welding/angle-frame",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/welding/door-window-repair",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Welding",
+  "sub_category": "Door/Window repair",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/welding/door-window-repair",
+    "desk": ""
+   }
+  }
+ },
+ {
+  "topic_id": "mec/maintenance-electrical/welding/main-m-s-gate-welding",
+  "category_type": "Maintenance / Electrical Complaints",
+  "master": "Maintenance / Electrical",
+  "category": "Welding",
+  "sub_category": "Main M S Gate Welding",
+  "place_kind": "block",
+  "routes": {
+   "": {
+    "route_id": "mec/maintenance-electrical/welding/main-m-s-gate-welding",
+    "desk": ""
+   }
+  }
+ }
+]

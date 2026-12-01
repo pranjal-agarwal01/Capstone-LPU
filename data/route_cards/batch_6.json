@@ -1,0 +1,2654 @@
+[
+  {
+    "topic_id": "mec/maintenance-electrical/air-conditioner/split-a-c-not-working",
+    "title": "Split AC not working or not cooling",
+    "handles": "Wall-mounted split air conditioners that do not switch on, do not cool, leak water from the indoor unit, make noise or do not respond to the remote.",
+    "not_handles": [
+      {
+        "case": "Box-type AC fitted in a window opening",
+        "go_to": "mec/maintenance-electrical/air-conditioner/window-ac-not-working"
+      },
+      {
+        "case": "Air cooler with water pads not running",
+        "go_to": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-repair"
+      },
+      {
+        "case": "No electricity at all in the room, so the AC is also off",
+        "go_to": "mec/maintenance-electrical/electricity/no-power-supply"
+      }
+    ],
+    "examples": [
+      "Split AC not cooling - The split AC in our room runs but blows only warm air for the last three days. Please send a technician.",
+      "AC indoor unit dripping water - Water is leaking from the split AC onto the bed and floor, kindly get it checked soon.",
+      "split ac not wrking since morning",
+      "Room ka split AC on hi nahi ho raha, remote se bhi koi response nahi hai, please jaldi theek karwa do."
+    ],
+    "keywords": [
+      "split ac",
+      "ac not cooling",
+      "ac not working",
+      "a.c not working",
+      "ac remote",
+      "ac leaking water",
+      "ac dripping",
+      "ac noise",
+      "ac gas refill",
+      "air conditioner",
+      "aircon",
+      "ac service",
+      "ac thanda nahi",
+      "split a.c",
+      "indoor unit"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/air-conditioner/window-ac-not-working",
+    "title": "Window AC not working or not cooling",
+    "handles": "Window (box-type) air conditioners fitted in a window or wall opening that do not start, do not cool, trip, leak water or are very noisy.",
+    "not_handles": [
+      {
+        "case": "Wall-mounted AC with a separate outdoor unit",
+        "go_to": "mec/maintenance-electrical/air-conditioner/split-a-c-not-working"
+      },
+      {
+        "case": "Air cooler with water pads not running",
+        "go_to": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-repair"
+      },
+      {
+        "case": "Metal frame or stand holding the AC is broken",
+        "go_to": "mec/maintenance-electrical/welding/angle-frame"
+      }
+    ],
+    "examples": [
+      "Window AC not cooling - The window AC in our room is running but the air is not cold at all. Please repair it.",
+      "Window AC making loud noise - Our window air conditioner vibrates and makes a loud rattling sound the whole night, kindly send someone.",
+      "window ac band ho gaya",
+      "Hamare room ka window AC baar baar trip ho raha hai aur paani bhi tapak raha hai, please check karwa do."
+    ],
+    "keywords": [
+      "window ac",
+      "window a.c",
+      "ac not cooling",
+      "ac not working",
+      "ac noise",
+      "ac vibration",
+      "ac water leakage",
+      "ac tripping",
+      "box ac",
+      "ac service",
+      "ac gas",
+      "ac thanda nahi",
+      "air conditioner"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/carpentry/almirah-rack-repair",
+    "title": "Wooden almirah or rack repair",
+    "handles": "Wooden almirahs, cupboards, wardrobes and racks whose door, hinge, handle, lock, shelf or drawer is broken or loose and needs a carpenter.",
+    "not_handles": [
+      {
+        "case": "Steel/iron almirah or metal rack that needs welding",
+        "go_to": "mec/maintenance-electrical/gas-welder/almirah-rack-repair"
+      },
+      {
+        "case": "Wooden study table drawer broken",
+        "go_to": "mec/maintenance-electrical/carpentry/study-table-repair"
+      },
+      {
+        "case": "Other woodwork in the room (shelf, notice board, curtain rod)",
+        "go_to": "mec/maintenance-electrical/carpentry/carpentry-work-in-rooms"
+      }
+    ],
+    "examples": [
+      "Almirah door broken - The door of the wooden almirah in my room has come off its hinge and does not close. Please send a carpenter.",
+      "Cupboard lock not working - The lock of my wardrobe is broken so I cannot keep my things safe. Kindly repair or change it.",
+      "almirah ka hinge toota hai plz",
+      "Room ki almari ka shelf toot gaya hai aur darwaza bhi theek se band nahi hota, carpenter bhej do please."
+    ],
+    "keywords": [
+      "almirah",
+      "almirah repair",
+      "almirah door",
+      "almirah lock",
+      "almari",
+      "almira",
+      "cupboard",
+      "wardrobe",
+      "rack repair",
+      "wooden rack",
+      "shelf broken",
+      "almirah hinge",
+      "almirah handle",
+      "cupboard lock",
+      "carpenter"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/carpentry/bed-repair",
+    "title": "Bed repair (carpenter)",
+    "handles": "Hostel or room beds that are broken, shaking, have a cracked plank or loose leg, or whose wooden base or headboard needs fixing.",
+    "not_handles": [
+      {
+        "case": "Bed bugs or insects in the bed",
+        "go_to": "aai/student-services/house-keeping/pest-control"
+      },
+      {
+        "case": "Torn mattress cover that needs stitching",
+        "go_to": "mec/maintenance-electrical/tailor/tailor-work"
+      },
+      {
+        "case": "Room not cleaned or dirty bedding area",
+        "go_to": "aai/residential-services/any-hostel/cleanliness-housekeeping"
+      }
+    ],
+    "examples": [
+      "Bed plank broken - One wooden plank of my bed has broken and the mattress sinks in the middle. Please send a carpenter to repair it.",
+      "Bed shaking - My bed shakes and creaks a lot because one leg is loose. Kindly get it fixed.",
+      "bed tut gaya plz fix",
+      "Mere room ka bed ek side se toot gaya hai, sone mein dikkat ho rahi hai, carpenter bhej do."
+    ],
+    "keywords": [
+      "bed repair",
+      "bed broken",
+      "bed plank",
+      "bed leg",
+      "bed shaking",
+      "bed creaking",
+      "cot",
+      "cot repair",
+      "bed tuta",
+      "bed base",
+      "headboard",
+      "bed wood",
+      "carpenter",
+      "bed toot gaya"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/carpentry/carpentry-work-in-rooms",
+    "title": "Other carpentry work in rooms",
+    "handles": "General woodwork in a room or office that has no specific option: wooden shelves, notice or pin boards, curtain rods and brackets, wooden window frames, partitions, pelmets or fixing wooden items to the wall.",
+    "not_handles": [
+      {
+        "case": "Wooden door, latch or lock problem",
+        "go_to": "mec/maintenance-electrical/carpentry/door-problem"
+      },
+      {
+        "case": "Wooden almirah or rack broken",
+        "go_to": "mec/maintenance-electrical/carpentry/almirah-rack-repair"
+      },
+      {
+        "case": "Study table broken",
+        "go_to": "mec/maintenance-electrical/carpentry/study-table-repair"
+      }
+    ],
+    "examples": [
+      "Curtain rod fallen - The curtain rod bracket in our room has come out of the wall. Please send a carpenter to fix it.",
+      "Wooden shelf loose - The wall-mounted wooden shelf in the room is hanging loose and may fall. Kindly repair it.",
+      "need carpenter in room urgent",
+      "Room mein wooden window frame aur notice board dono loose ho gaye hain, carpenter ko bhej do please."
+    ],
+    "keywords": [
+      "carpenter",
+      "carpentry",
+      "woodwork",
+      "wooden shelf",
+      "curtain rod",
+      "curtain bracket",
+      "notice board",
+      "pin board",
+      "wooden frame",
+      "window frame wooden",
+      "partition",
+      "pelmet",
+      "lakdi ka kaam",
+      "carpenter chahiye"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/carpentry/computer-office-table",
+    "title": "Computer or office table repair",
+    "handles": "Computer tables, office desks and workstations in labs, offices or rooms whose top, drawer, keyboard tray, leg or panel is broken or loose.",
+    "not_handles": [
+      {
+        "case": "Study table in a hostel room",
+        "go_to": "mec/maintenance-electrical/carpentry/study-table-repair"
+      },
+      {
+        "case": "Chair or revolving chair broken",
+        "go_to": "mec/maintenance-electrical/carpentry/revolving-chair-chair"
+      },
+      {
+        "case": "LAN point or network cable at the desk not working",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/network-cabling-rectification-network-nodes-lan-ip-phone-any-other"
+      }
+    ],
+    "examples": [
+      "Computer table drawer broken - The drawer of the computer table in the lab has come off its rails. Please repair it.",
+      "Keyboard tray loose - The sliding keyboard tray of my computer table is hanging and the desk top is shaking. Kindly send a carpenter.",
+      "comp table broken in lab plz",
+      "Lab ki computer table ka ek pair toot gaya hai, table hil rahi hai, please carpenter bhejiye."
+    ],
+    "keywords": [
+      "computer table",
+      "comp table",
+      "office table",
+      "office desk",
+      "workstation",
+      "keyboard tray",
+      "table drawer",
+      "desk broken",
+      "table leg",
+      "table top loose",
+      "lab table",
+      "pc table",
+      "carpenter"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/carpentry/door-problem",
+    "title": "Wooden door not closing or lock broken",
+    "handles": "Existing wooden doors (room, washroom, cupboard-style doors) that do not close, are jammed, or have a broken latch, lock, handle, hinge, tower bolt or door stopper.",
+    "not_handles": [
+      {
+        "case": "Iron/steel door, grill or metal window needing welding",
+        "go_to": "mec/maintenance-electrical/welding/door-window-repair"
+      },
+      {
+        "case": "Lift door not opening or closing",
+        "go_to": "mec/maintenance-electrical/lift/door"
+      },
+      {
+        "case": "Door missing or must be replaced with a new one",
+        "go_to": "mec/maintenance-electrical/carpentry/new-door-fitting"
+      }
+    ],
+    "examples": [
+      "Room door latch broken - The latch of our room door is broken and the door cannot be locked from inside. Please repair it urgently.",
+      "Washroom door not closing - The washroom door has swollen and gets stuck, it does not close properly. Kindly send a carpenter.",
+      "room door lock not wrking plz",
+      "Room ka darwaza theek se band nahi ho raha, kundi bhi toot gayi hai, jaldi carpenter bhejo."
+    ],
+    "keywords": [
+      "door problem",
+      "door not closing",
+      "door lock",
+      "door latch",
+      "kundi",
+      "tower bolt",
+      "door handle",
+      "door hinge",
+      "door jam",
+      "door stuck",
+      "door stopper",
+      "washroom door",
+      "darwaza",
+      "door lock broken",
+      "door repair"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/carpentry/float-glass",
+    "title": "Broken window or door glass pane",
+    "handles": "Likely: plain flat (float) glass panes in windows, doors, ventilators or partitions that are cracked, broken or missing and need to be replaced.",
+    "not_handles": [
+      {
+        "case": "Broken or missing mirror",
+        "go_to": "mec/maintenance-electrical/carpentry/looking-glass"
+      },
+      {
+        "case": "Metal window frame or grill broken",
+        "go_to": "mec/maintenance-electrical/welding/door-window-repair"
+      },
+      {
+        "case": "Broken glass pieces lying around that need sweeping up",
+        "go_to": "aai/residential-services/any-hostel/cleanliness-housekeeping"
+      }
+    ],
+    "examples": [
+      "Window glass broken - The glass pane of our room window cracked and broke during the storm. Please replace it as cold air is coming in.",
+      "Ventilator glass missing - The ventilator glass in the washroom is missing, kindly get new glass fitted.",
+      "room window glass toota hai plz",
+      "Room ki khidki ka glass toot gaya hai, raat ko machhar aur hawa aa rahi hai, please naya glass lagwa do."
+    ],
+    "keywords": [
+      "window glass",
+      "glass broken",
+      "glass pane",
+      "float glass",
+      "cracked glass",
+      "ventilator glass",
+      "door glass",
+      "glass replacement",
+      "khidki ka glass",
+      "shisha toota",
+      "window pane",
+      "partition glass"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/carpentry/looking-glass",
+    "title": "Mirror broken or missing",
+    "handles": "Mirrors (looking glass) in rooms or washrooms that are broken, cracked, loose, fallen or missing and need fixing or replacement.",
+    "not_handles": [
+      {
+        "case": "Window, door or ventilator glass broken",
+        "go_to": "mec/maintenance-electrical/carpentry/float-glass"
+      },
+      {
+        "case": "Washbasin below the mirror broken or leaking",
+        "go_to": "mec/maintenance-electrical/plumbing/washbasin"
+      }
+    ],
+    "examples": [
+      "Mirror broken in washroom - The mirror above the washbasin has cracked and is unsafe. Please replace it.",
+      "No mirror in room - There is no mirror in our room since we moved in. Kindly get one fitted.",
+      "washroom mirror tut gaya hai",
+      "Washroom ka shisha loose hokar gir gaya hai, naya mirror lagwa do please."
+    ],
+    "keywords": [
+      "mirror",
+      "mirror broken",
+      "mirror missing",
+      "looking glass",
+      "mirror crack",
+      "mirror loose",
+      "washroom mirror",
+      "shisha",
+      "aaina",
+      "mirror replace",
+      "dressing mirror"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/carpentry/new-door-fitting",
+    "title": "New door needs to be fitted",
+    "handles": "Requests for a new door or door shutter where the old one is missing, completely broken or beyond repair, or where a door needs to be installed for the first time.",
+    "not_handles": [
+      {
+        "case": "Existing door latch, lock or hinge needs repair",
+        "go_to": "mec/maintenance-electrical/carpentry/door-problem"
+      },
+      {
+        "case": "Metal or iron door/grill",
+        "go_to": "mec/maintenance-electrical/welding/door-window-repair"
+      },
+      {
+        "case": "Main steel gate of the block",
+        "go_to": "mec/maintenance-electrical/welding/main-m-s-gate-welding"
+      }
+    ],
+    "examples": [
+      "New door required - The washroom door is completely broken and cannot be repaired. Please fit a new door.",
+      "Door shutter missing - Our balcony door shutter has been removed and not refitted. Kindly install a new door.",
+      "new door chahiye washroom ke liye",
+      "Bathroom ka darwaza pura toot gaya hai, repair nahi ho sakta, naya door lagwa dijiye."
+    ],
+    "keywords": [
+      "new door",
+      "door fitting",
+      "door replacement",
+      "door missing",
+      "door shutter",
+      "install door",
+      "naya darwaza",
+      "door broken completely",
+      "replace door",
+      "washroom door new",
+      "balcony door"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/carpentry/revolving-chair-chair",
+    "title": "Chair or revolving chair repair",
+    "handles": "Chairs and revolving (office) chairs with a broken seat, backrest, armrest, wheel or height lever, or a wooden chair with a loose or broken leg.",
+    "not_handles": [
+      {
+        "case": "Metal frame of a chair or sofa broken and needs welding",
+        "go_to": "mec/maintenance-electrical/gas-welder/three-seater-computer-chair-revolving-chair"
+      },
+      {
+        "case": "Sofa / three-seater broken",
+        "go_to": "mec/maintenance-electrical/carpentry/three-seater-repair"
+      },
+      {
+        "case": "Chair seat cover torn and needs stitching",
+        "go_to": "mec/maintenance-electrical/tailor/tailor-work"
+      }
+    ],
+    "examples": [
+      "Revolving chair broken - The revolving chair in our office has a broken wheel and the seat keeps going down. Please repair it.",
+      "Chair leg loose - The wooden chair in my room has a loose leg and wobbles. Kindly send a carpenter.",
+      "chair tuti hai plz repair",
+      "Lab ki revolving chair ka backrest toot gaya hai, baithne mein problem ho rahi hai, theek karwa do."
+    ],
+    "keywords": [
+      "chair",
+      "chair broken",
+      "revolving chair",
+      "office chair",
+      "chair wheel",
+      "chair seat",
+      "chair backrest",
+      "chair leg",
+      "armrest",
+      "chair hydraulic",
+      "chair height",
+      "kursi",
+      "chair repair"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/carpentry/study-table-repair",
+    "title": "Study table repair",
+    "handles": "Study tables in hostel or residence rooms with a broken drawer, loose top, broken leg, shaky frame or damaged shelf.",
+    "not_handles": [
+      {
+        "case": "Computer table or office desk in a lab/office",
+        "go_to": "mec/maintenance-electrical/carpentry/computer-office-table"
+      },
+      {
+        "case": "Chair broken",
+        "go_to": "mec/maintenance-electrical/carpentry/revolving-chair-chair"
+      },
+      {
+        "case": "Study lamp or socket at the table not working",
+        "go_to": "mec/maintenance-electrical/electricity/switch-socket-room-problem"
+      }
+    ],
+    "examples": [
+      "Study table drawer broken - The drawer of my study table is broken and does not slide. Please repair it.",
+      "Study table shaking - My study table wobbles because one leg is loose. Kindly send a carpenter.",
+      "study table tut gai plz fix",
+      "Mere room ki study table ka top hil raha hai aur drawer bhi nahi khulta, carpenter bhej do please."
+    ],
+    "keywords": [
+      "study table",
+      "table repair",
+      "table drawer",
+      "table leg",
+      "table shaking",
+      "table top",
+      "study desk",
+      "desk",
+      "padhai table",
+      "table broken",
+      "carpenter"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/carpentry/three-seater-repair",
+    "title": "Sofa (three-seater) repair",
+    "handles": "Three-seater sofas and waiting-area benches with a broken wooden frame, loose arm, damaged cushion base or other carpentry fault.",
+    "not_handles": [
+      {
+        "case": "Metal frame of the sofa broken and needs welding",
+        "go_to": "mec/maintenance-electrical/gas-welder/three-seater-computer-chair-revolving-chair"
+      },
+      {
+        "case": "Sofa cover or cushion torn and needs stitching",
+        "go_to": "mec/maintenance-electrical/tailor/tailor-work"
+      },
+      {
+        "case": "Single chair or revolving chair broken",
+        "go_to": "mec/maintenance-electrical/carpentry/revolving-chair-chair"
+      }
+    ],
+    "examples": [
+      "Sofa broken in common room - The three-seater sofa in the common room has a broken wooden frame and sinks when we sit. Please repair it.",
+      "Sofa arm loose - The armrest of the three-seater in the lounge has come loose. Kindly get it fixed.",
+      "common room sofa tuta hai",
+      "Common room ka three seater sofa ek taraf se toot gaya hai, please carpenter bhej ke theek karwa do."
+    ],
+    "keywords": [
+      "three seater",
+      "3 seater",
+      "sofa",
+      "sofa repair",
+      "sofa broken",
+      "couch",
+      "bench",
+      "waiting sofa",
+      "sofa frame",
+      "sofa arm",
+      "lounge sofa",
+      "common room sofa"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-repair",
+    "title": "Air cooler not running (electrical fault)",
+    "handles": "Desert or air coolers whose fan or motor does not run, water pump motor does not work, swing does not move, switch or wiring is faulty, or the cooler does not switch on.",
+    "not_handles": [
+      {
+        "case": "Cooler leaking or water not filling/reaching the pads",
+        "go_to": "mec/maintenance-electrical/desert-coolor-air-cooler-plumbing/desert-cooler-air-cooler"
+      },
+      {
+        "case": "Cooler completely dead and needs replacing",
+        "go_to": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-replacement"
+      },
+      {
+        "case": "Drinking water cooler not giving cold water",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-cooling-issue/water-cooler-drinking-water-issue"
+      }
+    ],
+    "examples": [
+      "Cooler not working - The air cooler in our room does not start; the fan and pump are both not running. Please repair it.",
+      "Cooler pump motor not working - The cooler fan runs but the pump does not, so the pads stay dry. Kindly send an electrician.",
+      "room coolr not wrking since yesterday",
+      "Room ka cooler on hi nahi ho raha, motor bhi kharab lag rahi hai, electrician bhej do please."
+    ],
+    "keywords": [
+      "cooler",
+      "air cooler",
+      "desert cooler",
+      "cooler not working",
+      "cooler motor",
+      "cooler pump",
+      "cooler fan",
+      "cooler switch",
+      "cooler wiring",
+      "cooler swing",
+      "coolar",
+      "cooler band",
+      "cooler repair"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-replacement",
+    "title": "Air cooler replacement or new cooler",
+    "handles": "Requests to replace a desert or air cooler that is beyond repair, very old or damaged, or to provide a cooler where one is missing.",
+    "not_handles": [
+      {
+        "case": "Cooler fan, motor or pump not running (repairable)",
+        "go_to": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-repair"
+      },
+      {
+        "case": "Cooler leaking water",
+        "go_to": "mec/maintenance-electrical/desert-coolor-air-cooler-plumbing/desert-cooler-air-cooler"
+      },
+      {
+        "case": "Drinking water cooler needs repair",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-cooling-issue/water-cooler-drinking-water-issue"
+      }
+    ],
+    "examples": [
+      "Cooler replacement required - Our room cooler has been repaired many times and still stops daily. Please replace it with a working one.",
+      "No cooler in room - There is no air cooler in our room this summer. Kindly provide one.",
+      "need new cooler in room plz",
+      "Room ka cooler bahut purana aur toota hua hai, repair se kaam nahi chal raha, naya cooler de do please."
+    ],
+    "keywords": [
+      "cooler replacement",
+      "new cooler",
+      "replace cooler",
+      "cooler change",
+      "cooler missing",
+      "no cooler",
+      "cooler required",
+      "naya cooler",
+      "cooler damaged",
+      "air cooler replace",
+      "desert cooler new"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/desert-coolor-air-cooler-plumbing/desert-cooler-air-cooler",
+    "title": "Air cooler water leakage or filling",
+    "handles": "Plumbing side of desert or air coolers: water leaking from the cooler, tank not filling, water inlet pipe or float valve broken, overflow, or water not reaching the pads because of pipes.",
+    "not_handles": [
+      {
+        "case": "Cooler fan, motor or pump not running",
+        "go_to": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-repair"
+      },
+      {
+        "case": "Drinking water cooler leaking",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-plumbing-issue/plumbing-issue"
+      },
+      {
+        "case": "Cooler needs to be replaced",
+        "go_to": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-replacement"
+      }
+    ],
+    "examples": [
+      "Cooler leaking water - The air cooler in our room is leaking water onto the floor all the time. Please send a plumber.",
+      "Cooler water not filling - The water supply pipe to the cooler is broken so the tank stays empty. Kindly fix it.",
+      "cooler se pani leak ho rha",
+      "Cooler mein paani nahi bhar raha aur neeche se leakage bhi ho rahi hai, plumber bhej do."
+    ],
+    "keywords": [
+      "cooler leakage",
+      "cooler water",
+      "cooler leaking",
+      "cooler pipe",
+      "cooler water filling",
+      "cooler tank",
+      "cooler overflow",
+      "cooler float",
+      "cooler plumbing",
+      "cooler pads dry",
+      "cooler paani",
+      "coolar leak"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/electricity/electric-shock",
+    "title": "Getting electric shock (current)",
+    "handles": "Electric shocks or current felt from switches, sockets, walls, metal fittings, appliances, geysers or water coolers, usually due to earthing or leakage faults.",
+    "not_handles": [
+      {
+        "case": "Sparking, burning smell or melted wires",
+        "go_to": "mec/maintenance-electrical/electricity/short-circuit"
+      },
+      {
+        "case": "Switch or socket broken but no shock",
+        "go_to": "mec/maintenance-electrical/electricity/switch-socket-room-problem"
+      },
+      {
+        "case": "Water cooler not switching on / its switchboard broken",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-electrical-issue/electrical-switch-board-problem"
+      }
+    ],
+    "examples": [
+      "Electric shock from switchboard - We are getting electric shocks when touching the switchboard in our room. It is dangerous, please check urgently.",
+      "Current in geyser body - The geyser body gives a mild current when touched while it is on. Kindly check the earthing.",
+      "getting shock frm switch board plz",
+      "Washroom ke geyser aur tap ko chhune par current lag raha hai, please jaldi electrician bhejo."
+    ],
+    "keywords": [
+      "electric shock",
+      "shock",
+      "current lag raha",
+      "current aa raha",
+      "getting shock",
+      "earthing",
+      "earthing problem",
+      "shock from switch",
+      "shock from wall",
+      "leakage current",
+      "current in tap",
+      "shock geyser",
+      "karant"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/electricity/electrical-shaft",
+    "title": "Electrical shaft or riser problem",
+    "handles": "Likely: the vertical electrical shaft/riser duct on each floor that carries main cables and panels - open or broken shaft door, exposed or hanging wires, sparking, water seepage or rubbish inside the shaft.",
+    "not_handles": [
+      {
+        "case": "MCB box in the room tripping or broken",
+        "go_to": "mec/maintenance-electrical/electricity/mcb-box"
+      },
+      {
+        "case": "Room energy meter not working",
+        "go_to": "mec/maintenance-electrical/energy-meter/energy-meter-problem"
+      },
+      {
+        "case": "Garbage dumped in corridor or shaft area needs cleaning",
+        "go_to": "aai/residential-services/any-hostel/cleanliness-housekeeping"
+      }
+    ],
+    "examples": [
+      "Electrical shaft door open - The electrical shaft door on our floor is broken and wires are exposed, which is unsafe for students. Please fix it.",
+      "Sparking in electrical shaft - There is sparking and a burning smell from the electrical shaft in the corridor. Kindly check urgently.",
+      "elec shaft wires open on floor",
+      "Floor ke electric shaft ka darwaza toota hai aur andar taar latak rahe hain, please theek karwao."
+    ],
+    "keywords": [
+      "electrical shaft",
+      "electric shaft",
+      "shaft door",
+      "riser",
+      "cable duct",
+      "electrical duct",
+      "exposed wires",
+      "wires hanging",
+      "panel room",
+      "shaft sparking",
+      "corridor shaft",
+      "bus bar"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/electricity/fan-problem",
+    "title": "Ceiling or exhaust fan not working",
+    "handles": "Ceiling, wall or exhaust fans that do not run, run slowly, make noise, wobble or whose regulator is faulty.",
+    "not_handles": [
+      {
+        "case": "Air cooler fan or motor not running",
+        "go_to": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-repair"
+      },
+      {
+        "case": "Fan inside the lift not working",
+        "go_to": "mec/maintenance-electrical/lift/fan"
+      },
+      {
+        "case": "No electricity at all in the room",
+        "go_to": "mec/maintenance-electrical/electricity/no-power-supply"
+      }
+    ],
+    "examples": [
+      "Fan not working - The ceiling fan in my room stopped working since last night. Please send an electrician.",
+      "Fan running very slow - Our fan runs very slowly even on full speed and makes noise. Kindly check the regulator and capacitor.",
+      "room fan not wrking plz",
+      "Room ka pankha bahut dheere chal raha hai aur awaaz bhi kar raha hai, electrician bhej do."
+    ],
+    "keywords": [
+      "fan",
+      "fan not working",
+      "ceiling fan",
+      "fan slow",
+      "fan noise",
+      "fan regulator",
+      "regulator",
+      "exhaust fan",
+      "fan capacitor",
+      "fan wobbling",
+      "pankha",
+      "fan band",
+      "wall fan",
+      "fan speed"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/electricity/geyser-repair",
+    "title": "Geyser not heating (electrical)",
+    "handles": "Electrical faults of water heaters/geysers: geyser not heating, not switching on, indicator off, tripping, or its switch, plug or wiring damaged.",
+    "not_handles": [
+      {
+        "case": "Geyser leaking or no water coming out of it",
+        "go_to": "mec/maintenance-electrical/plumbing/geyser-problem"
+      },
+      {
+        "case": "Current felt from the geyser body or tap",
+        "go_to": "mec/maintenance-electrical/electricity/electric-shock"
+      },
+      {
+        "case": "Hot water tap or shower broken",
+        "go_to": "mec/maintenance-electrical/plumbing/shower"
+      }
+    ],
+    "examples": [
+      "Geyser not heating - The geyser in our washroom is on but the water stays cold. Please repair it.",
+      "Geyser not turning on - The geyser indicator light does not glow and it is not working at all. Kindly send an electrician.",
+      "geyser not heating since two days",
+      "Washroom ka geyser garam paani nahi de raha, light bhi nahi jal rahi, jaldi theek karwao please."
+    ],
+    "keywords": [
+      "geyser",
+      "geyser not working",
+      "geyser not heating",
+      "geaser",
+      "gyser",
+      "water heater",
+      "hot water",
+      "garam pani nahi",
+      "geyser switch",
+      "geyser tripping",
+      "geyser light",
+      "geyser repair"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/electricity/hot-case",
+    "title": "Hot case / food warmer not working",
+    "handles": "Likely: electric hot case (heated food display or warming cabinet) in a mess, canteen or pantry that is not heating, not switching on or has a wiring or switch fault.",
+    "not_handles": [
+      {
+        "case": "Complaint about mess food or service",
+        "go_to": "aai/residential-services/any-hostel/mess"
+      },
+      {
+        "case": "Geyser not giving hot water",
+        "go_to": "mec/maintenance-electrical/electricity/geyser-repair"
+      },
+      {
+        "case": "Socket or plug point for the appliance broken",
+        "go_to": "mec/maintenance-electrical/electricity/switch-socket-room-problem"
+      }
+    ],
+    "examples": [
+      "Hot case not heating - The hot case in the mess counter is not heating, so the food is served cold. Please repair it.",
+      "Food warmer not switching on - The electric hot case in the pantry does not turn on. Kindly send an electrician.",
+      "mess hot case not working plz",
+      "Mess ka hot case garam nahi ho raha, khana thanda mil raha hai, electrician bhej do please."
+    ],
+    "keywords": [
+      "hot case",
+      "hotcase",
+      "food warmer",
+      "warming cabinet",
+      "hot case not heating",
+      "food display heater",
+      "mess hot case",
+      "canteen hot case",
+      "casserole heater",
+      "heating cabinet"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/electricity/mcb-box",
+    "title": "MCB tripping or MCB box broken",
+    "handles": "Miniature circuit breakers (MCB) that keep tripping or will not switch back on, and damaged, open or missing MCB/distribution boxes and covers.",
+    "not_handles": [
+      {
+        "case": "No power in the room or floor even though MCB is fine",
+        "go_to": "mec/maintenance-electrical/electricity/no-power-supply"
+      },
+      {
+        "case": "Sparking or burning wires",
+        "go_to": "mec/maintenance-electrical/electricity/short-circuit"
+      },
+      {
+        "case": "Room energy meter fault",
+        "go_to": "mec/maintenance-electrical/energy-meter/energy-meter-problem"
+      }
+    ],
+    "examples": [
+      "MCB tripping again and again - The MCB in our room trips every time we switch on the heater or kettle. Please check the wiring.",
+      "MCB box cover broken - The MCB box cover is broken and the switches are exposed. Kindly replace it.",
+      "mcb baar baar trip ho rha",
+      "Room ka MCB baar baar gir raha hai aur light chali jaati hai, electrician bhej do please."
+    ],
+    "keywords": [
+      "mcb",
+      "mcb tripping",
+      "mcb trip",
+      "mcb box",
+      "mcb down",
+      "circuit breaker",
+      "breaker",
+      "db box",
+      "distribution board",
+      "fuse",
+      "fuse box",
+      "trip ho raha",
+      "mcb cover",
+      "elcb",
+      "rccb"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/electricity/no-power-supply",
+    "title": "No electricity / power cut",
+    "handles": "No electricity in a room, floor, wing or area, repeated power cuts, one phase missing or very low voltage.",
+    "not_handles": [
+      {
+        "case": "Only one light or fan not working",
+        "go_to": "mec/maintenance-electrical/electricity/tube-light-ceiling-lights-problem"
+      },
+      {
+        "case": "Electricity bill or prepaid recharge amount issue",
+        "go_to": "aai/fee-and-accounts/residential-fee/residential-electricity-charges"
+      },
+      {
+        "case": "Lift not running because of no supply",
+        "go_to": "mec/maintenance-electrical/lift/supply"
+      }
+    ],
+    "examples": [
+      "No power supply in room - There has been no electricity in our room since morning while other rooms have power. Please check.",
+      "Frequent power cuts on floor - Our floor faces power cuts many times a day and the voltage is very low. Kindly resolve it.",
+      "no light in room since morning",
+      "Subah se room mein bijli nahi hai, na fan chal raha na light, please jaldi supply theek karo."
+    ],
+    "keywords": [
+      "no power",
+      "no power supply",
+      "no electricity",
+      "power cut",
+      "light gayi",
+      "bijli nahi",
+      "power failure",
+      "low voltage",
+      "voltage problem",
+      "phase gone",
+      "supply nahi",
+      "current nahi",
+      "power outage",
+      "no light"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/electricity/printer-machine",
+    "title": "Printer machine power or wiring",
+    "handles": "Likely: electrical supply for a printer or photocopy machine - power point, wiring or supply to the machine not working or a new electrical point needed for it.",
+    "not_handles": [
+      {
+        "case": "Civil or mason work related to a printer machine",
+        "go_to": "mec/maintenance-electrical/mason/printer-machine"
+      },
+      {
+        "case": "Printer not connecting to the network/LAN",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/network-cabling-rectification-network-nodes-lan-ip-phone-any-other"
+      },
+      {
+        "case": "Need printing or photocopy service for documents",
+        "go_to": "aai/library/any-library/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+      }
+    ],
+    "examples": [
+      "Printer machine not getting power - The printer machine in our department is not getting any power from the socket. Please check the electrical point.",
+      "Power point for photocopier - We need a new electrical socket near the photocopy machine. Kindly arrange it.",
+      "printer machine power issue in office",
+      "Office ki printer machine ka power point kharab hai, machine on nahi ho rahi, electrician bhej do."
+    ],
+    "keywords": [
+      "printer",
+      "printer machine",
+      "printer power",
+      "photocopy machine",
+      "photocopier",
+      "xerox machine",
+      "printer socket",
+      "printer plug",
+      "printer not turning on",
+      "printer wiring"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/electricity/short-circuit",
+    "title": "Short circuit, sparking or burning wires",
+    "handles": "Sparking from switchboards, sockets or wires, burning smell, smoke, melted or burnt wiring, or a loud bang followed by power loss.",
+    "not_handles": [
+      {
+        "case": "Getting electric shock without sparking",
+        "go_to": "mec/maintenance-electrical/electricity/electric-shock"
+      },
+      {
+        "case": "MCB keeps tripping",
+        "go_to": "mec/maintenance-electrical/electricity/mcb-box"
+      },
+      {
+        "case": "Sparking in the floor's electrical shaft",
+        "go_to": "mec/maintenance-electrical/electricity/electrical-shaft"
+      }
+    ],
+    "examples": [
+      "Short circuit in room - There was sparking and smoke from the switchboard near my bed and now the power is off. Please send an electrician urgently.",
+      "Burning smell from wiring - We are getting a burning plastic smell from the wires above the false ceiling. Kindly check immediately.",
+      "sparking in switch board plz check",
+      "Room ke socket se chingari nikal rahi hai aur jalne ki smell aa rahi hai, jaldi electrician bhejo."
+    ],
+    "keywords": [
+      "short circuit",
+      "sparking",
+      "spark",
+      "burning smell",
+      "smoke",
+      "wire burnt",
+      "wire melted",
+      "chingari",
+      "short circut",
+      "burning wire",
+      "switchboard burnt",
+      "fire in socket"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/electricity/switch-socket-room-problem",
+    "title": "Switch or socket not working",
+    "handles": "Broken, loose or non-working switches, sockets, plug points and charging points in a room, and broken switchboard covers.",
+    "not_handles": [
+      {
+        "case": "Sparking or burning from the socket",
+        "go_to": "mec/maintenance-electrical/electricity/short-circuit"
+      },
+      {
+        "case": "Light not working even though switch is fine",
+        "go_to": "mec/maintenance-electrical/electricity/tube-light-ceiling-lights-problem"
+      },
+      {
+        "case": "LAN / network port not working",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/network-cabling-rectification-network-nodes-lan-ip-phone-any-other"
+      }
+    ],
+    "examples": [
+      "Socket not working - The charging socket near my study table is not working, so I cannot charge my laptop. Please repair it.",
+      "Switchboard cover broken - The switchboard cover in our room is broken and the switches are loose. Kindly replace it.",
+      "charging socket not wrking in room",
+      "Room ka switch board loose hai aur plug point mein current nahi aa raha, please theek karwa do."
+    ],
+    "keywords": [
+      "switch",
+      "socket",
+      "plug point",
+      "switch board",
+      "switchboard",
+      "charging point",
+      "socket not working",
+      "switch broken",
+      "loose socket",
+      "board cover",
+      "extension point",
+      "plug",
+      "switch loose",
+      "socket repair"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/electricity/tube-light-ceiling-lights-problem",
+    "title": "Tube light or ceiling light not working",
+    "handles": "Tube lights, LED panels, bulbs, ceiling lights, corridor or washroom lights that do not glow, flicker or are fused.",
+    "not_handles": [
+      {
+        "case": "Switch for the light is broken",
+        "go_to": "mec/maintenance-electrical/electricity/switch-socket-room-problem"
+      },
+      {
+        "case": "Light inside the lift not working",
+        "go_to": "mec/maintenance-electrical/lift/light"
+      },
+      {
+        "case": "Whole room has no electricity",
+        "go_to": "mec/maintenance-electrical/electricity/no-power-supply"
+      }
+    ],
+    "examples": [
+      "Tube light not working - The tube light in our room has stopped glowing. Please replace it.",
+      "Corridor lights off - The lights in our corridor are not working, it is completely dark at night. Kindly fix them.",
+      "tubelight fused in room plz change",
+      "Washroom ki light kharab ho gayi hai, raat ko andhera rehta hai, please nayi light lagwa do."
+    ],
+    "keywords": [
+      "tube light",
+      "tubelight",
+      "light not working",
+      "led light",
+      "ceiling light",
+      "bulb",
+      "bulb fused",
+      "light flickering",
+      "led panel",
+      "corridor light",
+      "washroom light",
+      "batti",
+      "light kharab",
+      "lights off"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/energy-meter/energy-meter-problem",
+    "title": "Room electricity meter not working",
+    "handles": "Faults in a room's energy meter: meter display blank, meter not recording or recording wrongly, supply cut off by the meter, or a recharge/units not reflecting on the meter itself.",
+    "not_handles": [
+      {
+        "case": "Dispute about electricity charges or bill amount",
+        "go_to": "aai/fee-and-accounts/residential-fee/residential-electricity-charges"
+      },
+      {
+        "case": "Electricity bill issue raised with hostel allotment office",
+        "go_to": "aai/residential-services/residential-services-hostel-allotment-transfer/electricity-bills-issue"
+      },
+      {
+        "case": "No power in the whole floor or block",
+        "go_to": "mec/maintenance-electrical/electricity/no-power-supply"
+      }
+    ],
+    "examples": [
+      "Energy meter not working - The energy meter of our room shows a blank display and power keeps cutting. Please check it.",
+      "Meter reading too fast - Our room meter is running very fast even when only a fan is on. Kindly test the meter.",
+      "room meter display off no supply",
+      "Room ka meter recharge ke baad bhi supply nahi de raha, units update nahi ho rahe, please check karo."
+    ],
+    "keywords": [
+      "energy meter",
+      "meter",
+      "electricity meter",
+      "prepaid meter",
+      "meter not working",
+      "meter reading",
+      "meter fast",
+      "meter display",
+      "units not updated",
+      "meter recharge",
+      "sub meter",
+      "bijli meter"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/gas-welder/almirah-rack-repair",
+    "title": "Steel almirah or metal rack welding",
+    "handles": "Steel or iron almirahs, lockers and metal racks whose frame, hinge, shelf support or door is cracked or broken and needs welding.",
+    "not_handles": [
+      {
+        "case": "Wooden almirah, cupboard or rack repair",
+        "go_to": "mec/maintenance-electrical/carpentry/almirah-rack-repair"
+      },
+      {
+        "case": "Iron door, window or grill welding",
+        "go_to": "mec/maintenance-electrical/welding/door-window-repair"
+      },
+      {
+        "case": "Metal angle frame or stand fabrication",
+        "go_to": "mec/maintenance-electrical/welding/angle-frame"
+      }
+    ],
+    "examples": [
+      "Steel almirah hinge broken - The hinge of the steel almirah in our room has broken off and the door hangs. Please get it welded.",
+      "Metal rack shelf broken - A shelf of the iron rack in the store has detached from the frame. Kindly send a welder.",
+      "iron rack welding needed in store",
+      "Room ki loha almari ka darwaza toot gaya hai, welding karwani padegi, please welder bhejo."
+    ],
+    "keywords": [
+      "steel almirah",
+      "iron almirah",
+      "metal almirah",
+      "godrej almirah",
+      "steel rack",
+      "iron rack",
+      "metal rack",
+      "almirah welding",
+      "rack welding",
+      "locker",
+      "welder",
+      "loha almari"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/gas-welder/railing-repair",
+    "title": "Railing repair",
+    "handles": "Broken, loose or bent metal railings on stairs, balconies, corridors, ramps or terraces that need welding or fixing.",
+    "not_handles": [
+      {
+        "case": "Main steel gate of the block",
+        "go_to": "mec/maintenance-electrical/welding/main-m-s-gate-welding"
+      },
+      {
+        "case": "Window grill or metal door broken",
+        "go_to": "mec/maintenance-electrical/welding/door-window-repair"
+      },
+      {
+        "case": "Broken steps or concrete on the staircase",
+        "go_to": "mec/maintenance-electrical/mason/concrete-work"
+      }
+    ],
+    "examples": [
+      "Staircase railing loose - The railing on the staircase is loose and shakes, someone may fall. Please repair it urgently.",
+      "Balcony railing broken - A part of the balcony railing on our floor has broken off. Kindly get it welded.",
+      "stairs ki railing tuti hai",
+      "Seedhi ki railing hil rahi hai aur ek jagah se toot gayi hai, welding karwa do please."
+    ],
+    "keywords": [
+      "railing",
+      "railing broken",
+      "railing loose",
+      "staircase railing",
+      "stair railing",
+      "balcony railing",
+      "handrail",
+      "grill railing",
+      "railing welding",
+      "reling",
+      "corridor railing"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/gas-welder/three-seater-computer-chair-revolving-chair",
+    "title": "Metal frame of sofa or chair welding",
+    "handles": "Metal frames of three-seater sofas, computer chairs and revolving chairs (base, legs, seat bracket) that are cracked or broken and need welding.",
+    "not_handles": [
+      {
+        "case": "Chair wheel, seat, backrest or wooden part broken",
+        "go_to": "mec/maintenance-electrical/carpentry/revolving-chair-chair"
+      },
+      {
+        "case": "Wooden sofa frame or cushion base broken",
+        "go_to": "mec/maintenance-electrical/carpentry/three-seater-repair"
+      },
+      {
+        "case": "Sofa or chair cover torn",
+        "go_to": "mec/maintenance-electrical/tailor/tailor-work"
+      }
+    ],
+    "examples": [
+      "Revolving chair base cracked - The metal base of the revolving chair in our lab has cracked and needs welding. Please repair it.",
+      "Sofa iron frame broken - The iron frame of the three-seater in the waiting area is broken at the joint. Kindly send a welder.",
+      "revolving chair frame weld needed plz",
+      "Computer chair ka loha wala frame toot gaya hai, welding se theek ho jayega, welder bhej do."
+    ],
+    "keywords": [
+      "chair frame",
+      "metal chair",
+      "chair welding",
+      "iron chair",
+      "sofa frame",
+      "sofa welding",
+      "revolving chair base",
+      "computer chair",
+      "three seater frame",
+      "chair leg welding",
+      "welder",
+      "steel chair"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/gas-welder/water-cooler",
+    "title": "Water cooler body or stand welding",
+    "handles": "Likely: welding work on a drinking water cooler - its metal body, stand, frame or tap bracket is broken, cracked or rusted through.",
+    "not_handles": [
+      {
+        "case": "Water cooler not giving cold water",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-cooling-issue/water-cooler-drinking-water-issue"
+      },
+      {
+        "case": "Water cooler leaking or tap broken",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-plumbing-issue/plumbing-issue"
+      },
+      {
+        "case": "Water cooler not switching on",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-electrical-issue/electrical-switch-board-problem"
+      }
+    ],
+    "examples": [
+      "Water cooler stand broken - The metal stand of the water cooler on our floor has broken and the cooler is tilting. Please get it welded.",
+      "Water cooler body damaged - The steel body of the water cooler is cracked and rusted. Kindly send a welder to fix it.",
+      "water cooler stand weld needed plz",
+      "Floor ke water cooler ka stand toot gaya hai, cooler gir sakta hai, welding karwa do."
+    ],
+    "keywords": [
+      "water cooler stand",
+      "water cooler body",
+      "water cooler frame",
+      "cooler welding",
+      "cooler stand broken",
+      "water cooler rust",
+      "steel body",
+      "welder",
+      "water cooler bracket"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/lift/door",
+    "title": "Lift door not opening or closing",
+    "handles": "Lift (elevator) doors that do not open or close properly, close too fast on people, get stuck halfway or make noise.",
+    "not_handles": [
+      {
+        "case": "Room or washroom door problem",
+        "go_to": "mec/maintenance-electrical/carpentry/door-problem"
+      },
+      {
+        "case": "Lift stuck or people trapped inside",
+        "go_to": "mec/maintenance-electrical/lift/safe-probelm"
+      },
+      {
+        "case": "Lift not running at all",
+        "go_to": "mec/maintenance-electrical/lift/supply"
+      }
+    ],
+    "examples": [
+      "Lift door not closing - The lift door keeps opening and closing and does not shut fully, so the lift does not move. Please repair it.",
+      "Lift door closing too fast - The lift door closes on people before they can enter. Kindly get it checked.",
+      "lift door stuck not closing plz",
+      "Lift ka darwaza beech mein atak jaata hai, khulta hi nahi, please lift wale ko bhejo."
+    ],
+    "keywords": [
+      "lift door",
+      "elevator door",
+      "lift door stuck",
+      "lift door not closing",
+      "lift door not opening",
+      "lift gate",
+      "lift door sensor",
+      "door closing fast",
+      "lift ka darwaza"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/lift/fan",
+    "title": "Fan inside lift not working",
+    "handles": "The ventilation fan inside the lift cabin not running, making noise or running very slowly.",
+    "not_handles": [
+      {
+        "case": "Ceiling or exhaust fan in a room or corridor",
+        "go_to": "mec/maintenance-electrical/electricity/fan-problem"
+      },
+      {
+        "case": "Light inside the lift not working",
+        "go_to": "mec/maintenance-electrical/lift/light"
+      }
+    ],
+    "examples": [
+      "Lift fan not working - The fan inside the lift is not working and it gets very suffocating. Please repair it.",
+      "Noisy fan in lift - The lift cabin fan is making a loud rattling noise. Kindly check it.",
+      "lift ka fan band hai plz",
+      "Lift ke andar ka fan nahi chal raha, garmi mein bahut ghutan hoti hai, theek karwao please."
+    ],
+    "keywords": [
+      "lift fan",
+      "elevator fan",
+      "fan in lift",
+      "lift ventilation",
+      "lift suffocation",
+      "lift ac",
+      "lift cabin fan",
+      "lift mein fan"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/lift/light",
+    "title": "Light inside lift not working",
+    "handles": "Lights inside the lift cabin or the floor indicator display that are off, flickering or fused.",
+    "not_handles": [
+      {
+        "case": "Tube light or corridor light outside the lift",
+        "go_to": "mec/maintenance-electrical/electricity/tube-light-ceiling-lights-problem"
+      },
+      {
+        "case": "Lift buttons not working",
+        "go_to": "mec/maintenance-electrical/lift/switch"
+      }
+    ],
+    "examples": [
+      "Lift light not working - The light inside the lift is off and it is completely dark inside. Please fix it.",
+      "Lift display off - The floor number display and light in the lift are not working. Kindly repair.",
+      "lift me light nhi hai plz",
+      "Lift ke andar andhera hai, light fuse ho gayi hai, please nayi light lagwa do."
+    ],
+    "keywords": [
+      "lift light",
+      "elevator light",
+      "light in lift",
+      "lift dark",
+      "lift display",
+      "floor indicator",
+      "lift bulb",
+      "lift andhera"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/lift/safe-probelm",
+    "title": "Lift stuck or unsafe",
+    "handles": "Likely: lift safety problems - lift stuck between floors, people trapped, sudden jerks or drops, not stopping level with the floor, or alarm/emergency button/intercom not working.",
+    "not_handles": [
+      {
+        "case": "Lift door not opening or closing properly",
+        "go_to": "mec/maintenance-electrical/lift/door"
+      },
+      {
+        "case": "Lift not running at all / no power",
+        "go_to": "mec/maintenance-electrical/lift/supply"
+      },
+      {
+        "case": "Floor or call buttons not responding",
+        "go_to": "mec/maintenance-electrical/lift/switch"
+      }
+    ],
+    "examples": [
+      "Lift stuck between floors - The lift got stuck between floors today with students inside for twenty minutes. Please check its safety urgently.",
+      "Lift jerking - The lift jerks hard and stops above the floor level, it feels unsafe. Kindly get it serviced.",
+      "lift stuck again between floors plz",
+      "Lift beech mein ruk jaati hai aur jhatke deti hai, emergency button bhi kaam nahi karta, please check karo."
+    ],
+    "keywords": [
+      "lift stuck",
+      "stuck in lift",
+      "lift jerk",
+      "lift unsafe",
+      "lift safety",
+      "lift alarm",
+      "emergency button",
+      "lift intercom",
+      "trapped in lift",
+      "lift dropping",
+      "elevator stuck",
+      "lift atak gayi"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/lift/supply",
+    "title": "Lift not running / out of order",
+    "handles": "Lifts that are not working at all, out of order, have no power supply, or have been shut for a long time.",
+    "not_handles": [
+      {
+        "case": "Lift stuck midway or jerking",
+        "go_to": "mec/maintenance-electrical/lift/safe-probelm"
+      },
+      {
+        "case": "No electricity in rooms or floor",
+        "go_to": "mec/maintenance-electrical/electricity/no-power-supply"
+      },
+      {
+        "case": "Lift buttons not working but lift has power",
+        "go_to": "mec/maintenance-electrical/lift/switch"
+      }
+    ],
+    "examples": [
+      "Lift not working - The lift has not been working for three days and students have to climb many floors. Please get it running.",
+      "Lift out of order - The lift shows no power and does not respond on any floor. Kindly repair it soon.",
+      "lift band hai kaafi dino se",
+      "Kaafi dino se lift band padi hai, upar ke floor tak seedhi chadhni padti hai, please chalu karwao."
+    ],
+    "keywords": [
+      "lift not working",
+      "lift band",
+      "lift out of order",
+      "elevator not working",
+      "lift power",
+      "lift supply",
+      "lift off",
+      "lift dead",
+      "lift closed",
+      "lift chalu karo"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/lift/switch",
+    "title": "Lift buttons not working",
+    "handles": "Lift call buttons outside the lift or floor-selection buttons inside the cabin that do not respond, are broken or stay stuck.",
+    "not_handles": [
+      {
+        "case": "Light or display in the lift off",
+        "go_to": "mec/maintenance-electrical/lift/light"
+      },
+      {
+        "case": "Lift not running at all",
+        "go_to": "mec/maintenance-electrical/lift/supply"
+      },
+      {
+        "case": "Room switch or socket broken",
+        "go_to": "mec/maintenance-electrical/electricity/switch-socket-room-problem"
+      }
+    ],
+    "examples": [
+      "Lift button not working - The call button of the lift on our floor does not work, so the lift never stops here. Please repair it.",
+      "Floor buttons broken inside lift - Some floor buttons inside the lift do not respond when pressed. Kindly fix them.",
+      "lift button not wrking on floor",
+      "Lift ke andar floor ka button dabane par kuch nahi hota, please button theek karwa do."
+    ],
+    "keywords": [
+      "lift button",
+      "lift switch",
+      "elevator button",
+      "call button",
+      "floor button",
+      "lift button stuck",
+      "lift button broken",
+      "lift ka button",
+      "lift panel"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/marking/marker-required",
+    "title": "Marker or marking/labelling needed",
+    "handles": "Likely: requests for whiteboard markers in a classroom or office, or marking/labelling work such as room numbers, name plates or floor markings.",
+    "not_handles": [
+      {
+        "case": "Classroom furniture (table, chair) broken",
+        "go_to": "mec/maintenance-electrical/carpentry/revolving-chair-chair"
+      },
+      {
+        "case": "General woodwork such as notice board fitting",
+        "go_to": "mec/maintenance-electrical/carpentry/carpentry-work-in-rooms"
+      }
+    ],
+    "examples": [
+      "Marker required in classroom - There are no whiteboard markers in our classroom and lectures are getting delayed. Please provide markers.",
+      "Room number marking missing - The room number marking on our door has faded. Kindly get it painted again.",
+      "marker needed in classroom plz",
+      "Class mein whiteboard ke liye marker nahi hai, please marker bhijwa do."
+    ],
+    "keywords": [
+      "marker",
+      "marker required",
+      "whiteboard marker",
+      "board marker",
+      "marker pen",
+      "marking",
+      "room number",
+      "name plate",
+      "labelling",
+      "marker nahi hai",
+      "floor marking"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/mason/brick-work",
+    "title": "Brick wall broken or brick work",
+    "handles": "Damaged or broken brick walls, holes in walls, collapsed boundary or partition walls, and small brick construction or repair work.",
+    "not_handles": [
+      {
+        "case": "Plaster peeling or cracks on wall surface",
+        "go_to": "mec/maintenance-electrical/mason/cement-work"
+      },
+      {
+        "case": "Broken floor or wall tiles",
+        "go_to": "mec/maintenance-electrical/mason/tile-work"
+      },
+      {
+        "case": "Broken concrete floor, steps or slab",
+        "go_to": "mec/maintenance-electrical/mason/concrete-work"
+      }
+    ],
+    "examples": [
+      "Wall broken near washroom - A part of the brick wall near the washroom has broken and there is a big hole. Please get it repaired.",
+      "Boundary wall damaged - The small brick wall along the pathway has collapsed. Kindly send a mason.",
+      "room ki wall me hole hai",
+      "Room ki deewar mein bada chhed ho gaya hai, eent nikal rahi hai, mistri bhej do please."
+    ],
+    "keywords": [
+      "brick work",
+      "brick wall",
+      "wall broken",
+      "hole in wall",
+      "deewar",
+      "eent",
+      "mason",
+      "mistri",
+      "boundary wall",
+      "partition wall",
+      "wall collapse",
+      "brick"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/mason/cement-work",
+    "title": "Wall plaster or cement repair",
+    "handles": "Plaster falling or peeling from walls or ceilings, wall cracks, and small cement patching or plastering jobs.",
+    "not_handles": [
+      {
+        "case": "Water seeping from the ceiling",
+        "go_to": "mec/maintenance-electrical/plumbing/roof-leakage"
+      },
+      {
+        "case": "Wall itself broken or hole through bricks",
+        "go_to": "mec/maintenance-electrical/mason/brick-work"
+      },
+      {
+        "case": "Broken concrete floor or steps",
+        "go_to": "mec/maintenance-electrical/mason/concrete-work"
+      }
+    ],
+    "examples": [
+      "Plaster falling from ceiling - Pieces of plaster are falling from the ceiling of our room. Please repair it before someone gets hurt.",
+      "Cracks in wall - There are big cracks in the wall plaster of our room. Kindly send a mason to fill them.",
+      "ceiling se plaster gir raha hai",
+      "Room ki deewar ka plaster utar raha hai aur crack bhi aa gaye hain, cement ka kaam karwa do."
+    ],
+    "keywords": [
+      "cement work",
+      "plaster",
+      "plaster falling",
+      "plaster peeling",
+      "wall crack",
+      "ceiling crack",
+      "cement",
+      "patch work",
+      "plastering",
+      "seepage marks",
+      "mason",
+      "deewar crack"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/mason/concrete-work",
+    "title": "Broken concrete floor, steps or slab",
+    "handles": "Damaged concrete surfaces such as broken floors, staircase steps, ramps, slabs, pathways, sunshades or platforms that need concrete repair.",
+    "not_handles": [
+      {
+        "case": "Interlocking paver blocks on pathway loose",
+        "go_to": "mec/maintenance-electrical/mason/inter-locking"
+      },
+      {
+        "case": "Floor tiles broken",
+        "go_to": "mec/maintenance-electrical/mason/tile-work"
+      },
+      {
+        "case": "Railing on the stairs broken",
+        "go_to": "mec/maintenance-electrical/gas-welder/railing-repair"
+      }
+    ],
+    "examples": [
+      "Broken staircase step - One concrete step on the staircase is broken and students may trip. Please repair it.",
+      "Ramp damaged - The concrete ramp at the entrance has cracked and has holes. Kindly fix it.",
+      "stairs ka step tuti hai plz",
+      "Seedhi ka ek step toot gaya hai aur floor mein gaddha ho gaya hai, concrete ka kaam karwa do."
+    ],
+    "keywords": [
+      "concrete work",
+      "concrete",
+      "broken step",
+      "stairs broken",
+      "floor broken",
+      "ramp",
+      "slab",
+      "pathway",
+      "pit in floor",
+      "gaddha",
+      "platform",
+      "sunshade",
+      "rcc"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/mason/grouting-in-washroom",
+    "title": "Washroom tile gaps grouting",
+    "handles": "Likely: filling or re-sealing gaps and joints between washroom tiles (grouting) where water seeps through, the joints are hollow or the grout has washed out.",
+    "not_handles": [
+      {
+        "case": "Washroom tiles broken or loose",
+        "go_to": "mec/maintenance-electrical/mason/tile-work"
+      },
+      {
+        "case": "Washroom floor drain choked",
+        "go_to": "mec/maintenance-electrical/sewerage/washroom-blockage"
+      },
+      {
+        "case": "Washroom dirty or tiles need cleaning",
+        "go_to": "aai/residential-services/any-hostel/cleanliness-housekeeping"
+      }
+    ],
+    "examples": [
+      "Grouting needed in washroom - The gaps between the washroom floor tiles have opened and water seeps to the room below. Please do grouting.",
+      "Tile joints empty in bathroom - The grout between the wall tiles in the shower area has washed out. Kindly refill it.",
+      "washroom grouting needed water seeping down",
+      "Bathroom ki tiles ke beech gap ho gaye hain, paani neeche ja raha hai, grouting karwa do please."
+    ],
+    "keywords": [
+      "grouting",
+      "tile gap",
+      "tile joints",
+      "washroom grouting",
+      "bathroom tiles gap",
+      "seepage from floor",
+      "grout",
+      "tile filling",
+      "white cement",
+      "joint filling"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/mason/inter-locking",
+    "title": "Interlocking paver tiles on pathways",
+    "handles": "Likely: interlocking paver blocks on pathways, parking areas, courtyards or around buildings that are broken, loose, sunk or missing.",
+    "not_handles": [
+      {
+        "case": "Broken concrete pathway or ramp",
+        "go_to": "mec/maintenance-electrical/mason/concrete-work"
+      },
+      {
+        "case": "Floor tiles inside the building broken",
+        "go_to": "mec/maintenance-electrical/mason/tile-work"
+      },
+      {
+        "case": "Rainwater drain on the road blocked",
+        "go_to": "mec/maintenance-electrical/sewerage/main-sewer-line-or-rain-drain"
+      }
+    ],
+    "examples": [
+      "Interlocking tiles broken on pathway - Many interlocking tiles on the pathway outside our block are loose and sunk. Please get them relaid.",
+      "Paver blocks missing - Some paver blocks near the parking are missing and people trip at night. Kindly repair.",
+      "pathway interlocking tile loose plz fix",
+      "Bahar ke raste ki interlocking tiles ukhad gayi hain, chalne mein dikkat hoti hai, theek karwao."
+    ],
+    "keywords": [
+      "interlocking",
+      "inter locking",
+      "interlocking tiles",
+      "paver",
+      "paver blocks",
+      "pathway tiles",
+      "road tiles",
+      "parking tiles",
+      "tiles sunk",
+      "outside tiles",
+      "pavement"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/mason/printer-machine",
+    "title": "Printer machine (mason work)",
+    "handles": "Likely: civil/mason work linked to a printer or photocopy machine area, such as a platform, wall chase or fixing for the machine; this option may be a mislabelled duplicate of the electrical printer machine topic.",
+    "not_handles": [
+      {
+        "case": "Printer or photocopy machine not getting power",
+        "go_to": "mec/maintenance-electrical/electricity/printer-machine"
+      },
+      {
+        "case": "Printer not on the network",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/network-cabling-rectification-network-nodes-lan-ip-phone-any-other"
+      }
+    ],
+    "examples": [
+      "Platform for printer machine - A small cement platform is needed for the new printer machine in our office. Please arrange a mason.",
+      "Wall work near printer machine - The wall near the printer machine needs chiselling and patching for the cable. Kindly send a mason.",
+      "printer machine mason work needed plz",
+      "Printer machine ke liye jagah banani hai, mistri bhej do please."
+    ],
+    "keywords": [
+      "printer machine",
+      "printer",
+      "photocopy machine",
+      "printer platform",
+      "mason",
+      "printer area",
+      "xerox machine",
+      "machine base"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/mason/tile-work",
+    "title": "Broken or loose floor/wall tiles",
+    "handles": "Floor or wall tiles in rooms, corridors or washrooms that are broken, cracked, loose, lifted, hollow-sounding or missing.",
+    "not_handles": [
+      {
+        "case": "Only the gaps between washroom tiles need filling",
+        "go_to": "mec/maintenance-electrical/mason/grouting-in-washroom"
+      },
+      {
+        "case": "Interlocking paver tiles outside on pathways",
+        "go_to": "mec/maintenance-electrical/mason/inter-locking"
+      },
+      {
+        "case": "Tiles dirty and need cleaning",
+        "go_to": "aai/residential-services/any-hostel/cleanliness-housekeeping"
+      }
+    ],
+    "examples": [
+      "Floor tiles broken in room - Several floor tiles in our room have cracked and lifted up, we keep tripping. Please replace them.",
+      "Wall tile fallen in washroom - A wall tile in the washroom has fallen off. Kindly get it fixed.",
+      "room floor tiles tut gyi",
+      "Room ke floor ki tiles ukhad gayi hain aur toot gayi hain, nayi tiles lagwa do please."
+    ],
+    "keywords": [
+      "tiles",
+      "tile work",
+      "tile broken",
+      "floor tile",
+      "wall tile",
+      "tiles loose",
+      "tile cracked",
+      "tiles lifted",
+      "tile replace",
+      "tiles ukhad",
+      "washroom tiles",
+      "marble"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/plumbing/ci-pipe-repair",
+    "title": "Drain pipe broken or leaking",
+    "handles": "Likely: cast-iron (CI) drainage or soil pipes, often on outer walls or in ducts, that are cracked, broken or leaking dirty water (not blocked).",
+    "not_handles": [
+      {
+        "case": "Drain pipe choked / water backing up",
+        "go_to": "mec/maintenance-electrical/sewerage/ci-pipe-blockage"
+      },
+      {
+        "case": "Clean water supply pipe (GI) leaking",
+        "go_to": "mec/maintenance-electrical/plumbing/gi-pipe"
+      },
+      {
+        "case": "Washroom floor or toilet blocked",
+        "go_to": "mec/maintenance-electrical/sewerage/washroom-blockage"
+      }
+    ],
+    "examples": [
+      "Drain pipe leaking - The drainage pipe outside our washroom is cracked and dirty water is leaking down the wall. Please repair it.",
+      "CI pipe broken - The cast iron pipe in the duct has broken and smells badly. Kindly send a plumber.",
+      "outside drain pipe leak plz fix",
+      "Bahar wali gande paani ki pipe toot gayi hai, deewar par paani beh raha hai, plumber bhej do."
+    ],
+    "keywords": [
+      "ci pipe",
+      "drain pipe",
+      "drainage pipe",
+      "soil pipe",
+      "cast iron pipe",
+      "pipe leakage",
+      "pipe broken",
+      "sewer pipe leaking",
+      "pipe crack",
+      "gande pani ki pipe",
+      "outside pipe"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/plumbing/flush-problem",
+    "title": "Toilet flush not working",
+    "handles": "Flush tanks/cisterns and flush valves that do not flush, run continuously, leak, or have a broken button or handle.",
+    "not_handles": [
+      {
+        "case": "Toilet or urinal choked and not draining",
+        "go_to": "mec/maintenance-electrical/sewerage/washroom-blockage"
+      },
+      {
+        "case": "Toilet pot or urinal itself broken",
+        "go_to": "mec/maintenance-electrical/plumbing/urinal-pot"
+      },
+      {
+        "case": "Toilet dirty and not cleaned",
+        "go_to": "aai/residential-services/any-hostel/cleanliness-housekeeping"
+      }
+    ],
+    "examples": [
+      "Flush not working - The flush in our washroom does not work at all, the tank does not fill. Please repair it.",
+      "Flush running continuously - Water keeps flowing from the flush tank all day and is wasting water. Kindly fix the valve.",
+      "washroom flush kharab hai plz",
+      "Toilet ka flush button toot gaya hai aur paani lagatar beh raha hai, plumber bhej do please."
+    ],
+    "keywords": [
+      "flush",
+      "flush not working",
+      "flush tank",
+      "cistern",
+      "flush button",
+      "flush handle",
+      "flush leaking",
+      "flush valve",
+      "flush kharab",
+      "toilet flush",
+      "water running flush",
+      "fluss"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/plumbing/geyser-problem",
+    "title": "Geyser leaking or no water (plumbing)",
+    "handles": "Plumbing faults of geysers: geyser leaking, no water coming out, inlet/outlet pipe or valve broken, or pressure valve dripping.",
+    "not_handles": [
+      {
+        "case": "Geyser not heating or not switching on",
+        "go_to": "mec/maintenance-electrical/electricity/geyser-repair"
+      },
+      {
+        "case": "Shower head or mixer broken",
+        "go_to": "mec/maintenance-electrical/plumbing/shower"
+      },
+      {
+        "case": "Current felt from the geyser",
+        "go_to": "mec/maintenance-electrical/electricity/electric-shock"
+      }
+    ],
+    "examples": [
+      "Geyser leaking - Water is continuously leaking from the bottom of the geyser in our washroom. Please send a plumber.",
+      "No water from geyser - The geyser is on but no water comes out of the hot water tap. Kindly check the pipes.",
+      "geyser se pani leak ho rha",
+      "Geyser ke pipe se paani tapak raha hai aur garam paani nahi aa raha, plumber bhej do."
+    ],
+    "keywords": [
+      "geyser leaking",
+      "geyser pipe",
+      "geyser valve",
+      "geyser water",
+      "no water from geyser",
+      "geyser leakage",
+      "gyser leak",
+      "geyser connection",
+      "hot water pipe",
+      "geyser plumber"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/plumbing/gi-pipe",
+    "title": "Water supply pipe leaking or burst",
+    "handles": "Likely: galvanised iron (GI) or other clean water supply pipes that are leaking, burst, rusted or causing low water pressure.",
+    "not_handles": [
+      {
+        "case": "Dirty water / drain pipe leaking",
+        "go_to": "mec/maintenance-electrical/plumbing/ci-pipe-repair"
+      },
+      {
+        "case": "Tap leaking",
+        "go_to": "mec/maintenance-electrical/plumbing/tap-problem"
+      },
+      {
+        "case": "Overhead water tank overflowing or empty",
+        "go_to": "mec/maintenance-electrical/plumbing/water-tank"
+      }
+    ],
+    "examples": [
+      "Water pipe burst - The water supply pipe in our washroom burst and water is spreading on the floor. Please send a plumber urgently.",
+      "Pipe leaking in wall - The water pipe inside the wall is leaking and the wall is damp. Kindly repair it.",
+      "washroom pipe leakage plz send plumber",
+      "Washroom ki paani ki pipe phat gayi hai, paani beh raha hai, jaldi plumber bhejo."
+    ],
+    "keywords": [
+      "gi pipe",
+      "water pipe",
+      "pipe leakage",
+      "pipe burst",
+      "pipe leak",
+      "supply pipe",
+      "low water pressure",
+      "pipe phat gayi",
+      "rusted pipe",
+      "pipe joint leak",
+      "pani ki pipe"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/plumbing/roof-leakage",
+    "title": "Water leaking from roof or ceiling",
+    "handles": "Water dripping or seeping from the roof or ceiling, damp patches due to rain or leakage from the floor above.",
+    "not_handles": [
+      {
+        "case": "Rain water collecting on the terrace because drains are blocked",
+        "go_to": "mec/maintenance-electrical/sewerage/terrace"
+      },
+      {
+        "case": "Plaster falling from the ceiling without water",
+        "go_to": "mec/maintenance-electrical/mason/cement-work"
+      },
+      {
+        "case": "Water coming through gaps in tiles of the washroom above",
+        "go_to": "mec/maintenance-electrical/mason/grouting-in-washroom"
+      }
+    ],
+    "examples": [
+      "Roof leakage in room - Water is dripping from the ceiling of our room whenever it rains. Please get it repaired.",
+      "Seepage from ceiling - There is a big damp patch on the ceiling and water drops are falling on my bed. Kindly check the floor above.",
+      "room me roof leak ho rha",
+      "Baarish mein room ki chhat se paani tapakta hai, please roof leakage theek karwao."
+    ],
+    "keywords": [
+      "roof leakage",
+      "roof leak",
+      "ceiling leakage",
+      "water dripping",
+      "seepage",
+      "damp ceiling",
+      "chhat se pani",
+      "rain leakage",
+      "ceiling leak",
+      "leakage from roof",
+      "water from ceiling"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/plumbing/shower",
+    "title": "Shower not working or broken",
+    "handles": "Shower heads, shower arms, mixers or diverters that are broken, leaking, blocked or give very low water flow.",
+    "not_handles": [
+      {
+        "case": "Geyser not heating water",
+        "go_to": "mec/maintenance-electrical/electricity/geyser-repair"
+      },
+      {
+        "case": "Tap leaking or broken",
+        "go_to": "mec/maintenance-electrical/plumbing/tap-problem"
+      },
+      {
+        "case": "Bathroom floor drain choked",
+        "go_to": "mec/maintenance-electrical/sewerage/washroom-blockage"
+      }
+    ],
+    "examples": [
+      "Shower not working - The shower in our washroom gives only a few drops of water. Please repair or replace it.",
+      "Shower head broken - The shower head has broken and water sprays everywhere. Kindly send a plumber.",
+      "bathroom shower kharab hai plz",
+      "Bathroom ka shower toot gaya hai aur mixer bhi leak kar raha hai, plumber bhej do please."
+    ],
+    "keywords": [
+      "shower",
+      "shower not working",
+      "shower head",
+      "shower broken",
+      "shower leak",
+      "low pressure shower",
+      "mixer",
+      "diverter",
+      "shower kharab",
+      "bathroom shower"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/plumbing/tap-problem",
+    "title": "Tap leaking, broken or no water",
+    "handles": "Taps in washrooms, rooms or corridors that leak, drip, are broken, will not close, or give no water.",
+    "not_handles": [
+      {
+        "case": "Water cooler tap broken",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-plumbing-issue/plumbing-issue"
+      },
+      {
+        "case": "Washbasin itself broken or its pipe leaking",
+        "go_to": "mec/maintenance-electrical/plumbing/washbasin"
+      },
+      {
+        "case": "Water supply pipe burst",
+        "go_to": "mec/maintenance-electrical/plumbing/gi-pipe"
+      }
+    ],
+    "examples": [
+      "Tap leaking in washroom - The tap in our washroom keeps leaking and does not close fully. Please replace it.",
+      "No water from tap - The taps on our floor are not giving any water since morning. Kindly check the supply.",
+      "washroom tap broken water wasting",
+      "Room ka tap leak ho raha hai aur poori raat paani tapakta rehta hai, plumber bhej do."
+    ],
+    "keywords": [
+      "tap",
+      "tap leaking",
+      "tap broken",
+      "tap not closing",
+      "no water in tap",
+      "nal",
+      "tap dripping",
+      "tonti",
+      "faucet",
+      "bib cock",
+      "tap kharab",
+      "tap leak",
+      "water tap"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/plumbing/urinal-pot",
+    "title": "Toilet pot or urinal broken",
+    "handles": "Toilet pots (Western or Indian) and urinals that are broken, cracked, loose, leaking at the base or missing a seat cover.",
+    "not_handles": [
+      {
+        "case": "Toilet or urinal choked",
+        "go_to": "mec/maintenance-electrical/sewerage/washroom-blockage"
+      },
+      {
+        "case": "Flush not working",
+        "go_to": "mec/maintenance-electrical/plumbing/flush-problem"
+      },
+      {
+        "case": "Toilet dirty or smelly",
+        "go_to": "aai/residential-services/any-hostel/cleanliness-housekeeping"
+      }
+    ],
+    "examples": [
+      "Toilet seat broken - The toilet seat cover in our washroom has broken. Please replace it.",
+      "Urinal pot leaking - Water leaks from the base of the urinal pot and the floor stays wet. Kindly repair it.",
+      "washroom commode tuta hai plz",
+      "Washroom ki toilet seat toot gayi hai aur neeche se paani leak ho raha hai, plumber bhejo."
+    ],
+    "keywords": [
+      "urinal",
+      "toilet pot",
+      "commode",
+      "toilet seat",
+      "seat cover",
+      "western toilet",
+      "indian toilet",
+      "wc",
+      "pot broken",
+      "urinal leaking",
+      "toilet broken",
+      "urinal pot"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/plumbing/washbasin",
+    "title": "Washbasin broken or leaking",
+    "handles": "Washbasins that are broken, cracked, loose from the wall, or leaking from the waste pipe or bottle trap below.",
+    "not_handles": [
+      {
+        "case": "Washbasin choked and not draining",
+        "go_to": "mec/maintenance-electrical/sewerage/washroom-blockage"
+      },
+      {
+        "case": "Tap on the washbasin leaking",
+        "go_to": "mec/maintenance-electrical/plumbing/tap-problem"
+      },
+      {
+        "case": "Mirror above the basin broken",
+        "go_to": "mec/maintenance-electrical/carpentry/looking-glass"
+      }
+    ],
+    "examples": [
+      "Washbasin broken - The washbasin in our washroom has cracked and is hanging loose from the wall. Please replace it.",
+      "Washbasin pipe leaking - Water leaks from the pipe under the washbasin onto the floor. Kindly send a plumber.",
+      "wash basin leak under pipe plz",
+      "Washbasin ke neeche ki pipe se paani leak ho raha hai aur basin bhi hil raha hai, theek karwao."
+    ],
+    "keywords": [
+      "washbasin",
+      "wash basin",
+      "basin",
+      "basin broken",
+      "basin leaking",
+      "basin pipe",
+      "sink",
+      "bottle trap",
+      "waste pipe",
+      "basin loose",
+      "washbasin leak"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/plumbing/water-tank",
+    "title": "Water tank overflowing or empty",
+    "handles": "Overhead or storage water tanks that overflow, run empty, have a broken float valve or lid, or cause no water supply on a floor.",
+    "not_handles": [
+      {
+        "case": "Single tap not giving water",
+        "go_to": "mec/maintenance-electrical/plumbing/tap-problem"
+      },
+      {
+        "case": "Supply pipe burst or leaking",
+        "go_to": "mec/maintenance-electrical/plumbing/gi-pipe"
+      },
+      {
+        "case": "Water cooler or RO not giving drinking water",
+        "go_to": "mec/maintenance-electrical/water-purifier-ro-system/water-purifier-ro-system"
+      }
+    ],
+    "examples": [
+      "Water tank overflowing - The overhead water tank has been overflowing for hours and water is falling from the roof. Please fix the float valve.",
+      "No water supply - The water tank is empty and there is no water in the washrooms since morning. Kindly fill it.",
+      "tanki overflow ho rhi hai",
+      "Upar ki tanki se paani bahar gir raha hai aur kabhi kabhi khaali bhi ho jaati hai, please check karo."
+    ],
+    "keywords": [
+      "water tank",
+      "tank overflow",
+      "overhead tank",
+      "tanki",
+      "no water",
+      "water supply",
+      "tank empty",
+      "float valve",
+      "ball valve",
+      "tank lid",
+      "water shortage",
+      "pani nahi aa raha"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/sewerage/ci-pipe-blockage",
+    "title": "Drain pipe choked or blocked",
+    "handles": "Cast-iron (CI) drainage or soil pipes that are choked or blocked, causing dirty water to back up or overflow from outlets.",
+    "not_handles": [
+      {
+        "case": "Drain pipe cracked or leaking (not blocked)",
+        "go_to": "mec/maintenance-electrical/plumbing/ci-pipe-repair"
+      },
+      {
+        "case": "Toilet, basin or floor drain inside washroom choked",
+        "go_to": "mec/maintenance-electrical/sewerage/washroom-blockage"
+      },
+      {
+        "case": "Outside sewer manhole overflowing",
+        "go_to": "mec/maintenance-electrical/sewerage/main-sewer-line-or-rain-drain"
+      }
+    ],
+    "examples": [
+      "Drain pipe blocked - The main drainage pipe from our washroom is choked and dirty water is coming back up. Please clear it.",
+      "CI pipe choke - Water is overflowing from the joint of the vertical drain pipe because it is blocked. Kindly send the sewer team.",
+      "drain pipe choke ho gyi plz",
+      "Drain pipe band ho gayi hai, gandha paani wapas aa raha hai, please jaldi saaf karwao."
+    ],
+    "keywords": [
+      "pipe blockage",
+      "pipe choke",
+      "drain pipe blocked",
+      "ci pipe blockage",
+      "choked pipe",
+      "soil pipe blocked",
+      "drain choke",
+      "backflow",
+      "pipe jam",
+      "drainage blocked",
+      "gandha pani wapas"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/sewerage/main-sewer-line-or-rain-drain",
+    "title": "Sewer manhole or rain drain overflowing",
+    "handles": "Main sewer lines, manholes and outdoor rain-water drains that are blocked or overflowing, causing dirty water or rain water to collect around the building or on roads.",
+    "not_handles": [
+      {
+        "case": "Washroom toilet or floor drain choked",
+        "go_to": "mec/maintenance-electrical/sewerage/washroom-blockage"
+      },
+      {
+        "case": "Rain water collecting on the terrace",
+        "go_to": "mec/maintenance-electrical/sewerage/terrace"
+      },
+      {
+        "case": "Garbage around the block needs cleaning",
+        "go_to": "aai/student-services/house-keeping/cleanliness-housekeeping"
+      }
+    ],
+    "examples": [
+      "Sewer overflowing outside block - The sewer manhole outside our block is overflowing and the area smells very bad. Please clear it.",
+      "Rain drain blocked - After rain, water collects on the road because the rain drain is choked. Kindly get it cleaned.",
+      "manhole overflow outside block plz clean",
+      "Bahar wala gutter bhar ke overflow ho raha hai, bahut badbu aa rahi hai, please saaf karwao."
+    ],
+    "keywords": [
+      "sewer",
+      "sewer line",
+      "manhole",
+      "manhole overflow",
+      "gutter",
+      "rain drain",
+      "drain blocked",
+      "nala",
+      "water logging",
+      "sewage overflow",
+      "badbu",
+      "storm drain",
+      "main sewer"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/sewerage/terrace",
+    "title": "Terrace drain blocked or water collecting",
+    "handles": "Likely: rain-water outlets and drains on the terrace or roof that are blocked, so water collects on the terrace and may seep into rooms below.",
+    "not_handles": [
+      {
+        "case": "Water dripping inside a room from the ceiling",
+        "go_to": "mec/maintenance-electrical/plumbing/roof-leakage"
+      },
+      {
+        "case": "Outdoor rain drain or sewer blocked",
+        "go_to": "mec/maintenance-electrical/sewerage/main-sewer-line-or-rain-drain"
+      },
+      {
+        "case": "Overhead water tank overflowing",
+        "go_to": "mec/maintenance-electrical/plumbing/water-tank"
+      }
+    ],
+    "examples": [
+      "Water collected on terrace - Rain water has collected on the terrace because the outlets are blocked. Please clear them before it leaks into rooms.",
+      "Terrace drain choked - The drain pipe on the roof terrace is choked with leaves and plastic. Kindly get it cleaned.",
+      "terrace pe pani bhar gaya",
+      "Chhat par baarish ka paani bhar gaya hai, drain band hai, please khulwa do."
+    ],
+    "keywords": [
+      "terrace",
+      "terrace drain",
+      "roof drain",
+      "water on terrace",
+      "terrace water logging",
+      "rain water outlet",
+      "chhat pe pani",
+      "terrace blocked",
+      "roof water",
+      "khurra"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/sewerage/washroom-blockage",
+    "title": "Toilet, basin or bathroom drain blocked",
+    "handles": "Choked toilets, urinals, washbasins, bathroom floor drains or gully traps inside washrooms where water does not drain or overflows.",
+    "not_handles": [
+      {
+        "case": "Toilet pot or urinal broken (not blocked)",
+        "go_to": "mec/maintenance-electrical/plumbing/urinal-pot"
+      },
+      {
+        "case": "Flush not working",
+        "go_to": "mec/maintenance-electrical/plumbing/flush-problem"
+      },
+      {
+        "case": "Washroom dirty or not cleaned",
+        "go_to": "aai/residential-services/any-hostel/cleanliness-housekeeping"
+      }
+    ],
+    "examples": [
+      "Washroom blocked - The toilet in our washroom is choked and water is overflowing. Please send someone urgently.",
+      "Bathroom drain blocked - Water does not drain from the bathroom floor and stands for hours after bathing. Kindly clear the drain.",
+      "toilet choke ho gya plz",
+      "Washroom ka basin aur floor drain dono band ho gaye hain, paani nikal hi nahi raha, jaldi saaf karwao."
+    ],
+    "keywords": [
+      "washroom blockage",
+      "toilet choke",
+      "toilet blocked",
+      "drain blocked",
+      "basin blocked",
+      "floor drain",
+      "jali",
+      "nali band",
+      "water not draining",
+      "choke",
+      "chocked",
+      "overflowing toilet",
+      "urinal blocked",
+      "bathroom blocked"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/sewerage/water-cooler-blockage",
+    "title": "Water cooler drain blocked or overflowing",
+    "handles": "Drinking water coolers whose drain, waste tray or outlet pipe is blocked, so water overflows and collects on the floor around the cooler.",
+    "not_handles": [
+      {
+        "case": "Water cooler tap or pipe leaking",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-plumbing-issue/plumbing-issue"
+      },
+      {
+        "case": "Water cooler not cooling",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-cooling-issue/water-cooler-drinking-water-issue"
+      },
+      {
+        "case": "Area around the water cooler dirty",
+        "go_to": "aai/residential-services/any-hostel/cleanliness-housekeeping"
+      }
+    ],
+    "examples": [
+      "Water cooler drain blocked - The drain of the water cooler on our floor is choked and water is spreading on the floor. Please clear it.",
+      "Water collecting near cooler - The waste tray of the water cooler overflows every day because its outlet is blocked. Kindly fix it.",
+      "water cooler drain choke ho gya",
+      "Water cooler ke neeche paani bhar jaata hai, nali band hai, please saaf karwa do."
+    ],
+    "keywords": [
+      "water cooler blockage",
+      "cooler drain",
+      "cooler drain blocked",
+      "water cooler overflow",
+      "cooler tray",
+      "water near cooler",
+      "cooler outlet choke",
+      "cooler jali",
+      "water cooler choke"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/tailor/tailor-work",
+    "title": "Curtain, cover or upholstery stitching",
+    "handles": "Likely: stitching and repair of curtains, mattress or pillow covers, sofa and chair upholstery, and other cloth items belonging to rooms or offices.",
+    "not_handles": [
+      {
+        "case": "University uniform request or uniform issue",
+        "go_to": "aai/uniform/uniform/uniform"
+      },
+      {
+        "case": "Clothes washing or ironing",
+        "go_to": "aai/residential-services/any-hostel/washing-ironing"
+      },
+      {
+        "case": "Curtain rod or bracket broken",
+        "go_to": "mec/maintenance-electrical/carpentry/carpentry-work-in-rooms"
+      }
+    ],
+    "examples": [
+      "Curtain torn - The curtain in our room is torn and the hooks have come off. Please get it stitched.",
+      "Sofa cover torn - The cover of the sofa in the common room is torn at the seams. Kindly send the tailor.",
+      "room curtain stitching needed plz",
+      "Room ke parde phat gaye hain aur mattress cover bhi fata hai, tailor se silai karwa do please."
+    ],
+    "keywords": [
+      "tailor",
+      "tailor work",
+      "stitching",
+      "curtain",
+      "curtain torn",
+      "parda",
+      "mattress cover",
+      "pillow cover",
+      "sofa cover",
+      "upholstery",
+      "silai",
+      "cover torn",
+      "curtain hooks"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/water-cooler-drinking-water-cooling-issue/water-cooler-drinking-water-issue",
+    "title": "Water cooler not giving cold water",
+    "handles": "Drinking water coolers that give warm or not-cold water, have stopped cooling, or are not giving drinking water.",
+    "not_handles": [
+      {
+        "case": "Water cooler not switching on / switchboard broken",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-electrical-issue/electrical-switch-board-problem"
+      },
+      {
+        "case": "Water cooler tap leaking",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-plumbing-issue/plumbing-issue"
+      },
+      {
+        "case": "RO purifier not working or bad-tasting water",
+        "go_to": "mec/maintenance-electrical/water-purifier-ro-system/water-purifier-ro-system"
+      }
+    ],
+    "examples": [
+      "Water cooler not cooling - The water cooler on our floor is giving warm water for the past week. Please repair it.",
+      "No cold drinking water - The drinking water cooler is running but the water is not cold at all. Kindly check the compressor.",
+      "water cooler ka pani garam aa rha",
+      "Floor ke water cooler se thanda paani nahi aa raha, garmi mein bahut problem hai, please theek karwao."
+    ],
+    "keywords": [
+      "water cooler",
+      "water cooler not cooling",
+      "drinking water",
+      "cold water",
+      "thanda pani nahi",
+      "warm water",
+      "cooler compressor",
+      "water cooler not working",
+      "drinking water cooler",
+      "watercooler",
+      "no cold water"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/water-cooler-drinking-water-electrical-issue/electrical-switch-board-problem",
+    "title": "Water cooler not switching on (electrical)",
+    "handles": "Electrical faults of drinking water coolers: cooler not switching on, its switchboard, socket, plug or wire broken, or no power to the cooler.",
+    "not_handles": [
+      {
+        "case": "Water cooler runs but water is not cold",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-cooling-issue/water-cooler-drinking-water-issue"
+      },
+      {
+        "case": "Shock from the water cooler body",
+        "go_to": "mec/maintenance-electrical/electricity/electric-shock"
+      },
+      {
+        "case": "Water cooler leaking",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-plumbing-issue/plumbing-issue"
+      }
+    ],
+    "examples": [
+      "Water cooler switchboard broken - The switchboard of the water cooler is broken and the cooler does not turn on. Please repair it.",
+      "Water cooler no power - The water cooler plug is burnt and there is no power to the cooler. Kindly send an electrician.",
+      "water cooler not turning on plz",
+      "Water cooler ka switch board kharab hai, cooler chalu hi nahi ho raha, electrician bhej do."
+    ],
+    "keywords": [
+      "water cooler switch",
+      "water cooler switchboard",
+      "water cooler socket",
+      "water cooler plug",
+      "water cooler not on",
+      "cooler power",
+      "water cooler wire",
+      "cooler switch board",
+      "water cooler electrical"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/water-cooler-drinking-water-plumbing-issue/plumbing-issue",
+    "title": "Water cooler leaking or tap broken",
+    "handles": "Plumbing faults of drinking water coolers: leaking cooler, broken or leaking tap/push button, inlet pipe leak, or no water flow from the taps.",
+    "not_handles": [
+      {
+        "case": "Water cooler drain or tray blocked",
+        "go_to": "mec/maintenance-electrical/sewerage/water-cooler-blockage"
+      },
+      {
+        "case": "Water not cold",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-cooling-issue/water-cooler-drinking-water-issue"
+      },
+      {
+        "case": "Air cooler (room cooler) leaking",
+        "go_to": "mec/maintenance-electrical/desert-coolor-air-cooler-plumbing/desert-cooler-air-cooler"
+      }
+    ],
+    "examples": [
+      "Water cooler tap broken - One tap of the water cooler on our floor is broken and water keeps flowing. Please replace it.",
+      "Water cooler leaking - The water cooler is leaking from the inlet pipe and the floor is always wet. Kindly send a plumber.",
+      "water cooler leak ho rha plz",
+      "Water cooler ki tonti toot gayi hai aur paani lagatar beh raha hai, plumber bhej do please."
+    ],
+    "keywords": [
+      "water cooler leak",
+      "water cooler tap",
+      "cooler tap broken",
+      "water cooler pipe",
+      "water cooler leaking",
+      "push tap",
+      "no water from cooler",
+      "water cooler plumbing",
+      "cooler tonti",
+      "water wastage cooler"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/water-purifier-ro-system/water-purifier-ro-system",
+    "title": "RO water purifier not working",
+    "handles": "RO / water purifier units that do not give water, give bad-tasting or dirty water, need filter or candle change, or are leaking.",
+    "not_handles": [
+      {
+        "case": "Water cooler not giving cold water",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-cooling-issue/water-cooler-drinking-water-issue"
+      },
+      {
+        "case": "Water cooler tap leaking",
+        "go_to": "mec/maintenance-electrical/water-cooler-drinking-water-plumbing-issue/plumbing-issue"
+      },
+      {
+        "case": "No water supply in taps from the tank",
+        "go_to": "mec/maintenance-electrical/plumbing/water-tank"
+      }
+    ],
+    "examples": [
+      "RO not working - The RO water purifier on our floor is not giving any water since yesterday. Please repair it.",
+      "Bad taste in RO water - The water from the RO purifier tastes salty and smells. Kindly change the filters.",
+      "floor ka ro kharab hai",
+      "Floor ka RO paani saaf nahi kar raha, taste kharab hai, filter change karwa do please."
+    ],
+    "keywords": [
+      "ro",
+      "r.o",
+      "ro not working",
+      "water purifier",
+      "purifier",
+      "ro filter",
+      "filter change",
+      "candle change",
+      "bad taste water",
+      "dirty water",
+      "ro leaking",
+      "aquaguard",
+      "drinking water ro",
+      "tds"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/welding/angle-frame",
+    "title": "Metal angle frame or stand repair",
+    "handles": "Likely: welding or fabrication of steel angle-iron frames and stands, such as frames for racks, water tanks, AC or cooler stands, notice boards or shelves.",
+    "not_handles": [
+      {
+        "case": "Steel almirah or metal rack broken",
+        "go_to": "mec/maintenance-electrical/gas-welder/almirah-rack-repair"
+      },
+      {
+        "case": "Water cooler stand or body broken",
+        "go_to": "mec/maintenance-electrical/gas-welder/water-cooler"
+      },
+      {
+        "case": "Iron door, window or grill broken",
+        "go_to": "mec/maintenance-electrical/welding/door-window-repair"
+      }
+    ],
+    "examples": [
+      "Angle frame broken - The iron angle frame holding the cooler outside our window is broken. Please get it welded.",
+      "Tank stand damaged - The metal angle stand of the water tank is rusted and bent. Kindly send a welder.",
+      "cooler angle frame weld needed plz",
+      "AC ka loha wala angle frame toot gaya hai, welding karwa do please."
+    ],
+    "keywords": [
+      "angle frame",
+      "angle iron",
+      "iron frame",
+      "metal frame",
+      "stand welding",
+      "cooler stand",
+      "ac stand",
+      "tank stand",
+      "welding",
+      "welder",
+      "fabrication",
+      "loha frame"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/welding/door-window-repair",
+    "title": "Iron door, window or grill welding",
+    "handles": "Metal (iron/steel) doors, window frames, grills, mesh doors and their hinges or latches that are broken, bent or detached and need welding.",
+    "not_handles": [
+      {
+        "case": "Wooden door latch, lock or hinge",
+        "go_to": "mec/maintenance-electrical/carpentry/door-problem"
+      },
+      {
+        "case": "Broken glass pane in the window",
+        "go_to": "mec/maintenance-electrical/carpentry/float-glass"
+      },
+      {
+        "case": "Main steel gate of the block",
+        "go_to": "mec/maintenance-electrical/welding/main-m-s-gate-welding"
+      }
+    ],
+    "examples": [
+      "Window grill broken - The iron grill of our room window has come loose from the wall. Please get it welded.",
+      "Iron door hinge broken - The hinge of the iron mesh door on the balcony is broken. Kindly send a welder.",
+      "window grill weld needed plz fix",
+      "Khidki ki loha jaali toot gayi hai aur darwaze ka hinge bhi nikal gaya hai, welder bhej do."
+    ],
+    "keywords": [
+      "window grill",
+      "grill broken",
+      "iron door",
+      "metal door",
+      "steel door",
+      "mesh door",
+      "jaali door",
+      "window frame",
+      "door hinge welding",
+      "welding",
+      "welder",
+      "khidki grill"
+    ]
+  },
+  {
+    "topic_id": "mec/maintenance-electrical/welding/main-m-s-gate-welding",
+    "title": "Main steel gate broken",
+    "handles": "The main mild-steel (MS) gate of a block or building whose hinge, latch, wheel or frame is broken, sagging or not closing, needing welding.",
+    "not_handles": [
+      {
+        "case": "Room or washroom door",
+        "go_to": "mec/maintenance-electrical/carpentry/door-problem"
+      },
+      {
+        "case": "Iron window grill or mesh door",
+        "go_to": "mec/maintenance-electrical/welding/door-window-repair"
+      },
+      {
+        "case": "Gate security or guard issue",
+        "go_to": "aai/security-and-safety/any-sector/any-other-issue"
+      }
+    ],
+    "examples": [
+      "Main gate broken - The main steel gate of our block is not closing because its hinge is broken. Please get it welded.",
+      "Gate wheel broken - The sliding main gate wheel has broken and the gate drags on the ground. Kindly repair it.",
+      "block main gate tuta hai",
+      "Block ka main gate ka kunda toot gaya hai, gate band nahi hota, welding karwa do please."
+    ],
+    "keywords": [
+      "main gate",
+      "ms gate",
+      "m.s gate",
+      "steel gate",
+      "iron gate",
+      "gate broken",
+      "gate hinge",
+      "gate latch",
+      "sliding gate",
+      "gate welding",
+      "gate not closing",
+      "welder"
+    ]
+  }
+]

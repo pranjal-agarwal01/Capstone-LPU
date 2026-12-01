@@ -1,0 +1,365 @@
+{
+  "registers": 1,
+  "period": [
+    "2023-09-14",
+    "2026-07-27"
+  ],
+  "all": {
+    "requests": 32,
+    "paths": {
+      "first_desk": 26,
+      "forwarded": 4,
+      "handed_off": 2
+    },
+    "left_first_desk_share": 0.188,
+    "days_to_close": {
+      "first_desk": {
+        "n": 26,
+        "mean": 1.81,
+        "median": 1.0,
+        "max": 10
+      },
+      "left_first_desk": {
+        "n": 6,
+        "mean": 3.83,
+        "median": 2.0,
+        "max": 14
+      },
+      "forwarded": {
+        "n": 4,
+        "mean": 5.25,
+        "median": 3.0,
+        "max": 14
+      }
+    },
+    "forwarded_timing": {
+      "days_before_first_forward": {
+        "n": 4,
+        "mean": 1.25,
+        "median": 1.0,
+        "max": 3
+      },
+      "days_from_first_forward_to_close": {
+        "n": 4,
+        "mean": 4.0,
+        "median": 2.0,
+        "max": 11
+      }
+    },
+    "information_requests": {
+      "n": 4,
+      "mean": 3.75,
+      "median": 2.5,
+      "max": 10
+    },
+    "short_descriptions": 13
+  },
+  "non_maintenance": {
+    "requests": 14,
+    "paths": {
+      "first_desk": 8,
+      "forwarded": 4,
+      "handed_off": 2
+    },
+    "left_first_desk_share": 0.429,
+    "days_to_close": {
+      "first_desk": {
+        "n": 8,
+        "mean": 2.62,
+        "median": 1.0,
+        "max": 10
+      },
+      "left_first_desk": {
+        "n": 6,
+        "mean": 3.83,
+        "median": 2.0,
+        "max": 14
+      },
+      "forwarded": {
+        "n": 4,
+        "mean": 5.25,
+        "median": 3.0,
+        "max": 14
+      }
+    },
+    "forwarded_timing": {
+      "days_before_first_forward": {
+        "n": 4,
+        "mean": 1.25,
+        "median": 1.0,
+        "max": 3
+      },
+      "days_from_first_forward_to_close": {
+        "n": 4,
+        "mean": 4.0,
+        "median": 2.0,
+        "max": 11
+      }
+    },
+    "information_requests": {
+      "n": 4,
+      "mean": 3.75,
+      "median": 2.5,
+      "max": 10
+    },
+    "short_descriptions": 2
+  },
+  "requests": [
+    {
+      "month": "2023-09",
+      "group": "Maintenance",
+      "sub_category": "Electricity",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 1
+    },
+    {
+      "month": "2023-09",
+      "group": "Maintenance",
+      "sub_category": "Electricity",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 1
+    },
+    {
+      "month": "2023-10",
+      "group": "Hostel & Residential",
+      "sub_category": "Cleanliness/Housekeeping",
+      "maintenance": false,
+      "path": "first_desk",
+      "days_to_close": 0
+    },
+    {
+      "month": "2023-12",
+      "group": "Maintenance",
+      "sub_category": "Plumbing",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 1
+    },
+    {
+      "month": "2023-12",
+      "group": "Maintenance",
+      "sub_category": "Sewerage",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 2
+    },
+    {
+      "month": "2023-12",
+      "group": "Maintenance",
+      "sub_category": "Plumbing",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 2
+    },
+    {
+      "month": "2024-01",
+      "group": "Academics",
+      "sub_category": "Academic Calendars",
+      "maintenance": false,
+      "path": "first_desk",
+      "days_to_close": 10
+    },
+    {
+      "month": "2024-01",
+      "group": "Maintenance",
+      "sub_category": "Electricity",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 3
+    },
+    {
+      "month": "2024-03",
+      "group": "Maintenance",
+      "sub_category": "Plumbing",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 2
+    },
+    {
+      "month": "2024-05",
+      "group": "Maintenance",
+      "sub_category": "Plumbing",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 0
+    },
+    {
+      "month": "2024-05",
+      "group": "Maintenance",
+      "sub_category": "Electricity",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 1
+    },
+    {
+      "month": "2024-06",
+      "group": "Finance (Fees)",
+      "sub_category": "Academic Fee Schedule and Guidelines",
+      "maintenance": false,
+      "path": "first_desk",
+      "days_to_close": 4
+    },
+    {
+      "month": "2024-08",
+      "group": "Hostel & Residential",
+      "sub_category": "Cleanliness/Housekeeping",
+      "maintenance": false,
+      "path": "first_desk",
+      "days_to_close": 1
+    },
+    {
+      "month": "2024-10",
+      "group": "Maintenance",
+      "sub_category": "Desert Cooler/Air Cooler (Electrical)",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 1
+    },
+    {
+      "month": "2024-10",
+      "group": "Maintenance",
+      "sub_category": "Plumbing",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 2
+    },
+    {
+      "month": "2024-11",
+      "group": "Examination",
+      "sub_category": "Issues related to invigilation/proctoring",
+      "maintenance": false,
+      "path": "handed_off",
+      "days_to_close": 2
+    },
+    {
+      "month": "2025-05",
+      "group": "Finance (Fees)",
+      "sub_category": "Academic Fee not updated",
+      "maintenance": false,
+      "path": "first_desk",
+      "days_to_close": 4
+    },
+    {
+      "month": "2025-08",
+      "group": "Hostel & Residential",
+      "sub_category": "Any other issue",
+      "maintenance": false,
+      "path": "forwarded",
+      "days_to_close": 1
+    },
+    {
+      "month": "2025-08",
+      "group": "Maintenance",
+      "sub_category": "Electricity",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 1
+    },
+    {
+      "month": "2025-08",
+      "group": "Hostel & Residential",
+      "sub_category": "Cleanliness/Housekeeping",
+      "maintenance": false,
+      "path": "handed_off",
+      "days_to_close": 0
+    },
+    {
+      "month": "2025-08",
+      "group": "Maintenance",
+      "sub_category": "Electricity",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 2
+    },
+    {
+      "month": "2025-09",
+      "group": "Maintenance",
+      "sub_category": "Plumbing",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 1
+    },
+    {
+      "month": "2025-09",
+      "group": "Hostel & Residential",
+      "sub_category": "Any other issue",
+      "maintenance": false,
+      "path": "first_desk",
+      "days_to_close": 1
+    },
+    {
+      "month": "2025-10",
+      "group": "Maintenance",
+      "sub_category": "Carpentry.",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 1
+    },
+    {
+      "month": "2025-11",
+      "group": "Maintenance",
+      "sub_category": "Carpentry.",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 1
+    },
+    {
+      "month": "2025-11",
+      "group": "Maintenance",
+      "sub_category": "Electricity",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 3
+    },
+    {
+      "month": "2025-12",
+      "group": "Hostel & Residential",
+      "sub_category": "Any other issue",
+      "maintenance": false,
+      "path": "first_desk",
+      "days_to_close": 1
+    },
+    {
+      "month": "2026-01",
+      "group": "Academics",
+      "sub_category": "School of Computer Science and Engineering",
+      "maintenance": false,
+      "path": "forwarded",
+      "days_to_close": 2
+    },
+    {
+      "month": "2026-01",
+      "group": "Maintenance",
+      "sub_category": "Plumbing",
+      "maintenance": true,
+      "path": "first_desk",
+      "days_to_close": 1
+    },
+    {
+      "month": "2026-02",
+      "group": "Hostel & Residential",
+      "sub_category": "Residential Services",
+      "maintenance": false,
+      "path": "first_desk",
+      "days_to_close": 0
+    },
+    {
+      "month": "2026-07",
+      "group": "Examination",
+      "sub_category": "MOOCs / Hackthon",
+      "maintenance": false,
+      "path": "forwarded",
+      "days_to_close": 14
+    },
+    {
+      "month": "2026-07",
+      "group": "Academics",
+      "sub_category": "Elective Polling",
+      "maintenance": false,
+      "path": "forwarded",
+      "days_to_close": 4
+    }
+  ]
+}

@@ -1,0 +1,3807 @@
+{
+ "forward_cost": {
+  "all": {
+   "first_desk": {
+    "n": 26,
+    "mean": 1.81,
+    "median": 1.0,
+    "max": 10
+   },
+   "left_first_desk": {
+    "n": 6,
+    "mean": 3.83,
+    "median": 2.0,
+    "max": 14
+   },
+   "forwarded": {
+    "n": 4,
+    "mean": 5.25,
+    "median": 3.0,
+    "max": 14
+   },
+   "extra_days_per_forward": 3.44,
+   "share_left_first_desk": 0.188
+  },
+  "non_maintenance": {
+   "first_desk": {
+    "n": 8,
+    "mean": 2.62,
+    "median": 1.0,
+    "max": 10
+   },
+   "left_first_desk": {
+    "n": 6,
+    "mean": 3.83,
+    "median": 2.0,
+    "max": 14
+   },
+   "forwarded": {
+    "n": 4,
+    "mean": 5.25,
+    "median": 3.0,
+    "max": 14
+   },
+   "extra_days_per_forward": 2.63,
+   "share_left_first_desk": 0.429
+  }
+ },
+ "register_moves": [
+  {
+   "filed_as": "Elective Polling",
+   "filed_master": "Academics",
+   "resolved_master": "Academics",
+   "resolved_as": "Elective Polling",
+   "forwarded": true,
+   "days_to_close": 4,
+   "misrouted": false
+  },
+  {
+   "filed_as": "MOOCs / Hackthon",
+   "filed_master": "Academics",
+   "resolved_master": "Academics",
+   "resolved_as": "MOOCs / Hackthon",
+   "forwarded": true,
+   "days_to_close": 14,
+   "misrouted": false
+  },
+  {
+   "filed_as": "School of Computer Science and Engineering",
+   "filed_master": "(old option)",
+   "resolved_master": "(no route fits)",
+   "resolved_as": "",
+   "forwarded": true,
+   "days_to_close": 2,
+   "misrouted": false
+  },
+  {
+   "filed_as": "Cleanliness/Housekeeping",
+   "filed_master": "Residential Services",
+   "resolved_master": "Residential Services",
+   "resolved_as": "Cleanliness/Housekeeping",
+   "forwarded": false,
+   "days_to_close": 0,
+   "misrouted": false
+  },
+  {
+   "filed_as": "Any other issue",
+   "filed_master": "Residential Services",
+   "resolved_master": "Residential Services",
+   "resolved_as": "Hostel Allotment",
+   "forwarded": true,
+   "days_to_close": 1,
+   "misrouted": true
+  },
+  {
+   "filed_as": "Issues related to invigilation/proctoring",
+   "filed_master": "Examination",
+   "resolved_master": "Examination",
+   "resolved_as": "Issues related to invigilation/proctoring",
+   "forwarded": false,
+   "days_to_close": 2,
+   "misrouted": false
+  }
+ ],
+ "name_collisions": [
+  {
+   "name": "Behaviour of Staff",
+   "routes": 66,
+   "masters": [
+    "Academics",
+    "Administrative Office(Students)",
+    "Admissions",
+    "Examination",
+    "Fee and Accounts",
+    "IT-Network/Internet/Wi-fi/UMS",
+    "Library",
+    "PEP (Centre for Professional Enhancement)",
+    "Ph.D - Centre for Research Degree Programmes",
+    "Ph.D - Research Degree Evaluation Cell",
+    "Placements (Career Services)",
+    "Records and Certificates",
+    "Residential Services",
+    "Security and Safety",
+    "Student Relationship (DSR)",
+    "Student Services",
+    "Student Welfare (DSW)"
+   ],
+   "desks": 5
+  },
+  {
+   "name": "Any other issue",
+   "routes": 28,
+   "masters": [
+    "Admissions",
+    "Residential Services",
+    "Security and Safety",
+    "Student Services"
+   ],
+   "desks": 25
+  },
+  {
+   "name": "Cleanliness/Housekeeping",
+   "routes": 22,
+   "masters": [
+    "Residential Services",
+    "Student Services"
+   ],
+   "desks": 22
+  },
+  {
+   "name": "Mess",
+   "routes": 22,
+   "masters": [
+    "Residential Services",
+    "Student Services"
+   ],
+   "desks": 22
+  },
+  {
+   "name": "Certificates",
+   "routes": 2,
+   "masters": [
+    "PEP (Centre for Professional Enhancement)",
+    "Ph.D - Research Degree Evaluation Cell"
+   ],
+   "desks": 2
+  }
+ ],
+ "card_links": {
+  "total": 869,
+  "across_masters": 374,
+  "grid": [
+   {
+    "from": "Admissions",
+    "to": "Fee and Accounts",
+    "n": 13
+   },
+   {
+    "from": "Student Services",
+    "to": "Residential Services",
+    "n": 13
+   },
+   {
+    "from": "Maintenance / Electrical",
+    "to": "Residential Services",
+    "n": 12
+   },
+   {
+    "from": "Residential Services",
+    "to": "Fee and Accounts",
+    "n": 9
+   },
+   {
+    "from": "Academics",
+    "to": "Examination",
+    "n": 8
+   },
+   {
+    "from": "PEP (Centre for Professional Enhancement)",
+    "to": "Placements (Career Services)",
+    "n": 8
+   },
+   {
+    "from": "Residential Services",
+    "to": "Student Services",
+    "n": 8
+   },
+   {
+    "from": "Student Relationship (DSR)",
+    "to": "Academics",
+    "n": 8
+   },
+   {
+    "from": "Examination",
+    "to": "Academics",
+    "n": 7
+   },
+   {
+    "from": "Fee and Accounts",
+    "to": "Residential Services",
+    "n": 7
+   },
+   {
+    "from": "PEP (Centre for Professional Enhancement)",
+    "to": "Academics",
+    "n": 7
+   },
+   {
+    "from": "Ph.D - Centre for Research Degree Programmes",
+    "to": "Ph.D - Research Degree Evaluation Cell",
+    "n": 7
+   },
+   {
+    "from": "Residential Services",
+    "to": "Maintenance / Electrical",
+    "n": 7
+   },
+   {
+    "from": "Fee and Accounts",
+    "to": "Admissions",
+    "n": 6
+   },
+   {
+    "from": "Ph.D - Research Degree Evaluation Cell",
+    "to": "Ph.D - Centre for Research Degree Programmes",
+    "n": 6
+   },
+   {
+    "from": "Placements (Career Services)",
+    "to": "Examination",
+    "n": 6
+   },
+   {
+    "from": "Security and Safety",
+    "to": "Residential Services",
+    "n": 6
+   },
+   {
+    "from": "Student Services",
+    "to": "Fee and Accounts",
+    "n": 6
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "Security and Safety",
+    "n": 6
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "Placements (Career Services)",
+    "n": 6
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "Division of Research and Development",
+    "n": 6
+   },
+   {
+    "from": "Division of Research and Development",
+    "to": "Student Welfare (DSW)",
+    "n": 5
+   },
+   {
+    "from": "Examination",
+    "to": "Placements (Career Services)",
+    "n": 5
+   },
+   {
+    "from": "Placements (Career Services)",
+    "to": "Academics",
+    "n": 5
+   },
+   {
+    "from": "Residential Services",
+    "to": "Security and Safety",
+    "n": 5
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "Academics",
+    "n": 5
+   },
+   {
+    "from": "Academics",
+    "to": "PEP (Centre for Professional Enhancement)",
+    "n": 4
+   },
+   {
+    "from": "Academics",
+    "to": "Student Welfare (DSW)",
+    "n": 4
+   },
+   {
+    "from": "Admissions",
+    "to": "External Agency Scholarships and Credit Card Schemes",
+    "n": 4
+   },
+   {
+    "from": "External Agency Scholarships and Credit Card Schemes",
+    "to": "Fee and Accounts",
+    "n": 4
+   },
+   {
+    "from": "Placements (Career Services)",
+    "to": "PEP (Centre for Professional Enhancement)",
+    "n": 4
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "Examination",
+    "n": 4
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "Student Services",
+    "n": 4
+   },
+   {
+    "from": "Maintenance / Electrical",
+    "to": "IT-Network/Internet/Wi-fi/UMS",
+    "n": 4
+   },
+   {
+    "from": "Academics",
+    "to": "Student Relationship (DSR)",
+    "n": 3
+   },
+   {
+    "from": "Academics",
+    "to": "Placements (Career Services)",
+    "n": 3
+   },
+   {
+    "from": "Academics",
+    "to": "Fee and Accounts",
+    "n": 3
+   },
+   {
+    "from": "Admissions",
+    "to": "Records and Certificates",
+    "n": 3
+   },
+   {
+    "from": "Division of Research and Development",
+    "to": "Ph.D - Centre for Research Degree Programmes",
+    "n": 3
+   },
+   {
+    "from": "PEP (Centre for Professional Enhancement)",
+    "to": "IT-Network/Internet/Wi-fi/UMS",
+    "n": 3
+   },
+   {
+    "from": "PEP (Centre for Professional Enhancement)",
+    "to": "Student Welfare (DSW)",
+    "n": 3
+   },
+   {
+    "from": "Security and Safety",
+    "to": "Admissions",
+    "n": 3
+   },
+   {
+    "from": "Student Services",
+    "to": "Records and Certificates",
+    "n": 3
+   },
+   {
+    "from": "Academics",
+    "to": "Security and Safety",
+    "n": 2
+   },
+   {
+    "from": "Academics",
+    "to": "IT-Network/Internet/Wi-fi/UMS",
+    "n": 2
+   },
+   {
+    "from": "Academics",
+    "to": "Records and Certificates",
+    "n": 2
+   },
+   {
+    "from": "Admissions",
+    "to": "Residential Services",
+    "n": 2
+   },
+   {
+    "from": "Admissions",
+    "to": "Academics",
+    "n": 2
+   },
+   {
+    "from": "Division of Research and Development",
+    "to": "Library",
+    "n": 2
+   },
+   {
+    "from": "Examination",
+    "to": "Student Welfare (DSW)",
+    "n": 2
+   },
+   {
+    "from": "External Agency Scholarships and Credit Card Schemes",
+    "to": "Admissions",
+    "n": 2
+   },
+   {
+    "from": "Fee and Accounts",
+    "to": "Student Services",
+    "n": 2
+   },
+   {
+    "from": "Fee and Accounts",
+    "to": "External Agency Scholarships and Credit Card Schemes",
+    "n": 2
+   },
+   {
+    "from": "Fee and Accounts",
+    "to": "Maintenance / Electrical",
+    "n": 2
+   },
+   {
+    "from": "IT-Network/Internet/Wi-fi/UMS",
+    "to": "Library",
+    "n": 2
+   },
+   {
+    "from": "IT-Network/Internet/Wi-fi/UMS",
+    "to": "PEP (Centre for Professional Enhancement)",
+    "n": 2
+   },
+   {
+    "from": "IT-Network/Internet/Wi-fi/UMS",
+    "to": "Maintenance / Electrical",
+    "n": 2
+   },
+   {
+    "from": "Ph.D - Centre for Research Degree Programmes",
+    "to": "Academics",
+    "n": 2
+   },
+   {
+    "from": "Ph.D - Centre for Research Degree Programmes",
+    "to": "Fee and Accounts",
+    "n": 2
+   },
+   {
+    "from": "Ph.D - Research Degree Evaluation Cell",
+    "to": "Records and Certificates",
+    "n": 2
+   },
+   {
+    "from": "Placements (Career Services)",
+    "to": "Student Welfare (DSW)",
+    "n": 2
+   },
+   {
+    "from": "Placements (Career Services)",
+    "to": "Fee and Accounts",
+    "n": 2
+   },
+   {
+    "from": "Records and Certificates",
+    "to": "Admissions",
+    "n": 2
+   },
+   {
+    "from": "Records and Certificates",
+    "to": "Examination",
+    "n": 2
+   },
+   {
+    "from": "Records and Certificates",
+    "to": "Academics",
+    "n": 2
+   },
+   {
+    "from": "Records and Certificates",
+    "to": "IT-Network/Internet/Wi-fi/UMS",
+    "n": 2
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "Fee and Accounts",
+    "n": 2
+   },
+   {
+    "from": "Maintenance / Electrical",
+    "to": "Student Services",
+    "n": 2
+   },
+   {
+    "from": "Maintenance / Electrical",
+    "to": "Fee and Accounts",
+    "n": 2
+   },
+   {
+    "from": "Academics",
+    "to": "Administrative Office(Students)",
+    "n": 1
+   },
+   {
+    "from": "Academics",
+    "to": "Admissions",
+    "n": 1
+   },
+   {
+    "from": "Academics",
+    "to": "Library",
+    "n": 1
+   },
+   {
+    "from": "Academics",
+    "to": "Ph.D - Centre for Research Degree Programmes",
+    "n": 1
+   },
+   {
+    "from": "Academics",
+    "to": "Residential Services",
+    "n": 1
+   },
+   {
+    "from": "Administrative Office(Students)",
+    "to": "Academics",
+    "n": 1
+   },
+   {
+    "from": "Administrative Office(Students)",
+    "to": "Residential Services",
+    "n": 1
+   },
+   {
+    "from": "Administrative Office(Students)",
+    "to": "Security and Safety",
+    "n": 1
+   },
+   {
+    "from": "Admissions",
+    "to": "Administrative Office(Students)",
+    "n": 1
+   },
+   {
+    "from": "Admissions",
+    "to": "Student Services",
+    "n": 1
+   },
+   {
+    "from": "Admissions",
+    "to": "Security and Safety",
+    "n": 1
+   },
+   {
+    "from": "Division of Research and Development",
+    "to": "Academics",
+    "n": 1
+   },
+   {
+    "from": "Division of Research and Development",
+    "to": "Placements (Career Services)",
+    "n": 1
+   },
+   {
+    "from": "Examination",
+    "to": "Fee and Accounts",
+    "n": 1
+   },
+   {
+    "from": "Examination",
+    "to": "PEP (Centre for Professional Enhancement)",
+    "n": 1
+   },
+   {
+    "from": "Examination",
+    "to": "Ph.D - Research Degree Evaluation Cell",
+    "n": 1
+   },
+   {
+    "from": "Examination",
+    "to": "Ph.D - Centre for Research Degree Programmes",
+    "n": 1
+   },
+   {
+    "from": "Examination",
+    "to": "Security and Safety",
+    "n": 1
+   },
+   {
+    "from": "External Agency Scholarships and Credit Card Schemes",
+    "to": "Ph.D - Centre for Research Degree Programmes",
+    "n": 1
+   },
+   {
+    "from": "Fee and Accounts",
+    "to": "Examination",
+    "n": 1
+   },
+   {
+    "from": "Fee and Accounts",
+    "to": "Records and Certificates",
+    "n": 1
+   },
+   {
+    "from": "Fee and Accounts",
+    "to": "Student Welfare (DSW)",
+    "n": 1
+   },
+   {
+    "from": "Fee and Accounts",
+    "to": "Library",
+    "n": 1
+   },
+   {
+    "from": "Fee and Accounts",
+    "to": "Academics",
+    "n": 1
+   },
+   {
+    "from": "IT-Network/Internet/Wi-fi/UMS",
+    "to": "Residential Services",
+    "n": 1
+   },
+   {
+    "from": "IT-Network/Internet/Wi-fi/UMS",
+    "to": "Records and Certificates",
+    "n": 1
+   },
+   {
+    "from": "IT-Network/Internet/Wi-fi/UMS",
+    "to": "Student Welfare (DSW)",
+    "n": 1
+   },
+   {
+    "from": "IT-Network/Internet/Wi-fi/UMS",
+    "to": "Fee and Accounts",
+    "n": 1
+   },
+   {
+    "from": "IT-Network/Internet/Wi-fi/UMS",
+    "to": "Examination",
+    "n": 1
+   },
+   {
+    "from": "Library",
+    "to": "Fee and Accounts",
+    "n": 1
+   },
+   {
+    "from": "Library",
+    "to": "IT-Network/Internet/Wi-fi/UMS",
+    "n": 1
+   },
+   {
+    "from": "Library",
+    "to": "Security and Safety",
+    "n": 1
+   },
+   {
+    "from": "Library",
+    "to": "Maintenance / Electrical",
+    "n": 1
+   },
+   {
+    "from": "PEP (Centre for Professional Enhancement)",
+    "to": "Examination",
+    "n": 1
+   },
+   {
+    "from": "PEP (Centre for Professional Enhancement)",
+    "to": "Records and Certificates",
+    "n": 1
+   },
+   {
+    "from": "Ph.D - Centre for Research Degree Programmes",
+    "to": "External Agency Scholarships and Credit Card Schemes",
+    "n": 1
+   },
+   {
+    "from": "Ph.D - Centre for Research Degree Programmes",
+    "to": "Library",
+    "n": 1
+   },
+   {
+    "from": "Ph.D - Centre for Research Degree Programmes",
+    "to": "Division of Research and Development",
+    "n": 1
+   },
+   {
+    "from": "Ph.D - Centre for Research Degree Programmes",
+    "to": "Examination",
+    "n": 1
+   },
+   {
+    "from": "Ph.D - Research Degree Evaluation Cell",
+    "to": "Examination",
+    "n": 1
+   },
+   {
+    "from": "Placements (Career Services)",
+    "to": "Library",
+    "n": 1
+   },
+   {
+    "from": "Records and Certificates",
+    "to": "Administrative Office(Students)",
+    "n": 1
+   },
+   {
+    "from": "Records and Certificates",
+    "to": "Placements (Career Services)",
+    "n": 1
+   },
+   {
+    "from": "Residential Services",
+    "to": "Academics",
+    "n": 1
+   },
+   {
+    "from": "Residential Services",
+    "to": "Placements (Career Services)",
+    "n": 1
+   },
+   {
+    "from": "Residential Services",
+    "to": "Student Relationship (DSR)",
+    "n": 1
+   },
+   {
+    "from": "Residential Services",
+    "to": "Admissions",
+    "n": 1
+   },
+   {
+    "from": "Security and Safety",
+    "to": "Maintenance / Electrical",
+    "n": 1
+   },
+   {
+    "from": "Security and Safety",
+    "to": "IT-Network/Internet/Wi-fi/UMS",
+    "n": 1
+   },
+   {
+    "from": "Security and Safety",
+    "to": "Library",
+    "n": 1
+   },
+   {
+    "from": "Student Relationship (DSR)",
+    "to": "Residential Services",
+    "n": 1
+   },
+   {
+    "from": "Student Relationship (DSR)",
+    "to": "Library",
+    "n": 1
+   },
+   {
+    "from": "Student Relationship (DSR)",
+    "to": "Examination",
+    "n": 1
+   },
+   {
+    "from": "Student Relationship (DSR)",
+    "to": "Ph.D - Centre for Research Degree Programmes",
+    "n": 1
+   },
+   {
+    "from": "Student Relationship (DSR)",
+    "to": "Student Services",
+    "n": 1
+   },
+   {
+    "from": "Student Relationship (DSR)",
+    "to": "Security and Safety",
+    "n": 1
+   },
+   {
+    "from": "Student Relationship (DSR)",
+    "to": "PEP (Centre for Professional Enhancement)",
+    "n": 1
+   },
+   {
+    "from": "Student Relationship (DSR)",
+    "to": "Fee and Accounts",
+    "n": 1
+   },
+   {
+    "from": "Student Relationship (DSR)",
+    "to": "Admissions",
+    "n": 1
+   },
+   {
+    "from": "Student Services",
+    "to": "Security and Safety",
+    "n": 1
+   },
+   {
+    "from": "Student Services",
+    "to": "Maintenance / Electrical",
+    "n": 1
+   },
+   {
+    "from": "Student Services",
+    "to": "IT-Network/Internet/Wi-fi/UMS",
+    "n": 1
+   },
+   {
+    "from": "Student Services",
+    "to": "Academics",
+    "n": 1
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "Uniform",
+    "n": 1
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "Records and Certificates",
+    "n": 1
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "PEP (Centre for Professional Enhancement)",
+    "n": 1
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "Ph.D - Centre for Research Degree Programmes",
+    "n": 1
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "Residential Services",
+    "n": 1
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "Library",
+    "n": 1
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "IT-Network/Internet/Wi-fi/UMS",
+    "n": 1
+   },
+   {
+    "from": "Uniform",
+    "to": "Maintenance / Electrical",
+    "n": 1
+   },
+   {
+    "from": "Uniform",
+    "to": "Student Services",
+    "n": 1
+   },
+   {
+    "from": "Uniform",
+    "to": "Admissions",
+    "n": 1
+   },
+   {
+    "from": "Maintenance / Electrical",
+    "to": "Library",
+    "n": 1
+   },
+   {
+    "from": "Maintenance / Electrical",
+    "to": "Uniform",
+    "n": 1
+   },
+   {
+    "from": "Maintenance / Electrical",
+    "to": "Security and Safety",
+    "n": 1
+   }
+  ],
+  "examples": [
+   {
+    "topic": "Backlog / Summer Term Registration",
+    "master": "Academics",
+    "case": "Registering to reappear in an exam or improve grade / CA",
+    "goes_to": "Reappear/Improvement Registration with CA improvement",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Backlog / Summer Term Registration",
+    "master": "Academics",
+    "case": "Registration blocked as pending (hold on registration status)",
+    "goes_to": "Concern related to pending registration",
+    "goes_to_master": "Student Relationship (DSR)"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Academics",
+    "case": "Rude staff at an administrative office counter",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Administrative Office(Students)"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Academics",
+    "case": "Misbehaviour by an exam invigilator or examination staff",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Change of Programme",
+    "master": "Academics",
+    "case": "Newly admitted student wants a refund or programme transfer before classes start",
+    "goes_to": "Refund / Program Transfer (New Admissions)",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Change of Programme",
+    "master": "Academics",
+    "case": "Changing career pathway in placement services",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Class Makeup / Adjustment",
+    "master": "Academics",
+    "case": "Extra remedial or recoup classes for weak students",
+    "goes_to": "Recoup / Remedial Classes",
+    "goes_to_master": "Student Relationship (DSR)"
+   },
+   {
+    "topic": "Classroom Discipline",
+    "master": "Academics",
+    "case": "Physical fight between students",
+    "goes_to": "Fighting",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Classroom Discipline",
+    "master": "Academics",
+    "case": "Serious misconduct or harassment by a student",
+    "goes_to": "Misconduct",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Continuation of degree /Degree extension",
+    "master": "Academics",
+    "case": "Registering for reappear exams in pending courses",
+    "goes_to": "Reappear/Improvement Registration with CA improvement",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Continuous Assessment (CA)",
+    "master": "Academics",
+    "case": "Registering for CA improvement or reappear",
+    "goes_to": "Reappear/Improvement Registration with CA improvement",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Continuous Assessment (CA)",
+    "master": "Academics",
+    "case": "End-term or ETP result is wrong",
+    "goes_to": "Results - Theory/ETP Exams",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Continuous Assessment (CA)",
+    "master": "Academics",
+    "case": "Missed mid-term (MTE) due to a placement drive",
+    "goes_to": "Proration of MTE",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Guest Lecture / Workshop / Educational Visit",
+    "master": "Academics",
+    "case": "PEP event, workshop or mock drive schedule",
+    "goes_to": "Schedule / Venue",
+    "goes_to_master": "PEP (Centre for Professional Enhancement)"
+   },
+   {
+    "topic": "Guest Lecture / Workshop / Educational Visit",
+    "master": "Academics",
+    "case": "Cultural or university fest events",
+    "goes_to": "Event queries",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "Guest Lecture / Workshop / Educational Visit",
+    "master": "Academics",
+    "case": "Duty leave for an off-campus competition",
+    "goes_to": "Off Campus Participation - Duty Leave",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "Online Classes",
+    "master": "Academics",
+    "case": "UMS website or app not working in general",
+    "goes_to": "UMS/Software Issue/ Any Other",
+    "goes_to_master": "IT-Network/Internet/Wi-fi/UMS"
+   },
+   {
+    "topic": "Online Classes",
+    "master": "Academics",
+    "case": "Internet or Wi-Fi too slow on campus",
+    "goes_to": "Internet Access/Speed/Any Other",
+    "goes_to_master": "IT-Network/Internet/Wi-fi/UMS"
+   },
+   {
+    "topic": "Programme Complete Mark",
+    "master": "Academics",
+    "case": "Degree certificate or final transcript request",
+    "goes_to": "Certificates(S) / Degree / Academic Transcript",
+    "goes_to_master": "Records and Certificates"
+   },
+   {
+    "topic": "Programme Complete Mark",
+    "master": "Academics",
+    "case": "Refund of fee or security after completing the programme",
+    "goes_to": "Refund (for programme complete)",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Programme Complete Mark",
+    "master": "Academics",
+    "case": "Result of the last term not declared or wrong",
+    "goes_to": "Results - Theory/ETP Exams",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Scheme / Syllabus / Instruction Plan / Lab Manual / Academic Calendars",
+    "master": "Academics",
+    "case": "Books, e-resources or journals in the library",
+    "goes_to": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+    "goes_to_master": "Library"
+   },
+   {
+    "topic": "Semester Abroad/ credit Tranfer",
+    "master": "Academics",
+    "case": "Ph.D. international co-supervision or research exchange",
+    "goes_to": "International Research Exchange Programme/International Co-Supervision Programme",
+    "goes_to_master": "Ph.D - Centre for Research Degree Programmes"
+   },
+   {
+    "topic": "Semester Abroad/ credit Tranfer",
+    "master": "Academics",
+    "case": "Transcript needed for a foreign university application",
+    "goes_to": "Certificates(S) / Degree / Academic Transcript",
+    "goes_to_master": "Records and Certificates"
+   },
+   {
+    "topic": "Student Attendance",
+    "master": "Academics",
+    "case": "Duty leave for a placement drive not reflected",
+    "goes_to": "Placement Drive Duty Leaves",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Student Attendance",
+    "master": "Academics",
+    "case": "Duty leave for a university event not approved",
+    "goes_to": "Event Duty Leave & Certificates",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "Student Attendance",
+    "master": "Academics",
+    "case": "Hostel attendance or hostel leave",
+    "goes_to": "Attendance/Hostel Leaves",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Term off",
+    "master": "Academics",
+    "case": "Refund of fee for a term not attended",
+    "goes_to": "Fee Refund (Continuing Students) / Reimbursement",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Term off",
+    "master": "Academics",
+    "case": "Hostel deallocation while away",
+    "goes_to": "Deallocation of Residential/Mess/Laundry",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Time Table",
+    "master": "Academics",
+    "case": "Exam seating plan or exam date sheet",
+    "goes_to": "Seating Plan - Theory/ETP Exams",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Time Table",
+    "master": "Academics",
+    "case": "PEP class schedule",
+    "goes_to": "Classes Schedule",
+    "goes_to_master": "PEP (Centre for Professional Enhancement)"
+   },
+   {
+    "topic": "MOOCs / Hackthon",
+    "master": "Academics",
+    "case": "Duty leave for an off-campus hackathon or competition",
+    "goes_to": "Off Campus Participation - Duty Leave",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "MOOCs / Hackthon",
+    "master": "Academics",
+    "case": "Regular end-term result or grade wrong",
+    "goes_to": "Results - Theory/ETP Exams",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Values Added Courses / Cohert / Lab",
+    "master": "Academics",
+    "case": "PEP skill development course schedule",
+    "goes_to": "Classes Schedule",
+    "goes_to_master": "PEP (Centre for Professional Enhancement)"
+   },
+   {
+    "topic": "Values Added Courses / Cohert / Lab",
+    "master": "Academics",
+    "case": "PEP skill development course certificate",
+    "goes_to": "Certificates",
+    "goes_to_master": "PEP (Centre for Professional Enhancement)"
+   },
+   {
+    "topic": "(student's school)",
+    "master": "Academics",
+    "case": "Registration on hold or pending (registration status issue)",
+    "goes_to": "Concern related to pending registration",
+    "goes_to_master": "Student Relationship (DSR)"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Administrative Office(Students)",
+    "case": "Teacher's behaviour in class",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Administrative Office(Students)",
+    "case": "Hostel warden or hostel staff behaviour",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Administrative Office(Students)",
+    "case": "Security guard behaviour",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Accomodation disclosure issues",
+    "master": "Admissions",
+    "case": "Hostel room allotment for continuing students",
+    "goes_to": "Hostel Allotment",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Accomodation disclosure issues",
+    "master": "Admissions",
+    "case": "Residential fee paid but not updated",
+    "goes_to": "Residential Fee not updated",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Accomodation disclosure issues",
+    "master": "Admissions",
+    "case": "Cancelling hostel, mess or laundry",
+    "goes_to": "Deallocation of Residential/Mess/Laundry",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Admission Query",
+    "master": "Admissions",
+    "case": "Continuing student wants to change programme",
+    "goes_to": "Change of Programme",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Admissions",
+    "case": "Fee and accounts office staff behaviour",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Admissions",
+    "case": "Records and certificates office staff behaviour",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Records and Certificates"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Admissions",
+    "case": "Other administrative office staff behaviour",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Administrative Office(Students)"
+   },
+   {
+    "topic": "Faculty/Staff/Dependent Fee Waiver",
+    "master": "Admissions",
+    "case": "Fee paid but not updated in account",
+    "goes_to": "Academic Fee not updated",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Financial Aid",
+    "master": "Admissions",
+    "case": "State or government scholarship verification",
+    "goes_to": "Verification and Eligibility Criteria / Process of External Agency Scholarship Schemes Of All States (Govt. / Private))",
+    "goes_to_master": "External Agency Scholarships and Credit Card Schemes"
+   },
+   {
+    "topic": "ID Card",
+    "master": "Admissions",
+    "case": "Name or details wrong in university records",
+    "goes_to": "Change in Name / Address / Contact No.",
+    "goes_to_master": "Records and Certificates"
+   },
+   {
+    "topic": "ID Card",
+    "master": "Admissions",
+    "case": "Mess QR code scanning not working",
+    "goes_to": "Mess QR Code Scanning",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Loan Issues (New Admissions)",
+    "master": "Admissions",
+    "case": "Loan letter or fee structure for continuing students",
+    "goes_to": "Fee Structure Document (Loan Letter - Continuing Students)",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Loan Issues (New Admissions)",
+    "master": "Admissions",
+    "case": "Demand letter for loan or tuition fee certificate",
+    "goes_to": "Demand Letter (for Loan) / Tuition Fee Certificates (for Tax Rebate)",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Loan Issues (New Admissions)",
+    "master": "Admissions",
+    "case": "Bihar Student Credit Card scheme",
+    "goes_to": "Bihar Students Credit Card Scheme Documents Verification and other queries",
+    "goes_to_master": "External Agency Scholarships and Credit Card Schemes"
+   },
+   {
+    "topic": "Pending Documents (New Admissions)",
+    "master": "Admissions",
+    "case": "Degree, transcript or certificate from the university",
+    "goes_to": "Certificates(S) / Degree / Academic Transcript",
+    "goes_to_master": "Records and Certificates"
+   },
+   {
+    "topic": "Pending Documents (New Admissions)",
+    "master": "Admissions",
+    "case": "Documents for an external or state scholarship",
+    "goes_to": "Scholarship Received Proof Submission by the students / Sanctioned Status",
+    "goes_to_master": "External Agency Scholarships and Credit Card Schemes"
+   },
+   {
+    "topic": "Pending Payments (New admissions)",
+    "master": "Admissions",
+    "case": "Continuing student's academic fee not updated",
+    "goes_to": "Academic Fee not updated",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Pending Payments (New admissions)",
+    "master": "Admissions",
+    "case": "Hostel or residential fee not updated",
+    "goes_to": "Residential Fee not updated",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Referral Policy (Students)",
+    "master": "Admissions",
+    "case": "Fee or refund not updated in account",
+    "goes_to": "Fee Refund (Continuing Students) / Reimbursement",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Refund / Program Transfer (New Admissions)",
+    "master": "Admissions",
+    "case": "Refund for continuing students",
+    "goes_to": "Fee Refund (Continuing Students) / Reimbursement",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Refund / Program Transfer (New Admissions)",
+    "master": "Admissions",
+    "case": "Refund after completing the programme",
+    "goes_to": "Refund (for programme complete)",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Refund / Program Transfer (New Admissions)",
+    "master": "Admissions",
+    "case": "Continuing student changing programme",
+    "goes_to": "Change of Programme",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Scholarship offered by LPU",
+    "master": "Admissions",
+    "case": "Scholarship continuation or scholarship not adjusted in academic fee",
+    "goes_to": "Academic Scholarship Related Issues",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Scholarship offered by LPU",
+    "master": "Admissions",
+    "case": "State or government scholarship",
+    "goes_to": "Verification and Eligibility Criteria / Process of External Agency Scholarship Schemes Of All States (Govt. / Private))",
+    "goes_to_master": "External Agency Scholarships and Credit Card Schemes"
+   },
+   {
+    "topic": "Scholarship offered by LPU",
+    "master": "Admissions",
+    "case": "Scholarship for hostel, mess or laundry",
+    "goes_to": "Scholarship/EDB of Residential/Mess/Laundry Issues",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Turnstile",
+    "master": "Admissions",
+    "case": "Security or gate staff behaviour",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Turnstile",
+    "master": "Admissions",
+    "case": "Hostel entry and hostel security",
+    "goes_to": "Security/Discipline",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Status of Log Request and Incentives (Book and Book Chapter)",
+    "master": "Division of Research and Development",
+    "case": "Plagiarism report or library e-resources needed for writing the book",
+    "goes_to": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+    "goes_to_master": "Library"
+   },
+   {
+    "topic": "Status of Log Request and Incentives (Conference Papers)",
+    "master": "Division of Research and Development",
+    "case": "Duty leave or reimbursement for attending an off-campus event or competition",
+    "goes_to": "Off Campus Participation - Reimbursements",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "Status of Log Request and Incentives (Conference Papers)",
+    "master": "Division of Research and Development",
+    "case": "Duty leave or reimbursement for a DSW student research project",
+    "goes_to": "Duty Leaves and reimbursement",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "Status of Log Request and Incentives (IPR)",
+    "master": "Division of Research and Development",
+    "case": "Help developing a startup or entrepreneurship idea",
+    "goes_to": "Entrepreneurship Projects",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "Status of Log Request and Incentives (IPR)",
+    "master": "Division of Research and Development",
+    "case": "Submitting a new student project idea or proposal",
+    "goes_to": "Project Idea Proposal & Processing",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "Status of Log Request and Incentives (MOU/Collaboration)",
+    "master": "Division of Research and Development",
+    "case": "Semester abroad or credit transfer to a partner university",
+    "goes_to": "Semester Abroad/ credit Tranfer",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Status of Log Request and Incentives (MOU/Collaboration)",
+    "master": "Division of Research and Development",
+    "case": "PhD international research exchange or co-supervision",
+    "goes_to": "International Research Exchange Programme/International Co-Supervision Programme",
+    "goes_to_master": "Ph.D - Centre for Research Degree Programmes"
+   },
+   {
+    "topic": "Status of Log Request and Incentives (MOU/Collaboration)",
+    "master": "Division of Research and Development",
+    "case": "Getting an internship or OJT with a company",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Status of Log Request and Incentives (Research Grant)",
+    "master": "Division of Research and Development",
+    "case": "PhD research contingency grant",
+    "goes_to": "Research Contingency Grant",
+    "goes_to_master": "Ph.D - Centre for Research Degree Programmes"
+   },
+   {
+    "topic": "Status of Log Request and Incentives (Research Grant)",
+    "master": "Division of Research and Development",
+    "case": "PhD scholarship or fellowship from a government agency",
+    "goes_to": "Ph.D Scholarship / Fellowship Offered by Govt. Agency",
+    "goes_to_master": "Ph.D - Centre for Research Degree Programmes"
+   },
+   {
+    "topic": "Status of Log Request and Incentives (Research Grant)",
+    "master": "Division of Research and Development",
+    "case": "Funds, tools or lab space for a DSW student project",
+    "goes_to": "Tools and Lab Source",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "Status of Log Request and Incentives (Research Papers in Journal)",
+    "master": "Division of Research and Development",
+    "case": "Plagiarism check or journal access from the library",
+    "goes_to": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+    "goes_to_master": "Library"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Examination",
+    "case": "Rude staff at the fee or accounts counter",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Examination",
+    "case": "Rude faculty member in class or department",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Issues related to invigilation/proctoring",
+    "master": "Examination",
+    "case": "PEP assessment test interface not working",
+    "goes_to": "Test interface issue",
+    "goes_to_master": "PEP (Centre for Professional Enhancement)"
+   },
+   {
+    "topic": "Reappear Registration / Re-evaluation / Scrutiny",
+    "master": "Examination",
+    "case": "Registering for a backlog course in the summer term (classes)",
+    "goes_to": "Backlog / Summer Term Registration",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Reappear/Improvement Registration with CA improvement",
+    "master": "Examination",
+    "case": "Regular CA marks wrong or missing during the term",
+    "goes_to": "Continuous Assessment (CA)",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Reappear/Improvement Registration with CA improvement",
+    "master": "Examination",
+    "case": "Backlog course classes in summer term",
+    "goes_to": "Backlog / Summer Term Registration",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Result- On Job Training (OJT)",
+    "master": "Examination",
+    "case": "Getting or approving an OJT/internship company",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Results - Theory/ETP Exams",
+    "master": "Examination",
+    "case": "MOOC / online course grade not transferred",
+    "goes_to": "MOOCs / Hackthon",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Results - Theory/ETP Exams",
+    "master": "Examination",
+    "case": "Internal CA or attendance marks wrong",
+    "goes_to": "Continuous Assessment (CA)",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Seating Plan - On Job Training (OJT)",
+    "master": "Examination",
+    "case": "OJT/internship cancellation",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Seating Plan - Theory/ETP Exams",
+    "master": "Examination",
+    "case": "Rescheduling an exam because of a placement drive",
+    "goes_to": "Rescheduling of ETE/ETP",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Seating Plan - Theory/ETP Exams",
+    "master": "Examination",
+    "case": "Regular class time table problem",
+    "goes_to": "Time Table",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Seating Plan/Result Community Development Project (CDP)",
+    "master": "Examination",
+    "case": "NSS activities or certificates",
+    "goes_to": "NSS",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "Seating Plan/Result- Capstone",
+    "master": "Examination",
+    "case": "Placement-related rescheduling of evaluations",
+    "goes_to": "Rescheduling of ETE/ETP",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Seating Plan/Result- Dissertation",
+    "master": "Examination",
+    "case": "PhD thesis evaluation",
+    "goes_to": "Thesis Evaluation related",
+    "goes_to_master": "Ph.D - Research Degree Evaluation Cell"
+   },
+   {
+    "topic": "Seating Plan/Result-Summer Internship",
+    "master": "Examination",
+    "case": "Getting approval or a company for summer internship/training",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Supervisor Allocation- Capstone/Dissertation",
+    "master": "Examination",
+    "case": "PhD supervisor allocation",
+    "goes_to": "Supervisor (Interaction/Allocation)",
+    "goes_to_master": "Ph.D - Centre for Research Degree Programmes"
+   },
+   {
+    "topic": "Supervisor Allocation- Capstone/Dissertation",
+    "master": "Examination",
+    "case": "Project allocation in the DSW student research/project cell",
+    "goes_to": "Project Allocation",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "UMC cases",
+    "master": "Examination",
+    "case": "Misconduct or discipline outside exams",
+    "goes_to": "Misconduct",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Bihar Students Credit Card Scheme Documents Verification and other queries",
+    "master": "External Agency Scholarships and Credit Card Schemes",
+    "case": "Bank education loan demand letter for a continuing student",
+    "goes_to": "Demand Letter (for Loan) / Tuition Fee Certificates (for Tax Rebate)",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Bihar Students Credit Card Scheme Documents Verification and other queries",
+    "master": "External Agency Scholarships and Credit Card Schemes",
+    "case": "Loan issues at the time of new admission",
+    "goes_to": "Loan Issues (New Admissions)",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Scholarship Received Proof Submission by the students / Sanctioned Status",
+    "master": "External Agency Scholarships and Credit Card Schemes",
+    "case": "LPU's own scholarship not applied to fee",
+    "goes_to": "Academic Scholarship Related Issues",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Scholarship Received Proof Submission by the students / Sanctioned Status",
+    "master": "External Agency Scholarships and Credit Card Schemes",
+    "case": "Scholarship from LPU at admission time",
+    "goes_to": "Scholarship offered by LPU",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Verification and Eligibility Criteria / Process of External Agency Scholarship Schemes Of All States (Govt. / Private))",
+    "master": "External Agency Scholarships and Credit Card Schemes",
+    "case": "LPU's own academic scholarship on fee",
+    "goes_to": "Academic Scholarship Related Issues",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Verification and Eligibility Criteria / Process of External Agency Scholarship Schemes Of All States (Govt. / Private))",
+    "master": "External Agency Scholarships and Credit Card Schemes",
+    "case": "PhD fellowship from a government agency",
+    "goes_to": "Ph.D Scholarship / Fellowship Offered by Govt. Agency",
+    "goes_to_master": "Ph.D - Centre for Research Degree Programmes"
+   },
+   {
+    "topic": "West Bengal Students Credit Card Scheme Documents Verification and other queries",
+    "master": "External Agency Scholarships and Credit Card Schemes",
+    "case": "Fee structure document for a bank loan",
+    "goes_to": "Fee Structure Document (Loan Letter - Continuing Students)",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Academic Fee not updated",
+    "master": "Fee and Accounts",
+    "case": "Payment pending for a newly admitted student",
+    "goes_to": "Pending Payments (New admissions)",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Academic Fee Schedule and Guidelines",
+    "master": "Fee and Accounts",
+    "case": "Transport/bus fee",
+    "goes_to": "Transport Fee/Charges",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Academic Scholarship Related Issues",
+    "master": "Fee and Accounts",
+    "case": "State or government (external) scholarship",
+    "goes_to": "Verification and Eligibility Criteria / Process of External Agency Scholarship Schemes Of All States (Govt. / Private))",
+    "goes_to_master": "External Agency Scholarships and Credit Card Schemes"
+   },
+   {
+    "topic": "Academic Scholarship Related Issues",
+    "master": "Fee and Accounts",
+    "case": "Scholarship promised at admission time",
+    "goes_to": "Scholarship offered by LPU",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Fee and Accounts",
+    "case": "Rude staff at the admissions office",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Fee and Accounts",
+    "case": "Rude staff in the examination office",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Demand Letter (for Loan) / Tuition Fee Certificates (for Tax Rebate)",
+    "master": "Fee and Accounts",
+    "case": "Bihar/West Bengal student credit card loan",
+    "goes_to": "Bihar Students Credit Card Scheme Documents Verification and other queries",
+    "goes_to_master": "External Agency Scholarships and Credit Card Schemes"
+   },
+   {
+    "topic": "Demand Letter (for Loan) / Tuition Fee Certificates (for Tax Rebate)",
+    "master": "Fee and Accounts",
+    "case": "Degree, transcript or other academic certificates",
+    "goes_to": "Certificates(S) / Degree / Academic Transcript",
+    "goes_to_master": "Records and Certificates"
+   },
+   {
+    "topic": "Fee Refund (Continuing Students) / Reimbursement",
+    "master": "Fee and Accounts",
+    "case": "Refund after leaving or transferring at admission time",
+    "goes_to": "Refund / Program Transfer (New Admissions)",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Fee Refund (Continuing Students) / Reimbursement",
+    "master": "Fee and Accounts",
+    "case": "Reimbursement for off-campus event participation",
+    "goes_to": "Off Campus Participation - Reimbursements",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "Fee Structure Document (Loan Letter - Continuing Students)",
+    "master": "Fee and Accounts",
+    "case": "Loan documents at the time of new admission",
+    "goes_to": "Loan Issues (New Admissions)",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Refund (for programme complete)",
+    "master": "Fee and Accounts",
+    "case": "Library no-dues needed before final clearance",
+    "goes_to": "Library Fines/Issue & Returns/NO-Dues Clearance",
+    "goes_to_master": "Library"
+   },
+   {
+    "topic": "Refund (for programme complete)",
+    "master": "Fee and Accounts",
+    "case": "Marking the programme as complete",
+    "goes_to": "Programme Complete Mark",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Fee and Accounts",
+    "case": "Rude hostel warden or hostel staff",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Fee and Accounts",
+    "case": "Rude hostel allotment office staff",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Deallocation of Residential/Mess/Laundry",
+    "master": "Fee and Accounts",
+    "case": "Changing hostel or room",
+    "goes_to": "Hostel Transfer",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Deallocation of Residential/Mess/Laundry",
+    "master": "Fee and Accounts",
+    "case": "Getting a hostel allotted",
+    "goes_to": "Hostel Allotment",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Deallocation of Residential/Mess/Laundry",
+    "master": "Fee and Accounts",
+    "case": "Bus seat de-allocation",
+    "goes_to": "Seat Allocation/ De Allocation",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Residential Electricity Charges",
+    "master": "Fee and Accounts",
+    "case": "Hostel electricity bill dispute handled by the hostel office",
+    "goes_to": "Electricity Bills Issue",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Residential Electricity Charges",
+    "master": "Fee and Accounts",
+    "case": "Room energy meter faulty",
+    "goes_to": "Energy Meter problem",
+    "goes_to_master": "Maintenance / Electrical"
+   },
+   {
+    "topic": "Residential Electricity Charges",
+    "master": "Fee and Accounts",
+    "case": "No power supply in the room",
+    "goes_to": "No Power Supply",
+    "goes_to_master": "Maintenance / Electrical"
+   },
+   {
+    "topic": "Residential Fee not updated",
+    "master": "Fee and Accounts",
+    "case": "Hostel fee issue tied to room allotment or room type",
+    "goes_to": "Residential Fee Related issues",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Residential Fee Schedule and Guidelines",
+    "master": "Fee and Accounts",
+    "case": "Hostel allotment process",
+    "goes_to": "Hostel Allotment",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Scholarship/EDB of Residential/Mess/Laundry Issues",
+    "master": "Fee and Accounts",
+    "case": "Faculty/staff dependent fee waiver",
+    "goes_to": "Faculty/Staff/Dependent Fee Waiver",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "IT-Network/Internet/Wi-fi/UMS",
+    "case": "Rude hostel staff",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "IT-Network/Internet/Wi-fi/UMS",
+    "case": "Rude library or computer centre staff",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Library"
+   },
+   {
+    "topic": "LPU Email Password",
+    "master": "IT-Network/Internet/Wi-fi/UMS",
+    "case": "PEP practice platform login problem",
+    "goes_to": "Login Credential Issue",
+    "goes_to_master": "PEP (Centre for Professional Enhancement)"
+   },
+   {
+    "topic": "LPU Email Password",
+    "master": "IT-Network/Internet/Wi-fi/UMS",
+    "case": "Change registered phone, email or address in records",
+    "goes_to": "Change in Name / Address / Contact No.",
+    "goes_to_master": "Records and Certificates"
+   },
+   {
+    "topic": "Network Cabling Rectification (Network Nodes/LAN/IP Phone/Any other)",
+    "master": "IT-Network/Internet/Wi-fi/UMS",
+    "case": "Electrical socket or switch not working",
+    "goes_to": "Switch /Socket room Problem",
+    "goes_to_master": "Maintenance / Electrical"
+   },
+   {
+    "topic": "Reliance Jio Wi-fi Setup",
+    "master": "IT-Network/Internet/Wi-fi/UMS",
+    "case": "Hostel room electrical problem",
+    "goes_to": "Switch /Socket room Problem",
+    "goes_to_master": "Maintenance / Electrical"
+   },
+   {
+    "topic": "Special Access for Academic Purposes",
+    "master": "IT-Network/Internet/Wi-fi/UMS",
+    "case": "Access to library e-resources or plagiarism software",
+    "goes_to": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+    "goes_to_master": "Library"
+   },
+   {
+    "topic": "Special Access for Academic Purposes",
+    "master": "IT-Network/Internet/Wi-fi/UMS",
+    "case": "Lab tools or resources for a student project",
+    "goes_to": "Tools and Lab Source",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "UMS Password",
+    "master": "IT-Network/Internet/Wi-fi/UMS",
+    "case": "PEP practice platform login",
+    "goes_to": "Login Credential Issue",
+    "goes_to_master": "PEP (Centre for Professional Enhancement)"
+   },
+   {
+    "topic": "UMS/Software Issue/ Any Other",
+    "master": "IT-Network/Internet/Wi-fi/UMS",
+    "case": "Fee paid but UMS shows it pending",
+    "goes_to": "Academic Fee not updated",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "UMS/Software Issue/ Any Other",
+    "master": "IT-Network/Internet/Wi-fi/UMS",
+    "case": "Result missing or wrong in UMS",
+    "goes_to": "Results - Theory/ETP Exams",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Library Fines/Issue & Returns/NO-Dues Clearance",
+    "master": "Library",
+    "case": "Fee account or refund problem not related to the library",
+    "goes_to": "Academic Fee not updated",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+    "master": "Library",
+    "case": "Wi-Fi or internet not working inside the library",
+    "goes_to": "Wi-Fi Signals/Connectivity/Any Other",
+    "goes_to_master": "IT-Network/Internet/Wi-fi/UMS"
+   },
+   {
+    "topic": "Library Timings/ Library Discipline /Baggage Counter",
+    "master": "Library",
+    "case": "Something stolen from the library",
+    "goes_to": "Theft",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Library Timings/ Library Discipline /Baggage Counter",
+    "master": "Library",
+    "case": "Fan, light or AC not working in the library",
+    "goes_to": "Fan Problem",
+    "goes_to_master": "Maintenance / Electrical"
+   },
+   {
+    "topic": "Classes Schedule",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Regular academic course timetable or clashes",
+    "goes_to": "Time Table",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "PEP Classes-Duty Leaves",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Duty leave for a placement drive or interview",
+    "goes_to": "Placement Drive Duty Leaves",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "PEP Classes-Duty Leaves",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Attendance in regular academic classes",
+    "goes_to": "Student Attendance",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Test interface issue",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "University exam seating plan or date sheet",
+    "goes_to": "Seating Plan - Theory/ETP Exams",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Test interface issue",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "General UMS website error",
+    "goes_to": "UMS/Software Issue/ Any Other",
+    "goes_to_master": "IT-Network/Internet/Wi-fi/UMS"
+   },
+   {
+    "topic": "Login Credential Issue",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "UMS password reset",
+    "goes_to": "UMS Password",
+    "goes_to_master": "IT-Network/Internet/Wi-fi/UMS"
+   },
+   {
+    "topic": "Login Credential Issue",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "LPU email password problem",
+    "goes_to": "LPU Email Password",
+    "goes_to_master": "IT-Network/Internet/Wi-fi/UMS"
+   },
+   {
+    "topic": "Certificates",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Degree, transcript or academic certificates",
+    "goes_to": "Certificates(S) / Degree / Academic Transcript",
+    "goes_to_master": "Records and Certificates"
+   },
+   {
+    "topic": "Certificates",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "MOOC or value-added course certificates",
+    "goes_to": "Values Added Courses / Cohert / Lab",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Certificates",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Certificates for cultural events",
+    "goes_to": "Events Certificates (Spectra/ One India/One World etc)",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "Classes Schedule",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Value-added courses offered by academics",
+    "goes_to": "Values Added Courses / Cohert / Lab",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Classes Schedule",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Main academic timetable",
+    "goes_to": "Time Table",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Duty Leaves",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Duty leave for a real company placement drive",
+    "goes_to": "Placement Drive Duty Leaves",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Duty Leaves",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Duty leave for DSW cultural or fest events",
+    "goes_to": "Event Duty Leave & Certificates",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "Schedule / Venue",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Registering for a real company placement drive",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Schedule / Venue",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Guest lectures or workshops arranged by your department",
+    "goes_to": "Guest Lecture / Workshop / Educational Visit",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Schedule / Venue",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Cultural or fest events run by student welfare",
+    "goes_to": "Event queries",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Behaviour of placement (Career Services) staff",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Behaviour of a regular course teacher",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Competitive Exam",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Switching your career pathway to competitive exams",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Placement/Internship",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Offer letter or joining status not updated after placement",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Placement/Internship",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Getting an OJT or internship approved",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Mittal School of Business",
+    "master": "PEP (Centre for Professional Enhancement)",
+    "case": "Applying for a company placement drive",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Any Other Ph.D Queries",
+    "master": "Ph.D - Centre for Research Degree Programmes",
+    "case": "Thesis examiner reports or viva",
+    "goes_to": "Thesis Evaluation related",
+    "goes_to_master": "Ph.D - Research Degree Evaluation Cell"
+   },
+   {
+    "topic": "Any Other Ph.D Queries",
+    "master": "Ph.D - Centre for Research Degree Programmes",
+    "case": "Final Ph.D degree certificate",
+    "goes_to": "PhD Certifcate Issuance",
+    "goes_to_master": "Ph.D - Research Degree Evaluation Cell"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Ph.D - Centre for Research Degree Programmes",
+    "case": "Behaviour of Research Degree Evaluation Cell staff",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Ph.D - Research Degree Evaluation Cell"
+   },
+   {
+    "topic": "Course Work",
+    "master": "Ph.D - Centre for Research Degree Programmes",
+    "case": "Coursework end-term practical or exam evaluation",
+    "goes_to": "ETP",
+    "goes_to_master": "Ph.D - Research Degree Evaluation Cell"
+   },
+   {
+    "topic": "International Research Exchange Programme/International Co-Supervision Programme",
+    "master": "Ph.D - Centre for Research Degree Programmes",
+    "case": "Semester abroad or credit transfer for undergraduate students",
+    "goes_to": "Semester Abroad/ credit Tranfer",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Ph.D Scholarship / Fellowship Offered by Govt. Agency",
+    "master": "Ph.D - Centre for Research Degree Programmes",
+    "case": "State government scholarship for undergraduate students",
+    "goes_to": "Verification and Eligibility Criteria / Process of External Agency Scholarship Schemes Of All States (Govt. / Private))",
+    "goes_to_master": "External Agency Scholarships and Credit Card Schemes"
+   },
+   {
+    "topic": "Ph.D Scholarship / Fellowship Offered by LPU",
+    "master": "Ph.D - Centre for Research Degree Programmes",
+    "case": "Undergraduate scholarship not applied to fee",
+    "goes_to": "Academic Scholarship Related Issues",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Ph.D Term Registration",
+    "master": "Ph.D - Centre for Research Degree Programmes",
+    "case": "Course registration for undergraduate or postgraduate classes",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Ph.D Term Registration",
+    "master": "Ph.D - Centre for Research Degree Programmes",
+    "case": "Fee paid but not updated, blocking registration",
+    "goes_to": "Academic Fee not updated",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Pre Submission/Final Thesis Submission",
+    "master": "Ph.D - Centre for Research Degree Programmes",
+    "case": "Pre-submission seminar evaluation or its result",
+    "goes_to": "Pre-submission evaluation related",
+    "goes_to_master": "Ph.D - Research Degree Evaluation Cell"
+   },
+   {
+    "topic": "Pre Submission/Final Thesis Submission",
+    "master": "Ph.D - Centre for Research Degree Programmes",
+    "case": "Examiner reports or viva after thesis submission",
+    "goes_to": "Thesis Evaluation related",
+    "goes_to_master": "Ph.D - Research Degree Evaluation Cell"
+   },
+   {
+    "topic": "Pre Submission/Final Thesis Submission",
+    "master": "Ph.D - Centre for Research Degree Programmes",
+    "case": "Plagiarism check software access",
+    "goes_to": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+    "goes_to_master": "Library"
+   },
+   {
+    "topic": "Research Contingency Grant",
+    "master": "Ph.D - Centre for Research Degree Programmes",
+    "case": "Incentive for publishing a research paper",
+    "goes_to": "Status of Log Request and Incentives (Research Papers in Journal)",
+    "goes_to_master": "Division of Research and Development"
+   },
+   {
+    "topic": "Supervisor (Interaction/Allocation)",
+    "master": "Ph.D - Centre for Research Degree Programmes",
+    "case": "Supervisor for an undergraduate capstone or dissertation",
+    "goes_to": "Supervisor Allocation- Capstone/Dissertation",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Supervisor (Interaction/Allocation)",
+    "master": "Ph.D - Centre for Research Degree Programmes",
+    "case": "Changing the thesis title or objectives",
+    "goes_to": "Title Objective Modification Seminar evaluation",
+    "goes_to_master": "Ph.D - Research Degree Evaluation Cell"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Ph.D - Research Degree Evaluation Cell",
+    "case": "Behaviour of Ph.D administration office (CRDP) staff",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Ph.D - Centre for Research Degree Programmes"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Ph.D - Research Degree Evaluation Cell",
+    "case": "Problems with your Ph.D supervisor",
+    "goes_to": "Supervisor (Interaction/Allocation)",
+    "goes_to_master": "Ph.D - Centre for Research Degree Programmes"
+   },
+   {
+    "topic": "Certificates",
+    "master": "Ph.D - Research Degree Evaluation Cell",
+    "case": "Undergraduate degree, transcript or migration certificate",
+    "goes_to": "Certificates(S) / Degree / Academic Transcript",
+    "goes_to_master": "Records and Certificates"
+   },
+   {
+    "topic": "ETP",
+    "master": "Ph.D - Research Degree Evaluation Cell",
+    "case": "Coursework classes or subject registration",
+    "goes_to": "Course Work",
+    "goes_to_master": "Ph.D - Centre for Research Degree Programmes"
+   },
+   {
+    "topic": "ETP",
+    "master": "Ph.D - Research Degree Evaluation Cell",
+    "case": "End-term practical for undergraduate courses",
+    "goes_to": "Results - Theory/ETP Exams",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "PhD Certifcate Issuance",
+    "master": "Ph.D - Research Degree Evaluation Cell",
+    "case": "Undergraduate degree or transcripts",
+    "goes_to": "Certificates(S) / Degree / Academic Transcript",
+    "goes_to_master": "Records and Certificates"
+   },
+   {
+    "topic": "Pre-submission evaluation related",
+    "master": "Ph.D - Research Degree Evaluation Cell",
+    "case": "Documents and procedure for submitting pre-submission or final thesis",
+    "goes_to": "Pre Submission/Final Thesis Submission",
+    "goes_to_master": "Ph.D - Centre for Research Degree Programmes"
+   },
+   {
+    "topic": "Thesis Evaluation related",
+    "master": "Ph.D - Research Degree Evaluation Cell",
+    "case": "How to submit the thesis and required documents",
+    "goes_to": "Pre Submission/Final Thesis Submission",
+    "goes_to_master": "Ph.D - Centre for Research Degree Programmes"
+   },
+   {
+    "topic": "Title Objective Modification Seminar evaluation",
+    "master": "Ph.D - Research Degree Evaluation Cell",
+    "case": "Changing your Ph.D supervisor",
+    "goes_to": "Supervisor (Interaction/Allocation)",
+    "goes_to_master": "Ph.D - Centre for Research Degree Programmes"
+   },
+   {
+    "topic": "(student's school)",
+    "master": "Placements (Career Services)",
+    "case": "OJT marks or result not uploaded",
+    "goes_to": "Result- On Job Training (OJT)",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "(student's school)",
+    "master": "Placements (Career Services)",
+    "case": "Practice mock drive conducted by PEP",
+    "goes_to": "Schedule / Venue",
+    "goes_to_master": "PEP (Centre for Professional Enhancement)"
+   },
+   {
+    "topic": "Placement Drive Duty Leaves",
+    "master": "Placements (Career Services)",
+    "case": "Ordinary attendance shortage or wrong attendance with no placement activity involved",
+    "goes_to": "Student Attendance",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Placement Drive Duty Leaves",
+    "master": "Placements (Career Services)",
+    "case": "Duty leave for PEP workshops, events or mock drives",
+    "goes_to": "Duty Leaves",
+    "goes_to_master": "PEP (Centre for Professional Enhancement)"
+   },
+   {
+    "topic": "Placement Drive Duty Leaves",
+    "master": "Placements (Career Services)",
+    "case": "Duty leave for cultural events or fests",
+    "goes_to": "Event Duty Leave & Certificates",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Placements (Career Services)",
+    "case": "Behaviour of a PEP trainer or PEP staff member",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "PEP (Centre for Professional Enhancement)"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Placements (Career Services)",
+    "case": "Behaviour of a teacher in regular classes",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "(student's school)",
+    "master": "Placements (Career Services)",
+    "case": "Summer internship report, viva or result marks",
+    "goes_to": "Seating Plan/Result-Summer Internship",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "(student's school)",
+    "master": "Placements (Career Services)",
+    "case": "Summer term classes to clear a backlog",
+    "goes_to": "Backlog / Summer Term Registration",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Proration of MTE",
+    "master": "Placements (Career Services)",
+    "case": "Wrong marks in a published result",
+    "goes_to": "Results - Theory/ETP Exams",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Proration of MTE",
+    "master": "Placements (Career Services)",
+    "case": "Continuous assessment marks or CA tests",
+    "goes_to": "Continuous Assessment (CA)",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Rescheduling of ETE/ETP",
+    "master": "Placements (Career Services)",
+    "case": "Finding the exam room, seat or date sheet for end-term exams",
+    "goes_to": "Seating Plan - Theory/ETP Exams",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Rescheduling of ETE/ETP",
+    "master": "Placements (Career Services)",
+    "case": "Registering to reappear in a failed course",
+    "goes_to": "Reappear Registration / Re-evaluation / Scrutiny",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "(student's school)",
+    "master": "Placements (Career Services)",
+    "case": "Changing degree programme or branch",
+    "goes_to": "Change of Programme",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "(student's school)",
+    "master": "Placements (Career Services)",
+    "case": "Academic benefit for clearing a competitive exam",
+    "goes_to": "Competitive Exam",
+    "goes_to_master": "PEP (Centre for Professional Enhancement)"
+   },
+   {
+    "topic": "(student's school)",
+    "master": "Placements (Career Services)",
+    "case": "Research or innovation project allocation through the student project cell",
+    "goes_to": "Project Allocation",
+    "goes_to_master": "Student Welfare (DSW)"
+   },
+   {
+    "topic": "(student's school)",
+    "master": "Placements (Career Services)",
+    "case": "Capstone project evaluation or result",
+    "goes_to": "Seating Plan/Result- Capstone",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "(student's school)",
+    "master": "Placements (Career Services)",
+    "case": "Semester tuition fee paid but not showing",
+    "goes_to": "Academic Fee not updated",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "(student's school)",
+    "master": "Placements (Career Services)",
+    "case": "Library fine or no-dues clearance",
+    "goes_to": "Library Fines/Issue & Returns/NO-Dues Clearance",
+    "goes_to_master": "Library"
+   },
+   {
+    "topic": "(student's school)",
+    "master": "Placements (Career Services)",
+    "case": "Refund of extra fee paid to the university",
+    "goes_to": "Fee Refund (Continuing Students) / Reimbursement",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Records and Certificates",
+    "case": "Admission office staff behaviour",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Records and Certificates",
+    "case": "Examination staff behaviour",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Records and Certificates",
+    "case": "Other administrative office staff behaviour",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Administrative Office(Students)"
+   },
+   {
+    "topic": "Certificates(S) / Degree / Academic Transcript",
+    "master": "Records and Certificates",
+    "case": "Wrong marks or grade in the result itself",
+    "goes_to": "Results - Theory/ETP Exams",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Certificates(S) / Degree / Academic Transcript",
+    "master": "Records and Certificates",
+    "case": "Programme not marked complete yet",
+    "goes_to": "Programme Complete Mark",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Change in Name / Address / Contact No.",
+    "master": "Records and Certificates",
+    "case": "Forgot UMS password or cannot log in",
+    "goes_to": "UMS Password",
+    "goes_to_master": "IT-Network/Internet/Wi-fi/UMS"
+   },
+   {
+    "topic": "Change in Name / Address / Contact No.",
+    "master": "Records and Certificates",
+    "case": "LPU email password problem",
+    "goes_to": "LPU Email Password",
+    "goes_to_master": "IT-Network/Internet/Wi-fi/UMS"
+   },
+   {
+    "topic": "Change in Name / Address / Contact No.",
+    "master": "Records and Certificates",
+    "case": "ID card printed with wrong details",
+    "goes_to": "ID Card",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "E-Sanad",
+    "master": "Records and Certificates",
+    "case": "Semester abroad credit transfer",
+    "goes_to": "Semester Abroad/ credit Tranfer",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Letter of Recommendation (LOR)",
+    "master": "Records and Certificates",
+    "case": "Internship or OJT request letter",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Any other issue",
+    "master": "Residential Services",
+    "case": "Fan, tube light, switch or socket not working in the hostel room",
+    "goes_to": "Fan Problem",
+    "goes_to_master": "Maintenance / Electrical"
+   },
+   {
+    "topic": "Any other issue",
+    "master": "Residential Services",
+    "case": "Tap leaking, flush not working or washroom blocked in the hostel",
+    "goes_to": "Tap problem",
+    "goes_to_master": "Maintenance / Electrical"
+   },
+   {
+    "topic": "Any other issue",
+    "master": "Residential Services",
+    "case": "Room door, bed, almirah or study table broken",
+    "goes_to": "Door Problem",
+    "goes_to_master": "Maintenance / Electrical"
+   },
+   {
+    "topic": "Attendance/Hostel Leaves",
+    "master": "Residential Services",
+    "case": "Class attendance marked wrong or short attendance in a course",
+    "goes_to": "Student Attendance",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Attendance/Hostel Leaves",
+    "master": "Residential Services",
+    "case": "Leave for a placement drive or sports event (duty leave)",
+    "goes_to": "Placement Drive Duty Leaves",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Residential Services",
+    "case": "Rude security guard at a campus gate or sector",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Residential Services",
+    "case": "Rude mess or laundry vendor staff",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Cleanliness/Housekeeping",
+    "master": "Residential Services",
+    "case": "Cockroaches, rats, bed bugs or mosquitoes",
+    "goes_to": "Pest Control",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Cleanliness/Housekeeping",
+    "master": "Residential Services",
+    "case": "Dirty classrooms, academic blocks or campus washrooms",
+    "goes_to": "Cleanliness/Housekeeping",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Cleanliness/Housekeeping",
+    "master": "Residential Services",
+    "case": "Washroom drain or toilet blocked",
+    "goes_to": "Washroom blockage",
+    "goes_to_master": "Maintenance / Electrical"
+   },
+   {
+    "topic": "Medical issues",
+    "master": "Residential Services",
+    "case": "Medicines not available or doctor issue at the health centre OPD",
+    "goes_to": "OPD / Hygiene / Chemist / Medicine",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Medical issues",
+    "master": "Residential Services",
+    "case": "Ambulance late or not available",
+    "goes_to": "Ambulance Services",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Medical issues",
+    "master": "Residential Services",
+    "case": "Feeling stressed or anxious and wanting to talk to a counsellor",
+    "goes_to": "Counselling and Happiness",
+    "goes_to_master": "Student Relationship (DSR)"
+   },
+   {
+    "topic": "Mess",
+    "master": "Residential Services",
+    "case": "Mess QR code not scanning or meal not recorded",
+    "goes_to": "Mess QR Code Scanning",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Mess",
+    "master": "Residential Services",
+    "case": "Opting out of mess or mess charges in the fee",
+    "goes_to": "Deallocation of Residential/Mess/Laundry",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Mess",
+    "master": "Residential Services",
+    "case": "Complaint about the mess contractor or vendor itself",
+    "goes_to": "Mess",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Security/Discipline",
+    "master": "Residential Services",
+    "case": "Something stolen from my room or bag",
+    "goes_to": "Theft",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Security/Discipline",
+    "master": "Residential Services",
+    "case": "Physical fight between students",
+    "goes_to": "Fighting",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Security/Discipline",
+    "master": "Residential Services",
+    "case": "Harassment or eve teasing",
+    "goes_to": "Eve Teasing",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Washing/Ironing",
+    "master": "Residential Services",
+    "case": "Complaint about a paid laundry vendor or laundry contractor",
+    "goes_to": "Laundry",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Washing/Ironing",
+    "master": "Residential Services",
+    "case": "Opting out of laundry or laundry charges in the fee",
+    "goes_to": "Deallocation of Residential/Mess/Laundry",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Washing/Ironing",
+    "master": "Residential Services",
+    "case": "Washing machine water pipe or tap leaking",
+    "goes_to": "Tap problem",
+    "goes_to_master": "Maintenance / Electrical"
+   },
+   {
+    "topic": "Any other issue",
+    "master": "Residential Services",
+    "case": "Leaving the hostel and stopping hostel, mess or laundry charges",
+    "goes_to": "Deallocation of Residential/Mess/Laundry",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Residential Services",
+    "case": "Rude staff at the residential fee counter of accounts",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Electricity Bills Issue",
+    "master": "Residential Services",
+    "case": "Electricity charge paid but not reflecting in the fee account",
+    "goes_to": "Residential Electricity Charges",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Electricity Bills Issue",
+    "master": "Residential Services",
+    "case": "Energy meter in the room is faulty or not working",
+    "goes_to": "Energy Meter problem",
+    "goes_to_master": "Maintenance / Electrical"
+   },
+   {
+    "topic": "Electricity Bills Issue",
+    "master": "Residential Services",
+    "case": "No power supply in the room",
+    "goes_to": "No Power Supply",
+    "goes_to_master": "Maintenance / Electrical"
+   },
+   {
+    "topic": "Hostel Allotment",
+    "master": "Residential Services",
+    "case": "Hostel fee paid but not showing",
+    "goes_to": "Residential Fee not updated",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Hostel Allotment",
+    "master": "Residential Services",
+    "case": "Accommodation details shown wrongly at the time of admission",
+    "goes_to": "Accomodation disclosure issues",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Hostel Transfer",
+    "master": "Residential Services",
+    "case": "Roommate fights or threatens me",
+    "goes_to": "Fighting",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Residential Fee Related issues",
+    "master": "Residential Services",
+    "case": "Hostel fee paid but not updated in the account",
+    "goes_to": "Residential Fee not updated",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Residential Fee Related issues",
+    "master": "Residential Services",
+    "case": "Hostel fee schedule, due dates or payment guidelines",
+    "goes_to": "Residential Fee Schedule and Guidelines",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Residential Fee Related issues",
+    "master": "Residential Services",
+    "case": "Scholarship or discount on hostel, mess or laundry fee",
+    "goes_to": "Scholarship/EDB of Residential/Mess/Laundry Issues",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Any other issue",
+    "master": "Security and Safety",
+    "case": "Security problems inside the hostel (gate, guards, outsiders)",
+    "goes_to": "Security/Discipline",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Any other issue",
+    "master": "Security and Safety",
+    "case": "Turnstile or ID entry gate not working",
+    "goes_to": "Turnstile",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Any other issue",
+    "master": "Security and Safety",
+    "case": "Street light or lights not working",
+    "goes_to": "Tube Light/Ceiling lights Problem",
+    "goes_to_master": "Maintenance / Electrical"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Security and Safety",
+    "case": "Hostel warden or hostel staff misbehaved",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Security and Safety",
+    "case": "Guard at the hostel gate not stopping outsiders",
+    "goes_to": "Security/Discipline",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Fighting",
+    "master": "Security and Safety",
+    "case": "Hostel noise or discipline problems",
+    "goes_to": "Security/Discipline",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Miscellaneous Issues",
+    "master": "Security and Safety",
+    "case": "ID card lost or needs reissue",
+    "goes_to": "ID Card",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Miscellaneous Issues",
+    "master": "Security and Safety",
+    "case": "Turnstile not accepting my ID",
+    "goes_to": "Turnstile",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Misconduct",
+    "master": "Security and Safety",
+    "case": "Noise or discipline problems inside the hostel",
+    "goes_to": "Security/Discipline",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Receiving threatening Calls/Emails",
+    "master": "Security and Safety",
+    "case": "LPU email account hacked or password problem",
+    "goes_to": "LPU Email Password",
+    "goes_to_master": "IT-Network/Internet/Wi-fi/UMS"
+   },
+   {
+    "topic": "Theft",
+    "master": "Security and Safety",
+    "case": "Bag missing from the library baggage counter",
+    "goes_to": "Library Timings/ Library Discipline /Baggage Counter",
+    "goes_to_master": "Library"
+   },
+   {
+    "topic": "Theft",
+    "master": "Security and Safety",
+    "case": "Clothes missing from the hostel laundry",
+    "goes_to": "Washing/Ironing",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Relationship (DSR)",
+    "case": "A teacher or academic department staff misbehaved",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Relationship (DSR)",
+    "case": "Hostel staff or warden misbehaved",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Additional tutoring classes",
+    "master": "Student Relationship (DSR)",
+    "case": "Regular class not held or teaching quality complaint",
+    "goes_to": "Classroom Teaching Feedback",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Additional tutoring classes",
+    "master": "Student Relationship (DSR)",
+    "case": "Make-up or adjustment of a cancelled class",
+    "goes_to": "Class Makeup / Adjustment",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Recoup / Remedial Classes",
+    "master": "Student Relationship (DSR)",
+    "case": "Attendance shortage or attendance correction",
+    "goes_to": "Student Attendance",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Recoup / Remedial Classes",
+    "master": "Student Relationship (DSR)",
+    "case": "Backlog or summer term course registration",
+    "goes_to": "Backlog / Summer Term Registration",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Self Learning Material (SLM)",
+    "master": "Student Relationship (DSR)",
+    "case": "Syllabus, lab manual or instruction plan not uploaded",
+    "goes_to": "Scheme / Syllabus / Instruction Plan / Lab Manual / Academic Calendars",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Self Learning Material (SLM)",
+    "master": "Student Relationship (DSR)",
+    "case": "Book not available in the library",
+    "goes_to": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+    "goes_to_master": "Library"
+   },
+   {
+    "topic": "Mentorship",
+    "master": "Student Relationship (DSR)",
+    "case": "Capstone or dissertation supervisor allocation",
+    "goes_to": "Supervisor Allocation- Capstone/Dissertation",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Mentorship",
+    "master": "Student Relationship (DSR)",
+    "case": "Ph.D. supervisor allocation",
+    "goes_to": "Supervisor (Interaction/Allocation)",
+    "goes_to_master": "Ph.D - Centre for Research Degree Programmes"
+   },
+   {
+    "topic": "Counselling and Happiness",
+    "master": "Student Relationship (DSR)",
+    "case": "Physical illness or need a doctor",
+    "goes_to": "OPD / Hygiene / Chemist / Medicine",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Positive Counseling Cell",
+    "master": "Student Relationship (DSR)",
+    "case": "Being threatened or harassed by someone",
+    "goes_to": "Receiving threatening Calls/Emails",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Workshop and Traning Cell",
+    "master": "Student Relationship (DSR)",
+    "case": "Professional skill or placement training (PEP)",
+    "goes_to": "Classes Schedule",
+    "goes_to_master": "PEP (Centre for Professional Enhancement)"
+   },
+   {
+    "topic": "Workshop and Traning Cell",
+    "master": "Student Relationship (DSR)",
+    "case": "Guest lectures or academic workshops of your school",
+    "goes_to": "Guest Lecture / Workshop / Educational Visit",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Concern related to pending registration",
+    "master": "Student Relationship (DSR)",
+    "case": "Registering for backlog or summer term courses",
+    "goes_to": "Backlog / Summer Term Registration",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Concern related to pending registration",
+    "master": "Student Relationship (DSR)",
+    "case": "Fee paid but not showing, blocking registration",
+    "goes_to": "Academic Fee not updated",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Concern related to pending registration",
+    "master": "Student Relationship (DSR)",
+    "case": "Documents pending for a new admission",
+    "goes_to": "Pending Documents (New Admissions)",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Services",
+    "case": "Rash driving by students on campus",
+    "goes_to": "Misconduct",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Transport Fee/Charges",
+    "master": "Student Services",
+    "case": "Hostel or mess fee problem",
+    "goes_to": "Residential Fee not updated",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Services",
+    "case": "Hostel cleaning staff not cleaning rooms",
+    "goes_to": "Cleanliness/Housekeeping",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Cleanliness/Housekeeping",
+    "master": "Student Services",
+    "case": "Hostel rooms, corridors or washrooms not cleaned",
+    "goes_to": "Cleanliness/Housekeeping",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Cleanliness/Housekeeping",
+    "master": "Student Services",
+    "case": "Washroom blocked or overflowing drain",
+    "goes_to": "Washroom blockage",
+    "goes_to_master": "Maintenance / Electrical"
+   },
+   {
+    "topic": "Pest Control",
+    "master": "Student Services",
+    "case": "Room or washroom simply not cleaned",
+    "goes_to": "Cleanliness/Housekeeping",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Pest Control",
+    "master": "Student Services",
+    "case": "Insect found in mess food",
+    "goes_to": "Mess",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Banks and ATMs",
+    "master": "Student Services",
+    "case": "University fee paid but not updated",
+    "goes_to": "Academic Fee not updated",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Banks and ATMs",
+    "master": "Student Services",
+    "case": "Education loan letter or fee structure for loan",
+    "goes_to": "Fee Structure Document (Loan Letter - Continuing Students)",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Services",
+    "case": "Hostel warden or hostel staff behaviour",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Services",
+    "case": "Food quality in the hostel mess",
+    "goes_to": "Mess",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Food Kiosk",
+    "master": "Student Services",
+    "case": "Hostel mess food",
+    "goes_to": "Mess",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Hostel Vendors (Departmental stores, Canteen, Saloons and Beauty Parlors, Others)",
+    "master": "Student Services",
+    "case": "Hostel mess food",
+    "goes_to": "Mess",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Laundry",
+    "master": "Student Services",
+    "case": "Clothes lost, late or badly washed by your hostel's laundry service",
+    "goes_to": "Washing/Ironing",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Laundry",
+    "master": "Student Services",
+    "case": "Opting out of laundry or laundry charges in the fee",
+    "goes_to": "Deallocation of Residential/Mess/Laundry",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Mess",
+    "master": "Student Services",
+    "case": "Food quality, taste or hygiene in your hostel mess",
+    "goes_to": "Mess",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Mess",
+    "master": "Student Services",
+    "case": "Mess charges or opting out of mess in the fee",
+    "goes_to": "Deallocation of Residential/Mess/Laundry",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Mess QR Code Scanning",
+    "master": "Student Services",
+    "case": "Food quality in the hostel mess",
+    "goes_to": "Mess",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Mess QR Code Scanning",
+    "master": "Student Services",
+    "case": "UMS app or login not working",
+    "goes_to": "UMS/Software Issue/ Any Other",
+    "goes_to_master": "IT-Network/Internet/Wi-fi/UMS"
+   },
+   {
+    "topic": "Ambulance Services",
+    "master": "Student Services",
+    "case": "Falling sick in the hostel and needing the warden's help",
+    "goes_to": "Medical issues",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Any other issue",
+    "master": "Student Services",
+    "case": "Attendance not adjusted after illness",
+    "goes_to": "Student Attendance",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Services",
+    "case": "Warden did not help when I was sick in hostel",
+    "goes_to": "Medical issues",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Alumni Related Query",
+    "master": "Student Services",
+    "case": "Degree, transcript or certificates after passing out",
+    "goes_to": "Certificates(S) / Degree / Academic Transcript",
+    "goes_to_master": "Records and Certificates"
+   },
+   {
+    "topic": "Alumni Related Query",
+    "master": "Student Services",
+    "case": "Letter of recommendation",
+    "goes_to": "Letter of Recommendation (LOR)",
+    "goes_to_master": "Records and Certificates"
+   },
+   {
+    "topic": "Alumni Related Query",
+    "master": "Student Services",
+    "case": "Refund after completing the programme",
+    "goes_to": "Refund (for programme complete)",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Services",
+    "case": "Records office staff for certificates",
+    "goes_to": "Behaviour of Staff",
+    "goes_to_master": "Records and Certificates"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Welfare (DSW)",
+    "case": "A fellow cadet or volunteer misbehaving, threatening or fighting",
+    "goes_to": "Misconduct",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "NCC",
+    "master": "Student Welfare (DSW)",
+    "case": "University dress code or uniform purchase not related to NCC",
+    "goes_to": "Uniform.",
+    "goes_to_master": "Uniform"
+   },
+   {
+    "topic": "NCC",
+    "master": "Student Welfare (DSW)",
+    "case": "Class attendance shortage with no NCC activity involved",
+    "goes_to": "Student Attendance",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "NSS",
+    "master": "Student Welfare (DSW)",
+    "case": "Marks, result or seating plan of the Community Development Project (CDP) course",
+    "goes_to": "Seating Plan/Result Community Development Project (CDP)",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Welfare (DSW)",
+    "case": "Another student harassing or threatening you at a cultural event",
+    "goes_to": "Misconduct",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Events Certificates (Spectra/ One India/One World etc)",
+    "master": "Student Welfare (DSW)",
+    "case": "Degree, transcript or other academic certificate",
+    "goes_to": "Certificates(S) / Degree / Academic Transcript",
+    "goes_to_master": "Records and Certificates"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Welfare (DSW)",
+    "case": "Fight or misconduct by other players on the ground",
+    "goes_to": "Fighting",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Welfare (DSW)",
+    "case": "Rude staff at the bowling alley or shooting range run by a vendor",
+    "goes_to": "Amusements Shops – Q Lounge ,Bowling Ally, Shooting Range",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Duty Leave facility",
+    "master": "Student Welfare (DSW)",
+    "case": "Duty leave for attending a placement drive",
+    "goes_to": "Placement Drive Duty Leaves",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Duty Leave facility",
+    "master": "Student Welfare (DSW)",
+    "case": "Attendance marked wrong in a regular class with no sports event involved",
+    "goes_to": "Student Attendance",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Equipment Facility",
+    "master": "Student Welfare (DSW)",
+    "case": "Bowling alley or shooting range run by a vendor",
+    "goes_to": "Amusements Shops – Q Lounge ,Bowling Ally, Shooting Range",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Play Ground Facility (In Campus)",
+    "master": "Student Welfare (DSW)",
+    "case": "Bowling alley, shooting range or other paid amusement facility",
+    "goes_to": "Amusements Shops – Q Lounge ,Bowling Ally, Shooting Range",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Play Ground Facility (In Campus)",
+    "master": "Student Welfare (DSW)",
+    "case": "Garbage or cleanliness of a general campus area",
+    "goes_to": "Cleanliness/Housekeeping",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Sports certificates and Medals",
+    "master": "Student Welfare (DSW)",
+    "case": "Scholarship or fee concession not applied in fee account",
+    "goes_to": "Academic Scholarship Related Issues",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Entrepreneurship Projects",
+    "master": "Student Welfare (DSW)",
+    "case": "Patent or IPR filing and its incentive",
+    "goes_to": "Status of Log Request and Incentives (IPR)",
+    "goes_to_master": "Division of Research and Development"
+   },
+   {
+    "topic": "Entrepreneurship Projects",
+    "master": "Student Welfare (DSW)",
+    "case": "Live project with a company arranged through placements",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Welfare (DSW)",
+    "case": "An office-bearer or member of a society harassing you",
+    "goes_to": "Misconduct",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Student Employment (Continuing)",
+    "master": "Student Welfare (DSW)",
+    "case": "Job offer or registration for a company placement drive",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Student Employment (Continuing)",
+    "master": "Student Welfare (DSW)",
+    "case": "Internship or on-job training (OJT) request",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Off Campus Participation - Duty Leave",
+    "master": "Student Welfare (DSW)",
+    "case": "Duty leave for attending a placement drive",
+    "goes_to": "Placement Drive Duty Leaves",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Off Campus Participation - Reimbursements",
+    "master": "Student Welfare (DSW)",
+    "case": "Refund or reimbursement of tuition or academic fee",
+    "goes_to": "Fee Refund (Continuing Students) / Reimbursement",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Off Campus Participation - Reimbursements",
+    "master": "Student Welfare (DSW)",
+    "case": "Incentive for presenting a paper at a conference",
+    "goes_to": "Status of Log Request and Incentives (Conference Papers)",
+    "goes_to_master": "Division of Research and Development"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Welfare (DSW)",
+    "case": "Security guard or crowd problem at an event",
+    "goes_to": "Miscellaneous Issues",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Event Duty Leave & Certificates",
+    "master": "Student Welfare (DSW)",
+    "case": "Attendance marked wrong in a regular class with no event involved",
+    "goes_to": "Student Attendance",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Event queries",
+    "master": "Student Welfare (DSW)",
+    "case": "Schedule or venue of a PEP workshop or mock placement drive",
+    "goes_to": "Schedule / Venue",
+    "goes_to_master": "PEP (Centre for Professional Enhancement)"
+   },
+   {
+    "topic": "Event queries",
+    "master": "Student Welfare (DSW)",
+    "case": "Guest lecture, workshop or educational visit arranged by your school",
+    "goes_to": "Guest Lecture / Workshop / Educational Visit",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Welfare (DSW)",
+    "case": "Capstone or dissertation supervisor issue",
+    "goes_to": "Supervisor Allocation- Capstone/Dissertation",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Behaviour of Staff",
+    "master": "Student Welfare (DSW)",
+    "case": "A project teammate threatening or harassing you",
+    "goes_to": "Misconduct",
+    "goes_to_master": "Security and Safety"
+   },
+   {
+    "topic": "Duty Leaves and reimbursement",
+    "master": "Student Welfare (DSW)",
+    "case": "Incentive for publishing a research paper in a journal",
+    "goes_to": "Status of Log Request and Incentives (Research Papers in Journal)",
+    "goes_to_master": "Division of Research and Development"
+   },
+   {
+    "topic": "Duty Leaves and reimbursement",
+    "master": "Student Welfare (DSW)",
+    "case": "Attendance marked wrong in a regular class with no project work involved",
+    "goes_to": "Student Attendance",
+    "goes_to_master": "Academics"
+   },
+   {
+    "topic": "General Queries",
+    "master": "Student Welfare (DSW)",
+    "case": "Incentive or status for a journal paper, patent or grant (Division of Research and Development)",
+    "goes_to": "Status of Log Request and Incentives (Research Papers in Journal)",
+    "goes_to_master": "Division of Research and Development"
+   },
+   {
+    "topic": "General Queries",
+    "master": "Student Welfare (DSW)",
+    "case": "Supervisor for capstone or dissertation",
+    "goes_to": "Supervisor Allocation- Capstone/Dissertation",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Project Allocation",
+    "master": "Student Welfare (DSW)",
+    "case": "Capstone or dissertation supervisor allocation",
+    "goes_to": "Supervisor Allocation- Capstone/Dissertation",
+    "goes_to_master": "Examination"
+   },
+   {
+    "topic": "Project Allocation",
+    "master": "Student Welfare (DSW)",
+    "case": "Live project with a company through placements",
+    "goes_to": "(student's school)",
+    "goes_to_master": "Placements (Career Services)"
+   },
+   {
+    "topic": "Project Allocation",
+    "master": "Student Welfare (DSW)",
+    "case": "Ph.D supervisor allocation",
+    "goes_to": "Supervisor (Interaction/Allocation)",
+    "goes_to_master": "Ph.D - Centre for Research Degree Programmes"
+   },
+   {
+    "topic": "Project Idea Proposal & Processing",
+    "master": "Student Welfare (DSW)",
+    "case": "Filing a patent or IPR incentive",
+    "goes_to": "Status of Log Request and Incentives (IPR)",
+    "goes_to_master": "Division of Research and Development"
+   },
+   {
+    "topic": "Project Idea Proposal & Processing",
+    "master": "Student Welfare (DSW)",
+    "case": "Research grant through the Division of Research and Development",
+    "goes_to": "Status of Log Request and Incentives (Research Grant)",
+    "goes_to_master": "Division of Research and Development"
+   },
+   {
+    "topic": "Space Allocation",
+    "master": "Student Welfare (DSW)",
+    "case": "Hostel room allotment",
+    "goes_to": "Hostel Allotment",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Tools and Lab Source",
+    "master": "Student Welfare (DSW)",
+    "case": "Library books, e-resources or plagiarism software",
+    "goes_to": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+    "goes_to_master": "Library"
+   },
+   {
+    "topic": "Tools and Lab Source",
+    "master": "Student Welfare (DSW)",
+    "case": "Special internet or software access for academic work",
+    "goes_to": "Special Access for Academic Purposes",
+    "goes_to_master": "IT-Network/Internet/Wi-fi/UMS"
+   },
+   {
+    "topic": "Uniform.",
+    "master": "Uniform",
+    "case": "Stitching or alteration by the campus tailor",
+    "goes_to": "Tailor work",
+    "goes_to_master": "Maintenance / Electrical"
+   },
+   {
+    "topic": "Uniform.",
+    "master": "Uniform",
+    "case": "Laundry or washing of clothes",
+    "goes_to": "Laundry",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Uniform.",
+    "master": "Uniform",
+    "case": "Student ID card",
+    "goes_to": "ID Card",
+    "goes_to_master": "Admissions"
+   },
+   {
+    "topic": "Bed Repair",
+    "master": "Maintenance / Electrical",
+    "case": "Bed bugs or insects in the bed",
+    "goes_to": "Pest Control",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Bed Repair",
+    "master": "Maintenance / Electrical",
+    "case": "Room not cleaned or dirty bedding area",
+    "goes_to": "Cleanliness/Housekeeping",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Computer /office table",
+    "master": "Maintenance / Electrical",
+    "case": "LAN point or network cable at the desk not working",
+    "goes_to": "Network Cabling Rectification (Network Nodes/LAN/IP Phone/Any other)",
+    "goes_to_master": "IT-Network/Internet/Wi-fi/UMS"
+   },
+   {
+    "topic": "Float glass",
+    "master": "Maintenance / Electrical",
+    "case": "Broken glass pieces lying around that need sweeping up",
+    "goes_to": "Cleanliness/Housekeeping",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Electrical Shaft",
+    "master": "Maintenance / Electrical",
+    "case": "Garbage dumped in corridor or shaft area needs cleaning",
+    "goes_to": "Cleanliness/Housekeeping",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Hot Case",
+    "master": "Maintenance / Electrical",
+    "case": "Complaint about mess food or service",
+    "goes_to": "Mess",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "No Power Supply",
+    "master": "Maintenance / Electrical",
+    "case": "Electricity bill or prepaid recharge amount issue",
+    "goes_to": "Residential Electricity Charges",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Printer Machine",
+    "master": "Maintenance / Electrical",
+    "case": "Printer not connecting to the network/LAN",
+    "goes_to": "Network Cabling Rectification (Network Nodes/LAN/IP Phone/Any other)",
+    "goes_to_master": "IT-Network/Internet/Wi-fi/UMS"
+   },
+   {
+    "topic": "Printer Machine",
+    "master": "Maintenance / Electrical",
+    "case": "Need printing or photocopy service for documents",
+    "goes_to": "Library Resources(Books/Newspapers/Journals/Magazines/e-resources/Computer center/Plagiarism Detection Software)",
+    "goes_to_master": "Library"
+   },
+   {
+    "topic": "Switch /Socket room Problem",
+    "master": "Maintenance / Electrical",
+    "case": "LAN / network port not working",
+    "goes_to": "Network Cabling Rectification (Network Nodes/LAN/IP Phone/Any other)",
+    "goes_to_master": "IT-Network/Internet/Wi-fi/UMS"
+   },
+   {
+    "topic": "Energy Meter problem",
+    "master": "Maintenance / Electrical",
+    "case": "Dispute about electricity charges or bill amount",
+    "goes_to": "Residential Electricity Charges",
+    "goes_to_master": "Fee and Accounts"
+   },
+   {
+    "topic": "Energy Meter problem",
+    "master": "Maintenance / Electrical",
+    "case": "Electricity bill issue raised with hostel allotment office",
+    "goes_to": "Electricity Bills Issue",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Grouting in washroom",
+    "master": "Maintenance / Electrical",
+    "case": "Washroom dirty or tiles need cleaning",
+    "goes_to": "Cleanliness/Housekeeping",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Printer machine",
+    "master": "Maintenance / Electrical",
+    "case": "Printer not on the network",
+    "goes_to": "Network Cabling Rectification (Network Nodes/LAN/IP Phone/Any other)",
+    "goes_to_master": "IT-Network/Internet/Wi-fi/UMS"
+   },
+   {
+    "topic": "Tile Work",
+    "master": "Maintenance / Electrical",
+    "case": "Tiles dirty and need cleaning",
+    "goes_to": "Cleanliness/Housekeeping",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Flush problem",
+    "master": "Maintenance / Electrical",
+    "case": "Toilet dirty and not cleaned",
+    "goes_to": "Cleanliness/Housekeeping",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Urinal pot",
+    "master": "Maintenance / Electrical",
+    "case": "Toilet dirty or smelly",
+    "goes_to": "Cleanliness/Housekeeping",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Main sewer line or Rain drain",
+    "master": "Maintenance / Electrical",
+    "case": "Garbage around the block needs cleaning",
+    "goes_to": "Cleanliness/Housekeeping",
+    "goes_to_master": "Student Services"
+   },
+   {
+    "topic": "Washroom blockage",
+    "master": "Maintenance / Electrical",
+    "case": "Washroom dirty or not cleaned",
+    "goes_to": "Cleanliness/Housekeeping",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Water cooler blockage",
+    "master": "Maintenance / Electrical",
+    "case": "Area around the water cooler dirty",
+    "goes_to": "Cleanliness/Housekeeping",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Tailor work",
+    "master": "Maintenance / Electrical",
+    "case": "University uniform request or uniform issue",
+    "goes_to": "Uniform.",
+    "goes_to_master": "Uniform"
+   },
+   {
+    "topic": "Tailor work",
+    "master": "Maintenance / Electrical",
+    "case": "Clothes washing or ironing",
+    "goes_to": "Washing/Ironing",
+    "goes_to_master": "Residential Services"
+   },
+   {
+    "topic": "Main M S Gate Welding",
+    "master": "Maintenance / Electrical",
+    "case": "Gate security or guard issue",
+    "goes_to": "Any other issue",
+    "goes_to_master": "Security and Safety"
+   }
+  ]
+ },
+ "router_on_synthetic": {
+  "n": 100,
+  "master_top1": 0.89,
+  "grid": [
+   {
+    "from": "Academics",
+    "to": "Academics",
+    "n": 6
+   },
+   {
+    "from": "Administrative Office(Students)",
+    "to": "Administrative Office(Students)",
+    "n": 1
+   },
+   {
+    "from": "Admissions",
+    "to": "Admissions",
+    "n": 3
+   },
+   {
+    "from": "Admissions",
+    "to": "Fee and Accounts",
+    "n": 1
+   },
+   {
+    "from": "Examination",
+    "to": "Examination",
+    "n": 5
+   },
+   {
+    "from": "External Agency Scholarships and Credit Card Schemes",
+    "to": "External Agency Scholarships and Credit Card Schemes",
+    "n": 1
+   },
+   {
+    "from": "Fee and Accounts",
+    "to": "Fee and Accounts",
+    "n": 6
+   },
+   {
+    "from": "IT-Network/Internet/Wi-fi/UMS",
+    "to": "IT-Network/Internet/Wi-fi/UMS",
+    "n": 3
+   },
+   {
+    "from": "Library",
+    "to": "Library",
+    "n": 2
+   },
+   {
+    "from": "Maintenance / Electrical",
+    "to": "Maintenance / Electrical",
+    "n": 30
+   },
+   {
+    "from": "PEP (Centre for Professional Enhancement)",
+    "to": "PEP (Centre for Professional Enhancement)",
+    "n": 2
+   },
+   {
+    "from": "Ph.D - Centre for Research Degree Programmes",
+    "to": "Ph.D - Centre for Research Degree Programmes",
+    "n": 1
+   },
+   {
+    "from": "Ph.D - Research Degree Evaluation Cell",
+    "to": "Ph.D - Research Degree Evaluation Cell",
+    "n": 1
+   },
+   {
+    "from": "Placements (Career Services)",
+    "to": "Placements (Career Services)",
+    "n": 3
+   },
+   {
+    "from": "Placements (Career Services)",
+    "to": "Student Relationship (DSR)",
+    "n": 1
+   },
+   {
+    "from": "Records and Certificates",
+    "to": "Administrative Office(Students)",
+    "n": 1
+   },
+   {
+    "from": "Residential Services",
+    "to": "Fee and Accounts",
+    "n": 1
+   },
+   {
+    "from": "Residential Services",
+    "to": "Maintenance / Electrical",
+    "n": 1
+   },
+   {
+    "from": "Residential Services",
+    "to": "Placements (Career Services)",
+    "n": 1
+   },
+   {
+    "from": "Residential Services",
+    "to": "Residential Services",
+    "n": 15
+   },
+   {
+    "from": "Residential Services",
+    "to": "Security and Safety",
+    "n": 1
+   },
+   {
+    "from": "Residential Services",
+    "to": "Student Services",
+    "n": 1
+   },
+   {
+    "from": "Security and Safety",
+    "to": "Admissions",
+    "n": 1
+   },
+   {
+    "from": "Security and Safety",
+    "to": "Residential Services",
+    "n": 1
+   },
+   {
+    "from": "Security and Safety",
+    "to": "Security and Safety",
+    "n": 1
+   },
+   {
+    "from": "Student Relationship (DSR)",
+    "to": "Student Relationship (DSR)",
+    "n": 1
+   },
+   {
+    "from": "Student Services",
+    "to": "Student Services",
+    "n": 6
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "Ph.D - Research Degree Evaluation Cell",
+    "n": 1
+   },
+   {
+    "from": "Student Welfare (DSW)",
+    "to": "Student Welfare (DSW)",
+    "n": 2
+   }
+  ],
+  "top_topic_pairs": [
+   {
+    "actual": "mec/maintenance-electrical/desert-coolor-air-cooler-plumbing/desert-cooler-air-cooler",
+    "predicted": "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-repair",
+    "n": 1,
+    "actual_name": "Desert cooler/Air Cooler",
+    "predicted_name": "Desert Cooler Repair",
+    "actual_master": "Maintenance / Electrical",
+    "predicted_master": "Maintenance / Electrical"
+   },
+   {
+    "actual": "mec/maintenance-electrical/water-cooler-drinking-water-electrical-issue/electrical-switch-board-problem",
+    "predicted": "mec/maintenance-electrical/water-cooler-drinking-water-cooling-issue/water-cooler-drinking-water-issue",
+    "n": 1,
+    "actual_name": "Electrical Switch board problem",
+    "predicted_name": "Water Cooler/Drinking water Issue",
+    "actual_master": "Maintenance / Electrical",
+    "predicted_master": "Maintenance / Electrical"
+   },
+   {
+    "actual": "mec/maintenance-electrical/electricity/tube-light-ceiling-lights-problem",
+    "predicted": "mec/maintenance-electrical/lift/light",
+    "n": 1,
+    "actual_name": "Tube Light/Ceiling lights Problem",
+    "predicted_name": "Light",
+    "actual_master": "Maintenance / Electrical",
+    "predicted_master": "Maintenance / Electrical"
+   },
+   {
+    "actual": "aai/residential-services/any-hostel/cleanliness-housekeeping",
+    "predicted": "mec/maintenance-electrical/sewerage/main-sewer-line-or-rain-drain",
+    "n": 1,
+    "actual_name": "Cleanliness/Housekeeping",
+    "predicted_name": "Main sewer line or Rain drain",
+    "actual_master": "Residential Services",
+    "predicted_master": "Maintenance / Electrical"
+   },
+   {
+    "actual": "aai/residential-services/any-hostel/behaviour-of-staff",
+    "predicted": "aai/fee-and-accounts/residential-fee/behaviour-of-staff",
+    "n": 1,
+    "actual_name": "Behaviour of Staff",
+    "predicted_name": "Behaviour of Staff",
+    "actual_master": "Residential Services",
+    "predicted_master": "Fee and Accounts"
+   },
+   {
+    "actual": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-allotment",
+    "predicted": "aai/residential-services/residential-services-hostel-allotment-transfer/residential-fee-related-issues",
+    "n": 1,
+    "actual_name": "Hostel Allotment",
+    "predicted_name": "Residential Fee Related issues",
+    "actual_master": "Residential Services",
+    "predicted_master": "Residential Services"
+   },
+   {
+    "actual": "aai/residential-services/residential-services-hostel-allotment-transfer/any-other-issue",
+    "predicted": "aai/placements-career-services/summer-training-internship-4-6-weeks/student-s-school",
+    "n": 1,
+    "actual_name": "Any other issue",
+    "predicted_name": "(student's school)",
+    "actual_master": "Residential Services",
+    "predicted_master": "Placements (Career Services)"
+   },
+   {
+    "actual": "aai/residential-services/any-hostel/security-discipline",
+    "predicted": "aai/security-and-safety/any-sector/misconduct",
+    "n": 1,
+    "actual_name": "Security/Discipline",
+    "predicted_name": "Misconduct",
+    "actual_master": "Residential Services",
+    "predicted_master": "Security and Safety"
+   },
+   {
+    "actual": "aai/residential-services/any-hostel/cleanliness-housekeeping",
+    "predicted": "aai/student-services/house-keeping/cleanliness-housekeeping",
+    "n": 1,
+    "actual_name": "Cleanliness/Housekeeping",
+    "predicted_name": "Cleanliness/Housekeeping",
+    "actual_master": "Residential Services",
+    "predicted_master": "Student Services"
+   },
+   {
+    "actual": "aai/residential-services/any-hostel/behaviour-of-staff",
+    "predicted": "aai/residential-services/any-hostel/security-discipline",
+    "n": 1,
+    "actual_name": "Behaviour of Staff",
+    "predicted_name": "Security/Discipline",
+    "actual_master": "Residential Services",
+    "predicted_master": "Residential Services"
+   },
+   {
+    "actual": "aai/admissions/admissions/refund-program-transfer-new-admissions",
+    "predicted": "aai/fee-and-accounts/academic-fee/fee-refund-continuing-students-reimbursement",
+    "n": 1,
+    "actual_name": "Refund / Program Transfer (New Admissions)",
+    "predicted_name": "Fee Refund (Continuing Students) / Reimbursement",
+    "actual_master": "Admissions",
+    "predicted_master": "Fee and Accounts"
+   },
+   {
+    "actual": "aai/placements-career-services/placement-drive-duty-leaves/placement-drive-duty-leaves",
+    "predicted": "aai/student-relationship-dsr/academic-support/recoup-remedial-classes",
+    "n": 1,
+    "actual_name": "Placement Drive Duty Leaves",
+    "predicted_name": "Recoup / Remedial Classes",
+    "actual_master": "Placements (Career Services)",
+    "predicted_master": "Student Relationship (DSR)"
+   },
+   {
+    "actual": "aai/placements-career-services/proration-rescheduling-of-exams/proration-of-mte",
+    "predicted": "aai/placements-career-services/drive-registration-results-offer-letter-joining-status/student-s-school",
+    "n": 1,
+    "actual_name": "Proration of MTE",
+    "predicted_name": "(student's school)",
+    "actual_master": "Placements (Career Services)",
+    "predicted_master": "Placements (Career Services)"
+   },
+   {
+    "actual": "aai/records-and-certificates/records-and-certificates/behaviour-of-staff",
+    "predicted": "aai/administrative-office-students/concerns-related-to-faculty-staff/behaviour-of-staff",
+    "n": 1,
+    "actual_name": "Behaviour of Staff",
+    "predicted_name": "Behaviour of Staff",
+    "actual_master": "Records and Certificates",
+    "predicted_master": "Administrative Office(Students)"
+   },
+   {
+    "actual": "aai/security-and-safety/any-sector/behaviour-of-staff",
+    "predicted": "aai/admissions/admissions/turnstile",
+    "n": 1,
+    "actual_name": "Behaviour of Staff",
+    "predicted_name": "Turnstile",
+    "actual_master": "Security and Safety",
+    "predicted_master": "Admissions"
+   }
+  ]
+ }
+}

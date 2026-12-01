@@ -1,0 +1,1488 @@
+[
+  {
+    "topic_id": "aai/student-welfare-dsw/community-service-cell/behaviour-of-staff",
+    "title": "Rude staff at the NCC/NSS office",
+    "handles": "Complaints about the conduct of staff, officers or coordinators of the Community Service Cell (NCC and NSS), such as rude replies, ignoring students or unfair treatment.",
+    "not_handles": [
+      {
+        "case": "A fellow cadet or volunteer misbehaving, threatening or fighting",
+        "go_to": "aai/security-and-safety/any-sector/misconduct"
+      },
+      {
+        "case": "Rude behaviour by sports coaches or sports office staff",
+        "go_to": "aai/student-welfare-dsw/department-of-sports/behaviour-of-staff"
+      },
+      {
+        "case": "A plain NCC enrolment, parade or camp question with no complaint about staff",
+        "go_to": "aai/student-welfare-dsw/community-service-cell/ncc"
+      }
+    ],
+    "examples": [
+      "Complaint against NSS coordinator: The coordinator shouted at our group in front of everyone when we asked about our camp hours.",
+      "Misbehaviour by NCC office staff: Staff at the NCC office refused to listen and sent me away three times without any reason.",
+      "ncc office staff v rude, didnt even reply to my query",
+      "NSS sir ka behaviour bahut rude hai, har baar daant ke bhaga dete hain, please action lijiye."
+    ],
+    "keywords": [
+      "ncc staff rude",
+      "nss coordinator behaviour",
+      "ncc officer misbehaved",
+      "nss staff rude",
+      "community service cell staff",
+      "complaint against ncc",
+      "complaint against nss",
+      "ano behaviour",
+      "nss incharge rude",
+      "ncc office"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/community-service-cell/ncc",
+    "title": "NCC enrolment, parades and camps",
+    "handles": "Questions and problems about the National Cadet Corps (NCC): joining or enrolment, parades and drills, camps, NCC certificates and cadet records.",
+    "not_handles": [
+      {
+        "case": "Joining NSS, NSS camps or NSS volunteer hours",
+        "go_to": "aai/student-welfare-dsw/community-service-cell/nss"
+      },
+      {
+        "case": "University dress code or uniform purchase not related to NCC",
+        "go_to": "aai/uniform/uniform/uniform"
+      },
+      {
+        "case": "Class attendance shortage with no NCC activity involved",
+        "go_to": "aai/academics/academics-concerns/student-attendance"
+      }
+    ],
+    "examples": [
+      "NCC enrolment for first year: I want to join NCC this semester. How and where can I register for the selection?",
+      "NCC camp certificate not received: I attended the annual training camp but my camp certificate has still not been issued.",
+      "how to join ncc?? first yr student, no idea where to go",
+      "NCC parade ka time class se clash ho raha hai, kya karna chahiye? Kisse baat karu?"
+    ],
+    "keywords": [
+      "ncc",
+      "national cadet corps",
+      "ncc enrolment",
+      "ncc registration",
+      "ncc camp",
+      "ncc parade",
+      "ncc certificate",
+      "b certificate",
+      "c certificate",
+      "cadet",
+      "ncc selection",
+      "ncc drill",
+      "join ncc",
+      "ncc uniform"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/community-service-cell/nss",
+    "title": "NSS volunteering, camps and certificates",
+    "handles": "Questions about the National Service Scheme (NSS): enrolling as a volunteer, community service activities, special camps, service hours and NSS certificates.",
+    "not_handles": [
+      {
+        "case": "Joining or enrolment in NCC",
+        "go_to": "aai/student-welfare-dsw/community-service-cell/ncc"
+      },
+      {
+        "case": "Volunteering to help run a campus fest or university event",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-volunteering-facility"
+      },
+      {
+        "case": "Marks, result or seating plan of the Community Development Project (CDP) course",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-community-development-project-cdp"
+      }
+    ],
+    "examples": [
+      "NSS enrolment query: I want to register as an NSS volunteer. Please tell me the process and whom to contact.",
+      "NSS certificate pending: I completed the special camp and the required activities, but my NSS certificate is not issued yet.",
+      "nss join krna h kaise kru, koi link ya form h?",
+      "NSS camp ke hours abhi tak update nahi hue, certificate kab milega please batao."
+    ],
+    "keywords": [
+      "nss",
+      "national service scheme",
+      "nss volunteer",
+      "nss camp",
+      "special camp",
+      "nss certificate",
+      "nss hours",
+      "nss enrolment",
+      "community service",
+      "social service",
+      "blood donation camp",
+      "nss registration",
+      "join nss"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-cultural-affairs/behaviour-of-staff",
+    "title": "Rude staff at Cultural Affairs",
+    "handles": "Complaints about the behaviour of staff, trainers or coordinators of the Department of Cultural Affairs, such as rudeness, bias in selection or ignoring students.",
+    "not_handles": [
+      {
+        "case": "Rude staff of the event management cell during a campus event",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/behaviour-of-staff"
+      },
+      {
+        "case": "Rude staff at the Youth Capital office (Youth Vibe, off-campus participation)",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/behaviour-of-staff"
+      },
+      {
+        "case": "Another student harassing or threatening you at a cultural event",
+        "go_to": "aai/security-and-safety/any-sector/misconduct"
+      }
+    ],
+    "examples": [
+      "Complaint against dance trainer: The trainer insults students during practice and selected only favourites for the performance.",
+      "Behaviour of cultural affairs staff: The office staff were rude and refused to tell me why my name was removed from the list.",
+      "cultural dept staff ignoring my mails n very rude",
+      "Cultural affairs wale sir ne bina baat ke daanta aur bola dobara mat aana, ye theek nahi hai."
+    ],
+    "keywords": [
+      "cultural affairs staff rude",
+      "dance trainer behaviour",
+      "music teacher rude",
+      "theatre coordinator",
+      "cultural staff complaint",
+      "favouritism in selection",
+      "cultural office",
+      "doca staff",
+      "cultural coordinator rude",
+      "bias in audition"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-clubs-related-queries-e-g-music-dance-theatre-fine-arts-literary",
+    "title": "Joining music, dance, theatre or art clubs",
+    "handles": "Questions about the cultural clubs run by Cultural Affairs (music, dance, theatre, fine arts, literary): joining or leaving a club, auditions for membership, club meetings and club activities.",
+    "not_handles": [
+      {
+        "case": "Registering or running a technical, departmental or other non-cultural student society",
+        "go_to": "aai/student-welfare-dsw/student-organization-cell/student-organization"
+      },
+      {
+        "case": "Getting selected to perform at a specific cultural show or programme",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-performances-activities"
+      },
+      {
+        "case": "Representing the university in a competition at another college",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-duty-leave"
+      }
+    ],
+    "examples": [
+      "Joining the music club: I play guitar and want to join the music club. When are the auditions and how do I register?",
+      "Literary club membership: I applied for the literary club last month but have not heard back about my membership status.",
+      "dance club join krna h audtion kab h",
+      "Theatre club me admission kaise milega? Mujhe drama me interest hai, process batao please."
+    ],
+    "keywords": [
+      "music club",
+      "dance club",
+      "theatre club",
+      "drama club",
+      "fine arts club",
+      "literary club",
+      "debate club",
+      "join club",
+      "club audition",
+      "cultural club",
+      "painting club",
+      "singing club",
+      "club membership",
+      "poetry club"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-performances-activities",
+    "title": "Performing in cultural programmes on campus",
+    "handles": "Requests about taking part in cultural performances and activities on campus: selection or auditions for a performance, rehearsal slots and practice rooms, and the cultural activity calendar.",
+    "not_handles": [
+      {
+        "case": "Certificate for Spectra, One India, One World or a similar cultural event",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/events-certificates-spectra-one-india-one-world-etc"
+      },
+      {
+        "case": "Registration or passes for the Youth Vibe global youth fest",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/youth-vibe-lpu-global-youth-fest"
+      },
+      {
+        "case": "Duty leave for helping organise a campus event",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-duty-leave-certificates"
+      }
+    ],
+    "examples": [
+      "Rehearsal room needed: Our group is performing in the upcoming cultural programme and we need a practice room in the evenings.",
+      "Selection for cultural performance: I gave the audition for the group dance but the final list has not been shared yet.",
+      "want to perform singing in next show how to apply",
+      "Hamari dance team ko practice ke liye hall nahi mil raha, performance next week hai, please help."
+    ],
+    "keywords": [
+      "cultural performance",
+      "perform on stage",
+      "rehearsal room",
+      "practice room",
+      "audition",
+      "cultural programme",
+      "group dance",
+      "solo singing",
+      "stage performance",
+      "cultural activity",
+      "skit",
+      "nukkad natak",
+      "performance selection"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-cultural-affairs/events-certificates-spectra-one-india-one-world-etc",
+    "title": "Certificates for Spectra, One India, One World",
+    "handles": "Problems with participation or winner certificates for cultural events run by Cultural Affairs, such as Spectra, One India and One World: not issued, wrong name or missing position.",
+    "not_handles": [
+      {
+        "case": "Sports participation certificate or medal",
+        "go_to": "aai/student-welfare-dsw/department-of-sports/sports-certificates-and-medals"
+      },
+      {
+        "case": "Certificate or duty leave for volunteering or organising a campus event",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-duty-leave-certificates"
+      },
+      {
+        "case": "Degree, transcript or other academic certificate",
+        "go_to": "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript"
+      }
+    ],
+    "examples": [
+      "One India certificate not received: I performed in One India but my participation certificate is still not available.",
+      "Wrong name on Spectra certificate: My name is misspelled on the Spectra winner certificate. Please correct and reissue it.",
+      "spectra certi kab aayega? performed last month still nothing",
+      "One World ka certificate abhi tak nahi mila, position bhi galat likhi hai, please correct karo."
+    ],
+    "keywords": [
+      "spectra",
+      "one india",
+      "one world",
+      "cultural certificate",
+      "event certificate",
+      "participation certificate",
+      "winner certificate",
+      "certificate not received",
+      "wrong name on certificate",
+      "certi",
+      "fest certificate",
+      "merit certificate"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-cultural-affairs/general-queries",
+    "title": "Other questions for Cultural Affairs",
+    "handles": "Any other question for the Department of Cultural Affairs that is not about clubs, a specific performance, event certificates or staff behaviour, for example contact details or how cultural activities work.",
+    "not_handles": [
+      {
+        "case": "Joining a music, dance, theatre, fine arts or literary club",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-clubs-related-queries-e-g-music-dance-theatre-fine-arts-literary"
+      },
+      {
+        "case": "Certificate for Spectra, One India or One World",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/events-certificates-spectra-one-india-one-world-etc"
+      },
+      {
+        "case": "General question about student organizations or societies",
+        "go_to": "aai/student-welfare-dsw/student-organization-cell/general-queries"
+      }
+    ],
+    "examples": [
+      "Contact for cultural affairs: Whom should I contact for information about cultural activities in my block?",
+      "Query about cultural department: Is there any way for first-year students to know about cultural activities this semester?",
+      "cultural dept office kahan hai? kisi ko pata ho toh batao",
+      "Cultural affairs ka koi WhatsApp group ya notice board hai kya jahan updates milte ho?"
+    ],
+    "keywords": [
+      "cultural affairs",
+      "cultural department",
+      "doca",
+      "cultural query",
+      "cultural office location",
+      "cultural contact",
+      "cultural activities info",
+      "cultural notice",
+      "cultural updates",
+      "department of cultural affairs"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-sports/availability-of-coaches",
+    "title": "Sports coach not available",
+    "handles": "Requests and complaints about coaches for sports: no coach for a game, coach absent during practice, coaching timings, or asking for coaching in a sport.",
+    "not_handles": [
+      {
+        "case": "Sports equipment missing, damaged or not issued",
+        "go_to": "aai/student-welfare-dsw/department-of-sports/equipment-facility"
+      },
+      {
+        "case": "Ground or court condition, booking or timings",
+        "go_to": "aai/student-welfare-dsw/department-of-sports/play-ground-facility-in-campus"
+      },
+      {
+        "case": "Rude or unfair behaviour by a coach",
+        "go_to": "aai/student-welfare-dsw/department-of-sports/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "No coach for badminton practice: The badminton coach has not come for practice for two weeks. Please arrange a coach.",
+      "Coaching for table tennis: I want proper coaching in table tennis. Is there a coach available and what are the timings?",
+      "no coach in basketbal court evening, we just play on our own",
+      "Football ke liye coach hi nahi aate, practice kaise kare? Please coach arrange karwa do."
+    ],
+    "keywords": [
+      "coach",
+      "sports coach",
+      "coach not available",
+      "coaching",
+      "coach absent",
+      "trainer for sports",
+      "cricket coach",
+      "football coach",
+      "badminton coach",
+      "basketball coach",
+      "coaching timings",
+      "need coach",
+      "kabaddi coach"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-sports/behaviour-of-staff",
+    "title": "Rude sports staff or coaches",
+    "handles": "Complaints about the behaviour of sports department staff, coaches or ground staff, such as rudeness, bias in team selection or refusing access unfairly.",
+    "not_handles": [
+      {
+        "case": "Coach simply not available for practice",
+        "go_to": "aai/student-welfare-dsw/department-of-sports/availability-of-coaches"
+      },
+      {
+        "case": "Fight or misconduct by other players on the ground",
+        "go_to": "aai/security-and-safety/any-sector/fighting"
+      },
+      {
+        "case": "Rude staff at the bowling alley or shooting range run by a vendor",
+        "go_to": "aai/student-services/vendor-and-contractor-management/amusements-shops-q-lounge-bowling-ally-shooting-range"
+      }
+    ],
+    "examples": [
+      "Complaint against cricket coach: The coach abuses players during practice and dropped me from the team without explanation.",
+      "Ground staff behaviour: Ground staff shouted at us and asked us to leave the court even though we had permission.",
+      "sports office staff very rude didnt help at all, just sent me back",
+      "Volleyball coach ka behaviour bilkul theek nahi hai, sabke saamne insult karte hain."
+    ],
+    "keywords": [
+      "sports staff rude",
+      "coach behaviour",
+      "coach misbehaved",
+      "ground staff rude",
+      "biased team selection",
+      "sports office complaint",
+      "coach abused",
+      "sports department staff",
+      "unfair selection",
+      "pe teacher rude"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-sports/duty-leave-facility",
+    "title": "Duty leave for sports matches and trials",
+    "handles": "Duty leave (DL) requests for sports: attendance for days spent at sports trials, practice camps or tournaments representing the university, and DLs that were applied but not marked.",
+    "not_handles": [
+      {
+        "case": "Duty leave for a cultural or non-sports competition at another college",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-duty-leave"
+      },
+      {
+        "case": "Duty leave for attending a placement drive",
+        "go_to": "aai/placements-career-services/placement-drive-duty-leaves/placement-drive-duty-leaves"
+      },
+      {
+        "case": "Attendance marked wrong in a regular class with no sports event involved",
+        "go_to": "aai/academics/academics-concerns/student-attendance"
+      }
+    ],
+    "examples": [
+      "Sports DL not updated: I played the inter-university tournament last week but my duty leave is still not reflected in attendance.",
+      "Duty leave for practice camp: Our team has a practice camp before nationals. Will we get duty leave for those days?",
+      "sports dl not marked pls check, played tournament last week",
+      "Tournament ki DL abhi tak nahi lagi, attendance short dikha raha hai, please update karo."
+    ],
+    "keywords": [
+      "sports dl",
+      "sports duty leave",
+      "dl for tournament",
+      "dl not marked",
+      "dl for trials",
+      "inter university",
+      "tournament attendance",
+      "practice camp dl",
+      "match duty leave",
+      "sports attendance",
+      "dl pending",
+      "aiu",
+      "khelo india"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-sports/equipment-facility",
+    "title": "Sports equipment issue and condition",
+    "handles": "Issues with sports equipment: getting kits, balls, bats or rackets issued, damaged or missing equipment, and requests for new equipment.",
+    "not_handles": [
+      {
+        "case": "Ground, court or pool condition, booking or timings",
+        "go_to": "aai/student-welfare-dsw/department-of-sports/play-ground-facility-in-campus"
+      },
+      {
+        "case": "Tools or lab equipment needed for a student project",
+        "go_to": "aai/student-welfare-dsw/student-reserch-and-project-cell/tools-and-lab-source"
+      },
+      {
+        "case": "Bowling alley or shooting range run by a vendor",
+        "go_to": "aai/student-services/vendor-and-contractor-management/amusements-shops-q-lounge-bowling-ally-shooting-range"
+      }
+    ],
+    "examples": [
+      "Damaged badminton nets: The nets on courts are torn and the shuttles given are of poor quality. Please replace them.",
+      "Equipment issue for practice: The sports store is not issuing cricket kits to hostel teams in the evening.",
+      "no football available in sports room, every evening same excuse",
+      "TT ke bats tute hue hain aur balls bhi nahi milti, naya equipment kab aayega?"
+    ],
+    "keywords": [
+      "sports equipment",
+      "sports kit",
+      "sports store",
+      "equipment issue",
+      "bat",
+      "ball",
+      "racket",
+      "badminton net",
+      "shuttlecock",
+      "damaged equipment",
+      "new equipment",
+      "gym equipment",
+      "tt bat",
+      "football not available"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-sports/play-ground-facility-in-campus",
+    "title": "Campus grounds and courts",
+    "handles": "Issues with on-campus playgrounds and courts: condition of grounds, booking or access, timings, lighting and availability for students.",
+    "not_handles": [
+      {
+        "case": "Sports equipment missing or damaged",
+        "go_to": "aai/student-welfare-dsw/department-of-sports/equipment-facility"
+      },
+      {
+        "case": "Bowling alley, shooting range or other paid amusement facility",
+        "go_to": "aai/student-services/vendor-and-contractor-management/amusements-shops-q-lounge-bowling-ally-shooting-range"
+      },
+      {
+        "case": "Garbage or cleanliness of a general campus area",
+        "go_to": "aai/student-services/house-keeping/cleanliness-housekeeping"
+      }
+    ],
+    "examples": [
+      "Basketball court condition: The court surface is cracked and slippery. Students are getting injured. Please repair it.",
+      "Ground timings for students: The football ground is closed in the evening for students. Can it be opened for practice?",
+      "cricket ground booking kaise hoga for our hostel match this sunday",
+      "Volleyball court pe raat ko light nahi hoti, khelne me dikkat hoti hai, please lights lagwa do."
+    ],
+    "keywords": [
+      "playground",
+      "ground",
+      "court",
+      "basketball court",
+      "football ground",
+      "cricket ground",
+      "ground booking",
+      "court condition",
+      "ground timings",
+      "floodlight",
+      "sports complex",
+      "ground closed",
+      "swimming pool",
+      "track"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-sports/sports-certificates-and-medals",
+    "title": "Sports certificates and medals",
+    "handles": "Problems with sports participation or merit certificates and medals: not received, wrong details, or delays after a tournament or sports event.",
+    "not_handles": [
+      {
+        "case": "Certificate for a cultural event like Spectra or One India",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/events-certificates-spectra-one-india-one-world-etc"
+      },
+      {
+        "case": "Certificate for volunteering or organising a campus event",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-duty-leave-certificates"
+      },
+      {
+        "case": "Scholarship or fee concession not applied in fee account",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-scholarship-related-issues"
+      }
+    ],
+    "examples": [
+      "Medal not received: Our team won the intra-university football tournament but medals have not been given yet.",
+      "Correction in sports certificate: The sport name on my participation certificate is wrong. Please issue a corrected one.",
+      "sports certi kab milega?? tournament khatam hue 2 mahine ho gaye",
+      "Athletics meet me second aaya tha, abhi tak na medal mila na certificate, please check karo."
+    ],
+    "keywords": [
+      "sports certificate",
+      "medal",
+      "medal not received",
+      "sports merit certificate",
+      "tournament certificate",
+      "participation certificate sports",
+      "athletics meet",
+      "sports day",
+      "certificate correction",
+      "sports certi",
+      "trophy"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-entrepreneurship-cell/behaviour-of-staff",
+    "title": "Rude staff at Entrepreneurship Cell",
+    "handles": "Complaints about the behaviour of staff or mentors of the Student Entrepreneurship Cell, such as rudeness, ignoring requests or unfair treatment of startup teams.",
+    "not_handles": [
+      {
+        "case": "Rude staff at the student research and project cell",
+        "go_to": "aai/student-welfare-dsw/student-reserch-and-project-cell/behaviour-of-staff"
+      },
+      {
+        "case": "Question about a startup idea or incubation with no staff complaint",
+        "go_to": "aai/student-welfare-dsw/student-entrepreneurship-cell/entrepreneurship-projects"
+      },
+      {
+        "case": "Rude staff at the Student Organization Cell",
+        "go_to": "aai/student-welfare-dsw/student-organization-cell/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Complaint against E-cell mentor: The mentor mocked our startup idea in front of everyone and refused to give feedback.",
+      "Staff not responding: Entrepreneurship cell staff are ignoring our team's repeated requests for a meeting.",
+      "ecell staff rude n not helping, no reply on mails either",
+      "E-cell office me sir ne bahut badtameezi se baat ki, hamara idea sune bina hi mana kar diya."
+    ],
+    "keywords": [
+      "ecell staff",
+      "e-cell staff rude",
+      "entrepreneurship cell staff",
+      "startup mentor rude",
+      "incubation staff",
+      "ecell complaint",
+      "ecell office",
+      "mentor behaviour",
+      "entrepreneurship cell behaviour"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-entrepreneurship-cell/entrepreneurship-projects",
+    "title": "Startup ideas, incubation and E-cell support",
+    "handles": "Requests about student startups and entrepreneurship: pitching a business idea, incubation or mentoring support, startup competitions and E-cell programmes.",
+    "not_handles": [
+      {
+        "case": "Patent or IPR filing and its incentive",
+        "go_to": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-ipr"
+      },
+      {
+        "case": "Proposing a technical or research project (not a business)",
+        "go_to": "aai/student-welfare-dsw/student-reserch-and-project-cell/project-idea-proposal-processing"
+      },
+      {
+        "case": "Live project with a company arranged through placements",
+        "go_to": "aai/placements-career-services/live-projects/student-s-school"
+      }
+    ],
+    "examples": [
+      "Startup incubation support: We have a working prototype for a food delivery startup and want incubation support from the university.",
+      "Pitching a business idea: How can I present my business idea to the entrepreneurship cell and get a mentor?",
+      "ecell startup registration how?? where is form for new startups",
+      "Mera startup idea hai, kya E-cell se funding ya mentor mil sakta hai? Process batao."
+    ],
+    "keywords": [
+      "startup",
+      "ecell",
+      "e-cell",
+      "entrepreneurship",
+      "incubation",
+      "business idea",
+      "pitch",
+      "startup funding",
+      "startup mentor",
+      "business plan competition",
+      "incubator",
+      "startup registration",
+      "founder",
+      "entrepreneurship project"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-organization-cell/behaviour-of-staff",
+    "title": "Rude staff at Student Organization Cell",
+    "handles": "Complaints about the behaviour of staff of the Student Organization Cell, including those handling student societies and on-campus student employment.",
+    "not_handles": [
+      {
+        "case": "Rude staff of the event management cell",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/behaviour-of-staff"
+      },
+      {
+        "case": "Rude staff at Cultural Affairs or a cultural club",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/behaviour-of-staff"
+      },
+      {
+        "case": "An office-bearer or member of a society harassing you",
+        "go_to": "aai/security-and-safety/any-sector/misconduct"
+      }
+    ],
+    "examples": [
+      "Complaint about organization cell staff: The staff refused to accept our society's documents and spoke very rudely.",
+      "Behaviour of student employment staff: The staff ignored my questions about my work hours and asked me to leave.",
+      "student org cell staff rude, didnt even look at our society form",
+      "Organization cell ke sir ne hamari society ka form fek diya aur bola baad me aana, bahut rude the."
+    ],
+    "keywords": [
+      "organization cell staff",
+      "student organization cell",
+      "soc staff rude",
+      "society staff complaint",
+      "student employment staff",
+      "organization cell behaviour",
+      "staff misbehaved",
+      "organization office"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-organization-cell/general-queries",
+    "title": "Other questions for Student Organization Cell",
+    "handles": "Any other question for the Student Organization Cell that is not about forming or joining a student organization or student employment, such as contact details, office timings or general rules.",
+    "not_handles": [
+      {
+        "case": "Joining a music, dance, theatre or art club",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-clubs-related-queries-e-g-music-dance-theatre-fine-arts-literary"
+      },
+      {
+        "case": "Registering, joining or running a student society or chapter",
+        "go_to": "aai/student-welfare-dsw/student-organization-cell/student-organization"
+      },
+      {
+        "case": "On-campus part-time student job, hours or pay",
+        "go_to": "aai/student-welfare-dsw/student-organization-cell/student-employment-continuing"
+      }
+    ],
+    "examples": [
+      "Organization cell office timings: What are the office timings of the Student Organization Cell and where is it located?",
+      "Query for student organization cell: Whom should I contact for information about student bodies on campus?",
+      "organisation cell kaha h, kis block me h and timing kya h",
+      "Student organization cell ka contact kya hai? Kuch info chahiye thi societies ke baare me."
+    ],
+    "keywords": [
+      "student organization cell",
+      "organisation cell",
+      "soc",
+      "organization cell query",
+      "organization cell contact",
+      "organization office timing",
+      "student bodies",
+      "general query organization",
+      "soc office"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-organization-cell/student-employment-continuing",
+    "title": "On-campus part-time student jobs",
+    "handles": "Likely: the on-campus student employment (earn-while-you-learn) scheme for continuing students: applying, selection, work assignment, hours and payment status.",
+    "not_handles": [
+      {
+        "case": "Job offer or registration for a company placement drive",
+        "go_to": "aai/placements-career-services/drive-registration-results-offer-letter-joining-status/student-s-school"
+      },
+      {
+        "case": "Internship or on-job training (OJT) request",
+        "go_to": "aai/placements-career-services/ojt-internship-request/student-s-school"
+      },
+      {
+        "case": "Volunteering at a campus event (unpaid)",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-volunteering-facility"
+      }
+    ],
+    "examples": [
+      "Student employment application: I am a continuing student and want to apply for on-campus student employment. What is the process?",
+      "Student employment payment pending: I worked under the student employment scheme last month but have not received my payment.",
+      "part time job in campus kaise milega, need some pocket money",
+      "Student employment ka paisa abhi tak account me nahi aaya, kab tak aayega please batao."
+    ],
+    "keywords": [
+      "student employment",
+      "part time job",
+      "on campus job",
+      "earn while you learn",
+      "student job",
+      "work study",
+      "student employment payment",
+      "student employment hours",
+      "student assistant",
+      "campus job",
+      "stipend",
+      "employment cell"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-organization-cell/student-organization",
+    "title": "Starting or joining a student society",
+    "handles": "Likely: forming, registering, joining or running student organizations such as technical societies, departmental clubs or professional chapters, including office-bearer posts and approval of their activities.",
+    "not_handles": [
+      {
+        "case": "Joining a music, dance, theatre, fine arts or literary club",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-clubs-related-queries-e-g-music-dance-theatre-fine-arts-literary"
+      },
+      {
+        "case": "Duty leave or certificate after helping run a university event",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-duty-leave-certificates"
+      },
+      {
+        "case": "Starting a business or startup",
+        "go_to": "aai/student-welfare-dsw/student-entrepreneurship-cell/entrepreneurship-projects"
+      }
+    ],
+    "examples": [
+      "Registration of new society: We want to start a coding society in our school. What is the procedure to register it?",
+      "Joining a student organization: How can first-year students join technical societies and chapters on campus?",
+      "how to make new club/society?? we r 10 ppl interested",
+      "Hamari society ka event approve nahi ho raha, organization cell se permission kaise milegi?"
+    ],
+    "keywords": [
+      "student organization",
+      "society",
+      "student society",
+      "new society registration",
+      "chapter",
+      "technical society",
+      "student club",
+      "join society",
+      "society event approval",
+      "office bearer",
+      "society president",
+      "ieee chapter",
+      "acm chapter"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/y-tv-cell/behaviour-of-staff",
+    "title": "Rude staff at Y-TV cell",
+    "handles": "Complaints about the behaviour of staff of the Y-TV cell (campus video team), such as rudeness or ignoring student requests.",
+    "not_handles": [
+      {
+        "case": "Rude staff of the event management cell",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/behaviour-of-staff"
+      },
+      {
+        "case": "A request for video coverage with no staff complaint",
+        "go_to": "aai/student-welfare-dsw/y-tv-cell/y-tv-video-packages"
+      },
+      {
+        "case": "Rude staff at Cultural Affairs",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Complaint against Y-TV staff: The Y-TV staff spoke rudely when we asked for the footage of our event.",
+      "Y-TV team behaviour: The crew ignored our requests and were disrespectful to our volunteers during the shoot.",
+      "ytv staff rude, wont give our event video, plz look into it",
+      "Y-TV wale bhaiya ne video dene se mana kar diya aur bahut rude tarike se baat ki."
+    ],
+    "keywords": [
+      "ytv staff",
+      "y-tv staff rude",
+      "ytv complaint",
+      "video team rude",
+      "ytv crew behaviour",
+      "y tv office",
+      "media cell staff",
+      "ytv footage refused"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/y-tv-cell/y-tv-video-packages",
+    "title": "Y-TV videos and event coverage",
+    "handles": "Likely: requests to the Y-TV cell (campus video/media team), such as video coverage of an event, getting recorded footage or video packages, and joining the Y-TV team.",
+    "not_handles": [
+      {
+        "case": "Schedule, venue or passes for a campus event",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-queries"
+      },
+      {
+        "case": "Taking part in a cultural performance",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-performances-activities"
+      },
+      {
+        "case": "Rude behaviour by Y-TV staff",
+        "go_to": "aai/student-welfare-dsw/y-tv-cell/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Video coverage request: Our society is holding an event next week. Can Y-TV cover it and provide an edited video?",
+      "Footage of performance needed: Please share the recorded video of our dance performance from the last fest.",
+      "ytv video kab milega?? our event was 3 weeks ago",
+      "Y-TV team me join karna hai, video editing aati hai mujhe, kaise apply karu?"
+    ],
+    "keywords": [
+      "ytv",
+      "y-tv",
+      "y tv",
+      "video package",
+      "video coverage",
+      "event video",
+      "footage",
+      "event shoot",
+      "video editing team",
+      "join ytv",
+      "recording of event",
+      "campus tv",
+      "media coverage"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-youth-capital/behaviour-of-staff",
+    "title": "Rude staff at Youth Capital",
+    "handles": "Complaints about the behaviour of staff of the Department of Youth Capital, which handles Youth Vibe and off-campus participation.",
+    "not_handles": [
+      {
+        "case": "Rude staff at Cultural Affairs",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/behaviour-of-staff"
+      },
+      {
+        "case": "Rude staff of the event management cell",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/behaviour-of-staff"
+      },
+      {
+        "case": "Pending off-campus duty leave with no staff complaint",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-duty-leave"
+      }
+    ],
+    "examples": [
+      "Complaint against Youth Capital staff: The staff were rude when I submitted my off-campus participation documents.",
+      "Behaviour of staff at Youth Vibe desk: The desk staff shouted at participants and refused to answer questions.",
+      "youth capital staff not cooperating, files pending since last month",
+      "Youth capital office me madam ne bahut rude baat ki, reimbursement ka pucha to bhaga diya."
+    ],
+    "keywords": [
+      "youth capital staff",
+      "youth capital rude",
+      "youth vibe staff",
+      "youth capital office",
+      "youth capital complaint",
+      "staff misbehaved",
+      "dyc staff",
+      "youth affairs staff"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-youth-capital/concoction",
+    "title": "Concoction event (Youth Capital)",
+    "handles": "Likely: questions about Concoction, a named event or competition run by the Department of Youth Capital: registration, schedule, results, prizes and certificates.",
+    "not_handles": [
+      {
+        "case": "Registration or passes for the Youth Vibe global youth fest",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/youth-vibe-lpu-global-youth-fest"
+      },
+      {
+        "case": "The Magnitude event",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/magnitude"
+      },
+      {
+        "case": "Certificates for Spectra, One India or One World",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/events-certificates-spectra-one-india-one-world-etc"
+      }
+    ],
+    "examples": [
+      "Concoction registration: How can I register my team for Concoction this year and what is the last date?",
+      "Concoction certificate missing: I participated in Concoction but did not receive my participation certificate.",
+      "concoction result kab aayega? still not on any notice",
+      "Concoction me participate kiya tha, prize abhi tak nahi mila, kisse contact kare?"
+    ],
+    "keywords": [
+      "concoction",
+      "concoction registration",
+      "concoction result",
+      "concoction certificate",
+      "concoction event",
+      "concoction prize",
+      "concotion",
+      "concoction fest"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-youth-capital/magnitude",
+    "title": "Magnitude event (Youth Capital)",
+    "handles": "Likely: questions about Magnitude, a named event or competition run by the Department of Youth Capital: registration, schedule, results, prizes and certificates.",
+    "not_handles": [
+      {
+        "case": "The Concoction event",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/concoction"
+      },
+      {
+        "case": "Registration or passes for the Youth Vibe global youth fest",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/youth-vibe-lpu-global-youth-fest"
+      },
+      {
+        "case": "Duty leave for a campus event you helped organise",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-duty-leave-certificates"
+      }
+    ],
+    "examples": [
+      "Magnitude registration query: Where can I register for Magnitude and can students from all schools take part?",
+      "Magnitude certificate not received: Our team took part in Magnitude but certificates have not been issued.",
+      "magnitude event kab h is saal? registration open hai kya",
+      "Magnitude ka result aaya kya? Hamari team ka naam list me nahi dikh raha."
+    ],
+    "keywords": [
+      "magnitude",
+      "magnitude event",
+      "magnitude registration",
+      "magnitude result",
+      "magnitude certificate",
+      "magnitude prize",
+      "magnitude fest",
+      "magnitude competition"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-duty-leave",
+    "title": "Duty leave for events at other colleges",
+    "handles": "Duty leave (DL) for representing the university in non-sports competitions, youth festivals or events held outside campus at other institutions, including DLs applied but not marked.",
+    "not_handles": [
+      {
+        "case": "Duty leave for a sports tournament or trials",
+        "go_to": "aai/student-welfare-dsw/department-of-sports/duty-leave-facility"
+      },
+      {
+        "case": "Duty leave for an on-campus event you volunteered at or organised",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-duty-leave-certificates"
+      },
+      {
+        "case": "Duty leave for attending a placement drive",
+        "go_to": "aai/placements-career-services/placement-drive-duty-leaves/placement-drive-duty-leaves"
+      }
+    ],
+    "examples": [
+      "Off-campus DL not updated: I represented the university at a youth festival in another state but my duty leave is still pending.",
+      "DL for inter-college competition: I am going to an inter-college debate next week. How do I apply for duty leave?",
+      "offcampus dl pending pls update, went for fest at other college",
+      "Dusre college ke fest me gaye the university ki taraf se, uski DL abhi tak nahi lagi."
+    ],
+    "keywords": [
+      "off campus dl",
+      "off-campus participation",
+      "dl for fest outside",
+      "inter college competition",
+      "youth festival dl",
+      "dl not marked",
+      "duty leave outside campus",
+      "representing university",
+      "other college fest",
+      "north zone youth festival",
+      "aiu youth fest",
+      "dl pending"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-reimbursements",
+    "title": "Reimbursement for events at other colleges",
+    "handles": "Reimbursement of expenses such as travel, registration or stay for representing the university at competitions or festivals held outside campus, and the status of such claims.",
+    "not_handles": [
+      {
+        "case": "Refund or reimbursement of tuition or academic fee",
+        "go_to": "aai/fee-and-accounts/academic-fee/fee-refund-continuing-students-reimbursement"
+      },
+      {
+        "case": "Reimbursement of expenses for a student research or tech project",
+        "go_to": "aai/student-welfare-dsw/student-reserch-and-project-cell/duty-leaves-and-reimbursement"
+      },
+      {
+        "case": "Incentive for presenting a paper at a conference",
+        "go_to": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-conference-papers"
+      }
+    ],
+    "examples": [
+      "Travel reimbursement pending: I represented the university at a national competition and submitted bills, but reimbursement is pending.",
+      "Registration fee reimbursement: Can I get the registration fee back for an off-campus competition I attended for the university?",
+      "reimbursement for fest travel kab aayega, bills submitted long back",
+      "Bahar ke fest ka travel ka paisa abhi tak wapas nahi aaya, bills jama kar diye the."
+    ],
+    "keywords": [
+      "reimbursement",
+      "off campus reimbursement",
+      "travel reimbursement",
+      "registration fee reimbursement",
+      "fest expenses",
+      "bills submitted",
+      "reimbursement pending",
+      "ta da",
+      "travel allowance",
+      "competition expenses",
+      "reimbursment"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/department-of-youth-capital/youth-vibe-lpu-global-youth-fest",
+    "title": "Youth Vibe global youth fest",
+    "handles": "Questions about Youth Vibe, the global youth fest: registration, participation, schedule, passes or entry, results and certificates for the fest.",
+    "not_handles": [
+      {
+        "case": "Volunteering to help run a campus event",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-volunteering-facility"
+      },
+      {
+        "case": "Certificate for Spectra, One India or One World",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/events-certificates-spectra-one-india-one-world-etc"
+      },
+      {
+        "case": "Duty leave for an event at another college",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-duty-leave"
+      }
+    ],
+    "examples": [
+      "Youth Vibe registration: How can I register for competitions in Youth Vibe and can I take part in more than one?",
+      "Youth Vibe certificate not received: I participated in Youth Vibe but my certificate has not been issued yet.",
+      "youthvibe pass kaha milega? friends from outside also coming",
+      "Youth Vibe me hamari team ka result galat dikha raha hai, please check karo."
+    ],
+    "keywords": [
+      "youth vibe",
+      "youthvibe",
+      "global youth fest",
+      "youth fest",
+      "youth vibe registration",
+      "youth vibe pass",
+      "youth vibe certificate",
+      "youth vibe result",
+      "youth vibe competition",
+      "yv"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/behaviour-of-staff",
+    "title": "Rude staff at Event Management Cell",
+    "handles": "Complaints about the behaviour of staff of the Student Entertainment and Event Management Cell during campus events, volunteering or DL processing.",
+    "not_handles": [
+      {
+        "case": "Rude staff at Cultural Affairs",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/behaviour-of-staff"
+      },
+      {
+        "case": "Rude staff at Youth Capital (Youth Vibe, off-campus events)",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/behaviour-of-staff"
+      },
+      {
+        "case": "Security guard or crowd problem at an event",
+        "go_to": "aai/security-and-safety/any-sector/miscellaneous-issues"
+      }
+    ],
+    "examples": [
+      "Complaint against event cell staff: Staff at the event desk misbehaved with volunteers and used abusive language.",
+      "Behaviour of event management staff: The staff refused to verify our volunteer list and spoke rudely to us.",
+      "event cell staff rude af with volunteers yesterday, not ok",
+      "Event management wale sir ne volunteers ko sabke saamne daanta, bahut bura behaviour tha."
+    ],
+    "keywords": [
+      "event cell staff",
+      "event management staff rude",
+      "event desk",
+      "event staff complaint",
+      "volunteer coordinator rude",
+      "seem staff",
+      "event cell behaviour",
+      "staff misbehaved at event"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-duty-leave-certificates",
+    "title": "Duty leave and certificates for campus events",
+    "handles": "Duty leave (DL) and certificates for students who volunteered at, organised or took part in on-campus events run by the Entertainment and Event Management Cell, including DLs not marked and missing certificates.",
+    "not_handles": [
+      {
+        "case": "Duty leave for a sports tournament or trials",
+        "go_to": "aai/student-welfare-dsw/department-of-sports/duty-leave-facility"
+      },
+      {
+        "case": "Duty leave for an event at another college",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-duty-leave"
+      },
+      {
+        "case": "Attendance marked wrong in a regular class with no event involved",
+        "go_to": "aai/academics/academics-concerns/student-attendance"
+      }
+    ],
+    "examples": [
+      "Event DL not marked: I volunteered at the campus event for three days but the duty leave is not showing in my attendance.",
+      "Volunteer certificate missing: I worked as a volunteer for the star night but have not received my certificate.",
+      "event dl nhi lagi abhi tak, volunteered whole 3 days",
+      "Fest ki DL abhi tak nahi lagi, attendance 70 se neeche aa gayi hai, please jaldi update karo."
+    ],
+    "keywords": [
+      "event dl",
+      "event duty leave",
+      "dl not marked",
+      "volunteer certificate",
+      "event certificate",
+      "fest dl",
+      "dl for event",
+      "organiser certificate",
+      "star night",
+      "event attendance",
+      "dl pending",
+      "dl lagwani hai"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-queries",
+    "title": "Campus event schedule, venue and passes",
+    "handles": "Questions about upcoming on-campus events run by the event management cell: dates, venue, entry passes, registration and event rules.",
+    "not_handles": [
+      {
+        "case": "Registration or passes for Youth Vibe",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/youth-vibe-lpu-global-youth-fest"
+      },
+      {
+        "case": "Schedule or venue of a PEP workshop or mock placement drive",
+        "go_to": "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/schedule-venue"
+      },
+      {
+        "case": "Guest lecture, workshop or educational visit arranged by your school",
+        "go_to": "aai/academics/academics-concerns/guest-lecture-workshop-educational-visit"
+      }
+    ],
+    "examples": [
+      "Star night passes: How can students get passes for the upcoming star night and is there any limit per student?",
+      "Event venue changed: The event venue was changed at the last minute without notice. Where can we check updates?",
+      "concert pass kaha milega?? sold out already or what",
+      "Next fest kab hai aur entry ke liye kya chahiye? ID card kaafi hai ya pass lena padega?"
+    ],
+    "keywords": [
+      "event",
+      "event query",
+      "event pass",
+      "star night",
+      "concert",
+      "fest date",
+      "event venue",
+      "event registration",
+      "entry pass",
+      "event schedule",
+      "upcoming events",
+      "campus event",
+      "dj night",
+      "event timing"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-volunteering-facility",
+    "title": "Signing up as an event volunteer",
+    "handles": "Requests to volunteer at campus events: signing up, volunteer selection, roles and duties, and volunteer lists.",
+    "not_handles": [
+      {
+        "case": "Duty leave or certificate for volunteering already done",
+        "go_to": "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-duty-leave-certificates"
+      },
+      {
+        "case": "Joining NSS for community service",
+        "go_to": "aai/student-welfare-dsw/community-service-cell/nss"
+      },
+      {
+        "case": "Paid on-campus student job",
+        "go_to": "aai/student-welfare-dsw/student-organization-cell/student-employment-continuing"
+      }
+    ],
+    "examples": [
+      "Volunteer registration: I want to volunteer for the upcoming fest. Where can I register and when will the list come out?",
+      "Not selected as volunteer: I filled the volunteer form on time but my name is missing from the final list.",
+      "want to b volunteer in event next month, how to apply",
+      "Event me volunteer banna hai, form kaha bharna hai? Pehli baar kar raha hu."
+    ],
+    "keywords": [
+      "volunteer",
+      "event volunteer",
+      "volunteering",
+      "volunteer registration",
+      "volunteer form",
+      "volunteer list",
+      "volunteer selection",
+      "be a volunteer",
+      "fest volunteer",
+      "volunteer duty",
+      "volunteer role",
+      "volenteer"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/behaviour-of-staff",
+    "title": "Rude staff at Research & Project Cell",
+    "handles": "Complaints about the behaviour of staff or mentors of the Student Research and Project Cell, such as rudeness, ignoring project teams or unfair treatment.",
+    "not_handles": [
+      {
+        "case": "Rude staff at the Entrepreneurship Cell",
+        "go_to": "aai/student-welfare-dsw/student-entrepreneurship-cell/behaviour-of-staff"
+      },
+      {
+        "case": "Capstone or dissertation supervisor issue",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/supervisor-allocation-capstone-dissertation"
+      },
+      {
+        "case": "A project teammate threatening or harassing you",
+        "go_to": "aai/security-and-safety/any-sector/misconduct"
+      }
+    ],
+    "examples": [
+      "Complaint against project cell staff: The staff were rude and refused to accept our project proposal without giving a reason.",
+      "Lab staff behaviour: Lab staff at the project cell shouted at our team and threw out our components.",
+      "project cell staff rude, didnt let us explain our project",
+      "Research cell ke sir ne hamari team ki baat hi nahi suni aur bina wajah daant diya."
+    ],
+    "keywords": [
+      "project cell staff",
+      "research cell staff rude",
+      "lab staff rude",
+      "project mentor rude",
+      "research and project cell",
+      "srpc staff",
+      "project cell complaint",
+      "staff misbehaved"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/duty-leaves-and-reimbursement",
+    "title": "Project duty leave and expense reimbursement",
+    "handles": "Duty leave for student research or project work (for example building, testing or presenting a project) and reimbursement of project expenses such as components, under the Student Research and Project Cell.",
+    "not_handles": [
+      {
+        "case": "Duty leave for a cultural or youth competition at another college",
+        "go_to": "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-duty-leave"
+      },
+      {
+        "case": "Incentive for publishing a research paper in a journal",
+        "go_to": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-papers-in-journal"
+      },
+      {
+        "case": "Attendance marked wrong in a regular class with no project work involved",
+        "go_to": "aai/academics/academics-concerns/student-attendance"
+      }
+    ],
+    "examples": [
+      "Project DL not marked: Our team spent two days on the project build at the cell but duty leave is not reflected.",
+      "Reimbursement for components: We bought sensors for our approved project and submitted bills. When will we be reimbursed?",
+      "project dl kab lagegi? worked in lab for 2 full days",
+      "Project ke components ka paisa wapas nahi aaya, bills de diye the research cell me."
+    ],
+    "keywords": [
+      "project dl",
+      "project duty leave",
+      "project reimbursement",
+      "components reimbursement",
+      "project expenses",
+      "research cell dl",
+      "bills for project",
+      "hackathon dl",
+      "project bills",
+      "reimbursement pending",
+      "dl for project"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/general-queries",
+    "title": "Other questions for Research & Project Cell",
+    "handles": "Any other question for the Student Research and Project Cell that is not about project allocation, proposals, space, tools, DL or reimbursement, such as how the cell works or whom to contact.",
+    "not_handles": [
+      {
+        "case": "Incentive or status for a journal paper, patent or grant (Division of Research and Development)",
+        "go_to": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-papers-in-journal"
+      },
+      {
+        "case": "Supervisor for capstone or dissertation",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/supervisor-allocation-capstone-dissertation"
+      },
+      {
+        "case": "Startup or business idea support",
+        "go_to": "aai/student-welfare-dsw/student-entrepreneurship-cell/entrepreneurship-projects"
+      }
+    ],
+    "examples": [
+      "Query about research and project cell: How can undergraduate students get involved in research projects through the cell?",
+      "Contact for project cell: Whom should I contact about the research and project cell's activities in my school?",
+      "research cell where located? want to ask about joining projects",
+      "Student research cell me kya kya hota hai? First year wale bhi join kar sakte hain kya?"
+    ],
+    "keywords": [
+      "research cell",
+      "project cell",
+      "student research",
+      "research and project cell",
+      "srpc",
+      "student projects",
+      "research query",
+      "project cell contact",
+      "ug research",
+      "research opportunity"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/project-allocation",
+    "title": "Getting assigned to a student project",
+    "handles": "Requests about being allotted to a student research project, team or mentor under the Student Research and Project Cell, or changes to that allocation.",
+    "not_handles": [
+      {
+        "case": "Capstone or dissertation supervisor allocation",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/supervisor-allocation-capstone-dissertation"
+      },
+      {
+        "case": "Live project with a company through placements",
+        "go_to": "aai/placements-career-services/live-projects/student-s-school"
+      },
+      {
+        "case": "Ph.D supervisor allocation",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/supervisor-interaction-allocation"
+      }
+    ],
+    "examples": [
+      "Project not allotted: I applied to join a research project through the cell but have not been allotted any project yet.",
+      "Change of project team: I want to move to a different project team under the cell because my interests have changed.",
+      "project allotment status?? applied 3 weeks ago, still no project",
+      "Project cell me apply kiya tha, abhi tak koi project allot nahi hua, kab tak hoga?"
+    ],
+    "keywords": [
+      "project allocation",
+      "project allotment",
+      "allot project",
+      "project team",
+      "project mentor",
+      "join research project",
+      "project not allotted",
+      "change project",
+      "project assignment",
+      "research project allocation"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/project-idea-proposal-processing",
+    "title": "Submitting a project idea for approval",
+    "handles": "Submitting a student project or research idea to the Student Research and Project Cell and tracking its review, approval or rejection.",
+    "not_handles": [
+      {
+        "case": "Startup or business idea for incubation",
+        "go_to": "aai/student-welfare-dsw/student-entrepreneurship-cell/entrepreneurship-projects"
+      },
+      {
+        "case": "Filing a patent or IPR incentive",
+        "go_to": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-ipr"
+      },
+      {
+        "case": "Research grant through the Division of Research and Development",
+        "go_to": "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-grant"
+      }
+    ],
+    "examples": [
+      "Project proposal status: We submitted our drone project proposal a month ago. What is the status of its approval?",
+      "How to submit project idea: I have an idea for a smart irrigation system. How do I submit it to the project cell?",
+      "proposal rejected why?? no reason given, can we resubmit it",
+      "Hamara project idea abhi tak approve nahi hua, koi update nahi aaya, please status batao."
+    ],
+    "keywords": [
+      "project proposal",
+      "project idea",
+      "proposal approval",
+      "proposal status",
+      "submit idea",
+      "proposal rejected",
+      "research proposal",
+      "idea submission",
+      "project approval",
+      "proposal form",
+      "project pitch"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/space-allocation",
+    "title": "Workspace or room for a project team",
+    "handles": "Requests for workspace, a lab room or bench space for a student project team under the Student Research and Project Cell, and problems with allotted space.",
+    "not_handles": [
+      {
+        "case": "Tools, components or lab equipment for a project",
+        "go_to": "aai/student-welfare-dsw/student-reserch-and-project-cell/tools-and-lab-source"
+      },
+      {
+        "case": "Hostel room allotment",
+        "go_to": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-allotment"
+      },
+      {
+        "case": "Practice room for a cultural performance",
+        "go_to": "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-performances-activities"
+      }
+    ],
+    "examples": [
+      "Workspace for project team: Our approved project needs a place to assemble the prototype. Can the cell allot us space?",
+      "Project space taken away: Our allotted bench in the project lab was given to another team without informing us.",
+      "need room for project work, our team has no place to build",
+      "Project ke liye koi jagah nahi mili, hostel me kaam nahi ho pata, lab me space allot kar do."
+    ],
+    "keywords": [
+      "project space",
+      "workspace",
+      "space allocation",
+      "lab space",
+      "project room",
+      "bench space",
+      "work area",
+      "project lab",
+      "space for prototype",
+      "team room"
+    ]
+  },
+  {
+    "topic_id": "aai/student-welfare-dsw/student-reserch-and-project-cell/tools-and-lab-source",
+    "title": "Tools and lab access for projects",
+    "handles": "Requests for tools, components, machines or lab access needed for student projects under the Student Research and Project Cell, and problems with lab availability or equipment.",
+    "not_handles": [
+      {
+        "case": "Sports kits or sports equipment",
+        "go_to": "aai/student-welfare-dsw/department-of-sports/equipment-facility"
+      },
+      {
+        "case": "Library books, e-resources or plagiarism software",
+        "go_to": "aai/library/any-library/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+      },
+      {
+        "case": "Special internet or software access for academic work",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/special-access-for-academic-purposes"
+      }
+    ],
+    "examples": [
+      "Need 3D printer access: Our project needs a few parts 3D printed. How can we get access to the printer in the lab?",
+      "Components not available: The project lab does not have the microcontrollers we need. Can they be arranged?",
+      "lab closed on weekends cant work on our project, plz open",
+      "Project ke liye soldering kit aur multimeter chahiye, lab me milta hi nahi, kaise milega?"
+    ],
+    "keywords": [
+      "tools",
+      "lab access",
+      "components",
+      "3d printer",
+      "soldering",
+      "project lab",
+      "lab equipment",
+      "arduino",
+      "sensors",
+      "machine access",
+      "lab timing",
+      "tool issue",
+      "lab source"
+    ]
+  }
+]

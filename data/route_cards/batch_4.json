@@ -1,0 +1,2184 @@
+[
+  {
+    "topic_id": "aai/residential-services/any-hostel/any-other-issue",
+    "title": "Other hostel issues",
+    "handles": "Hostel matters that fit no other hostel topic, such as common room facilities, room keys and locks issued by the hostel office, visitor or guest rules, notice-board queries and general hostel rules. Use it only when no specific hostel, maintenance or service topic matches.",
+    "not_handles": [
+      {
+        "case": "Fan, tube light, switch or socket not working in the hostel room",
+        "go_to": "mec/maintenance-electrical/electricity/fan-problem"
+      },
+      {
+        "case": "Tap leaking, flush not working or washroom blocked in the hostel",
+        "go_to": "mec/maintenance-electrical/plumbing/tap-problem"
+      },
+      {
+        "case": "Room door, bed, almirah or study table broken",
+        "go_to": "mec/maintenance-electrical/carpentry/door-problem"
+      }
+    ],
+    "examples": [
+      "Common room TV not working for weeks: The TV and indoor games in the hostel common room have not been usable for weeks, please arrange a fix.",
+      "Need duplicate room key: I lost my room key, please tell me the process to get a duplicate key from the hostel office.",
+      "hostel common room locked all day plz open it",
+      "Hostel me guest ko allow karne ka rule kya hai, mere parents weekend pe milne aa rahe hain, unko andar aane denge kya?"
+    ],
+    "keywords": [
+      "hostel other issue",
+      "common room",
+      "room key",
+      "duplicate key",
+      "lost key",
+      "guest entry hostel",
+      "visitor rules",
+      "hostel rules",
+      "hostel notice",
+      "warden office",
+      "hostel facility",
+      "tv common room",
+      "indoor games hostel"
+    ]
+  },
+  {
+    "topic_id": "aai/residential-services/any-hostel/attendance-hostel-leaves",
+    "title": "Hostel attendance and leave",
+    "handles": "Hostel night attendance, applying for or approving hostel leave (going home, night out, weekend leave), late-return permission and wrong attendance marks in the hostel register.",
+    "not_handles": [
+      {
+        "case": "Class attendance marked wrong or short attendance in a course",
+        "go_to": "aai/academics/academics-concerns/student-attendance"
+      },
+      {
+        "case": "Leave for a placement drive or sports event (duty leave)",
+        "go_to": "aai/placements-career-services/placement-drive-duty-leaves/placement-drive-duty-leaves"
+      },
+      {
+        "case": "Guard stopped me at the hostel gate or entry/exit rules",
+        "go_to": "aai/residential-services/any-hostel/security-discipline"
+      }
+    ],
+    "examples": [
+      "Hostel leave not approved: I applied for hostel leave to go home for the weekend but it is still pending, please approve it soon.",
+      "Wrong hostel attendance: I was present in the hostel during the night roll call but I have been marked absent.",
+      "night out leave chahiye urgent, pls aprove my hostel leave",
+      "Ghar jaana hai Diwali pe, hostel leave apply kiya tha but warden ne abhi tak approve nahi kiya, please dekh lo."
+    ],
+    "keywords": [
+      "hostel leave",
+      "leave approval",
+      "night out",
+      "home leave",
+      "weekend leave",
+      "hostel attendance",
+      "roll call",
+      "night attendance",
+      "marked absent hostel",
+      "late entry permission",
+      "leave pending",
+      "outing pass",
+      "leave aprove",
+      "ghar jaana"
+    ]
+  },
+  {
+    "topic_id": "aai/residential-services/any-hostel/behaviour-of-staff",
+    "title": "Rude hostel staff",
+    "handles": "Complaints about how hostel staff treat students: wardens, hostel office staff, caretakers or attendants being rude, abusive, careless or unhelpful inside the hostel.",
+    "not_handles": [
+      {
+        "case": "Rude staff at the hostel allotment or transfer office",
+        "go_to": "aai/residential-services/residential-services-hostel-allotment-transfer/behaviour-of-staff"
+      },
+      {
+        "case": "Rude security guard at a campus gate or sector",
+        "go_to": "aai/security-and-safety/any-sector/behaviour-of-staff"
+      },
+      {
+        "case": "Rude mess or laundry vendor staff",
+        "go_to": "aai/student-services/vendor-and-contractor-management/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Warden misbehaved with students: The hostel warden shouted at us and used abusive language when we went to report a problem.",
+      "Complaint against hostel caretaker: The caretaker ignores our requests and talks rudely every time we ask for help.",
+      "hostel attendant v rude, doesnt listen at all",
+      "Hostel ke warden bahut badtameezi se baat karte hain, chhoti si baat pe daantne lagte hain, action lijiye."
+    ],
+    "keywords": [
+      "warden rude",
+      "warden misbehave",
+      "hostel staff behaviour",
+      "caretaker rude",
+      "attendant rude",
+      "hostel office staff",
+      "shouted at students",
+      "abusive warden",
+      "hostel staff complaint",
+      "badtameezi",
+      "misbehaviour hostel"
+    ]
+  },
+  {
+    "topic_id": "aai/residential-services/any-hostel/cleanliness-housekeeping",
+    "title": "Hostel cleaning and housekeeping",
+    "handles": "Cleaning inside the hostel: rooms, corridors, washrooms and common areas not being cleaned, garbage not collected, dirty dustbins, or the hostel cleaning staff not coming on schedule.",
+    "not_handles": [
+      {
+        "case": "Cockroaches, rats, bed bugs or mosquitoes",
+        "go_to": "aai/student-services/house-keeping/pest-control"
+      },
+      {
+        "case": "Dirty classrooms, academic blocks or campus washrooms",
+        "go_to": "aai/student-services/house-keeping/cleanliness-housekeeping"
+      },
+      {
+        "case": "Washroom drain or toilet blocked",
+        "go_to": "mec/maintenance-electrical/sewerage/washroom-blockage"
+      }
+    ],
+    "examples": [
+      "Hostel washrooms not cleaned: The washrooms on our floor have not been cleaned for three days and the smell is unbearable.",
+      "Garbage not collected: Dustbins in the hostel corridor are overflowing and nobody has picked up the garbage.",
+      "room cleaning not done since monday plz send sweeper",
+      "Hostel ke bathroom bahut gande hain, safai wale roz nahi aate, please daily cleaning karwao."
+    ],
+    "keywords": [
+      "hostel cleaning",
+      "washroom dirty",
+      "bathroom gandaa",
+      "sweeper not coming",
+      "safai",
+      "garbage",
+      "dustbin full",
+      "corridor dirty",
+      "room cleaning",
+      "housekeeping hostel",
+      "smell washroom",
+      "cleanliness hostel",
+      "mopping"
+    ]
+  },
+  {
+    "topic_id": "aai/residential-services/any-hostel/medical-issues",
+    "title": "Falling sick in the hostel",
+    "handles": "Health emergencies or illness while staying in the hostel that need the hostel's help: informing the warden, first aid in the hostel, help getting to the health centre at night, or care for a sick resident.",
+    "not_handles": [
+      {
+        "case": "Medicines not available or doctor issue at the health centre OPD",
+        "go_to": "aai/student-services/health-services/opd-hygiene-chemist-medicine"
+      },
+      {
+        "case": "Ambulance late or not available",
+        "go_to": "aai/student-services/health-services/ambulance-services"
+      },
+      {
+        "case": "Feeling stressed or anxious and wanting to talk to a counsellor",
+        "go_to": "aai/student-relationship-dsr/counselling-and-happiness/counselling-and-happiness"
+      }
+    ],
+    "examples": [
+      "Roommate has high fever: My roommate has had a high fever since last night, please arrange medical help from the hostel.",
+      "No first aid in hostel: The hostel first aid box is empty and there was nobody to help a student who got injured.",
+      "feeling v sick in hostel, need help asap",
+      "Raat ko hostel me tabiyat kharab ho gayi thi, warden ko bola par koi madad nahi mili, please arrangement karo."
+    ],
+    "keywords": [
+      "sick in hostel",
+      "fever hostel",
+      "first aid",
+      "medical emergency hostel",
+      "hostel medical",
+      "tabiyat kharab",
+      "injured in hostel",
+      "need doctor hostel",
+      "warden medical help",
+      "unwell",
+      "vomiting",
+      "first aid box"
+    ]
+  },
+  {
+    "topic_id": "aai/residential-services/any-hostel/mess",
+    "title": "Hostel mess food and service",
+    "handles": "Day-to-day problems with the mess in your hostel: food quality, hygiene, taste, quantity, menu not followed, mess timings, or insects found in food.",
+    "not_handles": [
+      {
+        "case": "Mess QR code not scanning or meal not recorded",
+        "go_to": "aai/student-services/vendor-and-contractor-management/mess-qr-code-scanning"
+      },
+      {
+        "case": "Opting out of mess or mess charges in the fee",
+        "go_to": "aai/fee-and-accounts/residential-fee/deallocation-of-residential-mess-laundry"
+      },
+      {
+        "case": "Complaint about the mess contractor or vendor itself",
+        "go_to": "aai/student-services/vendor-and-contractor-management/mess"
+      }
+    ],
+    "examples": [
+      "Poor food quality in mess: The food served in the hostel mess is stale and undercooked for the last week.",
+      "Insect found in dinner: We found an insect in the dal at dinner today, hygiene in the mess kitchen needs checking.",
+      "mess food is v bad today, rotis raw",
+      "Mess ka khana bahut kharab hai, roz same sabzi aur dal me paani hi paani, menu follow nahi hota."
+    ],
+    "keywords": [
+      "mess food",
+      "mess ka khana",
+      "food quality",
+      "stale food",
+      "insect in food",
+      "mess hygiene",
+      "mess menu",
+      "mess timing",
+      "breakfast",
+      "dinner",
+      "lunch",
+      "raw roti",
+      "khana kharab",
+      "mess complaint"
+    ]
+  },
+  {
+    "topic_id": "aai/residential-services/any-hostel/security-discipline",
+    "title": "Hostel security and discipline",
+    "handles": "Security and discipline inside the hostel: hostel guards, entry and exit timings, outsiders entering the hostel, noise or loud music at night, ragging or bullying in the hostel, and rule violations by residents.",
+    "not_handles": [
+      {
+        "case": "Something stolen from my room or bag",
+        "go_to": "aai/security-and-safety/any-sector/theft"
+      },
+      {
+        "case": "Physical fight between students",
+        "go_to": "aai/security-and-safety/any-sector/fighting"
+      },
+      {
+        "case": "Harassment or eve teasing",
+        "go_to": "aai/security-and-safety/any-sector/eve-teasing"
+      }
+    ],
+    "examples": [
+      "Outsiders entering hostel: Unknown people are entering the hostel at night and the guard at the gate does not check them.",
+      "Loud music late at night: Some residents play loud music after midnight and it is impossible to sleep or study.",
+      "hostel gate closed early, guard not letting in",
+      "Hostel me raat ko bahut shor hota hai aur seniors ragging karte hain, please strict action lo."
+    ],
+    "keywords": [
+      "hostel security",
+      "hostel discipline",
+      "hostel guard",
+      "hostel gate",
+      "entry timing",
+      "outsiders in hostel",
+      "noise at night",
+      "loud music",
+      "ragging hostel",
+      "bullying",
+      "hostel rules violation",
+      "curfew",
+      "in time",
+      "shor"
+    ]
+  },
+  {
+    "topic_id": "aai/residential-services/any-hostel/washing-ironing",
+    "title": "Hostel laundry, washing and ironing",
+    "handles": "The hostel's washing and ironing service: clothes not collected or returned on time, clothes lost or damaged, poor washing quality, or ironing not done.",
+    "not_handles": [
+      {
+        "case": "Complaint about a paid laundry vendor or laundry contractor",
+        "go_to": "aai/student-services/vendor-and-contractor-management/laundry"
+      },
+      {
+        "case": "Opting out of laundry or laundry charges in the fee",
+        "go_to": "aai/fee-and-accounts/residential-fee/deallocation-of-residential-mess-laundry"
+      },
+      {
+        "case": "Washing machine water pipe or tap leaking",
+        "go_to": "mec/maintenance-electrical/plumbing/tap-problem"
+      }
+    ],
+    "examples": [
+      "Clothes missing from laundry: I gave clothes for washing last week and two shirts are missing from the returned bundle.",
+      "Ironing not done: Clothes given for ironing came back crumpled and some have burn marks.",
+      "laundary not returned since 5 days, where r my clothes",
+      "Laundry wale kapde time pe wapas nahi dete aur dhulai bhi theek se nahi hoti, kapde gande hi aate hain."
+    ],
+    "keywords": [
+      "laundry",
+      "laundary",
+      "washing",
+      "ironing",
+      "press",
+      "clothes missing",
+      "clothes lost",
+      "clothes damaged",
+      "dhobi",
+      "kapde",
+      "dhulai",
+      "laundry late",
+      "clothes not returned"
+    ]
+  },
+  {
+    "topic_id": "aai/residential-services/residential-services-hostel-allotment-transfer/any-other-issue",
+    "title": "Other hostel allotment office queries",
+    "handles": "Questions for the hostel allotment office that are not about getting a room, transferring, electricity bills or fees, for example hostel check-in or check-out formalities, room inventory, or allotment-related documents.",
+    "not_handles": [
+      {
+        "case": "I have not been allotted a hostel room yet",
+        "go_to": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-allotment"
+      },
+      {
+        "case": "Want to shift to another hostel or room",
+        "go_to": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-transfer"
+      },
+      {
+        "case": "Leaving the hostel and stopping hostel, mess or laundry charges",
+        "go_to": "aai/fee-and-accounts/residential-fee/deallocation-of-residential-mess-laundry"
+      }
+    ],
+    "examples": [
+      "Hostel check-out process: I am leaving the hostel at the end of the term, please tell me the check-out formalities.",
+      "Room inventory mismatch: The room inventory list given at check-in shows items that were never in my room.",
+      "need hostel check in date info plz, joining next week",
+      "Hostel check-out kaise karte hain, kaunse documents chahiye aur kisse sign karwana hai, please batao."
+    ],
+    "keywords": [
+      "hostel check out",
+      "check-in",
+      "checkout formalities",
+      "room inventory",
+      "allotment office",
+      "hostel documents",
+      "hostel letter",
+      "vacate room",
+      "residential services office",
+      "hostel office query"
+    ]
+  },
+  {
+    "topic_id": "aai/residential-services/residential-services-hostel-allotment-transfer/behaviour-of-staff",
+    "title": "Rude hostel allotment office staff",
+    "handles": "Complaints about staff at the hostel allotment and transfer office (residential services office) being rude, unhelpful or careless when handling allotment, transfer or fee queries.",
+    "not_handles": [
+      {
+        "case": "Warden or hostel caretaker misbehaved inside the hostel",
+        "go_to": "aai/residential-services/any-hostel/behaviour-of-staff"
+      },
+      {
+        "case": "Rude staff at the residential fee counter of accounts",
+        "go_to": "aai/fee-and-accounts/residential-fee/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Rude response at allotment office: Staff at the hostel allotment office refused to listen to my transfer request and spoke rudely.",
+      "Unhelpful staff: I visited the residential services office three times and each time the staff sent me away without answers.",
+      "allotment office staff very rude today, didnt even listen to me",
+      "Hostel allotment office wale seedhe muh baat nahi karte, har baar kal aana bol ke bhej dete hain."
+    ],
+    "keywords": [
+      "allotment office staff",
+      "residential office rude",
+      "hostel office behaviour",
+      "staff misbehave allotment",
+      "unhelpful staff",
+      "rude reply",
+      "allotment counter",
+      "residential services staff"
+    ]
+  },
+  {
+    "topic_id": "aai/residential-services/residential-services-hostel-allotment-transfer/electricity-bills-issue",
+    "title": "Hostel room electricity bill",
+    "handles": "Likely: questions or disputes about the electricity bill for a hostel room (for example metered or AC rooms), such as a wrong amount, reading not matching, or bill shared wrongly between roommates.",
+    "not_handles": [
+      {
+        "case": "Electricity charge paid but not reflecting in the fee account",
+        "go_to": "aai/fee-and-accounts/residential-fee/residential-electricity-charges"
+      },
+      {
+        "case": "Energy meter in the room is faulty or not working",
+        "go_to": "mec/maintenance-electrical/energy-meter/energy-meter-problem"
+      },
+      {
+        "case": "No power supply in the room",
+        "go_to": "mec/maintenance-electrical/electricity/no-power-supply"
+      }
+    ],
+    "examples": [
+      "Electricity bill too high: The electricity bill for my hostel room this month is much higher than our actual usage.",
+      "Meter reading mismatch: The reading on the hostel electricity bill does not match the reading shown on our room meter.",
+      "room light bill wrong this month pls check meter reading",
+      "Hostel room ka bijli ka bill bahut zyada aa gaya hai, hum to AC bhi kam chalate hain, please check karo."
+    ],
+    "keywords": [
+      "electricity bill",
+      "light bill",
+      "bijli bill",
+      "room electricity",
+      "meter reading",
+      "electricity charges hostel",
+      "ac room bill",
+      "units",
+      "high bill",
+      "bill wrong",
+      "electricity bill split"
+    ]
+  },
+  {
+    "topic_id": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-allotment",
+    "title": "Getting a hostel room allotted",
+    "handles": "Requests to be allotted a hostel room: room not allotted yet, allotment status, applying for a hostel, room type or sharing preference at allotment, and new students needing accommodation.",
+    "not_handles": [
+      {
+        "case": "Already have a room and want to change hostel or room",
+        "go_to": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-transfer"
+      },
+      {
+        "case": "Hostel fee paid but not showing",
+        "go_to": "aai/fee-and-accounts/residential-fee/residential-fee-not-updated"
+      },
+      {
+        "case": "Accommodation details shown wrongly at the time of admission",
+        "go_to": "aai/admissions/admissions/accomodation-disclosure-issues"
+      }
+    ],
+    "examples": [
+      "Hostel not allotted yet: I paid the hostel fee two weeks ago but I still have not been allotted a hostel room.",
+      "Want a hostel room: I am a day scholar and want to apply for a hostel room for this term, please guide me.",
+      "hostel alotment status ?? still pending after paying fees",
+      "Hostel room abhi tak allot nahi hua, fees bhar di hai, kab tak milega room please batao."
+    ],
+    "keywords": [
+      "hostel allotment",
+      "hostel alotment",
+      "room allotment",
+      "room not allotted",
+      "allotment status",
+      "apply hostel",
+      "need hostel",
+      "hostel booking",
+      "new hostel room",
+      "room sharing",
+      "room type",
+      "accommodation",
+      "hostel chahiye"
+    ]
+  },
+  {
+    "topic_id": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-transfer",
+    "title": "Changing hostel or room",
+    "handles": "Requests to move to a different hostel or room: hostel transfer, room change, changing roommates, or shifting to a different room type.",
+    "not_handles": [
+      {
+        "case": "Have not got any hostel room yet",
+        "go_to": "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-allotment"
+      },
+      {
+        "case": "Fee difference or refund after changing room type",
+        "go_to": "aai/residential-services/residential-services-hostel-allotment-transfer/residential-fee-related-issues"
+      },
+      {
+        "case": "Roommate fights or threatens me",
+        "go_to": "aai/security-and-safety/any-sector/fighting"
+      }
+    ],
+    "examples": [
+      "Request for hostel transfer: I want to transfer to another hostel closer to my academic block, please process my request.",
+      "Room change needed: I have problems adjusting with my roommates and request a room change in the same hostel.",
+      "want room change asap plz, cant stay with roommate",
+      "Mujhe dusre hostel me shift hona hai, transfer request daali thi par koi update nahi aaya."
+    ],
+    "keywords": [
+      "hostel transfer",
+      "room change",
+      "change room",
+      "shift hostel",
+      "change hostel",
+      "roommate change",
+      "transfer request",
+      "room shifting",
+      "dusre hostel",
+      "room swap",
+      "change room type"
+    ]
+  },
+  {
+    "topic_id": "aai/residential-services/residential-services-hostel-allotment-transfer/residential-fee-related-issues",
+    "title": "Hostel fee questions at residential office",
+    "handles": "Hostel fee questions that the residential services office handles: which fee applies to your room type, fee difference after a room or hostel change, or why a hostel fee was applied to your allotment.",
+    "not_handles": [
+      {
+        "case": "Hostel fee paid but not updated in the account",
+        "go_to": "aai/fee-and-accounts/residential-fee/residential-fee-not-updated"
+      },
+      {
+        "case": "Hostel fee schedule, due dates or payment guidelines",
+        "go_to": "aai/fee-and-accounts/residential-fee/residential-fee-schedule-and-guidelines"
+      },
+      {
+        "case": "Scholarship or discount on hostel, mess or laundry fee",
+        "go_to": "aai/fee-and-accounts/residential-fee/scholarship-edb-of-residential-mess-laundry-issues"
+      }
+    ],
+    "examples": [
+      "Wrong hostel fee for room type: I was charged for an AC room but I was allotted a non-AC room, please correct it.",
+      "Fee difference after transfer: After my hostel transfer the fee difference has not been adjusted.",
+      "hostel fees charged in wrong room category plz check",
+      "Hostel transfer ke baad fees ka difference adjust nahi hua, extra paise lag rahe hain."
+    ],
+    "keywords": [
+      "hostel fee",
+      "residential fee",
+      "room fee",
+      "fee difference",
+      "wrong hostel fee",
+      "ac room fee",
+      "non ac fee",
+      "hostel charges",
+      "fee after transfer",
+      "hostel fees",
+      "room category fee"
+    ]
+  },
+  {
+    "topic_id": "aai/library/any-library/behaviour-of-staff",
+    "title": "Rude library staff",
+    "handles": "Complaints about library staff being rude, unhelpful or unfair at the issue counter, reading halls, baggage counter or library help desk.",
+    "not_handles": [
+      {
+        "case": "Library fine charged wrongly",
+        "go_to": "aai/library/any-library/library-fines-issue-returns-no-dues-clearance"
+      },
+      {
+        "case": "Library rules, timings or baggage counter problems",
+        "go_to": "aai/library/any-library/library-timings-library-discipline-baggage-counter"
+      }
+    ],
+    "examples": [
+      "Rude behaviour at issue counter: The staff at the library issue counter spoke rudely when I asked about a book reservation.",
+      "Library staff unhelpful: The help desk staff refused to help me find a book and asked me to leave.",
+      "library staff rude af at the issue counter today",
+      "Library ke staff bahut rude hain, kuch poochho to daant dete hain aur madad nahi karte."
+    ],
+    "keywords": [
+      "library staff",
+      "librarian rude",
+      "library behaviour",
+      "issue counter staff",
+      "library help desk",
+      "staff misbehave library",
+      "rude librarian",
+      "unhelpful library staff"
+    ]
+  },
+  {
+    "topic_id": "aai/library/any-library/library-fines-issue-returns-no-dues-clearance",
+    "title": "Library fines, book issue and no dues",
+    "handles": "Issuing and returning books, library fines and overdue charges, lost or damaged books, renewal problems, and library no-dues clearance.",
+    "not_handles": [
+      {
+        "case": "Book not available or e-resource access not working",
+        "go_to": "aai/library/any-library/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+      },
+      {
+        "case": "Fee account or refund problem not related to the library",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-fee-not-updated"
+      }
+    ],
+    "examples": [
+      "Wrong library fine: I returned the book on time but the system still shows an overdue fine on my account.",
+      "No dues clearance pending: I need library no dues clearance for my degree, but it shows a book I already returned.",
+      "lib fine wrong plz remove, i returned the book on time",
+      "Book return kar di thi phir bhi library fine lag raha hai, no dues bhi clear nahi ho raha."
+    ],
+    "keywords": [
+      "library fine",
+      "lib fine",
+      "overdue",
+      "book return",
+      "book issue",
+      "renew book",
+      "lost book",
+      "no dues",
+      "no dues clearance",
+      "library clearance",
+      "damaged book",
+      "fine waiver",
+      "book reissue"
+    ]
+  },
+  {
+    "topic_id": "aai/library/any-library/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software",
+    "title": "Library books, e-resources and plagiarism software",
+    "handles": "Availability of library resources: books, newspapers, journals, magazines, online e-resources and databases, library computer centre, and access to plagiarism-detection software.",
+    "not_handles": [
+      {
+        "case": "Fine, book return or no dues clearance",
+        "go_to": "aai/library/any-library/library-fines-issue-returns-no-dues-clearance"
+      },
+      {
+        "case": "Wi-Fi or internet not working inside the library",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/wi-fi-signals-connectivity-any-other"
+      },
+      {
+        "case": "Library opening hours or seat discipline",
+        "go_to": "aai/library/any-library/library-timings-library-discipline-baggage-counter"
+      }
+    ],
+    "examples": [
+      "Book not available: Only one copy of the prescribed textbook is in the library and it is always issued, please add more copies.",
+      "Plagiarism check access: I need access to the plagiarism detection software to check my project report.",
+      "e resources login not working from hostel, cant open journals",
+      "Library me latest newspapers aur magazines nahi aate, aur e-journals ka access bhi nahi mil raha."
+    ],
+    "keywords": [
+      "library books",
+      "book not available",
+      "more copies",
+      "e resources",
+      "e-journals",
+      "database access",
+      "newspaper",
+      "magazine",
+      "journal",
+      "computer center",
+      "plagiarism check",
+      "turnitin",
+      "plagiarism software",
+      "ebooks",
+      "remote access"
+    ]
+  },
+  {
+    "topic_id": "aai/library/any-library/library-timings-library-discipline-baggage-counter",
+    "title": "Library timings, rules and baggage counter",
+    "handles": "Library opening and closing hours, extended hours during exams, noise and discipline in reading halls, seating, entry rules, and problems at the baggage counter such as lost or swapped bags.",
+    "not_handles": [
+      {
+        "case": "Library staff were rude",
+        "go_to": "aai/library/any-library/behaviour-of-staff"
+      },
+      {
+        "case": "Something stolen from the library",
+        "go_to": "aai/security-and-safety/any-sector/theft"
+      },
+      {
+        "case": "Fan, light or AC not working in the library",
+        "go_to": "mec/maintenance-electrical/electricity/fan-problem"
+      }
+    ],
+    "examples": [
+      "Extend library timings: Please keep the library open late during exams as reading halls fill up quickly.",
+      "Bag missing at baggage counter: I deposited my bag at the baggage counter and when I returned it was not there.",
+      "library too noisy, students talking loudly in reading hall all day",
+      "Exam ke time library jaldi band ho jaati hai, please timing badhao, padhne ke liye jagah nahi milti."
+    ],
+    "keywords": [
+      "library timings",
+      "library hours",
+      "library open",
+      "library closed",
+      "extend timing",
+      "reading hall",
+      "noise library",
+      "library discipline",
+      "seat library",
+      "baggage counter",
+      "bag missing",
+      "library entry",
+      "silence"
+    ]
+  },
+  {
+    "topic_id": "aai/security-and-safety/any-sector/any-other-issue",
+    "title": "Other security concerns",
+    "handles": "Likely: safety and security concerns on campus that are not theft, fighting, eve teasing, misconduct or threats, such as an unsafe or poorly lit area, suspicious people or vehicles, or a security lapse you want reported.",
+    "not_handles": [
+      {
+        "case": "Security problems inside the hostel (gate, guards, outsiders)",
+        "go_to": "aai/residential-services/any-hostel/security-discipline"
+      },
+      {
+        "case": "Turnstile or ID entry gate not working",
+        "go_to": "aai/admissions/admissions/turnstile"
+      },
+      {
+        "case": "Street light or lights not working",
+        "go_to": "mec/maintenance-electrical/electricity/tube-light-ceiling-lights-problem"
+      }
+    ],
+    "examples": [
+      "Unsafe dark area at night: The road behind the blocks is very dark at night and students feel unsafe walking there.",
+      "Suspicious person on campus: A suspicious person has been roaming near the parking area for several days.",
+      "no guard near back gate at night, unsafe",
+      "Raat ko campus ke andar kuch log bina ID ke ghoomte rehte hain, safety ke liye check karo."
+    ],
+    "keywords": [
+      "security concern",
+      "unsafe area",
+      "safety",
+      "suspicious person",
+      "dark road",
+      "no guard",
+      "security lapse",
+      "campus safety",
+      "outsider campus",
+      "security help"
+    ]
+  },
+  {
+    "topic_id": "aai/security-and-safety/any-sector/behaviour-of-staff",
+    "title": "Rude security staff",
+    "handles": "Complaints about security guards or security staff being rude, abusive, unfair or misusing authority at campus gates, sectors or patrols.",
+    "not_handles": [
+      {
+        "case": "Hostel warden or hostel staff misbehaved",
+        "go_to": "aai/residential-services/any-hostel/behaviour-of-staff"
+      },
+      {
+        "case": "Guard at the hostel gate not stopping outsiders",
+        "go_to": "aai/residential-services/any-hostel/security-discipline"
+      }
+    ],
+    "examples": [
+      "Guard misbehaved at gate: The security guard at the main gate shouted at me and used bad language while checking my ID.",
+      "Unfair treatment by security: A security staff member took my ID card without reason and refused to return it.",
+      "security guard at gate was rude for no reason today",
+      "Gate pe guard ne bina wajah daanta aur badtameezi ki, aisa behaviour theek nahi hai."
+    ],
+    "keywords": [
+      "security guard rude",
+      "guard misbehave",
+      "security staff",
+      "guard shouting",
+      "gate guard",
+      "security behaviour",
+      "guard abusive",
+      "security misbehaviour",
+      "badtameezi guard"
+    ]
+  },
+  {
+    "topic_id": "aai/security-and-safety/any-sector/eve-teasing",
+    "title": "Eve teasing and harassment",
+    "handles": "Reports of eve teasing or harassment: catcalling, stalking, staring, lewd comments, following, or unwanted touching on campus.",
+    "not_handles": [
+      {
+        "case": "Threatening or abusive calls, messages or emails",
+        "go_to": "aai/security-and-safety/any-sector/receiving-threatening-calls-emails"
+      },
+      {
+        "case": "Physical fight or assault",
+        "go_to": "aai/security-and-safety/any-sector/fighting"
+      }
+    ],
+    "examples": [
+      "Being followed on campus: A group of boys keeps following me and passing comments when I walk back in the evening.",
+      "Harassment near the shops: Some students make lewd remarks at girls near the shops every evening.",
+      "some guys keep staring n commenting daily near the shops",
+      "Roz kuch ladke peeche peeche aate hain aur ganda comment karte hain, please action lo."
+    ],
+    "keywords": [
+      "eve teasing",
+      "eve-teasing",
+      "harassment",
+      "stalking",
+      "following me",
+      "catcalling",
+      "lewd comments",
+      "staring",
+      "passing comments",
+      "girls harassed",
+      "unwanted touch",
+      "chhed chhad"
+    ]
+  },
+  {
+    "topic_id": "aai/security-and-safety/any-sector/fighting",
+    "title": "Fights and physical assault",
+    "handles": "Physical fights, brawls, group clashes, beating or assault between students or others on campus.",
+    "not_handles": [
+      {
+        "case": "Ragging, smoking, drinking or other misbehaviour without a fight",
+        "go_to": "aai/security-and-safety/any-sector/misconduct"
+      },
+      {
+        "case": "Threat received over call or message",
+        "go_to": "aai/security-and-safety/any-sector/receiving-threatening-calls-emails"
+      },
+      {
+        "case": "Hostel noise or discipline problems",
+        "go_to": "aai/residential-services/any-hostel/security-discipline"
+      }
+    ],
+    "examples": [
+      "Fight between student groups: Two groups of students got into a fight near the food court and some were injured.",
+      "I was beaten up: A few students beat me up yesterday evening after an argument, please take action.",
+      "fight happening outside block rn, send security fast",
+      "Kal raat do group me maar-peet ho gayi, ek ladke ko chot lagi, security ko inform karna hai."
+    ],
+    "keywords": [
+      "fight",
+      "fighting",
+      "maar peet",
+      "beaten up",
+      "assault",
+      "brawl",
+      "group fight",
+      "physical fight",
+      "attack",
+      "hit me",
+      "injured in fight",
+      "jhagda",
+      "ladai"
+    ]
+  },
+  {
+    "topic_id": "aai/security-and-safety/any-sector/miscellaneous-issues",
+    "title": "Miscellaneous security requests",
+    "handles": "Likely: routine security-office requests rather than incidents, such as vehicle or parking matters, gate passes, lost-and-found items handed to security, or requests to check CCTV.",
+    "not_handles": [
+      {
+        "case": "Item stolen",
+        "go_to": "aai/security-and-safety/any-sector/theft"
+      },
+      {
+        "case": "ID card lost or needs reissue",
+        "go_to": "aai/admissions/admissions/id-card"
+      },
+      {
+        "case": "Turnstile not accepting my ID",
+        "go_to": "aai/admissions/admissions/turnstile"
+      }
+    ],
+    "examples": [
+      "Lost wallet handed to security: I lost my wallet near the gate, please check if security has received it in lost and found.",
+      "Parking issue on campus: My vehicle was not allowed into the parking area even though I have a valid sticker.",
+      "need cctv footage check plz, my bag went missing near gate",
+      "Bike parking ka sticker kaise milega aur parking kahan karni hai, security office se jaankari chahiye."
+    ],
+    "keywords": [
+      "lost and found",
+      "lost item",
+      "parking",
+      "vehicle sticker",
+      "bike parking",
+      "gate pass",
+      "cctv",
+      "cctv footage",
+      "vehicle entry",
+      "security office",
+      "misc security"
+    ]
+  },
+  {
+    "topic_id": "aai/security-and-safety/any-sector/misconduct",
+    "title": "Misconduct and rule-breaking",
+    "handles": "Likely: misbehaviour that breaks campus rules without being a fight or harassment, such as ragging, smoking or drinking on campus, rash driving, vandalism, indecent behaviour or bullying.",
+    "not_handles": [
+      {
+        "case": "Physical fight or assault",
+        "go_to": "aai/security-and-safety/any-sector/fighting"
+      },
+      {
+        "case": "Eve teasing or harassment",
+        "go_to": "aai/security-and-safety/any-sector/eve-teasing"
+      },
+      {
+        "case": "Noise or discipline problems inside the hostel",
+        "go_to": "aai/residential-services/any-hostel/security-discipline"
+      }
+    ],
+    "examples": [
+      "Ragging by seniors: Some seniors are forcing juniors to do humiliating tasks, please take strict action.",
+      "Rash driving on campus: Students drive bikes very fast near the academic blocks and it is dangerous for pedestrians.",
+      "ppl smoking near block entrance daily, no one stops them",
+      "Kuch students campus me khule aam sharab peete hain aur hungama karte hain, action lo please."
+    ],
+    "keywords": [
+      "misconduct",
+      "ragging",
+      "smoking",
+      "drinking",
+      "alcohol",
+      "rash driving",
+      "bike stunts",
+      "vandalism",
+      "indecent behaviour",
+      "bullying",
+      "misbehaviour",
+      "hungama",
+      "rule violation"
+    ]
+  },
+  {
+    "topic_id": "aai/security-and-safety/any-sector/receiving-threatening-calls-emails",
+    "title": "Threatening calls, messages or emails",
+    "handles": "Threats received by phone, message, social media or email: blackmail, intimidation, abusive or obscene calls, and online harassment.",
+    "not_handles": [
+      {
+        "case": "Harassment in person, stalking or eve teasing",
+        "go_to": "aai/security-and-safety/any-sector/eve-teasing"
+      },
+      {
+        "case": "LPU email account hacked or password problem",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/lpu-email-password"
+      }
+    ],
+    "examples": [
+      "Threatening calls: I am getting repeated threatening calls from an unknown number asking me to pay money.",
+      "Blackmail on social media: Someone is threatening to post my photos online unless I do what they say.",
+      "getting threat msgs on insta from unknown acc, plz help",
+      "Ek unknown number se roz dhamki wale call aa rahe hain, bahut dar lag raha hai, please help karo."
+    ],
+    "keywords": [
+      "threatening call",
+      "threat message",
+      "dhamki",
+      "blackmail",
+      "unknown number",
+      "abusive calls",
+      "obscene calls",
+      "cyber harassment",
+      "online threat",
+      "threat email",
+      "intimidation",
+      "social media threat"
+    ]
+  },
+  {
+    "topic_id": "aai/security-and-safety/any-sector/theft",
+    "title": "Theft and stolen belongings",
+    "handles": "Reports of theft: phones, laptops, wallets, bags, bicycles, vehicles or other belongings stolen on campus, including from rooms.",
+    "not_handles": [
+      {
+        "case": "Lost item (not stolen) or lost and found query",
+        "go_to": "aai/security-and-safety/any-sector/miscellaneous-issues"
+      },
+      {
+        "case": "Bag missing from the library baggage counter",
+        "go_to": "aai/library/any-library/library-timings-library-discipline-baggage-counter"
+      },
+      {
+        "case": "Clothes missing from the hostel laundry",
+        "go_to": "aai/residential-services/any-hostel/washing-ironing"
+      }
+    ],
+    "examples": [
+      "Laptop stolen from room: My laptop was stolen from my room while I was in class, please check CCTV and help.",
+      "Bicycle stolen: My cycle was stolen from the parking stand outside the block yesterday evening.",
+      "phone chori ho gaya canteen se plz help urgently",
+      "Mera wallet aur phone chori ho gaya canteen se, CCTV check karke chor ko pakdo please."
+    ],
+    "keywords": [
+      "theft",
+      "stolen",
+      "chori",
+      "phone stolen",
+      "laptop stolen",
+      "wallet stolen",
+      "cycle stolen",
+      "bike stolen",
+      "money stolen",
+      "robbery",
+      "thief",
+      "missing belongings"
+    ]
+  },
+  {
+    "topic_id": "aai/student-relationship-dsr/behaviour-of-staff/behaviour-of-staff",
+    "title": "Rude DSR staff",
+    "handles": "Complaints about staff of the Division of Student Relationship (DSR), including counsellors, mentorship or academic-support staff, being rude, dismissive or unhelpful.",
+    "not_handles": [
+      {
+        "case": "A teacher or academic department staff misbehaved",
+        "go_to": "aai/academics/academics-concerns/behaviour-of-staff"
+      },
+      {
+        "case": "Hostel staff or warden misbehaved",
+        "go_to": "aai/residential-services/any-hostel/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Rude response at DSR: I went to DSR for help with my concern but the staff was dismissive and asked me to leave.",
+      "Complaint about DSR staff: The DSR staff member handling my request spoke rudely and did not explain anything.",
+      "dsr staff not helping n rude, sent me back twice",
+      "DSR office me staff ne theek se baat nahi ki, problem sune bina hi mana kar diya."
+    ],
+    "keywords": [
+      "dsr staff",
+      "dsr rude",
+      "student relationship staff",
+      "dsr behaviour",
+      "dsr office",
+      "counsellor rude",
+      "dsr complaint",
+      "dismissive staff"
+    ]
+  },
+  {
+    "topic_id": "aai/student-relationship-dsr/academic-support/additional-tutoring-classes",
+    "title": "Extra tutoring classes",
+    "handles": "Requests for additional tutoring or extra help classes in a subject you find difficult, beyond regular lectures.",
+    "not_handles": [
+      {
+        "case": "Classes missed and need recoup or remedial classes",
+        "go_to": "aai/student-relationship-dsr/academic-support/recoup-remedial-classes"
+      },
+      {
+        "case": "Regular class not held or teaching quality complaint",
+        "go_to": "aai/academics/academics-concerns/classroom-teaching-feedback"
+      },
+      {
+        "case": "Make-up or adjustment of a cancelled class",
+        "go_to": "aai/academics/academics-concerns/class-makeup-adjustment"
+      }
+    ],
+    "examples": [
+      "Need extra classes in maths: I am struggling with engineering mathematics and would like additional tutoring classes.",
+      "Extra help for programming: Please arrange additional tutoring for the programming course, many of us are finding it hard.",
+      "need extra class for dsa plz, cant understand anything in lectures",
+      "Mujhe physics samajh nahi aa rahi, koi extra tuition class mil sakti hai kya university me?"
+    ],
+    "keywords": [
+      "extra classes",
+      "additional tutoring",
+      "tutoring",
+      "extra help",
+      "doubt classes",
+      "weak subject",
+      "tuition",
+      "doubt session",
+      "extra class",
+      "subject help"
+    ]
+  },
+  {
+    "topic_id": "aai/student-relationship-dsr/academic-support/recoup-remedial-classes",
+    "title": "Recoup and remedial classes",
+    "handles": "Requests for recoup classes to cover lectures missed (for example due to late joining or medical reasons) and remedial classes for students who scored low or are at risk of failing.",
+    "not_handles": [
+      {
+        "case": "Just want extra tutoring in a hard subject",
+        "go_to": "aai/student-relationship-dsr/academic-support/additional-tutoring-classes"
+      },
+      {
+        "case": "Attendance shortage or attendance correction",
+        "go_to": "aai/academics/academics-concerns/student-attendance"
+      },
+      {
+        "case": "Backlog or summer term course registration",
+        "go_to": "aai/academics/academics-concerns/backlog-summer-term-registration"
+      }
+    ],
+    "examples": [
+      "Recoup classes needed: I joined the term late and missed the first few weeks, please arrange recoup classes.",
+      "Remedial classes after low marks: I scored low in the mid-term and would like remedial classes before the end-term.",
+      "remedial class schedule kab hai, mid term me marks kam aaye",
+      "Bimaar hone ki wajah se classes miss ho gayi, recoup classes mil sakti hain kya?"
+    ],
+    "keywords": [
+      "recoup classes",
+      "remedial classes",
+      "missed classes",
+      "late joining",
+      "low marks",
+      "remedial",
+      "recoup",
+      "cover syllabus",
+      "catch up classes",
+      "weak student"
+    ]
+  },
+  {
+    "topic_id": "aai/student-relationship-dsr/academic-support/self-learning-material-slm",
+    "title": "Self-learning study material",
+    "handles": "Likely: requests for self-learning material (SLM), such as notes, study material or recorded content to cover a course on your own, for example after late joining or missed classes.",
+    "not_handles": [
+      {
+        "case": "Syllabus, lab manual or instruction plan not uploaded",
+        "go_to": "aai/academics/academics-concerns/scheme-syllabus-instruction-plan-lab-manual-academic-calendars"
+      },
+      {
+        "case": "Book not available in the library",
+        "go_to": "aai/library/any-library/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software"
+      }
+    ],
+    "examples": [
+      "Need self learning material: I joined late and need the self learning material for my courses to catch up.",
+      "SLM not received: I was told I would get SLM for the course I missed, but I have not received it yet.",
+      "slm notes kaha milenge?? joined late and missed classes",
+      "Mujhe SLM chahiye, classes miss ho gayi thi aur ab khud se padhna hai, material kahan se milega?"
+    ],
+    "keywords": [
+      "slm",
+      "self learning material",
+      "study material",
+      "notes",
+      "course material",
+      "learning material",
+      "self study",
+      "pdf notes",
+      "material not received"
+    ]
+  },
+  {
+    "topic_id": "aai/student-relationship-dsr/mentorship/mentorship",
+    "title": "Mentor allocation and mentorship",
+    "handles": "Questions about your assigned mentor: mentor not allotted, mentor not responding or available, changing mentor, or mentoring meetings.",
+    "not_handles": [
+      {
+        "case": "Want to talk to a counsellor about personal stress",
+        "go_to": "aai/student-relationship-dsr/counselling-and-happiness/positive-counseling-cell"
+      },
+      {
+        "case": "Capstone or dissertation supervisor allocation",
+        "go_to": "aai/examination/results-seating-plan-umc-reappear-improvement-registration/supervisor-allocation-capstone-dissertation"
+      },
+      {
+        "case": "Ph.D. supervisor allocation",
+        "go_to": "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/supervisor-interaction-allocation"
+      }
+    ],
+    "examples": [
+      "Mentor not assigned: It is mid-term and I still do not have a mentor assigned, please allot one.",
+      "Change of mentor request: My mentor is never available for meetings, I would like a different mentor.",
+      "who is my mentor?? not showing in ums",
+      "Mera mentor kabhi call ya message ka reply nahi karta, mentor change karna hai."
+    ],
+    "keywords": [
+      "mentor",
+      "mentorship",
+      "mentor not assigned",
+      "change mentor",
+      "mentor not responding",
+      "mentor meeting",
+      "mentor allotment",
+      "faculty mentor",
+      "mentor details"
+    ]
+  },
+  {
+    "topic_id": "aai/student-relationship-dsr/counselling-and-happiness/counselling-and-happiness",
+    "title": "Wellbeing and happiness support",
+    "handles": "General wellbeing support from the counselling and happiness team: stress, homesickness, loneliness, adjustment problems, or wanting someone to talk to.",
+    "not_handles": [
+      {
+        "case": "Book a confidential session with a counsellor",
+        "go_to": "aai/student-relationship-dsr/counselling-and-happiness/positive-counseling-cell"
+      },
+      {
+        "case": "Join a stress-management or life-skills workshop",
+        "go_to": "aai/student-relationship-dsr/counselling-and-happiness/workshop-and-traning-cell"
+      },
+      {
+        "case": "Physical illness or need a doctor",
+        "go_to": "aai/student-services/health-services/opd-hygiene-chemist-medicine"
+      }
+    ],
+    "examples": [
+      "Feeling homesick and low: I am a first-year student and feel very homesick and lonely, I would like some support.",
+      "Stress about studies: I am feeling a lot of stress and pressure and do not know who to talk to.",
+      "feeling v low these days need someone to talk",
+      "Ghar ki bahut yaad aati hai aur kisi se baat karne ka mann nahi karta, koi help mil sakti hai?"
+    ],
+    "keywords": [
+      "counselling",
+      "counseling",
+      "stress",
+      "homesick",
+      "lonely",
+      "depressed",
+      "anxiety",
+      "mental health",
+      "wellbeing",
+      "happiness",
+      "talk to someone",
+      "pressure",
+      "sad"
+    ]
+  },
+  {
+    "topic_id": "aai/student-relationship-dsr/counselling-and-happiness/positive-counseling-cell",
+    "title": "Counsellor appointment",
+    "handles": "Likely: booking or following up a one-to-one confidential session with a counsellor at the Positive Counseling Cell for personal, emotional or relationship issues.",
+    "not_handles": [
+      {
+        "case": "General wellbeing or homesickness query, not a session",
+        "go_to": "aai/student-relationship-dsr/counselling-and-happiness/counselling-and-happiness"
+      },
+      {
+        "case": "Counselling workshop or training programme",
+        "go_to": "aai/student-relationship-dsr/counselling-and-happiness/workshop-and-traning-cell"
+      },
+      {
+        "case": "Being threatened or harassed by someone",
+        "go_to": "aai/security-and-safety/any-sector/receiving-threatening-calls-emails"
+      }
+    ],
+    "examples": [
+      "Counselling appointment: I would like to book a private session with a counsellor to talk about some personal problems.",
+      "Follow-up session: I had a counselling session last week and want a follow-up appointment.",
+      "need counsellor appointment asap, not feeling ok these days",
+      "Mujhe counsellor se akele mein baat karni hai, appointment kaise milega please batao."
+    ],
+    "keywords": [
+      "counsellor appointment",
+      "counseling session",
+      "positive counseling cell",
+      "talk to counsellor",
+      "confidential",
+      "personal problem",
+      "therapy",
+      "psychologist",
+      "counselor",
+      "follow up session"
+    ]
+  },
+  {
+    "topic_id": "aai/student-relationship-dsr/counselling-and-happiness/workshop-and-traning-cell",
+    "title": "Wellbeing workshops and training",
+    "handles": "Likely: workshops and training sessions run by the counselling and happiness team, such as stress management, life skills or wellness workshops: schedules, registration, attendance or certificates.",
+    "not_handles": [
+      {
+        "case": "Professional skill or placement training (PEP)",
+        "go_to": "aai/pep-centre-for-professional-enhancement/skill-development-courses/classes-schedule"
+      },
+      {
+        "case": "Guest lectures or academic workshops of your school",
+        "go_to": "aai/academics/academics-concerns/guest-lecture-workshop-educational-visit"
+      },
+      {
+        "case": "Want a one-to-one counselling session",
+        "go_to": "aai/student-relationship-dsr/counselling-and-happiness/positive-counseling-cell"
+      }
+    ],
+    "examples": [
+      "Stress management workshop: Is there any upcoming stress management workshop I can register for this month?",
+      "Certificate not received: I attended the wellness training workshop but have not received the participation certificate.",
+      "life skills workshop registration link? want to join this month",
+      "Counselling wali workshop kab hai, register kaise karein, dost bhi join karna chahte hain."
+    ],
+    "keywords": [
+      "workshop",
+      "training",
+      "stress management",
+      "life skills",
+      "wellness workshop",
+      "workshop registration",
+      "workshop certificate",
+      "happiness workshop",
+      "training cell"
+    ]
+  },
+  {
+    "topic_id": "aai/student-relationship-dsr/concern-related-to-pending-registration/concern-related-to-pending-registration",
+    "title": "Pending term registration help",
+    "handles": "Likely: students whose term or semester registration is still pending or blocked and who need DSR's help to sort it out with the departments concerned.",
+    "not_handles": [
+      {
+        "case": "Registering for backlog or summer term courses",
+        "go_to": "aai/academics/academics-concerns/backlog-summer-term-registration"
+      },
+      {
+        "case": "Fee paid but not showing, blocking registration",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-fee-not-updated"
+      },
+      {
+        "case": "Documents pending for a new admission",
+        "go_to": "aai/admissions/admissions/pending-documents-new-admissions"
+      }
+    ],
+    "examples": [
+      "Registration still pending: My term registration is still showing pending even though classes have started.",
+      "Cannot complete registration: My registration is blocked and nobody tells me what is missing, please help.",
+      "term registration still pending pls help urgent, classes started",
+      "Mera semester registration abhi tak pending hai, kaun sa department clear karega samajh nahi aa raha."
+    ],
+    "keywords": [
+      "registration pending",
+      "pending registration",
+      "term registration",
+      "semester registration",
+      "registration blocked",
+      "not registered",
+      "registration hold",
+      "reg pending",
+      "registration issue"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/transport-services/behaviour-of-staff",
+    "title": "Rude bus or transport staff",
+    "handles": "Complaints about university bus drivers, conductors or transport office staff being rude, unsafe or unhelpful.",
+    "not_handles": [
+      {
+        "case": "Bus does not come on time",
+        "go_to": "aai/student-services/transport-services/schedule-timing"
+      },
+      {
+        "case": "Rash driving by students on campus",
+        "go_to": "aai/security-and-safety/any-sector/misconduct"
+      }
+    ],
+    "examples": [
+      "Bus driver misbehaved: The bus driver shouted at students and refused to stop at our usual stop.",
+      "Conductor rude: The conductor speaks rudely to students and does not let us sit even when seats are empty.",
+      "bus driver rude n drives rash, scared to travel daily",
+      "Bus wale driver bahut tez chalate hain aur bolne pe gaali dete hain, please action lo."
+    ],
+    "keywords": [
+      "bus driver",
+      "driver rude",
+      "conductor",
+      "transport staff",
+      "transport office",
+      "rash driving bus",
+      "bus staff behaviour",
+      "driver misbehave"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/transport-services/pick-up-point-bus-stop",
+    "title": "Bus pick-up point and route",
+    "handles": "Adding or changing your bus pick-up point or stop, bus not stopping at the assigned stop, and route coverage of an area.",
+    "not_handles": [
+      {
+        "case": "Bus timing or late bus",
+        "go_to": "aai/student-services/transport-services/schedule-timing"
+      },
+      {
+        "case": "Getting or cancelling a bus seat",
+        "go_to": "aai/student-services/transport-services/seat-allocation-de-allocation"
+      }
+    ],
+    "examples": [
+      "Change of pick-up point: I have shifted to a new area and want to change my bus pick-up point.",
+      "Bus skips my stop: The bus does not stop at my assigned stop and I have to walk to the next one.",
+      "new bus stop needed near my area, current stop too far",
+      "Mera pickup point change karna hai, naye ghar ke paas wala stop chahiye."
+    ],
+    "keywords": [
+      "pickup point",
+      "pick up point",
+      "bus stop",
+      "change stop",
+      "route",
+      "bus route",
+      "stop skipped",
+      "new stop",
+      "boarding point",
+      "bus not stopping"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/transport-services/schedule-timing",
+    "title": "Bus schedule and timing",
+    "handles": "University bus timings: buses coming late or early, missed trips, timing not matching class schedule, and requests for extra trips.",
+    "not_handles": [
+      {
+        "case": "Pick-up point or route change",
+        "go_to": "aai/student-services/transport-services/pick-up-point-bus-stop"
+      },
+      {
+        "case": "Driver or conductor behaviour",
+        "go_to": "aai/student-services/transport-services/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Bus always late: The morning bus reaches campus late every day and I miss my first lecture.",
+      "Extra evening bus needed: Classes end late on some days and there is no bus after that, please add a trip.",
+      "bus timing changed?? nobody informed us, missed the bus today",
+      "Subah wali bus roz late aati hai, pehli class miss ho jaati hai, timing theek karo."
+    ],
+    "keywords": [
+      "bus timing",
+      "bus late",
+      "bus schedule",
+      "bus time",
+      "late bus",
+      "missed bus",
+      "extra trip",
+      "evening bus",
+      "morning bus",
+      "bus delay",
+      "transport timing"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/transport-services/seat-allocation-de-allocation",
+    "title": "Bus seat allotment or cancellation",
+    "handles": "Getting a seat on the university bus or transport facility, seat not allotted, and cancelling or deallocating transport.",
+    "not_handles": [
+      {
+        "case": "Transport fee amount, refund or wrong charge",
+        "go_to": "aai/student-services/transport-services/transport-fee-charges"
+      },
+      {
+        "case": "Changing the stop or route",
+        "go_to": "aai/student-services/transport-services/pick-up-point-bus-stop"
+      }
+    ],
+    "examples": [
+      "Bus seat not allotted: I applied for the transport facility but have not been allotted a seat yet.",
+      "Cancel transport: I have moved into the hostel and want to cancel my bus seat from this term.",
+      "want bus facility from next month, how to apply for seat",
+      "Mujhe bus ki seat chahiye, apply kar diya tha par abhi tak allot nahi hui."
+    ],
+    "keywords": [
+      "bus seat",
+      "seat allocation",
+      "transport facility",
+      "apply bus",
+      "cancel bus",
+      "deallocate transport",
+      "bus pass",
+      "transport registration",
+      "seat not allotted",
+      "stop transport"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/transport-services/transport-fee-charges",
+    "title": "Transport fee and charges",
+    "handles": "University transport fee questions: amount charged, wrong or double charge, transport fee not updated after payment, and refund after cancelling transport.",
+    "not_handles": [
+      {
+        "case": "Getting or cancelling a bus seat",
+        "go_to": "aai/student-services/transport-services/seat-allocation-de-allocation"
+      },
+      {
+        "case": "Hostel or mess fee problem",
+        "go_to": "aai/fee-and-accounts/residential-fee/residential-fee-not-updated"
+      }
+    ],
+    "examples": [
+      "Transport fee charged wrongly: I cancelled my bus seat but transport fee is still added to my account.",
+      "Transport fee not updated: I paid the transport fee last week but it is still showing as pending.",
+      "bus fees refund kab milega, transport cancel kar diya tha",
+      "Bus ki fees do baar kat gayi hai, ek wapas karo please."
+    ],
+    "keywords": [
+      "transport fee",
+      "bus fee",
+      "bus fees",
+      "transport charges",
+      "fee refund bus",
+      "double charge",
+      "transport fee pending",
+      "bus fee wrong",
+      "transport payment"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/house-keeping/behaviour-of-staff",
+    "title": "Rude cleaning staff",
+    "handles": "Complaints about campus housekeeping or cleaning staff being rude, careless or unprofessional.",
+    "not_handles": [
+      {
+        "case": "Hostel cleaning staff not cleaning rooms",
+        "go_to": "aai/residential-services/any-hostel/cleanliness-housekeeping"
+      },
+      {
+        "case": "Campus area not cleaned",
+        "go_to": "aai/student-services/house-keeping/cleanliness-housekeeping"
+      }
+    ],
+    "examples": [
+      "Cleaning staff rude: The cleaning staff in the academic block spoke rudely when asked to clean a spill.",
+      "Careless housekeeping staff: Cleaning staff threw away papers from our lab desk without asking.",
+      "safai staff misbehaved today in our block, very rude",
+      "Safai karne wale staff ne bahut badtameezi se baat ki, complaint karni hai."
+    ],
+    "keywords": [
+      "cleaning staff",
+      "housekeeping staff",
+      "sweeper rude",
+      "safai staff",
+      "cleaner behaviour",
+      "housekeeping behaviour",
+      "staff misbehave cleaning",
+      "cleaning staff rude",
+      "safai wale"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/house-keeping/cleanliness-housekeeping",
+    "title": "Campus cleanliness",
+    "handles": "Cleaning of campus areas outside the hostel: classrooms, labs, academic-block washrooms, corridors, lawns, roads and common areas, and overflowing dustbins on campus.",
+    "not_handles": [
+      {
+        "case": "Hostel rooms, corridors or washrooms not cleaned",
+        "go_to": "aai/residential-services/any-hostel/cleanliness-housekeeping"
+      },
+      {
+        "case": "Pests like rats, cockroaches or mosquitoes",
+        "go_to": "aai/student-services/house-keeping/pest-control"
+      },
+      {
+        "case": "Washroom blocked or overflowing drain",
+        "go_to": "mec/maintenance-electrical/sewerage/washroom-blockage"
+      }
+    ],
+    "examples": [
+      "Dirty washrooms in academic block: The washrooms near our classrooms are dirty and have no soap.",
+      "Classroom not cleaned: Our classroom has dust and garbage under the benches every morning.",
+      "block washroom stinks plz clean it, no one cleaned since morning",
+      "Class ke bahar wale bathroom bahut gande hain, koi safai nahi karta."
+    ],
+    "keywords": [
+      "campus cleaning",
+      "classroom dirty",
+      "washroom dirty",
+      "academic block washroom",
+      "dustbin",
+      "garbage campus",
+      "lawn",
+      "corridor",
+      "safai",
+      "cleanliness",
+      "no soap",
+      "dust"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/house-keeping/pest-control",
+    "title": "Pest control",
+    "handles": "Pests anywhere on campus, including hostels: cockroaches, rats, bed bugs, mosquitoes, termites, lizards or ants, and requests for fumigation or spraying.",
+    "not_handles": [
+      {
+        "case": "Room or washroom simply not cleaned",
+        "go_to": "aai/residential-services/any-hostel/cleanliness-housekeeping"
+      },
+      {
+        "case": "Insect found in mess food",
+        "go_to": "aai/residential-services/any-hostel/mess"
+      }
+    ],
+    "examples": [
+      "Bed bugs in room: Our hostel room has bed bugs and we cannot sleep, please arrange pest control.",
+      "Mosquito problem: There are too many mosquitoes near the classrooms, please do fogging.",
+      "cockroches everywhere in room plz spray pest control asap",
+      "Room me chuhe aa gaye hain, raat bhar awaaz karte hain, pest control karwao."
+    ],
+    "keywords": [
+      "pest control",
+      "cockroach",
+      "cockroches",
+      "rats",
+      "chuhe",
+      "bed bugs",
+      "mosquito",
+      "fogging",
+      "termite",
+      "lizard",
+      "ants",
+      "spray",
+      "fumigation"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/vendor-and-contractor-management/amusements-shops-q-lounge-bowling-ally-shooting-range",
+    "title": "Q Lounge, bowling and amusement shops",
+    "handles": "Campus amusement and leisure facilities run by vendors, such as the Q Lounge, bowling alley, shooting range and amusement shops: pricing, timings, service or facility problems.",
+    "not_handles": [
+      {
+        "case": "Shops inside Unimall",
+        "go_to": "aai/student-services/vendor-and-contractor-management/unimall"
+      },
+      {
+        "case": "Rude vendor staff",
+        "go_to": "aai/student-services/vendor-and-contractor-management/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Bowling alley overpriced: Charges at the bowling alley were increased without notice, please check.",
+      "Shooting range closed: The shooting range has been closed during its listed hours for a week.",
+      "q lounge timing kya hai, always closed when we go",
+      "Bowling alley me machine kharab hai aur paise bhi wapas nahi kiye, please dekho."
+    ],
+    "keywords": [
+      "q lounge",
+      "bowling",
+      "bowling alley",
+      "shooting range",
+      "amusement",
+      "games zone",
+      "gaming",
+      "leisure",
+      "entertainment",
+      "overcharged"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/vendor-and-contractor-management/banks-and-atms",
+    "title": "Campus banks and ATMs",
+    "handles": "Banks and ATMs on campus: ATM out of cash or not working, card stuck, money not dispensed, and service at campus bank branches.",
+    "not_handles": [
+      {
+        "case": "University fee paid but not updated",
+        "go_to": "aai/fee-and-accounts/academic-fee/academic-fee-not-updated"
+      },
+      {
+        "case": "Education loan letter or fee structure for loan",
+        "go_to": "aai/fee-and-accounts/academic-fee/fee-structure-document-loan-letter-continuing-students"
+      }
+    ],
+    "examples": [
+      "ATM out of cash: The campus ATM has had no cash for three days, please get it refilled.",
+      "Money debited but not dispensed: The ATM deducted money from my account but did not give cash.",
+      "campus atm not working again, no cash since yesterday",
+      "Campus ka ATM hamesha khali rehta hai, paise nikalne bahar jaana padta hai."
+    ],
+    "keywords": [
+      "atm",
+      "atm not working",
+      "no cash",
+      "cash not dispensed",
+      "card stuck",
+      "bank",
+      "bank branch",
+      "money debited",
+      "atm khali",
+      "campus bank"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/vendor-and-contractor-management/behaviour-of-staff",
+    "title": "Rude vendor or shop staff",
+    "handles": "Complaints about staff of campus vendors and contractors, such as mess contractors, shops, canteens, laundry or food outlets, being rude, abusive or overcharging.",
+    "not_handles": [
+      {
+        "case": "Hostel warden or hostel staff behaviour",
+        "go_to": "aai/residential-services/any-hostel/behaviour-of-staff"
+      },
+      {
+        "case": "Food quality in the hostel mess",
+        "go_to": "aai/residential-services/any-hostel/mess"
+      }
+    ],
+    "examples": [
+      "Shopkeeper misbehaved: The shopkeeper at the campus store shouted at me when I asked for the bill.",
+      "Mess contractor staff rude: Staff from the mess contractor abuse students who ask for a second helping.",
+      "canteen guy rude n overcharging, fights when we ask for bill",
+      "Canteen wale bhaiya bahut rude hain, zyada paise lete hain aur bolne pe ladte hain."
+    ],
+    "keywords": [
+      "vendor staff",
+      "shopkeeper rude",
+      "canteen staff",
+      "vendor behaviour",
+      "contractor staff",
+      "mess staff rude",
+      "overcharging",
+      "rude seller",
+      "shop staff"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/vendor-and-contractor-management/food-kiosk",
+    "title": "Food kiosks on campus",
+    "handles": "Food kiosks and food stalls on campus: food quality, hygiene, pricing, overcharging, or timings.",
+    "not_handles": [
+      {
+        "case": "Hostel mess food",
+        "go_to": "aai/residential-services/any-hostel/mess"
+      },
+      {
+        "case": "Terrace cafe",
+        "go_to": "aai/student-services/vendor-and-contractor-management/terrace-cafe"
+      },
+      {
+        "case": "Tuck shop",
+        "go_to": "aai/student-services/vendor-and-contractor-management/tuck-shops"
+      }
+    ],
+    "examples": [
+      "Stale food at kiosk: The food kiosk near the blocks served stale sandwiches today.",
+      "Overpriced kiosk: The food kiosk charges more than the printed price list.",
+      "kiosk food not fresh today, sandwich was smelling bad",
+      "Kiosk pe maggi bahut mehngi hai aur saaf safai bhi nahi hai."
+    ],
+    "keywords": [
+      "food kiosk",
+      "kiosk",
+      "food stall",
+      "snacks",
+      "stale food",
+      "overpriced food",
+      "food hygiene",
+      "price list",
+      "fast food",
+      "maggi"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/vendor-and-contractor-management/hostel-vendors-departmental-stores-canteen-saloons-and-beauty-parlors-others",
+    "title": "Hostel shops, stores, canteens and salons",
+    "handles": "Vendors operating in hostels and on campus, such as departmental stores, canteens, salons and beauty parlours: prices, hygiene, timings, product quality or service.",
+    "not_handles": [
+      {
+        "case": "Shops inside Unimall",
+        "go_to": "aai/student-services/vendor-and-contractor-management/unimall"
+      },
+      {
+        "case": "Hostel mess food",
+        "go_to": "aai/residential-services/any-hostel/mess"
+      },
+      {
+        "case": "Laundry vendor",
+        "go_to": "aai/student-services/vendor-and-contractor-management/laundry"
+      }
+    ],
+    "examples": [
+      "Overcharging at hostel store: The departmental store in our hostel sells items above the MRP.",
+      "Salon hygiene: The salon uses unclean towels and tools, please check hygiene.",
+      "hostel canteen closes too early, nothing to eat at night",
+      "Hostel ki dukaan pe MRP se zyada paise lete hain, please action lo."
+    ],
+    "keywords": [
+      "hostel canteen",
+      "departmental store",
+      "hostel shop",
+      "salon",
+      "saloon",
+      "barber",
+      "beauty parlour",
+      "parlor",
+      "mrp",
+      "overcharging",
+      "general store",
+      "canteen"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/vendor-and-contractor-management/laundry",
+    "title": "Laundry vendor",
+    "handles": "Likely: complaints about the laundry contractor or paid laundry outlets on campus as a vendor, such as rates, billing, or service standards across hostels.",
+    "not_handles": [
+      {
+        "case": "Clothes lost, late or badly washed by your hostel's laundry service",
+        "go_to": "aai/residential-services/any-hostel/washing-ironing"
+      },
+      {
+        "case": "Opting out of laundry or laundry charges in the fee",
+        "go_to": "aai/fee-and-accounts/residential-fee/deallocation-of-residential-mess-laundry"
+      }
+    ],
+    "examples": [
+      "Laundry shop overcharging: The paid laundry outlet charged extra for dry cleaning without telling me.",
+      "Laundry contractor service poor: The laundry contractor has stopped collecting clothes regularly across hostels.",
+      "laundry shop rates too high n no rate list displayed",
+      "Laundry wale extra paise le rahe hain dry clean ke, rate list bhi nahi lagayi."
+    ],
+    "keywords": [
+      "laundry vendor",
+      "laundry shop",
+      "dry clean",
+      "laundry contractor",
+      "laundry rates",
+      "laundry bill",
+      "laundry service",
+      "laundary"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/vendor-and-contractor-management/mess",
+    "title": "Mess contractor or vendor",
+    "handles": "Likely: complaints about the mess contractor as a vendor, such as contract or menu compliance, overcharging, extra items billing, or mess services outside your own hostel's mess.",
+    "not_handles": [
+      {
+        "case": "Food quality, taste or hygiene in your hostel mess",
+        "go_to": "aai/residential-services/any-hostel/mess"
+      },
+      {
+        "case": "Mess QR code not scanning",
+        "go_to": "aai/student-services/vendor-and-contractor-management/mess-qr-code-scanning"
+      },
+      {
+        "case": "Mess charges or opting out of mess in the fee",
+        "go_to": "aai/fee-and-accounts/residential-fee/deallocation-of-residential-mess-laundry"
+      }
+    ],
+    "examples": [
+      "Mess contractor overcharging: The mess contractor charges extra for items that should be part of the regular menu.",
+      "Menu not as per contract: The mess vendor has cut items from the agreed weekly menu for a month.",
+      "mess vendor charging extra for paneer even on menu days",
+      "Mess contractor menu ke hisaab se khana nahi deta, extra item ke alag paise maangta hai."
+    ],
+    "keywords": [
+      "mess contractor",
+      "mess vendor",
+      "mess menu",
+      "extra charges mess",
+      "mess billing",
+      "contract",
+      "mess caterer",
+      "mess overcharging"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/vendor-and-contractor-management/mess-qr-code-scanning",
+    "title": "Mess QR code scanning",
+    "handles": "Problems scanning the QR code for meals at the mess: QR not scanning, meal not recorded or wrongly recorded, or being denied a meal because of scanning issues.",
+    "not_handles": [
+      {
+        "case": "Food quality in the hostel mess",
+        "go_to": "aai/residential-services/any-hostel/mess"
+      },
+      {
+        "case": "UMS app or login not working",
+        "go_to": "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-software-issue-any-other"
+      }
+    ],
+    "examples": [
+      "Mess QR not scanning: My QR code is not scanning at the mess and I was not allowed to eat dinner.",
+      "Meal wrongly recorded: The system shows I had meals on days I was at home.",
+      "qr scan nahi ho raha mess me, dinner nahi mila",
+      "Mess me QR code scan nahi ho raha, staff khana dene se mana kar raha hai, please fix karo."
+    ],
+    "keywords": [
+      "mess qr",
+      "qr code",
+      "qr scan",
+      "scan not working",
+      "meal not recorded",
+      "mess entry",
+      "qr scanning",
+      "denied meal",
+      "meal count"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/vendor-and-contractor-management/terrace-cafe",
+    "title": "Terrace Cafe",
+    "handles": "Terrace Cafe on campus: food quality, hygiene, pricing, service, seating or timings.",
+    "not_handles": [
+      {
+        "case": "Other food kiosks",
+        "go_to": "aai/student-services/vendor-and-contractor-management/food-kiosk"
+      },
+      {
+        "case": "Unimall food outlets",
+        "go_to": "aai/student-services/vendor-and-contractor-management/unimall"
+      }
+    ],
+    "examples": [
+      "Terrace cafe hygiene: Tables at the terrace cafe are not cleaned and flies are everywhere.",
+      "Wrong bill at terrace cafe: I was charged for an item I did not order at the terrace cafe.",
+      "terrace cafe service v slow, waited 40 mins for food",
+      "Terrace cafe me khana bahut late aata hai aur thanda hota hai."
+    ],
+    "keywords": [
+      "terrace cafe",
+      "cafe",
+      "cafeteria",
+      "coffee",
+      "cafe food",
+      "cafe hygiene",
+      "cafe bill",
+      "slow service"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/vendor-and-contractor-management/tuck-shops",
+    "title": "Tuck shops",
+    "handles": "Tuck shops on campus: overpricing, stale items, availability, hygiene or timings.",
+    "not_handles": [
+      {
+        "case": "Departmental stores or canteens in hostels",
+        "go_to": "aai/student-services/vendor-and-contractor-management/hostel-vendors-departmental-stores-canteen-saloons-and-beauty-parlors-others"
+      },
+      {
+        "case": "Food kiosks",
+        "go_to": "aai/student-services/vendor-and-contractor-management/food-kiosk"
+      }
+    ],
+    "examples": [
+      "Expired items at tuck shop: The tuck shop sold me a packet of chips that was past its expiry date.",
+      "Tuck shop closed early: The tuck shop near our block closes much before its listed time.",
+      "tuck shop selling over mrp, cold drink costs extra",
+      "Tuck shop pe expiry wale biscuit bech rahe hain, check karo."
+    ],
+    "keywords": [
+      "tuck shop",
+      "tuckshop",
+      "expired item",
+      "over mrp",
+      "snacks shop",
+      "chips",
+      "cold drink",
+      "small shop"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/vendor-and-contractor-management/unimall",
+    "title": "Unimall shops",
+    "handles": "Shops and outlets in the Unimall: pricing, product quality, refunds or exchanges, service and timings.",
+    "not_handles": [
+      {
+        "case": "Q Lounge, bowling or amusement facilities",
+        "go_to": "aai/student-services/vendor-and-contractor-management/amusements-shops-q-lounge-bowling-ally-shooting-range"
+      },
+      {
+        "case": "ATM in the mall not working",
+        "go_to": "aai/student-services/vendor-and-contractor-management/banks-and-atms"
+      }
+    ],
+    "examples": [
+      "Refund refused at Unimall shop: A shop in the Unimall refused to exchange a defective product bought yesterday.",
+      "Overpricing in Unimall: Several Unimall outlets charge more than the printed MRP.",
+      "unimall shop closed early again, before the timing written outside",
+      "Unimall ki dukaan ne kharab item wapas lene se mana kar diya, help karo."
+    ],
+    "keywords": [
+      "unimall",
+      "uni mall",
+      "mall shop",
+      "refund",
+      "exchange",
+      "defective product",
+      "mrp",
+      "mall timing"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/health-services/ambulance-services",
+    "title": "Ambulance service",
+    "handles": "University ambulance service: ambulance late, not reachable, not available in an emergency, or condition of the ambulance.",
+    "not_handles": [
+      {
+        "case": "Falling sick in the hostel and needing the warden's help",
+        "go_to": "aai/residential-services/any-hostel/medical-issues"
+      },
+      {
+        "case": "Doctor, OPD or medicine problem",
+        "go_to": "aai/student-services/health-services/opd-hygiene-chemist-medicine"
+      }
+    ],
+    "examples": [
+      "Ambulance came very late: We called for an ambulance for an injured student and it took a long time to arrive.",
+      "Ambulance number not reachable: The ambulance helpline did not pick up during an emergency last night.",
+      "ambulance not coming plz help, friend injured near block",
+      "Emergency me ambulance ka phone hi nahi utha, bahut der ho gayi, ye theek karo."
+    ],
+    "keywords": [
+      "ambulance",
+      "ambulance late",
+      "emergency",
+      "ambulance number",
+      "ambulance not available",
+      "emergency vehicle",
+      "hospital transport",
+      "helpline"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/health-services/any-other-issue",
+    "title": "Other health centre issues",
+    "handles": "Health centre matters not covered by OPD, medicines, lab tests or ambulance, such as medical certificates or reports from the health centre or general health-centre facilities.",
+    "not_handles": [
+      {
+        "case": "Doctor, OPD timings or medicine availability",
+        "go_to": "aai/student-services/health-services/opd-hygiene-chemist-medicine"
+      },
+      {
+        "case": "Blood test or lab report",
+        "go_to": "aai/student-services/health-services/medical-lab-services"
+      },
+      {
+        "case": "Attendance not adjusted after illness",
+        "go_to": "aai/academics/academics-concerns/student-attendance"
+      }
+    ],
+    "examples": [
+      "Medical certificate needed: I was treated at the health centre last week and need a medical certificate.",
+      "Health centre facility query: Does the health centre have a facility for physiotherapy or dental check-ups?",
+      "how to get medical report from health centre",
+      "Health centre se medical certificate kaise milega, beemar tha to classes miss ho gayi."
+    ],
+    "keywords": [
+      "medical certificate",
+      "health centre",
+      "medical report",
+      "health center",
+      "hospital",
+      "physiotherapy",
+      "dental",
+      "health query",
+      "medical record"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/health-services/behaviour-of-staff",
+    "title": "Rude health centre staff",
+    "handles": "Complaints about doctors, nurses, pharmacy or other health centre staff being rude, careless or unprofessional.",
+    "not_handles": [
+      {
+        "case": "Medicine not available at the chemist",
+        "go_to": "aai/student-services/health-services/opd-hygiene-chemist-medicine"
+      },
+      {
+        "case": "Warden did not help when I was sick in hostel",
+        "go_to": "aai/residential-services/any-hostel/medical-issues"
+      }
+    ],
+    "examples": [
+      "Doctor was rude: The doctor at the health centre did not listen to my symptoms and spoke rudely.",
+      "Nurse careless: The nurse was careless while giving an injection and ignored my complaint.",
+      "health centre staff rude n careless, didnt check properly",
+      "Hospital ke staff ne bahut rude behave kiya, check bhi theek se nahi kiya."
+    ],
+    "keywords": [
+      "doctor rude",
+      "nurse rude",
+      "health centre staff",
+      "medical staff",
+      "hospital staff",
+      "pharmacist",
+      "careless doctor",
+      "staff behaviour health"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/health-services/medical-lab-services",
+    "title": "Medical lab tests and reports",
+    "handles": "Medical lab services at the health centre: blood or other tests not available, sample collection timings, delayed or wrong test reports.",
+    "not_handles": [
+      {
+        "case": "Doctor consultation or medicines",
+        "go_to": "aai/student-services/health-services/opd-hygiene-chemist-medicine"
+      },
+      {
+        "case": "Lab technician or health centre staff was rude",
+        "go_to": "aai/student-services/health-services/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Blood test report delayed: I gave a blood sample three days ago and still have not received the report.",
+      "Test not available: The health centre lab says the test my doctor prescribed is not available.",
+      "blood test lab report kab milega, 3 din ho gaye",
+      "Blood test ki report abhi tak nahi aayi, doctor ko dikhana hai."
+    ],
+    "keywords": [
+      "lab test",
+      "blood test",
+      "lab report",
+      "test report",
+      "sample",
+      "pathology",
+      "medical lab",
+      "report delayed",
+      "test not available"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/health-services/opd-hygiene-chemist-medicine",
+    "title": "Doctor, OPD and medicines",
+    "handles": "Health centre OPD: doctor availability and timings, long waits, hygiene of the health centre, and medicines not available at the chemist.",
+    "not_handles": [
+      {
+        "case": "Ambulance late or unavailable",
+        "go_to": "aai/student-services/health-services/ambulance-services"
+      },
+      {
+        "case": "Lab test or report",
+        "go_to": "aai/student-services/health-services/medical-lab-services"
+      },
+      {
+        "case": "Rude doctor or nurse",
+        "go_to": "aai/student-services/health-services/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Medicine not available: The chemist at the health centre does not have the medicine the doctor prescribed.",
+      "No doctor in OPD: I went to the OPD in the evening and no doctor was available.",
+      "opd waiting too long, sat 2 hrs n no doctor came",
+      "Health centre me dawai nahi milti, bahar se kharidni padti hai, doctor bhi time pe nahi hote."
+    ],
+    "keywords": [
+      "opd",
+      "doctor",
+      "doctor not available",
+      "medicine",
+      "dawai",
+      "chemist",
+      "pharmacy",
+      "health centre",
+      "hospital",
+      "waiting time",
+      "hygiene",
+      "prescription",
+      "fever"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/alumni-cell/alumni-related-query",
+    "title": "Alumni queries",
+    "handles": "Queries from or about alumni: alumni registration, alumni portal or card, alumni events and alumni network.",
+    "not_handles": [
+      {
+        "case": "Degree, transcript or certificates after passing out",
+        "go_to": "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript"
+      },
+      {
+        "case": "Letter of recommendation",
+        "go_to": "aai/records-and-certificates/records-and-certificates/letter-of-recommendation-lor"
+      },
+      {
+        "case": "Refund after completing the programme",
+        "go_to": "aai/fee-and-accounts/academic-fee/refund-for-programme-complete"
+      }
+    ],
+    "examples": [
+      "Alumni registration: I completed my degree recently, how do I register on the alumni portal?",
+      "Alumni event details: Please share details of the upcoming alumni meet and how to register.",
+      "alumni card kaise milega, passed out last year",
+      "Pass out ho gaya hun, alumni portal pe login nahi ho raha, help chahiye."
+    ],
+    "keywords": [
+      "alumni",
+      "alumni portal",
+      "alumni card",
+      "alumni registration",
+      "alumni meet",
+      "pass out",
+      "graduated",
+      "alumni network",
+      "ex student",
+      "alumni event"
+    ]
+  },
+  {
+    "topic_id": "aai/student-services/alumni-cell/behaviour-of-staff",
+    "title": "Rude alumni cell staff",
+    "handles": "Complaints about alumni cell staff being rude, unresponsive or unhelpful.",
+    "not_handles": [
+      {
+        "case": "Alumni registration or portal query",
+        "go_to": "aai/student-services/alumni-cell/alumni-related-query"
+      },
+      {
+        "case": "Records office staff for certificates",
+        "go_to": "aai/records-and-certificates/records-and-certificates/behaviour-of-staff"
+      }
+    ],
+    "examples": [
+      "Alumni cell not responding: I have emailed the alumni cell several times and the staff never replies.",
+      "Rude response from alumni office: The alumni office staff spoke rudely when I asked about my alumni card.",
+      "alumni office staff rude, never reply to my mails",
+      "Alumni cell ke staff ne theek se baat nahi ki, koi jawab hi nahi dete."
+    ],
+    "keywords": [
+      "alumni cell staff",
+      "alumni office",
+      "alumni staff rude",
+      "alumni cell not responding",
+      "alumni behaviour",
+      "alumni office rude",
+      "alumni mail no reply",
+      "alumni cell complaint"
+    ]
+  }
+]

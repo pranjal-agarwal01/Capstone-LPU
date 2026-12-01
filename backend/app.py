@@ -148,6 +148,7 @@ def meta():
     return {
         "engine": ENGINE,
         "ai": fallback.label if fallback else None,
+        "ai_last_error": getattr(fallback, "last_error", None),
         "thresholds": {"auto_route": AUTO_ROUTE_AT, "confirm": CONFIRM_AT, "ai_below": AI_BELOW},
         "topics": len(router.topics),
         "route_cards": router.cards_loaded,

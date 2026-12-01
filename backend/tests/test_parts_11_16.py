@@ -128,3 +128,26 @@ def test_site_is_served_next_to_the_api(client):
         pytest.skip("run npm run build first")
     assert "<div id=\"root\">" in client.get("/").text
     assert client.get("/api/meta").json()["topics"] == 305
+
+
+def test_foundry_drops_a_setting_the_model_refuses(monkeypatch):
+    for k, v in {"FOUNDRY_ENDPOINT": "https://example.openai.azure.com", "FOUNDRY_API_KEY": "test",
+                 "FOUNDRY_DEPLOYMENT": "gpt-6-luna"}.items():
+        monkeypatch.setenv(k, v)
+    bodies = []
+
+    def fake_post(url, headers, json, timeout):
+        bodies.append(dict(json))
+        req = httpx.Request("POST", url)
+        if "temperature" in json:
+            return httpx.Response(400, request=req, json={"error": {"code": "unsupported_value", "param": "temperature",
+                                                                    "message": "Only the default (1) value is supported."}})
+        answer = {"topic_id": TIMETABLE, "confidence": 0.9, "alternatives": [], "reason": "x"}
+        return httpx.Response(200, request=req, json={"choices": [{"message": {"content": __import__("json").dumps(answer)}}]})
+
+    monkeypatch.setattr(foundry_fallback.httpx, "post", fake_post)
+    f = foundry_fallback.load(app_module.router.topics)
+    assert f.classify("timetable clash")["topic_id"] == TIMETABLE
+    assert "max_tokens" not in bodies[0] and bodies[0]["max_completion_tokens"] == 2000
+    f.classify("another timetable clash")
+    assert len(bodies) == 3 and "temperature" not in bodies[2]  # remembered, so no second failed call

@@ -50,6 +50,8 @@ class FoundryFallback:
             "Topics:\n" + "\n".join(lines)
         )
         self.calls: list[float] = []
+        self.unsupported: set[str] = set()
+        self.last_error: str | None = None  # shown in /api/meta so a bad deployment name is easy to spot
 
     def _allowed(self) -> bool:
         hour_ago = time.time() - 3600
@@ -66,11 +68,25 @@ class FoundryFallback:
             messages.append({"role": "assistant", "content": json.dumps(
                 {"topic_id": ex_topic, "confidence": 0.9, "alternatives": [], "reason": "Staff moved a request like this here."})})
         messages.append({"role": "user", "content": mask(text)})
-        body = {"messages": messages, "temperature": 0, "max_tokens": 300, "response_format": {"type": "json_object"}}
+        body = {"messages": messages, "temperature": 0, "response_format": {"type": "json_object"}}
         if self.url.split("?")[0].endswith("/models/chat/completions"):
             body["model"] = self.deployment
+            body["max_tokens"] = 300
+        else:
+            # Newer OpenAI models take max_completion_tokens; reasoning models spend part of it thinking.
+            body["max_completion_tokens"] = 2000
+        for name in self.unsupported:
+            body.pop(name, None)
         r = httpx.post(self.url, headers=self.headers, json=body, timeout=TIMEOUT_S)
+        # Some models refuse a setting (e.g. temperature): drop it once, remember, and retry.
+        if r.status_code == 400 and (param := _rejected_param(r)) in body and param not in ("messages", "model"):
+            self.unsupported.add(param)
+            body.pop(param)
+            r = httpx.post(self.url, headers=self.headers, json=body, timeout=TIMEOUT_S)
+        if r.status_code >= 400:
+            self.last_error = f"HTTP {r.status_code}: {_error_message(r)}"
         r.raise_for_status()
+        self.last_error = None
         out = json.loads(r.json()["choices"][0]["message"]["content"])
         if out.get("topic_id") not in self.topics:
             raise ValueError("The model named a topic that does not exist")
@@ -78,6 +94,23 @@ class FoundryFallback:
         out["confidence"] = float(out.get("confidence", 0.5))
         out["reason"] = str(out.get("reason", ""))[:300]
         return out
+
+
+def _error(r: httpx.Response) -> dict:
+    try:
+        return r.json().get("error") or {}
+    except ValueError:
+        return {}
+
+
+def _rejected_param(r: httpx.Response) -> str | None:
+    e = _error(r)
+    return e.get("param") if e.get("code") in ("unsupported_parameter", "unsupported_value") else None
+
+
+def _error_message(r: httpx.Response) -> str:
+    e = _error(r)
+    return f"{e.get('code', '')} {e.get('message', '')}".strip()[:200] or r.reason_phrase
 
 
 def load(topics: dict) -> FoundryFallback | None:

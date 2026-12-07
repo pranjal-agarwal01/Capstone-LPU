@@ -2,6 +2,9 @@
 
 Run from the backend folder:  uvicorn app:app --port 8000      API docs: http://localhost:8000/docs
 """
+import base64
+import csv
+import io
 import json
 import os
 import threading
@@ -10,7 +13,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Literal
 
-from fastapi import Depends, FastAPI, Header, HTTPException
+from fastapi import Depends, FastAPI, Header, HTTPException, Response
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
@@ -23,10 +26,12 @@ if ENV_FILE.exists():
         if sep and not key.strip().startswith("#"):
             os.environ.setdefault(key.strip(), value.strip())
 
+import answers as answers_module  # noqa: E402
 import auth  # noqa: E402
 import claude_fallback  # noqa: E402
 import evaluation  # noqa: E402
 import foundry_fallback  # noqa: E402
+import semantic as semantic_module  # noqa: E402
 import urgency  # noqa: E402
 from engines import combine  # noqa: E402
 from ml_router import MLRouter  # noqa: E402
@@ -40,9 +45,11 @@ LEARN_KEEP_MARGIN = 0.02    # a retrained model is kept unless it loses more tha
 router = Router()
 store = Store()
 ml = MLRouter(router.topics)
+semantic = semantic_module.load(router.topics)  # Part 12; None when SEMANTIC_MATCHER=off or no model
 # The AI: the Azure AI Foundry model when FOUNDRY_* is set, else Claude when ANTHROPIC_API_KEY is, else none.
 fallback = foundry_fallback.load(router.topics) or claude_fallback.load(router.topics)
-ENGINE = "rules v0 + ML v1" + (f" + AI: {fallback.label}" if fallback else "")
+ENGINE = ("rules v0 + ML v1" + (" + semantic v2" if semantic else "")
+          + (f" + AI: {fallback.label}" if fallback else ""))
 AI_BELOW = AUTO_ROUTE_AT  # ask the AI when the blend is less sure than this
 ai_cache: dict[str, dict] = {}
 
@@ -79,6 +86,17 @@ def seed_accounts() -> None:
 
 
 seed_accounts()
+
+# Part 17: the circulars instant answers come from (files in data/circulars/ plus the admin's).
+answer_index = answers_module.Answers(semantic)
+
+
+def reload_answers() -> None:
+    answer_index.load([{"id": f"db:{c['id']}", "origin": "admin", "title": c["title"], "source": c["source"],
+                        "date": c["date"], "sample": False, "text": c["text"]} for c in store.circulars()])
+
+
+reload_answers()
 
 app = FastAPI(
     title="RMS Routing API",
@@ -160,6 +178,30 @@ class Register(BaseModel):
     hostel: str | None = None
 
 
+class AnswerQuery(BaseModel):
+    subject: str = Field("", max_length=150)
+    description: str = Field(..., min_length=3, max_length=500)
+
+
+class AnswerFeedback(BaseModel):
+    circular_id: str = Field(..., max_length=40)
+    helpful: bool
+
+
+class NewCircular(BaseModel):
+    title: str = Field(..., min_length=3, max_length=150)
+    source: str = Field("", max_length=200, description="Who issued it, and its reference number")
+    date: str = Field("", max_length=20)
+    text: str | None = Field(None, max_length=60_000, description="The circular's text; or upload a file instead")
+    filename: str | None = Field(None, max_length=200)
+    content_base64: str | None = Field(None, max_length=7_000_000)
+
+
+class NewAttachment(BaseModel):
+    filename: str = Field(..., min_length=1, max_length=200)
+    content_base64: str = Field(..., max_length=2_800_000)
+
+
 class TrialResult(BaseModel):
     participant: str = Field(..., pattern=r"^[A-Za-z0-9-]{2,20}$")
     scenario_id: str
@@ -200,7 +242,7 @@ def _suggest(text: str, hostel: str | None, exclude_desks: set[str] | None = Non
     """Rules engine (Part 8) + ML classifier (Part 11), see engines.py; the AI (Part 13) when unsure."""
     profile = {"hostel": hostel} if hostel else {}
     out = []
-    for t, conf, s in combine(router, ml, text, k, exclude_desks):
+    for t, conf, s in combine(router, ml, text, k, exclude_desks, semantic=semantic):
         reason = explain(s) if s else f"Reads like other requests about {t.title or t.sub_category}."
         out.append(_card(t, conf, reason, s.matched if s else [], "rules+ml" if s else "ml", text, profile))
     if use_ai and fallback and not exclude_desks and (not out or out[0]["confidence"] < AI_BELOW):
@@ -220,6 +262,7 @@ def meta():
     by_kind = router.places.by_kind
     return {
         "engine": ENGINE,
+        "semantic": semantic.label if semantic else None,
         "ai": fallback.label if fallback else None,
         "ai_last_error": getattr(fallback, "last_error", None),
         "thresholds": {"auto_route": AUTO_ROUTE_AT, "confirm": CONFIRM_AT, "ai_below": AI_BELOW},
@@ -379,6 +422,7 @@ def _decorate(r: dict, now: str) -> dict:
                        else t.category, t.sub_category]
     done = [e for e in r["events"] if e["kind"] == "resolved"]
     r["reply"] = done[-1]["note"] if done else None
+    r["attachments"] = store.attachments(r["id"])
     return r
 
 
@@ -411,18 +455,75 @@ def my_requests(user: dict = Depends(need("student"))):
     return [_decorate(r, now) for r in store.list(student=user["username"])]
 
 
+def _can_see(user: dict, r: dict) -> bool:
+    return (user["role"] == "admin"
+            or (user["role"] == "student" and r["student"] == user["username"])
+            or (user["role"] == "staff" and user["desk"] in store.desks_tried(r["id"]) | {r["desk"]}))
+
+
 @app.get("/api/requests/{rid}", tags=["requests"])
 def get_request(rid: str, user: dict = Depends(need())):
     """One request: its own student, a desk that has had it, or the admin."""
     r = store.get(rid)
-    if not r:
-        raise HTTPException(404, "No such request")
-    allowed = (user["role"] == "admin"
-               or (user["role"] == "student" and r["student"] == user["username"])
-               or (user["role"] == "staff" and user["desk"] in store.desks_tried(rid) | {r["desk"]}))
-    if not allowed:
+    if not r or not _can_see(user, r):
         raise HTTPException(404, "No such request")  # do not reveal other people's requests exist
     return _decorate(r, store_now())
+
+
+# ---------------------------------------------------------------- attachments
+
+ATTACHMENT_TYPES = {  # extension -> (content type, how the file must start)
+    ".png": ("image/png", b"\x89PNG\r\n\x1a\n"),
+    ".jpg": ("image/jpeg", b"\xff\xd8\xff"),
+    ".jpeg": ("image/jpeg", b"\xff\xd8\xff"),
+    ".pdf": ("application/pdf", b"%PDF-"),
+}
+MAX_ATTACHMENT_BYTES = 2 * 2**20
+MAX_ATTACHMENTS = 5
+
+
+@app.post("/api/requests/{rid}/attachments", tags=["requests"])
+def add_attachment(rid: str, body: NewAttachment, user: dict = Depends(need())):
+    """Attach a screenshot, photo or PDF (up to 2 MB, 5 per request): the request's own student while
+    it is open, the desk that holds it, or the admin."""
+    r = store.get(rid)
+    if not r or not _can_see(user, r):
+        raise HTTPException(404, "No such request")
+    if user["role"] == "staff" and r["desk"] != user["desk"]:
+        raise HTTPException(403, "Only the desk that holds the request can add files to it")
+    if r["status"] != "open":
+        raise HTTPException(409, "Request is already resolved")
+    name = Path(body.filename).name.strip()[:120] or "file"
+    ext = Path(name).suffix.lower()
+    if ext not in ATTACHMENT_TYPES:
+        raise HTTPException(400, "Attach a PNG, JPG or PDF file")
+    try:
+        data = base64.b64decode(body.content_base64, validate=True)
+    except ValueError:
+        raise HTTPException(400, "The file did not arrive intact. Try again.")
+    content_type, magic = ATTACHMENT_TYPES[ext]
+    if not data.startswith(magic):
+        raise HTTPException(400, f"That file is not really a {ext[1:].upper()} file")
+    if len(data) > MAX_ATTACHMENT_BYTES:
+        raise HTTPException(413, "Files can be up to 2 MB")
+    if len(store.attachments(rid)) >= MAX_ATTACHMENTS:
+        raise HTTPException(409, f"A request can have at most {MAX_ATTACHMENTS} files")
+    return store.add_attachment(rid, name, content_type, data, user["username"])
+
+
+@app.get("/api/attachments/{aid}", tags=["requests"])
+def get_attachment(aid: int, user: dict = Depends(need())):
+    """Download an attachment; whoever can see the request can see its files."""
+    info = store.attachment_info(aid)
+    r = info and store.get(info["request_id"])
+    if not r or not _can_see(user, r):
+        raise HTTPException(404, "No such file")
+    safe = "".join(ch if ch.isalnum() or ch in "._- " else "_" for ch in info["filename"])
+    return Response(store.attachment_data(aid), media_type=info["content_type"], headers={
+        "Content-Disposition": f'attachment; filename="{safe}"',
+        "X-Content-Type-Options": "nosniff",
+        "Cache-Control": "private, no-store",
+    })
 
 
 def _open_at(rid: str, desk: str) -> dict:
@@ -472,6 +573,108 @@ def resolve_request(rid: str, body: Resolve, user: dict = Depends(need("staff", 
     return store.resolve(rid, desk, body.note.strip())
 
 
+# ---------------------------------------------------------------- Part 17: instant answers
+
+def _circular_view(d: dict, with_text: bool = False) -> dict:
+    out = {k: d[k] for k in ("id", "title", "source", "date", "sample", "origin")}
+    out["passages"] = sum(p["doc"]["id"] == d["id"] for p in answer_index.passages)
+    if with_text:
+        out["text"] = d["text"]
+    return out
+
+
+@app.post("/api/answers", tags=["instant answers"])
+def find_answers(q: AnswerQuery):
+    """Passages from the circulars that may answer this before a ticket is filed. Open to everyone,
+    nothing is stored."""
+    return {**answer_index.find(_text(q.subject, q.description)), "method": answer_index.method}
+
+
+@app.post("/api/answers/feedback", tags=["instant answers"])
+def answer_feedback(body: AnswerFeedback):
+    """'That answered it' (a ticket avoided) or 'File the request anyway'. Only the verdict is kept."""
+    if body.circular_id not in {d["id"] for d in answer_index.docs}:
+        raise HTTPException(400, "Unknown circular")
+    store.add_answer_feedback(body.circular_id, body.helpful)
+    return {"saved": True}
+
+
+@app.get("/api/circulars", tags=["instant answers"])
+def list_circulars(user: dict = Depends(need("staff", "admin"))):
+    return [_circular_view(d, with_text=True) for d in answer_index.docs]
+
+
+@app.post("/api/circulars", tags=["instant answers"])
+def add_circular(body: NewCircular, user: dict = Depends(need("admin"))):
+    """Add a circular as text, or as an uploaded .pdf / .txt / .md file (sent as base64)."""
+    if body.content_base64:
+        try:
+            text = answers_module.text_from_upload(body.filename or "", body.content_base64)
+        except ValueError as e:
+            raise HTTPException(400, str(e))
+    else:
+        text = body.text or ""
+    if len(text.strip()) < 40:
+        raise HTTPException(400, "Give the circular's text (at least a sentence or two), or upload its file")
+    cid = store.add_circular({"title": body.title.strip(), "source": body.source.strip(), "date": body.date.strip(),
+                              "text": text.strip(), "added_by": user["username"]})
+    reload_answers()
+    return _circular_view(next(d for d in answer_index.docs if d["id"] == f"db:{cid}"))
+
+
+@app.delete("/api/circulars/{circular_id}", tags=["instant answers"])
+def delete_circular(circular_id: str, user: dict = Depends(need("admin"))):
+    """Remove a circular added in the app. Ones from data/circulars/ are removed by deleting the file."""
+    if circular_id.startswith("file:"):
+        raise HTTPException(400, "This circular is a file in data/circulars/: delete the file instead")
+    try:
+        found = store.delete_circular(int(circular_id.removeprefix("db:")))
+    except ValueError:
+        found = False
+    if not found:
+        raise HTTPException(404, "No such circular")
+    reload_answers()
+    return {"ok": True}
+
+
+# ---------------------------------------------------------------- export
+
+EXPORT_COLUMNS = ["id", "filed_at", "status", "priority", "escalations", "category_type", "master", "category",
+                  "sub_category", "place", "first_desk", "desk_now", "times_moved", "hours_to_resolve",
+                  "student_pick", "router_top_confidence", "first_suggestion_engine", "attachments"]
+
+
+@app.get("/api/export/requests.csv", tags=["reference"])
+def export_requests(user: dict = Depends(need("staff", "admin"))):
+    """Every request (staff: those that have been at their desk) as CSV, for the report. No names,
+    registration numbers or request text: only how each request was routed and handled."""
+    rows = store.list()
+    if user["role"] == "staff":
+        rows = [r for r in rows if user["desk"] in store.desks_tried(r["id"]) | {r["desk"]}]
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, EXPORT_COLUMNS)
+    w.writeheader()
+    for r in sorted(rows, key=lambda r: r["id"]):
+        t = router.topics.get(r["topic_id"])
+        resolved = [e for e in r["events"] if e["kind"] == "resolved"]
+        hours = ((_parse(resolved[-1]["at"]) - _parse(r["created_at"])).total_seconds() / 3600) if resolved else None
+        w.writerow({
+            "id": r["id"], "filed_at": r["created_at"], "status": r["status"], "priority": r["priority"],
+            "escalations": sum(e["kind"] == "escalated" for e in r["events"]),
+            "category_type": t.category_type if t else "", "master": t.master if t else "",
+            "category": t.category if t else "", "sub_category": t.sub_category if t else "",
+            "place": r["place"] or "", "first_desk": r["events"][0]["to_desk"] if r["events"] else "",
+            "desk_now": r["desk"], "times_moved": sum(e["kind"] == "moved" for e in r["events"]),
+            "hours_to_resolve": round(hours, 1) if hours is not None else "",
+            "student_pick": r["student_pick"],
+            "router_top_confidence": r["suggestions"][0]["confidence"] if r["suggestions"] else "",
+            "first_suggestion_engine": r["suggestions"][0]["engine"] if r["suggestions"] else "",
+            "attachments": len(store.attachments(r["id"])),
+        })
+    return Response(buf.getvalue(), media_type="text/csv; charset=utf-8",
+                    headers={"Content-Disposition": 'attachment; filename="rms-requests.csv"'})
+
+
 # ---------------------------------------------------------------- Part 16: dashboard
 
 @app.get("/api/stats", tags=["reference"])
@@ -513,6 +716,7 @@ def stats(user: dict = Depends(need("staff", "admin"))):
         "by_engine": dict(Counter(r["suggestions"][0]["engine"] for r in rows if r["suggestions"])),
         "avg_hours_to_resolve": round(sum(hours) / len(hours), 1) if hours else None,
         "corrections_learned": len(store.corrections(limit=1000)),
+        "instant_answers": store.answer_feedback(),
         "desks": sorted(({"desk": d, "label": DESK_LABELS.get(d, d), **v} for d, v in per_desk.items()),
                         key=lambda x: (-x["received"], x["desk"])),
     }
@@ -533,7 +737,7 @@ def _top1(model: MLRouter, cases: list[tuple[str, str]]) -> float | None:
         return None
     right = 0
     for text, want in cases:
-        best = combine(router, model, text, 1)
+        best = combine(router, model, text, 1, semantic=semantic)
         right += bool(best) and best[0][0].topic_id == want
     return round(right / len(cases), 3)
 
@@ -600,7 +804,7 @@ TRIAL = evaluation.trial_scenarios(router)
 
 def _run_eval(model: MLRouter) -> None:
     try:
-        report = evaluation.replay(router, model)
+        report = evaluation.replay(router, model, semantic=semantic)
         eval_state.update(status="done", report=report, model=id(model), error=None, finished_at=store_now())
     except Exception as e:
         eval_state.update(status="error", error=f"{type(e).__name__}: {e}")

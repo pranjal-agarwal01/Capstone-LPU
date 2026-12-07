@@ -5,7 +5,7 @@ services:
     name: rms-routing
     runtime: python
     plan: free
-    buildCommand: pip install -r backend/requirements.txt && python backend/ml_router.py && npm --prefix frontend ci && npm --prefix frontend run build
+    buildCommand: pip install -r backend/requirements.txt && python backend/ml_router.py && python backend/semantic.py && npm --prefix frontend ci && npm --prefix frontend run build
     startCommand: cd backend && uvicorn app:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /api/meta
     envVars:

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { SIGNED_OUT, api, session } from "./api.js";
+import Circulars from "./Circulars.jsx";
 import Console from "./Console.jsx";
 import Dashboard from "./Dashboard.jsx";
 import Evaluation from "./Evaluation.jsx";
@@ -14,6 +15,7 @@ const PAGES = {
   "#/staff": "Staff console",
   "#/dashboard": "Dashboard",
   "#/evaluation": "Evaluation",
+  "#/circulars": "Circulars",
   "#/trial": "Form trial",
   "#/login": "Sign in",
 };
@@ -22,7 +24,7 @@ const MENU = {
   none: ["#/login", "#/trial"],
   student: ["#/", "#/my"],
   staff: ["#/staff", "#/dashboard", "#/evaluation"],
-  admin: ["#/", "#/staff", "#/dashboard", "#/evaluation", "#/trial"],
+  admin: ["#/", "#/staff", "#/dashboard", "#/evaluation", "#/circulars", "#/trial"],
 };
 const DOCS = import.meta.env.DEV ? "http://localhost:8000/docs" : "/docs";
 
@@ -96,6 +98,8 @@ export default function App() {
         return <Dashboard meta={meta} user={user} />;
       case "#/evaluation":
         return <Evaluation />;
+      case "#/circulars":
+        return <Circulars />;
       case "#/trial":
         return <Trial meta={meta} />;
       case "#/login":

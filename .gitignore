@@ -9,3 +9,5 @@ backend/.env
 backend/ml_model.joblib
 reports/
 .venv/
+backend/models/
+backend/semantic_cards.npz

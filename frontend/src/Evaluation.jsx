@@ -4,7 +4,8 @@ import { api, pct } from "./api.js";
 const ENGINES = [
   ["rules", "Rules engine (v0)"],
   ["ml", "ML classifier (v1)"],
-  ["combined", "Rules + ML, what the form uses"],
+  ["semantic", "Semantic matcher (v2)"],
+  ["combined", "Blend, what the form uses"],
 ];
 const BANDS = [
   ["auto", "75%+ sure: filed straight away"],
@@ -57,7 +58,7 @@ export default function Evaluation() {
       {state.status === "error" ? <p className="error">The replay failed: {state.error}</p> : null}
       {!rep ? (
         <p className="notice unsure" aria-live="polite">
-          Replaying the test requests through every engine. This takes about 15 seconds…
+          Replaying the test requests through every engine. This takes up to a minute…
         </p>
       ) : (
         <>
@@ -93,9 +94,11 @@ export default function Evaluation() {
                 </tr>
               </thead>
               <tbody>
-                {ENGINES.map(([key, label]) => (
+                {ENGINES.filter(([key]) => rep.synthetic_test[key]).map(([key, label]) => (
                   <tr key={key}>
-                    <th scope="row">{label}</th>
+                    <th scope="row">
+                      {key === "combined" ? (rep.semantic ? "Rules + ML + semantic, what the form uses" : "Rules + ML, what the form uses") : label}
+                    </th>
                     <td className="num">{pc(rep.synthetic_test[key].top1)}</td>
                     <td className="num">{pc(rep.synthetic_test[key].top3)}</td>
                     <td className="num">{pc(rep.real[key].top1)}</td>

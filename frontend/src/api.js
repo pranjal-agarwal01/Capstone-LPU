@@ -62,6 +62,37 @@ export async function api(path, { body, signal, method } = {}) {
   return data;
 }
 
+// Files that need the sign-in token (attachments, the CSV export) cannot be plain links.
+export async function download(path, fallbackName) {
+  const token = currentToken();
+  const res = await fetch(`/api${path}`, { headers: token ? { Authorization: `Bearer ${token}` } : {} });
+  if (!res.ok) {
+    const data = await res.json().catch(() => ({}));
+    throw new ApiError(data.detail || `The server answered ${res.status}`, res.status);
+  }
+  const name = /filename="([^"]+)"/.exec(res.headers.get("Content-Disposition") || "")?.[1] || fallbackName;
+  const url = URL.createObjectURL(await res.blob());
+  const a = Object.assign(document.createElement("a"), { href: url, download: name });
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10_000);
+}
+
+export const fileToBase64 = (file) =>
+  new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(String(reader.result).split(",")[1] ?? "");
+    reader.onerror = () => reject(new Error(`Couldn't read ${file.name}`));
+    reader.readAsDataURL(file);
+  });
+
+export const ATTACH_ACCEPT = ".png,.jpg,.jpeg,.pdf";
+export const ATTACH_MAX_BYTES = 2 * 1024 * 1024;
+export const ATTACH_MAX_FILES = 5;
+
+export const formatSize = (n) => (n < 1024 * 1024 ? `${Math.max(1, Math.round(n / 1024))} KB` : `${(n / 1048576).toFixed(1)} MB`);
+
 export const pct = (x) => `${Math.round(x * 100)}%`;
 
 export const placeLabel = {

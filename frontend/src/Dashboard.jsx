@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { api, pct } from "./api.js";
+import { api, download, pct } from "./api.js";
 
 // Part 16: how requests are being routed, passed on and resolved in this demo.
 export default function Dashboard({ meta, user }) {
@@ -22,15 +22,26 @@ export default function Dashboard({ meta, user }) {
     ["Overdue now", stats.overdue],
     ["Escalated, still open", stats.escalated.length],
     ["Average time to resolve", stats.avg_hours_to_resolve === null ? "none resolved yet" : `${stats.avg_hours_to_resolve} h`],
+    [
+      "Answered from circulars, no ticket filed",
+      `${stats.instant_answers.helpful} of ${stats.instant_answers.helpful + stats.instant_answers.not_helpful} shown`,
+    ],
   ];
 
   return (
     <div className="dashboard">
-      <h2>How routing is going</h2>
+      <div className="title-row">
+        <h2>How routing is going</h2>
+        <button type="button" className="button small"
+          onClick={() => download("/export/requests.csv", "rms-requests.csv").catch((e) => setError(e.message))}>
+          Download CSV
+        </button>
+      </div>
       {stats.requests === 0 ? (
         <p className="empty">
           No requests yet. File a few as a student, move some with "Not my department" in the staff console, and the
           numbers appear here.
+          {stats.instant_answers.helpful ? ` Meanwhile, ${stats.instant_answers.helpful} question(s) were answered from circulars without a ticket.` : ""}
         </p>
       ) : (
         <>

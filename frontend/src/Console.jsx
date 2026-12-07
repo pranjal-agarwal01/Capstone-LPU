@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
-import { api, pct, timeAgo } from "./api.js";
+import { api, download, pct, timeAgo } from "./api.js";
+import { AttachmentList } from "./Attachments.jsx";
 import { Journey } from "./RouteLine.jsx";
 
 // Part 10, with Part 19's roles: staff work their own desk's queue, the admin can open any desk.
@@ -101,6 +102,11 @@ export default function Console({ user }) {
         </div>
       </div>
 
+      <button type="button" className="link inline export"
+        onClick={() => download("/export/requests.csv", "rms-requests.csv").catch((e) => setError(e.message))}>
+        Download {isAdmin ? "all requests" : "your desk's requests"} as CSV
+      </button>
+
       {stats ? (
         <p className="stats-line">
           {stats.requests} requests filed. The router was confident enough to file {stats.router_auto_routed} on its
@@ -157,6 +163,7 @@ export default function Console({ user }) {
               {r.place && r.path && !r.path.includes(r.place) ? `, ${r.place}` : ""}
             </p>
             <Journey events={r.events} />
+            <AttachmentList items={r.attachments} />
 
             {r.status === "open" ? (
               replying === r.id ? (

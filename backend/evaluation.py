@@ -65,19 +65,23 @@ def band(conf: float) -> str:
     return "auto" if conf >= AUTO_ROUTE_AT else "confirm" if conf >= CONFIRM_AT else "unsure"
 
 
-def score(router: Router, ml: MLRouter, cases: list[dict]) -> dict:
-    """Top-1 / top-3 for each engine, and how often the blend is right at each confidence level."""
+def score(router: Router, ml: MLRouter, cases: list[dict], semantic=None) -> dict:
+    """Top-1 / top-3 for each engine, and how often the blend the app uses is right at each
+    confidence level. "combined" is that blend: rules + ML, plus the semantic matcher when it is on."""
     n = len(cases)
-    tallies = {e: {"top1": 0, "top3": 0} for e in ("rules", "ml", "combined")}
+    engines = ["rules", "ml"] + (["semantic"] if semantic else []) + ["combined"]
+    tallies = {e: {"top1": 0, "top3": 0} for e in engines}
     bands = {b: {"right": 0, "n": 0} for b in ("auto", "confirm", "unsure")}
     for c in cases:
         want = c["topic_id"]
-        blend = combine(router, ml, c["text"], 3)
+        blend = combine(router, ml, c["text"], 3, semantic=semantic)
         ranked = {
             "rules": [s.topic.topic_id for s in router.suggest(c["text"], k=3)],
             "ml": [tid for tid, _ in ml.predict(c["text"], 3)],
             "combined": [t.topic_id for t, _, _ in blend],
         }
+        if semantic:
+            ranked["semantic"] = [tid for tid, _ in semantic.predict(c["text"], 3)]
         for e, ids in ranked.items():
             tallies[e]["top1"] += bool(ids) and ids[0] == want
             tallies[e]["top3"] += want in ids
@@ -91,10 +95,12 @@ def score(router: Router, ml: MLRouter, cases: list[dict]) -> dict:
     }
 
 
-def replay(router: Router, ml: MLRouter, synthetic: list[dict] | None = None, real: list[dict] | None = None) -> dict:
+def replay(router: Router, ml: MLRouter, synthetic: list[dict] | None = None, real: list[dict] | None = None,
+           semantic=None) -> dict:
     synthetic = synthetic_test_cases() if synthetic is None else synthetic
     real = real_cases(router) if real is None else real
-    report = {"synthetic_test": score(router, ml, synthetic), "real": score(router, ml, real)}
+    report = {"synthetic_test": score(router, ml, synthetic, semantic), "real": score(router, ml, real, semantic),
+              "semantic": semantic is not None}
     picked = [c for c in real if c["student_pick"]]
     students_right = sum(c["student_pick"] == c["topic_id"] for c in picked)
     report["real"]["students_own_pick"] = {

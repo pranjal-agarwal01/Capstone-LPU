@@ -1,4 +1,11 @@
 {
+  "engines": [
+    "rules",
+    "ml",
+    "rules+ml",
+    "semantic",
+    "rules+ml+semantic"
+  ],
   "dev": {
     "n": 100,
     "rules": {
@@ -9,14 +16,73 @@
       "top1": 0.89,
       "top3": 0.99
     },
-    "combined": {
+    "rules+ml": {
       "top1": 0.89,
       "top3": 0.99
     },
-    "combined_by_confidence": {
-      "auto": "30 of 30 right",
-      "confirm": "40 of 40 right",
-      "unsure": "19 of 30 right"
+    "semantic": {
+      "top1": 0.85,
+      "top3": 0.94
+    },
+    "rules+ml+semantic": {
+      "top1": 0.92,
+      "top3": 0.98
+    },
+    "by_confidence": {
+      "rules+ml": {
+        "auto": "30 of 30 right",
+        "confirm": "40 of 40 right",
+        "unsure": "19 of 30 right"
+      },
+      "rules+ml+semantic": {
+        "auto": "27 of 27 right",
+        "confirm": "44 of 44 right",
+        "unsure": "21 of 29 right"
+      }
+    },
+    "top1_by_style": {
+      "formal": {
+        "rules": "19 of 24",
+        "ml": "23 of 24",
+        "rules+ml": "23 of 24",
+        "semantic": "21 of 24",
+        "rules+ml+semantic": "23 of 24"
+      },
+      "hinglish": {
+        "rules": "11 of 14",
+        "ml": "14 of 14",
+        "rules+ml": "14 of 14",
+        "semantic": "11 of 14",
+        "rules+ml+semantic": "13 of 14"
+      },
+      "informal": {
+        "rules": "27 of 31",
+        "ml": "29 of 31",
+        "rules+ml": "29 of 31",
+        "semantic": "29 of 31",
+        "rules+ml+semantic": "30 of 31"
+      },
+      "misfiled_wording": {
+        "rules": "4 of 7",
+        "ml": "6 of 7",
+        "rules+ml": "6 of 7",
+        "semantic": "6 of 7",
+        "rules+ml+semantic": "6 of 7"
+      },
+      "short": {
+        "rules": "14 of 16",
+        "ml": "15 of 16",
+        "rules+ml": "15 of 16",
+        "semantic": "14 of 16",
+        "rules+ml+semantic": "16 of 16"
+      },
+      "two_issues": {
+        "rules": "6 of 8",
+        "ml": "2 of 8",
+        "rules+ml": "2 of 8",
+        "semantic": "4 of 8",
+        "rules+ml+semantic": "4 of 8"
+      }
     }
   },
   "test": {
@@ -29,14 +95,73 @@
       "top1": 0.89,
       "top3": 0.96
     },
-    "combined": {
+    "rules+ml": {
       "top1": 0.89,
       "top3": 0.96
     },
-    "combined_by_confidence": {
-      "auto": "34 of 34 right",
-      "confirm": "46 of 47 right",
-      "unsure": "9 of 19 right"
+    "semantic": {
+      "top1": 0.86,
+      "top3": 0.97
+    },
+    "rules+ml+semantic": {
+      "top1": 0.89,
+      "top3": 0.99
+    },
+    "by_confidence": {
+      "rules+ml": {
+        "auto": "34 of 34 right",
+        "confirm": "46 of 47 right",
+        "unsure": "9 of 19 right"
+      },
+      "rules+ml+semantic": {
+        "auto": "28 of 28 right",
+        "confirm": "52 of 53 right",
+        "unsure": "9 of 19 right"
+      }
+    },
+    "top1_by_style": {
+      "formal": {
+        "rules": "20 of 25",
+        "ml": "24 of 25",
+        "rules+ml": "24 of 25",
+        "semantic": "24 of 25",
+        "rules+ml+semantic": "24 of 25"
+      },
+      "hinglish": {
+        "rules": "8 of 11",
+        "ml": "10 of 11",
+        "rules+ml": "10 of 11",
+        "semantic": "7 of 11",
+        "rules+ml+semantic": "10 of 11"
+      },
+      "informal": {
+        "rules": "23 of 27",
+        "ml": "23 of 27",
+        "rules+ml": "23 of 27",
+        "semantic": "25 of 27",
+        "rules+ml+semantic": "24 of 27"
+      },
+      "misfiled_wording": {
+        "rules": "6 of 8",
+        "ml": "6 of 8",
+        "rules+ml": "6 of 8",
+        "semantic": "7 of 8",
+        "rules+ml+semantic": "6 of 8"
+      },
+      "short": {
+        "rules": "22 of 24",
+        "ml": "23 of 24",
+        "rules+ml": "23 of 24",
+        "semantic": "21 of 24",
+        "rules+ml+semantic": "22 of 24"
+      },
+      "two_issues": {
+        "rules": "4 of 5",
+        "ml": "3 of 5",
+        "rules+ml": "3 of 5",
+        "semantic": "2 of 5",
+        "rules+ml+semantic": "3 of 5"
+      }
     }
   },
   "real": {
@@ -49,14 +174,45 @@
       "top1": 0.806,
       "top3": 0.839
     },
-    "combined": {
+    "rules+ml": {
       "top1": 0.806,
       "top3": 0.839
     },
-    "combined_by_confidence": {
-      "auto": "6 of 6 right",
-      "confirm": "12 of 12 right",
-      "unsure": "7 of 13 right"
+    "semantic": {
+      "top1": 0.71,
+      "top3": 0.806
+    },
+    "rules+ml+semantic": {
+      "top1": 0.806,
+      "top3": 0.839
+    },
+    "by_confidence": {
+      "rules+ml": {
+        "auto": "6 of 6 right",
+        "confirm": "12 of 12 right",
+        "unsure": "7 of 13 right"
+      },
+      "rules+ml+semantic": {
+        "auto": "7 of 7 right",
+        "confirm": "11 of 11 right",
+        "unsure": "7 of 13 right"
+      }
+    },
+    "top1_by_style": {
+      "academic & admin": {
+        "rules": "3 of 13",
+        "ml": "7 of 13",
+        "rules+ml": "7 of 13",
+        "semantic": "6 of 13",
+        "rules+ml+semantic": "7 of 13"
+      },
+      "maintenance": {
+        "rules": "17 of 18",
+        "ml": "18 of 18",
+        "rules+ml": "18 of 18",
+        "semantic": "16 of 18",
+        "rules+ml+semantic": "18 of 18"
+      }
     }
   }
 }

@@ -9,6 +9,7 @@ import json
 from pathlib import Path
 
 import joblib
+import numpy as np
 from sklearn.base import clone
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
@@ -47,6 +48,11 @@ class MLRouter:
             if not fresh:
                 joblib.dump(model, model_file)
         self.model = model
+        clf = self.model.steps[-1][1]
+        # 305 topics x 42k features: float32 halves the weights (100 MB -> 50 MB) with the same answers,
+        # which leaves room for the semantic matcher on Render's 512 MB.
+        clf.coef_ = clf.coef_.astype(np.float32)
+        clf.intercept_ = clf.intercept_.astype(np.float32)
         self.classes = list(self.model.classes_)
         self.corrections_learned = 0
 
@@ -66,7 +72,8 @@ class MLRouter:
         y += [tid for _, tid in known]
         weights = [1.0] * (len(y) - len(known)) + [weight] * len(known)
         clf = clone(current).set_params(warm_start=True)
-        clf.coef_, clf.intercept_ = current.coef_.copy(), current.intercept_.copy()
+        clf.coef_ = current.coef_.astype(np.float64)
+        clf.intercept_ = current.intercept_.astype(np.float64)
         clf.fit(features.transform(x), y, sample_weight=weights)
         new = MLRouter(topics, model=Pipeline([("features", features), ("classifier", clf)]))
         new.corrections_learned = len(known)

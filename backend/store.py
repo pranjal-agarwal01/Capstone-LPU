@@ -64,6 +64,35 @@ create table if not exists trial_results (
     topic_id     text not null,      -- what the participant filed it under ('' = triage)
     correct      integer not null
 );
+-- Part 17: circulars the admin added in the app (data/circulars/*.md are read from disk).
+create table if not exists circulars (
+    id          integer primary key autoincrement,
+    title       text not null,
+    source      text not null,
+    date        text not null,
+    text        text not null,
+    added_at    text not null,
+    added_by    text not null
+);
+-- Part 17: did an instant answer help? No text is kept, only which circular and the verdict.
+create table if not exists answer_feedback (
+    id           integer primary key autoincrement,
+    at           text not null,
+    circular_id  text not null,
+    helpful      integer not null
+);
+-- Files a student attaches to a request (screenshots, receipts).
+create table if not exists attachments (
+    id            integer primary key autoincrement,
+    request_id    text not null references requests(id),
+    filename      text not null,
+    content_type  text not null,
+    size          integer not null,
+    data          blob not null,
+    added_at      text not null,
+    added_by      text not null
+);
+create index if not exists attachments_request on attachments(request_id);
 """
 # Added in Part 14; databases made before it get the columns on start-up.
 URGENCY_COLUMNS = {"priority": "text not null default 'normal'", "due_on": "text", "respond_by": "text",
@@ -229,9 +258,58 @@ class Store:
     def trial_results(self) -> list[dict]:
         return [dict(r) for r in self.db.execute("select * from trial_results order by id")]
 
-    def reset(self) -> None:
-        """Empty the demo requests and trial results. Accounts stay, so nobody is signed out."""
+    # Part 17: circulars and answer feedback.
+    def add_circular(self, c: dict) -> int:
         with self.db:
+            cur = self.db.execute(
+                "insert into circulars (title, source, date, text, added_at, added_by) values (?,?,?,?,?,?)",
+                (c["title"], c["source"], c["date"], c["text"], now(), c["added_by"]))
+        return cur.lastrowid
+
+    def circulars(self) -> list[dict]:
+        return [dict(r) for r in self.db.execute("select * from circulars order by id")]
+
+    def delete_circular(self, cid: int) -> bool:
+        with self.db:
+            return self.db.execute("delete from circulars where id = ?", (cid,)).rowcount > 0
+
+    def add_answer_feedback(self, circular_id: str, helpful: bool) -> None:
+        with self.db:
+            self.db.execute("insert into answer_feedback (at, circular_id, helpful) values (?,?,?)",
+                            (now(), circular_id, int(helpful)))
+
+    def answer_feedback(self) -> dict:
+        r = self.db.execute("select coalesce(sum(helpful), 0), count(*) from answer_feedback").fetchone()
+        return {"helpful": r[0], "not_helpful": r[1] - r[0]}
+
+    # Attachments.
+    def add_attachment(self, rid: str, filename: str, content_type: str, data: bytes, by: str) -> dict:
+        with self.db:
+            cur = self.db.execute(
+                "insert into attachments (request_id, filename, content_type, size, data, added_at, added_by)"
+                " values (?,?,?,?,?,?,?)", (rid, filename, content_type, len(data), data, now(), by))
+        return self.attachment_info(cur.lastrowid)
+
+    def attachment_info(self, aid: int) -> dict | None:
+        r = self.db.execute("select id, request_id, filename, content_type, size, added_at, added_by"
+                            " from attachments where id = ?", (aid,)).fetchone()
+        return dict(r) if r else None
+
+    def attachment_data(self, aid: int) -> bytes | None:
+        r = self.db.execute("select data from attachments where id = ?", (aid,)).fetchone()
+        return bytes(r[0]) if r else None
+
+    def attachments(self, rid: str) -> list[dict]:
+        return [dict(r) for r in self.db.execute(
+            "select id, request_id, filename, content_type, size, added_at, added_by from attachments"
+            " where request_id = ? order by id", (rid,))]
+
+    def reset(self) -> None:
+        """Empty the demo requests, attachments, trial results and answer feedback. Accounts and
+        circulars stay, so nobody is signed out and the admin's circulars are kept."""
+        with self.db:
+            self.db.execute("delete from attachments")
             self.db.execute("delete from events")
             self.db.execute("delete from requests")
             self.db.execute("delete from trial_results")
+            self.db.execute("delete from answer_feedback")

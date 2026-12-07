@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { api, formatWhen, timeAgo } from "./api.js";
+import { AddAttachment, AttachmentList } from "./Attachments.jsx";
 import { Journey } from "./RouteLine.jsx";
 
 // Part 19: a student follows their own requests instead of asking the desk where it went.
@@ -61,6 +62,8 @@ export default function MyRequests() {
               )}
             </p>
             <Journey events={r.events} />
+            <AttachmentList items={r.attachments} />
+            {r.status === "open" ? <AddAttachment requestId={r.id} count={r.attachments.length} onAdded={load} /> : null}
             {r.events.some((e) => e.kind === "moved") ? (
               <p className="muted small">
                 Passed on {r.events.filter((e) => e.kind === "moved").length} time(s). You didn't have to file it again.

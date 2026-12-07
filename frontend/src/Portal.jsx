@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { api, formatWhen, pct, placeLabel } from "./api.js";
+import { AttachmentList, AttachmentPicker, uploadFiles } from "./Attachments.jsx";
 import RouteLine from "./RouteLine.jsx";
 
 const EXAMPLES = [
@@ -45,8 +46,39 @@ export default function Portal({ meta, user }) {
   const [filing, setFiling] = useState(false);
   const [fileError, setFileError] = useState("");
   const [filed, setFiled] = useState(null);
+  const [files, setFiles] = useState([]);
+  const [uploadProblems, setUploadProblems] = useState([]);
+  // Part 17: passages from circulars that may answer the question before a ticket is filed.
+  const [answers, setAnswers] = useState(null);
+  const [answersDismissed, setAnswersDismissed] = useState(false);
+  const [answered, setAnswered] = useState(null);
 
   const text = `${subject} ${description}`.trim();
+
+  useEffect(() => {
+    setAnswersDismissed(false);
+    if (description.trim().length < 8) {
+      setAnswers(null);
+      return;
+    }
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => {
+      api("/answers", { body: { subject, description }, signal: ctrl.signal })
+        .then((r) => setAnswers(r.answers.length ? r : null))
+        .catch(() => setAnswers(null)); // routing still works without answers
+    }, 450);
+    return () => {
+      clearTimeout(timer);
+      ctrl.abort();
+    };
+  }, [subject, description]);
+
+  const answerFeedback = (helpful) => {
+    const top = answers?.answers[0];
+    if (top) api("/answers/feedback", { body: { circular_id: top.circular_id, helpful } }).catch(() => {});
+    if (helpful) setAnswered(top);
+    else setAnswersDismissed(true);
+  };
 
   // Route as the student types, so the categories fill themselves in.
   useEffect(() => {
@@ -118,7 +150,10 @@ export default function Portal({ meta, user }) {
     if (choice?.kind === "manual") body.route_id = choice.routeId;
     else body.topic_id = chosen?.topic_id ?? null;
     try {
-      setFiled(await api("/requests", { body }));
+      const created = await api("/requests", { body });
+      const failed = files.length ? await uploadFiles(created.id, files) : [];
+      setUploadProblems(failed);
+      setFiled(failed.length < files.length ? await api(`/requests/${created.id}`) : created);
     } catch (err) {
       setFileError(err.message);
     } finally {
@@ -133,7 +168,28 @@ export default function Portal({ meta, user }) {
     setPlace("");
     setRouting(null);
     setFiled(null);
+    setFiles([]);
+    setUploadProblems([]);
+    setAnswers(null);
+    setAnswered(null);
   };
+
+  if (answered) {
+    return (
+      <section className="filed-done" aria-live="polite">
+        <h2>Glad that helped</h2>
+        <p>Nothing was filed, so no desk has to pick it up. If it didn't fully answer you, you can still file a request.</p>
+        <div className="actions">
+          <button className="button primary" onClick={startOver}>
+            Ask something else
+          </button>
+          <button className="button" onClick={() => (setAnswered(null), setAnswersDismissed(true))}>
+            File a request after all
+          </button>
+        </div>
+      </section>
+    );
+  }
 
   if (filed) {
     return (
@@ -147,6 +203,12 @@ export default function Portal({ meta, user }) {
           {filed.desk === "TRIAGE" ? ", where a person will read it and send it to the right desk." : "."} If that
           desk finds it isn't theirs, they can pass it on in one click, and you won't have to file it again.
         </p>
+        <AttachmentList items={filed.attachments} />
+        {uploadProblems.length ? (
+          <p className="error" role="alert">
+            Some files were not attached: {uploadProblems.join(". ")}. You can add them from My requests.
+          </p>
+        ) : null}
         <div className="actions">
           {user?.role === "student" ? (
             <a className="button primary" href="#/my">
@@ -201,6 +263,8 @@ export default function Portal({ meta, user }) {
           <small>Filled in from your profile. Hostel and room-repair requests use it.</small>
         </label>
 
+        <AttachmentPicker files={files} onChange={setFiles} />
+
         <div className="examples">
           <span id="examples-label">Try an example:</span>
           <div role="group" aria-labelledby="examples-label">
@@ -214,6 +278,34 @@ export default function Portal({ meta, user }) {
       </section>
 
       <section className="destination" aria-labelledby="dest-title" aria-busy={updating}>
+        {answers && !answersDismissed ? (
+          <aside className="instant-answer" aria-labelledby="answer-title" aria-live="polite">
+            <h2 id="answer-title">{answers.question ? "This may answer your question" : "Before you file: this may help"}</h2>
+            {answers.answers.map((a) => (
+              <figure key={a.circular_id}>
+                <figcaption>
+                  <strong>{a.heading || a.title}</strong>
+                  <small>
+                    {a.title}
+                    {a.date ? `, ${a.date}` : ""}
+                    {a.sample ? <span className="badge sample">Sample, not an official circular</span> : null}
+                  </small>
+                </figcaption>
+                <blockquote>{a.passage}</blockquote>
+                {a.source ? <small className="muted">Source: {a.source}</small> : null}
+              </figure>
+            ))}
+            <div className="actions">
+              <button type="button" className="button primary" onClick={() => answerFeedback(true)}>
+                That answered it
+              </button>
+              <button type="button" className="button" onClick={() => answerFeedback(false)}>
+                File the request anyway
+              </button>
+            </div>
+          </aside>
+        ) : null}
+
         <h2 id="dest-title">Where it will go</h2>
         <p className="sr-only" aria-live="polite">
           {routing && !updating && suggestions[0] ? `Suggested: ${suggestions[0].title}, ${pct(suggestions[0].confidence)} sure.` : ""}

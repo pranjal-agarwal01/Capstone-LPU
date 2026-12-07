@@ -265,3 +265,34 @@ a.button.primary { color: var(--card); }
 .trial-intro .lede { max-width: 70ch; }
 .situation { margin: 12px 0 20px; padding: 16px 18px; background: var(--surface); border-radius: 8px; font-size: var(--step-1); line-height: 1.45; overflow-wrap: anywhere; }
 .trial-step .manual { border-top: 0; padding-top: 0; }
+
+/* Part 17: instant answers from circulars */
+.instant-answer { margin: 0 0 28px; padding: 18px 20px; border: 1px solid var(--line); border-left: 4px solid var(--ok); border-radius: 0 8px 8px 0; background: var(--card); }
+.instant-answer h2 { font-size: var(--step-1); margin: 0 0 12px; }
+.instant-answer figure { margin: 0 0 14px; }
+.instant-answer figcaption { display: flex; flex-direction: column; gap: 2px; }
+.instant-answer figcaption small { color: var(--ink-soft); font-size: var(--step--1); }
+.instant-answer blockquote { margin: 6px 0; padding: 8px 12px; background: var(--surface); border-radius: 6px; white-space: pre-line; overflow-wrap: anywhere; max-width: 75ch; }
+.instant-answer .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.badge.sample { color: var(--warn); background: var(--warn-tint); margin-left: 6px; }
+
+/* Attachments and CSV export */
+.attachments ul, .picked { list-style: none; padding: 0; margin: 6px 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.picked li { display: flex; align-items: baseline; gap: 8px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); }
+.picked small, .file-chip small { color: var(--ink-soft); }
+.file-chip { display: inline-flex; align-items: baseline; gap: 6px; min-height: 36px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); cursor: pointer; overflow-wrap: anywhere; text-align: left; }
+.file-chip:hover { border-color: var(--focus); color: var(--focus); }
+.file-chip > span { font-size: 0.7rem; font-weight: 700; padding: 0 4px; border-radius: 3px; background: var(--surface); color: var(--ink-soft); }
+.link.inline { margin: 0; padding: 0 2px; }
+.add-file { margin: 6px 0; }
+.add-file label { display: inline-flex; align-items: center; cursor: pointer; }
+.add-file label:focus-within { outline: 3px solid var(--focus); outline-offset: 2px; }
+.export { display: inline-block; margin: 0 0 8px; }
+
+/* Circulars admin page */
+.circulars .lede { max-width: 70ch; }
+.circular-form { max-width: 720px; margin: 20px 0 32px; padding: 20px; background: var(--surface); border-radius: 10px; }
+.circular-form h3 { margin: 0 0 14px; }
+.two-up { display: grid; grid-template-columns: 2fr 1fr; gap: 0 16px; }
+@media (max-width: 600px) { .two-up { grid-template-columns: 1fr; } }
+.circular-text { white-space: pre-wrap; overflow-wrap: anywhere; font-family: inherit; font-size: var(--step--1); background: var(--surface); padding: 12px; border-radius: 6px; max-height: 320px; overflow: auto; }

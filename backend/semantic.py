@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import json
 import os
+import threading
 from pathlib import Path
 
 import numpy as np
@@ -76,6 +77,10 @@ class Embedder:
         self.inputs = {i.name for i in self.session.get_inputs()}
         self.tokenizer = Tokenizer.from_file(str(model_dir / "tokenizer.json"))
         self.tokenizer.enable_truncation(MAX_TOKENS)
+        # One request at a time through the model. Each run is a few milliseconds, but runs in
+        # parallel each hold their own working memory: 48 at once took the server from 290 MB
+        # to over 900 MB, past Render's 512 MB, and it was restarted.
+        self.lock = threading.Lock()
 
     def embed(self, texts: list[str], batch: int = 32) -> np.ndarray:
         out = []
@@ -87,7 +92,8 @@ class Embedder:
             feed = {"input_ids": ids, "attention_mask": mask}
             if "token_type_ids" in self.inputs:
                 feed["token_type_ids"] = np.zeros_like(ids)
-            vec = self.session.run(None, feed)[0][:, 0]
+            with self.lock:
+                vec = self.session.run(None, feed)[0][:, 0]
             out.append(vec / np.linalg.norm(vec, axis=1, keepdims=True))
         return np.vstack(out).astype(np.float32) if out else np.zeros((0, 384), dtype=np.float32)
 

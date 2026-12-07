@@ -51,7 +51,8 @@ class MLRouter:
         clf = self.model.steps[-1][1]
         # 305 topics x 42k features: float32 halves the weights (100 MB -> 50 MB) with the same answers,
         # which leaves room for the semantic matcher on Render's 512 MB.
-        clf.coef_ = clf.coef_.astype(np.float32)
+        # Column order, so that coef_.T (what predict multiplies by) is row order and is not copied per call.
+        clf.coef_ = np.asfortranarray(clf.coef_, dtype=np.float32)
         clf.intercept_ = clf.intercept_.astype(np.float32)
         self.classes = list(self.model.classes_)
         self.corrections_learned = 0
@@ -89,7 +90,10 @@ class MLRouter:
         return make_pipeline(features, LogisticRegression(C=20, max_iter=2000)).fit(x, y)
 
     def predict(self, text: str, k: int = 3) -> list[tuple[str, float]]:
-        probs = self.model.predict_proba([text])[0]
+        # The features must be float32 like the weights: given float64 features, scikit-learn makes a
+        # float64 copy of the weights (100 MB) on every call, and a burst of requests ran Render out of memory.
+        features, clf = self.model.steps[0][1], self.model.steps[-1][1]
+        probs = clf.predict_proba(features.transform([text]).astype(np.float32))[0]
         best = probs.argsort()[::-1][:k]
         return [(self.classes[i], float(probs[i])) for i in best]
 

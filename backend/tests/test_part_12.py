@@ -96,3 +96,20 @@ def test_real_model_understands_new_wording():
     assert v[0] @ v[1] > v[0] @ v[2]  # similar meaning, closer vectors
     top = [tid for tid, _ in m.predict("my room's ceiling fan stopped spinning last night", 3)]
     assert FAN in top
+
+
+def test_ml_predict_does_not_copy_the_weights():
+    # Regression: float32 weights with float64 features made scikit-learn copy all 305 x 42k weights
+    # (100 MB) on every call, and a burst of typing ran the Render service out of memory (502).
+    import tracemalloc
+
+    ml = app_module.ml
+    ml.predict("warm up")
+    tracemalloc.start()
+    try:
+        best = ml.predict("i have submitted the fee on time but fine is applicable")[0][0]
+        peak = tracemalloc.get_traced_memory()[1]
+    finally:
+        tracemalloc.stop()
+    assert peak < 5 * 2**20, f"one prediction used {peak / 2**20:.0f} MB"
+    assert best.startswith("aai/fee-and-accounts/")

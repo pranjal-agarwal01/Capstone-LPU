@@ -1,18 +1,21 @@
-"""Parts 8–10: the RMS routing API.
+"""The RMS routing API: Parts 8–10, 13–16, 18 and 19.
 
 Run from the backend folder:  uvicorn app:app --port 8000      API docs: http://localhost:8000/docs
 """
 import json
 import os
+import threading
 from collections import Counter, defaultdict
+from datetime import datetime, timedelta
 from pathlib import Path
+from typing import Literal
 
-from fastapi import FastAPI, HTTPException
+from fastapi import Depends, FastAPI, Header, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-# Local secrets (FOUNDRY_*) live in backend/.env; on Render they are set in the service's settings.
+# Local secrets (FOUNDRY_*, DEMO_PASSWORD) live in backend/.env; on Render they are set in the service's settings.
 ENV_FILE = Path(__file__).with_name(".env")
 if ENV_FILE.exists():
     for line in ENV_FILE.read_text(encoding="utf-8").splitlines():
@@ -20,7 +23,9 @@ if ENV_FILE.exists():
         if sep and not key.strip().startswith("#"):
             os.environ.setdefault(key.strip(), value.strip())
 
+import auth  # noqa: E402
 import claude_fallback  # noqa: E402
+import evaluation  # noqa: E402
 import foundry_fallback  # noqa: E402
 import urgency  # noqa: E402
 from engines import combine  # noqa: E402
@@ -29,6 +34,8 @@ from routing import AUTO_ROUTE_AT, CONFIRM_AT, ROOT, Router, decision, explain, 
 from store import Store, now as store_now  # noqa: E402
 
 TRIAGE = "TRIAGE"
+ESCALATE_TIMES = 2          # an unanswered request is escalated at most twice, then stays flagged overdue
+LEARN_KEEP_MARGIN = 0.02    # a retrained model is kept unless it loses more than this on the test half
 
 router = Router()
 store = Store()
@@ -65,14 +72,55 @@ def _desk_labels() -> dict[str, str]:
 
 DESK_LABELS = _desk_labels()
 
+
+def seed_accounts() -> None:
+    """Part 19: the demo accounts (students, one staff account per desk, the admin)."""
+    auth.seed_demo_accounts(store, DESK_LABELS)
+
+
+seed_accounts()
+
 app = FastAPI(
     title="RMS Routing API",
-    version="0.8.0",
-    description="Routes LPU RMS requests to the desk that can resolve them. Rules engine v0 on the real "
-                "category list (539 routes, 305 topics). Part 8 of the capstone roadmap.",
+    version="0.19.0",
+    description="Routes LPU RMS requests to the desk that can resolve them, on the real category list "
+                "(539 routes, 305 topics). Sign in with POST /api/auth/login and send the token as "
+                "'Authorization: Bearer <token>'.",
 )
 app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173"], allow_methods=["*"], allow_headers=["*"])
 
+
+# ---------------------------------------------------------------- Part 19: who is asking
+
+def current_user(authorization: str | None = Header(None)) -> dict | None:
+    if authorization and authorization.lower().startswith("bearer "):
+        return store.session_user(authorization[7:].strip())
+    return None
+
+
+def need(*roles: str):
+    """Dependency: a signed-in user, with one of these roles when any are given."""
+    def check(user: dict | None = Depends(current_user)) -> dict:
+        if not user:
+            raise HTTPException(401, "Sign in first")
+        if roles and user["role"] not in roles:
+            raise HTTPException(403, "Your account can't do this")
+        return user
+    return check
+
+
+def _acting_desk(user: dict, desk: str | None) -> str:
+    """Staff always act for their own desk; the admin says which desk they act for."""
+    if user["role"] == "staff":
+        if desk and desk != user["desk"]:
+            raise HTTPException(403, f"You work at {user['desk']}, not {desk}")
+        return user["desk"]
+    if not desk:
+        raise HTTPException(422, "Say which desk you are acting for")
+    return desk
+
+
+# ---------------------------------------------------------------- request bodies
 
 class RouteQuery(BaseModel):
     subject: str = Field("", max_length=150)
@@ -88,7 +136,7 @@ class NewRequest(RouteQuery):
 
 
 class DeskAction(BaseModel):
-    desk: str
+    desk: str | None = Field(None, description="Only the admin sends this; staff always act for their own desk")
 
 
 class Move(DeskAction):
@@ -97,8 +145,31 @@ class Move(DeskAction):
 
 
 class Resolve(DeskAction):
-    note: str = Field("", max_length=300)
+    note: str = Field("", max_length=300, description="Reply the student sees")
 
+
+class Login(BaseModel):
+    username: str = Field(..., min_length=1, max_length=40)
+    password: str = Field(..., min_length=1, max_length=128)
+
+
+class Register(BaseModel):
+    username: str = Field(..., pattern=r"^\d{8}$", description="Registration number, 8 digits")
+    name: str = Field(..., min_length=2, max_length=80)
+    password: str = Field(..., min_length=6, max_length=128)
+    hostel: str | None = None
+
+
+class TrialResult(BaseModel):
+    participant: str = Field(..., pattern=r"^[A-Za-z0-9-]{2,20}$")
+    scenario_id: str
+    form: Literal["old", "new"]
+    seconds: float = Field(..., ge=0, le=3600)
+    topic_id: str | None = None
+    route_id: str | None = None
+
+
+# ---------------------------------------------------------------- routing
 
 def _text(subject: str, description: str) -> str:
     return f"{subject}. {description}" if subject else description
@@ -141,9 +212,11 @@ def _suggest(text: str, hostel: str | None, exclude_desks: set[str] | None = Non
     return out
 
 
+# ---------------------------------------------------------------- reference
+
 @app.get("/api/meta", tags=["reference"])
 def meta():
-    """Engine, thresholds and the places a request can be about."""
+    """Engine, thresholds, the places a request can be about, and how to sign in to the demo."""
     by_kind = router.places.by_kind
     return {
         "engine": ENGINE,
@@ -157,6 +230,13 @@ def meta():
             "library": by_kind["library"],
             "sector": by_kind["sector"],
             "block": [{"block": b["block"], "place": b["place"]} for b in router.places.blocks],
+        },
+        "demo": {
+            "students": [{"username": s["username"], "name": s["name"]} for s in auth.DEMO_STUDENTS],
+            "staff_example": TRIAGE,
+            "admin": "admin",
+            # Shown on the sign-in page only while it is the default; a hosted demo sets its own.
+            "password": auth.DEFAULT_DEMO_PASSWORD if auth.demo_password() == auth.DEFAULT_DEMO_PASSWORD else None,
         },
     }
 
@@ -174,9 +254,46 @@ def desks():
             for d, label in sorted(DESK_LABELS.items(), key=lambda x: (-open_counts.get(x[0], 0), x[0]))]
 
 
+# ---------------------------------------------------------------- Part 19: sign-in
+
+@app.post("/api/auth/login", tags=["sign-in"])
+def login(body: Login):
+    """Students use their registration number, staff their desk code (e.g. TRIAGE, D08), the admin 'admin'."""
+    session = auth.login(store, body.username, body.password)
+    if not session:
+        raise HTTPException(401, "Wrong username or password")
+    return session
+
+
+@app.post("/api/auth/register", tags=["sign-in"])
+def register(body: Register):
+    """A student creates an account with their registration number."""
+    if body.hostel and body.hostel not in router.places.by_kind["hostel"]:
+        raise HTTPException(400, "Unknown hostel")
+    if store.user(body.username):
+        raise HTTPException(409, "An account with this registration number already exists. Sign in instead.")
+    store.add_user({"username": body.username, "name": body.name.strip(), "role": "student",
+                    "hostel": body.hostel, "password": auth.hash_password(body.password)})
+    return auth.login(store, body.username, body.password)
+
+
+@app.get("/api/auth/me", tags=["sign-in"])
+def me(user: dict = Depends(need())):
+    return auth.public_user(user)
+
+
+@app.post("/api/auth/logout", tags=["sign-in"])
+def logout(authorization: str | None = Header(None)):
+    if authorization and authorization.lower().startswith("bearer "):
+        store.drop_session(authorization[7:].strip())
+    return {"ok": True}
+
+
+# ---------------------------------------------------------------- requests
+
 @app.post("/api/route", tags=["routing"])
 def route(q: RouteQuery):
-    """Suggest where a request should go, without filing it."""
+    """Suggest where a request should go, without filing it. Open to everyone, nothing is stored."""
     text = _text(q.subject, q.description)
     suggestions = _suggest(text, q.hostel, use_ai=q.use_ai)
     top = suggestions[0]["confidence"] if suggestions else 0.0
@@ -185,11 +302,12 @@ def route(q: RouteQuery):
 
 
 @app.post("/api/requests", tags=["requests"])
-def create_request(req: NewRequest):
+def create_request(req: NewRequest, user: dict = Depends(need("student", "admin"))):
     """File a request with the route the student settled on (or none, which sends it to triage)."""
+    hostel = req.hostel if "hostel" in req.model_fields_set else user.get("hostel")
     text = _text(req.subject, req.description)
-    suggestions = _suggest(text, req.hostel, use_ai=True)
-    profile = {"hostel": req.hostel} if req.hostel else {}
+    suggestions = _suggest(text, hostel, use_ai=True)
+    profile = {"hostel": hostel} if hostel else {}
 
     if req.route_id:
         if req.route_id not in topic_of_route:
@@ -213,11 +331,32 @@ def create_request(req: NewRequest):
     pick = ("accepted_top" if ids and topic_id == ids[0]
             else "picked_suggestion" if topic_id in ids else "picked_manually")
     return store.create({
-        "subject": req.subject, "description": req.description, "hostel": req.hostel, "place": place,
+        "subject": req.subject, "description": req.description, "hostel": hostel, "place": place,
         "topic_id": topic_id or "", "route_id": route_id, "desk": desk,
         "suggestions": suggestions, "student_pick": pick, "engine": ENGINE,
         "priority": u["priority"], "due_on": u["due_on"], "respond_by": u["respond_by"], "urgency_reasons": u["reasons"],
+        "student": user["username"] if user["role"] == "student" else None,
     })
+
+
+def escalate_overdue(at: str | None = None) -> int:
+    """Part 14's escalation timer, run whenever queues or stats are read (no background job needed).
+
+    An open request past its respond-by time gets its priority raised one step, a new respond-by
+    time for that priority, and an 'escalated' entry the admin sees. At most ESCALATE_TIMES times.
+    """
+    at = at or store_now()
+    raised = 0
+    for r in store.overdue(at):
+        if r["escalations"] >= ESCALATE_TIMES:
+            continue
+        new = {"normal": "medium", "medium": "high"}.get(r["priority"], "high")
+        respond_by = (datetime.fromisoformat(at) + timedelta(hours=urgency.RESPOND_WITHIN_HOURS[new]))
+        was_due = r["respond_by"][:16].replace("T", " ")
+        store.escalate(r["id"], new, respond_by.isoformat(timespec="minutes"),
+                       f"No answer by {was_due}: priority raised to {new} and flagged to the admin")
+        raised += 1
+    return raised
 
 
 def _next_desk(req: dict) -> dict | None:
@@ -230,36 +369,66 @@ def _next_desk(req: dict) -> dict | None:
     return None
 
 
+def _decorate(r: dict, now: str) -> dict:
+    """What the queues and the student's own list show next to the stored request."""
+    r["overdue"] = r["status"] == "open" and bool(r["respond_by"]) and r["respond_by"] < now
+    r["escalated"] = sum(e["kind"] == "escalated" for e in r["events"])
+    r["desk_label"] = DESK_LABELS.get(r["desk"], r["desk"])
+    t = router.topics.get(r["topic_id"])
+    r["path"] = t and [t.category_type, t.master, r["place"] if t.place_kind in ("hostel", "library", "sector")
+                       else t.category, t.sub_category]
+    done = [e for e in r["events"] if e["kind"] == "resolved"]
+    r["reply"] = done[-1]["note"] if done else None
+    return r
+
+
+RANK = {"high": 0, "medium": 1, "normal": 2}
+
+
 @app.get("/api/requests", tags=["requests"])
-def list_requests(desk: str | None = None, status: str | None = None):
-    """A desk's queue. Open requests carry `next_desk`: where 'Not my department' would send them."""
+def list_requests(desk: str | None = None, status: str | None = None, user: dict = Depends(need("staff", "admin"))):
+    """A desk's queue (staff: always their own desk). Open requests carry `next_desk`: where
+    'Not my department' would send them."""
+    if user["role"] == "staff":
+        desk = _acting_desk(user, desk)
+    escalate_overdue()
     rows = store.list(desk, status)
     now = store_now()
-    rank = {"high": 0, "medium": 1, "normal": 2}
-    rows.sort(key=lambda r: (r["status"] != "open", rank.get(r["priority"], 2), r["respond_by"] or "", r["created_at"]))
+    rows.sort(key=lambda r: (r["status"] != "open", RANK.get(r["priority"], 2), r["respond_by"] or "", r["created_at"]))
     for r in rows:
-        # Part 14's escalation timer: still open past its respond-by time.
-        r["overdue"] = r["status"] == "open" and bool(r["respond_by"]) and r["respond_by"] < now
-        r["desk_label"] = DESK_LABELS.get(r["desk"], r["desk"])
-        t = router.topics.get(r["topic_id"])
-        r["path"] = t and [t.category_type, t.master, r["place"] if t.place_kind in ("hostel", "library", "sector")
-                           else t.category, t.sub_category]
+        _decorate(r, now)
         if desk and r["status"] == "open":
             nxt = _next_desk(r)
             r["next_desk"] = nxt and {**nxt, "desk_label": DESK_LABELS.get(nxt["desk"], nxt["desk"])}
     return rows
 
 
+@app.get("/api/my/requests", tags=["requests"])
+def my_requests(user: dict = Depends(need("student"))):
+    """The signed-in student's requests, newest first: where each one is now and what happened to it."""
+    escalate_overdue()
+    now = store_now()
+    return [_decorate(r, now) for r in store.list(student=user["username"])]
+
+
 @app.get("/api/requests/{rid}", tags=["requests"])
-def get_request(rid: str):
+def get_request(rid: str, user: dict = Depends(need())):
+    """One request: its own student, a desk that has had it, or the admin."""
     r = store.get(rid)
     if not r:
         raise HTTPException(404, "No such request")
-    return r
+    allowed = (user["role"] == "admin"
+               or (user["role"] == "student" and r["student"] == user["username"])
+               or (user["role"] == "staff" and user["desk"] in store.desks_tried(rid) | {r["desk"]}))
+    if not allowed:
+        raise HTTPException(404, "No such request")  # do not reveal other people's requests exist
+    return _decorate(r, store_now())
 
 
 def _open_at(rid: str, desk: str) -> dict:
-    r = get_request(rid)
+    r = store.get(rid)
+    if not r:
+        raise HTTPException(404, "No such request")
     if r["status"] != "open":
         raise HTTPException(409, "Request is already resolved")
     if r["desk"] != desk:
@@ -268,9 +437,10 @@ def _open_at(rid: str, desk: str) -> dict:
 
 
 @app.post("/api/requests/{rid}/not-mine", tags=["staff"])
-def not_mine(rid: str, body: DeskAction):
+def not_mine(rid: str, body: DeskAction, user: dict = Depends(need("staff", "admin"))):
     """One click: move the request to the best desk that has not had it yet, or to triage."""
-    r = _open_at(rid, body.desk)
+    desk = _acting_desk(user, body.desk)
+    r = _open_at(rid, desk)
     nxt = _next_desk(r)
     if nxt:
         to = {"topic_id": nxt["topic_id"], "route_id": nxt["route_id"], "desk": nxt["desk"], "place": nxt["place"]}
@@ -278,32 +448,36 @@ def not_mine(rid: str, body: DeskAction):
     else:
         to = {"topic_id": r["topic_id"], "route_id": r["route_id"], "desk": TRIAGE, "place": r["place"]}
         note = "Not my department. No other desk fits, sent to triage"
-    return store.move(rid, body.desk, to, note)
+    return store.move(rid, desk, to, note)
 
 
 @app.post("/api/requests/{rid}/move", tags=["staff"])
-def move(rid: str, body: Move):
+def move(rid: str, body: Move, user: dict = Depends(need("staff", "admin"))):
     """Move to a route the staff member chose by hand."""
-    _open_at(rid, body.desk)
+    desk = _acting_desk(user, body.desk)
+    r = _open_at(rid, desk)
     if body.route_id not in topic_of_route:
         raise HTTPException(400, "Unknown route_id")
     topic_id, place = topic_of_route[body.route_id]
-    r = get_request(rid)
     target = resolve(router, router.topics[topic_id], _text(r["subject"], r["description"]),
                      {"hostel": r["hostel"]} if r["hostel"] else {}, place or body.place)
     to = {"topic_id": topic_id, "route_id": body.route_id, "desk": target["desk"] or TRIAGE, "place": target["place"]}
-    return store.move(rid, body.desk, to, "Moved by hand")
+    return store.move(rid, desk, to, "Moved by hand")
 
 
 @app.post("/api/requests/{rid}/resolve", tags=["staff"])
-def resolve_request(rid: str, body: Resolve):
-    _open_at(rid, body.desk)
-    return store.resolve(rid, body.desk, body.note)
+def resolve_request(rid: str, body: Resolve, user: dict = Depends(need("staff", "admin"))):
+    desk = _acting_desk(user, body.desk)
+    _open_at(rid, desk)
+    return store.resolve(rid, desk, body.note.strip())
 
+
+# ---------------------------------------------------------------- Part 16: dashboard
 
 @app.get("/api/stats", tags=["reference"])
-def stats():
+def stats(user: dict = Depends(need("staff", "admin"))):
     """Part 16 dashboard: routing, forwarding and speed, overall and per desk."""
+    escalate_overdue()
     rows = store.list()
     now = store_now()
     moved = [r for r in rows if any(e["kind"] == "moved" for e in r["events"])]
@@ -322,6 +496,7 @@ def stats():
                 hours.append((_parse(e["at"]) - _parse(r["created_at"])).total_seconds() / 3600)
         if r["status"] == "open":
             per_desk[r["desk"]]["open"] += 1
+    escalated_open = [r for r in rows if r["status"] == "open" and any(e["kind"] == "escalated" for e in r["events"])]
     return {
         "requests": len(rows),
         "open": sum(r["status"] == "open" for r in rows),
@@ -333,6 +508,8 @@ def stats():
         "at_triage": sum(r["desk"] == TRIAGE and r["status"] == "open" for r in rows),
         "by_priority": dict(Counter(r["priority"] for r in rows)),
         "overdue": sum(r["status"] == "open" and bool(r["respond_by"]) and r["respond_by"] < now for r in rows),
+        "escalated": [{"id": r["id"], "subject": r["subject"], "desk": r["desk"], "priority": r["priority"],
+                       "escalations": sum(e["kind"] == "escalated" for e in r["events"])} for r in escalated_open],
         "by_engine": dict(Counter(r["suggestions"][0]["engine"] for r in rows if r["suggestions"])),
         "avg_hours_to_resolve": round(sum(hours) / len(hours), 1) if hours else None,
         "corrections_learned": len(store.corrections(limit=1000)),
@@ -342,13 +519,142 @@ def stats():
 
 
 def _parse(iso: str):
-    from datetime import datetime
     return datetime.fromisoformat(iso).replace(tzinfo=None)  # older demo rows have no offset
 
 
+# ---------------------------------------------------------------- Part 15: learning from staff corrections
+
+learning = {"status": "idle", "started_at": None, "finished_at": None, "result": None, "error": None}
+learning_lock = threading.Lock()
+
+
+def _top1(model: MLRouter, cases: list[tuple[str, str]]) -> float | None:
+    if not cases:
+        return None
+    right = 0
+    for text, want in cases:
+        best = combine(router, model, text, 1)
+        right += bool(best) and best[0][0].topic_id == want
+    return round(right / len(cases), 3)
+
+
+def _learn(corrections: list[tuple[str, str]], test_cases: list[tuple[str, str]]) -> None:
+    global ml
+    try:
+        before = ml
+        after = before.retrained(router.topics, corrections)
+        result = {
+            "corrections": after.corrections_learned,
+            "corrections_right_before": _top1(before, corrections),
+            "corrections_right_after": _top1(after, corrections),
+            "test_n": len(test_cases),
+            "test_top1_before": _top1(before, test_cases),
+            "test_top1_after": _top1(after, test_cases),
+        }
+        tb, ta = result["test_top1_before"], result["test_top1_after"]
+        result["kept"] = tb is None or ta is None or ta >= tb - LEARN_KEEP_MARGIN
+        if result["kept"]:
+            ml = after
+            eval_state.update(report=None, model=None)  # the replay must be run again on the new model
+        learning.update(status="done", finished_at=store_now(), result=result, error=None)
+    except Exception as e:  # report it on the page instead of losing it in a thread
+        learning.update(status="error", finished_at=store_now(), error=f"{type(e).__name__}: {e}")
+
+
+@app.get("/api/learning", tags=["learning"])
+def learning_status(user: dict = Depends(need("staff", "admin"))):
+    """The last retrain, and how many staff corrections there are. Only confirmed ones (moved, then
+    resolved by the desk they were moved to) are used for retraining."""
+    return {**learning, "corrections_available": len(store.corrections(limit=1000, confirmed=True)),
+            "corrections_unconfirmed": len(store.corrections(limit=1000)) - len(store.corrections(limit=1000, confirmed=True)),
+            "corrections_in_model": ml.corrections_learned}
+
+
+@app.post("/api/learning/retrain", tags=["learning"])
+def retrain(wait: bool = False, user: dict = Depends(need("admin"))):
+    """Retrain the ML classifier on the route cards plus every confirmed staff correction (moved, then
+    resolved by the new desk), then compare accuracy before and after. The new model is kept unless
+    it does worse on the held-out test half. Runs in the background (under a minute); poll GET /api/learning."""
+    corrections = store.corrections(limit=1000, confirmed=True)
+    if not corrections:
+        raise HTTPException(409, "No confirmed corrections yet: a request has to be moved by staff and then "
+                                 "resolved by the desk it was moved to.")
+    with learning_lock:
+        if learning["status"] == "running":
+            raise HTTPException(409, "Already retraining")
+        learning.update(status="running", started_at=store_now(), finished_at=None, error=None)
+    tests = [(c["text"], c["topic_id"]) for c in evaluation.synthetic_test_cases()]
+    if wait:
+        _learn(corrections, tests)
+    else:
+        threading.Thread(target=_learn, args=(corrections, tests), daemon=True).start()
+    return learning_status(user)
+
+
+# ---------------------------------------------------------------- Part 18: evaluation
+
+eval_state = {"status": "idle", "report": None, "model": None, "error": None, "finished_at": None}
+eval_lock = threading.Lock()
+TRIAL = evaluation.trial_scenarios(router)
+
+
+def _run_eval(model: MLRouter) -> None:
+    try:
+        report = evaluation.replay(router, model)
+        eval_state.update(status="done", report=report, model=id(model), error=None, finished_at=store_now())
+    except Exception as e:
+        eval_state.update(status="error", error=f"{type(e).__name__}: {e}")
+
+
+@app.get("/api/eval", tags=["evaluation"])
+def evaluate(wait: bool = False, user: dict = Depends(need("staff", "admin"))):
+    """Replay the held-out test sets through the engines the app runs now. The first call starts the
+    replay (about 15 seconds) and answers status 'running'; call again for the report."""
+    with eval_lock:
+        current = eval_state["report"] is not None and eval_state["model"] == id(ml)
+        start = not current and eval_state["status"] != "running"
+        if start:
+            eval_state.update(status="running", error=None)
+    if start:
+        if wait:
+            _run_eval(ml)
+        else:
+            threading.Thread(target=_run_eval, args=(ml,), daemon=True).start()
+    return {**eval_state, "model": None, "trial": evaluation.trial_summary(store.trial_results())}
+
+
+@app.get("/api/trial/scenarios", tags=["evaluation"])
+def trial_scenarios(participant: str):
+    """The situations for one trial participant, each with the form they use for it."""
+    if not participant.replace("-", "").isalnum() or not 2 <= len(participant) <= 20:
+        raise HTTPException(422, "Use 2 to 20 letters, digits or dashes as the participant code")
+    forms = evaluation.trial_forms(participant, len(TRIAL))
+    return [{"id": s["id"], "situation": s["situation"], "form": f} for s, f in zip(TRIAL, forms)]
+
+
+@app.post("/api/trial/results", tags=["evaluation"])
+def trial_result(body: TrialResult):
+    """Record how one situation went. The right answer is checked here, never sent to the browser."""
+    scenario = next((s for s in TRIAL if s["id"] == body.scenario_id), None)
+    if not scenario:
+        raise HTTPException(400, "Unknown scenario")
+    if body.route_id:
+        if body.route_id not in topic_of_route:
+            raise HTTPException(400, "Unknown route_id")
+        topic_id = topic_of_route[body.route_id][0]
+    else:
+        topic_id = body.topic_id or ""
+        if topic_id and topic_id not in router.topics:
+            raise HTTPException(400, "Unknown topic_id")
+    store.add_trial_result({"participant": body.participant, "scenario_id": body.scenario_id, "form": body.form,
+                            "seconds": round(body.seconds, 1), "topic_id": topic_id,
+                            "correct": topic_id == scenario["topic_id"]})
+    return {"saved": True}
+
+
 @app.post("/api/demo/reset", tags=["demo"])
-def reset():
-    """Empty the demo database."""
+def reset(user: dict = Depends(need("admin"))):
+    """Empty the demo requests and trial results (accounts stay)."""
     store.reset()
     return {"ok": True}
 

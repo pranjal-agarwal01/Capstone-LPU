@@ -6,26 +6,41 @@ This prototype reads what the student wrote and routes the request to the desk t
 ## How it works
 
 ```
-Student describes the problem
-   └─► 1. Topic   score 305 topics using their route cards (keywords, names, example requests)
+Student signs in and describes the problem
+   └─► 1. Topic   rules engine (route-card keywords) + ML classifier (TF-IDF + logistic regression), blended
    └─► 2. Place   hostel / block / library / security sector, from the text or the student's profile
    └─► 3. Confidence
           ├─ 75%+    categories filled in, one click to file
-          ├─ 45-75%  top 3 shown, student confirms
-          └─ < 45%   top 3, manual dropdowns, or the triage desk
+          ├─ 45-75%  top 3 shown, student confirms   ┐ below 75%, the AI is asked too
+          └─ < 45%   top 3, manual dropdowns, triage ┘ (when one is configured)
+   └─► 4. Urgency  deadline and safety words set the priority and a respond-by time
 Staff "Not my department" ──► next best desk that hasn't had it, or triage; every move is logged
+No answer by the respond-by time ──► priority raised and flagged to the admin (at most twice)
+Moved, then resolved by the new desk ──► a confirmed correction; the admin retrains the ML classifier on them
+Student follows it in My requests, and reads the desk's reply there
 ```
 
 - Most routes repeat one issue per building ("Mess" exists once per hostel), so the router picks the topic and the place separately, then joins them into the RMS route and its desk.
 - Each topic's route card says what it handles, which look-alikes go elsewhere, 4 example requests and the keywords students type (`data/route_cards/`).
-- The engine never reads the request dataset, so `data/dataset/` stays a held-out test set.
-- Optional: set `ANTHROPIC_API_KEY` and requests the rules engine is unsure about (below 45%) also go to Claude, with emails and long numbers masked first. Off by default.
+- The engines never read the request dataset, so `data/dataset/` stays a held-out test set.
+- Optional AI for requests the rules + ML blend is less than 75% sure of: the Azure AI Foundry model when `FOUNDRY_*` is set, otherwise Claude when `ANTHROPIC_API_KEY` is. Emails and long numbers are masked first, answers are limited to real topics, and calls are capped per hour. Off by default.
+
+## Accounts (Part 19)
+
+| Who | Signs in with | Can |
+|---|---|---|
+| Student | 8-digit registration number (or creates an account on the sign-in page) | File requests, follow them in **My requests**, read the desk's reply |
+| Staff | Their desk code, e.g. `TRIAGE`, `D08` | Work their own desk's queue: resolve with a reply, "Not my department", see the dashboard and evaluation |
+| Admin | `admin` | Everything above for any desk, retrain on corrections, clear the demo |
+
+Demo accounts are created on start-up: students `12300001` (Boys Hostel-04), `12300002` (Girls Hostel-02) and `12300003` (day scholar), one staff account per desk, and `admin`. They all use the password in `DEMO_PASSWORD`, default `demo123`, which the sign-in page shows only while it is the default. Passwords are stored as salted PBKDF2 hashes. The form trial (`#/trial`) needs no account.
 
 ## Run it
 
 Backend (terminal 1). API docs at http://localhost:8000/docs:
 
 ```bash
+python -m venv .venv                      # once; then activate it (Windows: .venv\Scripts\activate)
 cd backend
 pip install -r requirements.txt
 uvicorn app:app --port 8000
@@ -39,7 +54,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173. Use the examples on **Log a request**, then open **Staff console**. Tests: `cd backend` then `python -m pytest -q`.
+Open http://localhost:5173 and pick a demo account on the sign-in page. As a student, use the examples on **Log a request**, then **My requests**. Sign in as the desk it went to (or as `admin`) for the **Staff console**, **Dashboard** and **Evaluation**. Tests: `cd backend` then `python -m pytest -q` (33 tests).
 
 ## Analysis
 
@@ -65,12 +80,23 @@ Build the survey form by pasting `survey/create_form.gs` into a new project at h
 |---|---|
 | `ROADMAP.md` | The 20-part plan and the status of each part |
 | `backend/routing.py` | Part 8: rules engine v0 (topic scoring, place reading, confidence) |
-| `backend/app.py` | Parts 8–10: FastAPI routes for routing, filing, desk queues, "Not my department", stats |
-| `backend/store.py` | SQLite storage for demo requests and their event log (`backend/rms_demo.db`, git-ignored) |
-| `backend/claude_fallback.py` | Optional Claude fallback for unsure requests (early Part 13) |
-| `backend/tests/` | API tests |
+| `backend/ml_router.py` | Part 11: ML classifier v1; Part 15: warm-started retrain on confirmed staff corrections |
+| `backend/engines.py` | How the rules engine and the ML classifier are blended |
+| `backend/foundry_fallback.py` | Part 13: Azure AI Foundry model for requests below 75% confidence |
+| `backend/claude_fallback.py` | Part 13: Claude as the AI instead, when no Foundry model is set |
+| `backend/urgency.py` | Part 14: deadlines, safety words, priority and respond-by time |
+| `backend/auth.py` | Part 19: password hashing, sessions, demo accounts |
+| `backend/evaluation.py` | Part 18: replay of the held-out test sets through the live engines; form trial scenarios and summary |
+| `backend/app.py` | FastAPI routes: routing, sign-in, filing, desk queues, "Not my department", escalation, stats, learning, evaluation, trial |
+| `backend/store.py` | SQLite storage: requests and their event log, accounts, sessions, trial results (`backend/rms_demo.db`, git-ignored) |
+| `backend/tests/` | API tests (`conftest.py` signs the test client in) |
+| `frontend/src/Login.jsx` | Part 19: sign-in, student sign-up, one-click demo accounts |
 | `frontend/src/Portal.jsx` | Part 9: describe-first student form |
-| `frontend/src/Console.jsx` | Part 10: staff console |
+| `frontend/src/MyRequests.jsx` | Part 19: a student's own requests, where each one is and the desk's reply |
+| `frontend/src/Console.jsx` | Part 10: staff console (staff: own desk; admin: any desk) |
+| `frontend/src/Dashboard.jsx` | Part 16: dashboard, escalated requests; Part 15: retrain on corrections, accuracy before and after |
+| `frontend/src/Evaluation.jsx` | Part 18: accuracy by engine and confidence, trial results |
+| `frontend/src/Trial.jsx` | Part 18: old form vs new form trial for students |
 | `analysis/register_stats.py` | Part 2: forward rate and days to close from the registers in `data/raw/` |
 | `analysis/survey_stats.py` | Part 2: misroute rate, days lost and missed deadlines from the survey export |
 | `survey/create_form.gs` | Part 2: Google Apps Script that builds the student survey form |
@@ -84,7 +110,8 @@ Build the survey form by pasting `survey/create_form.gs` into a new project at h
 | `data/route_cards/` | Part 6: `route_cards.json`/`.csv` and `staff_check_sample.csv` for a staff review |
 | `data/eval/` | Part 8: `synthetic_test.csv` (200 requests by a separate author; even ids tune, odd ids test) and `router_misses.csv` |
 | `analysis/output/router_eval.json` | Part 8: the accuracy numbers |
-| `reports/pages/` | Source of the published Part 5, 6 and 7 pages |
+| `analysis/evaluate_engines.py` | Part 11: rules vs ML vs the blend, written to `analysis/output/engine_eval.json` |
+| `reports/pages/` | Source of the published Part 5, 6 and 7 pages (git-ignored, kept outside the repository) |
 
 ## Next steps
 
@@ -92,11 +119,12 @@ See [ROADMAP.md](ROADMAP.md) for the 20-part plan and where each part stands.
 
 ## Live demo on Render
 
-One free Render service builds the React site and runs the API, which serves the site. Anyone with the link can file requests, act as any desk, and see the dashboard.
+One free Render service builds the React site and runs the API, which serves the site. Visitors sign in with the demo accounts. Set `DEMO_PASSWORD` in the service's Environment settings so strangers with the link cannot sign in as staff or admin.
 
 1. Push this repository to GitHub (a private repository is fine).
 2. In Render: **New → Blueprint**, pick the repository. Render reads `render.yaml`.
 3. When asked, fill in `FOUNDRY_ENDPOINT`, `FOUNDRY_API_KEY` and `FOUNDRY_DEPLOYMENT` from your Azure AI Foundry deployment. Without them the app still runs, with rules + ML only.
-4. Open the `onrender.com` link. The free tier sleeps after 15 minutes idle, so the first visit takes about 30 seconds. Demo requests are cleared when the service restarts.
+4. Optional but recommended: under **Environment**, add `DEMO_PASSWORD` with a password of your own and share it with the team.
+5. Open the `onrender.com` link. The free tier sleeps after 15 minutes idle, so the first visit takes about 30 seconds. Demo requests, accounts made on the sign-up page, trial results and a retrained model are cleared when the service restarts; the demo accounts come back on start-up.
 
 Locally, put the same three values in `backend/.env` (see `backend/.env.example`), then run `npm --prefix frontend run build` and `uvicorn app:app --port 8000` from `backend/`, and open http://localhost:8000.

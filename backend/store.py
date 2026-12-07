@@ -38,10 +38,38 @@ create table if not exists events (
 );
 create index if not exists events_request on events(request_id);
 create index if not exists requests_desk on requests(desk, status);
+-- Part 19: who can sign in, and their open sessions.
+create table if not exists users (
+    username    text primary key,    -- registration number for students, desk code for staff, 'admin'
+    name        text not null,
+    role        text not null,       -- student / staff / admin
+    desk        text,                -- staff only: the desk whose queue they work
+    hostel      text,                -- students only: profile hostel, used to place hostel topics
+    password    text not null,       -- pbkdf2 hash, see auth.py
+    created_at  text not null
+);
+create table if not exists sessions (
+    token       text primary key,
+    username    text not null references users(username),
+    expires_at  text not null
+);
+-- Part 18: the old form vs new form trial with students.
+create table if not exists trial_results (
+    id           integer primary key autoincrement,
+    at           text not null,
+    participant  text not null,
+    scenario_id  text not null,
+    form         text not null,      -- old (category dropdowns) / new (describe first)
+    seconds      real not null,
+    topic_id     text not null,      -- what the participant filed it under ('' = triage)
+    correct      integer not null
+);
 """
 # Added in Part 14; databases made before it get the columns on start-up.
 URGENCY_COLUMNS = {"priority": "text not null default 'normal'", "due_on": "text", "respond_by": "text",
                    "urgency_reasons": "text not null default '[]'"}
+# Added in Part 19: the signed-in student who filed the request.
+LATER_COLUMNS = {**URGENCY_COLUMNS, "student": "text"}
 
 
 # University time. Render's servers run on UTC, so times are stored with their offset.
@@ -59,7 +87,7 @@ class Store:
         self.db.executescript(SCHEMA)
         have = {r["name"] for r in self.db.execute("pragma table_info(requests)")}
         with self.db:
-            for name, kind in URGENCY_COLUMNS.items():
+            for name, kind in LATER_COLUMNS.items():
                 if name not in have:
                     self.db.execute(f"alter table requests add column {name} {kind}")
 
@@ -77,12 +105,12 @@ class Store:
             rid = f"R-{n:05d}"
             self.db.execute(
                 "insert into requests (id, created_at, subject, description, hostel, place, topic_id, route_id, desk,"
-                " suggestions, student_pick, engine, priority, due_on, respond_by, urgency_reasons)"
-                " values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                " suggestions, student_pick, engine, priority, due_on, respond_by, urgency_reasons, student)"
+                " values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                 (rid, now(), fields["subject"], fields["description"], fields.get("hostel"), fields.get("place"),
                  fields["topic_id"], fields["route_id"], fields["desk"], json.dumps(fields["suggestions"]),
                  fields["student_pick"], fields["engine"], fields["priority"], fields["due_on"],
-                 fields["respond_by"], json.dumps(fields["urgency_reasons"])))
+                 fields["respond_by"], json.dumps(fields["urgency_reasons"]), fields.get("student")))
             self.db.execute("insert into events (request_id, at, kind, by, to_desk, to_route) values (?,?,?,?,?,?)",
                             (rid, now(), "filed", "student", fields["desk"], fields["route_id"]))
         return self.get(rid)
@@ -91,12 +119,14 @@ class Store:
         r = self.db.execute("select * from requests where id = ?", (rid,)).fetchone()
         return self._row(r) if r else None
 
-    def list(self, desk: str | None = None, status: str | None = None) -> list[dict]:
+    def list(self, desk: str | None = None, status: str | None = None, student: str | None = None) -> list[dict]:
         q, args = "select * from requests where 1=1", []
         if desk:
             q, args = q + " and desk = ?", args + [desk]
         if status:
             q, args = q + " and status = ?", args + [status]
+        if student:
+            q, args = q + " and student = ?", args + [student]
         return [self._row(r) for r in self.db.execute(q + " order by created_at desc, id desc", args)]
 
     def move(self, rid: str, by: str, to: dict, note: str) -> dict:
@@ -117,11 +147,32 @@ class Store:
                             (rid, now(), "resolved", by, note))
         return self.get(rid)
 
-    def corrections(self, limit: int = 6) -> list[tuple[str, str]]:
-        """Part 15: (request text, topic staff moved it to), newest first, for the AI to learn from."""
+    def escalate(self, rid: str, priority: str, respond_by: str, note: str) -> None:
+        """Part 14's escalation timer fired: raise the priority, restart the clock, log it."""
+        with self.db:
+            self.db.execute("update requests set priority = ?, respond_by = ? where id = ?", (priority, respond_by, rid))
+            self.db.execute("insert into events (request_id, at, kind, by, note) values (?,?,?,?,?)",
+                            (rid, now(), "escalated", "system", note))
+
+    def overdue(self, at: str) -> list[dict]:
+        """Open requests past their respond-by time, with how often each was escalated already."""
         rows = self.db.execute(
-            "select r.subject, r.description, r.topic_id from requests r where r.topic_id != '' and exists"
-            " (select 1 from events e where e.request_id = r.id and e.kind = 'moved' and e.by != 'student')"
+            "select r.id, r.priority, r.respond_by, (select count(*) from events e where e.request_id = r.id"
+            " and e.kind = 'escalated') as escalations from requests r"
+            " where r.status = 'open' and r.respond_by is not null and r.respond_by < ?", (at,))
+        return [dict(r) for r in rows]
+
+    def corrections(self, limit: int = 6, confirmed: bool = False) -> list[tuple[str, str]]:
+        """Part 15: (request text, topic staff moved it to), newest first, for the AI to learn from.
+
+        confirmed=True keeps only requests the desk they were moved to then resolved. A move alone
+        only shows the first desk was wrong; "Not my department" sends it to the router's next guess,
+        which can be wrong too. Retraining the classifier uses the confirmed ones only.
+        """
+        resolved = " and r.status = 'resolved'" if confirmed else ""
+        rows = self.db.execute(
+            "select r.subject, r.description, r.topic_id from requests r where r.topic_id != ''" + resolved +
+            " and exists (select 1 from events e where e.request_id = r.id and e.kind = 'moved' and e.by != 'student')"
             " order by (select max(e.id) from events e where e.request_id = r.id) desc limit ?", (limit,))
         return [(f"{r['subject']}. {r['description']}" if r["subject"] else r["description"], r["topic_id"]) for r in rows]
 
@@ -129,7 +180,58 @@ class Store:
         rows = self.db.execute("select from_desk, to_desk from events where request_id = ?", (rid,))
         return {d for r in rows for d in r if d}
 
+    # Part 19: accounts and sessions.
+    def add_user(self, user: dict) -> None:
+        with self.db:
+            self.db.execute(
+                "insert into users (username, name, role, desk, hostel, password, created_at) values (?,?,?,?,?,?,?)",
+                (user["username"], user["name"], user["role"], user.get("desk"), user.get("hostel"),
+                 user["password"], now()))
+
+    def add_users(self, users: list[dict]) -> None:
+        """Insert the accounts that are not there yet (demo seeding); existing ones are left alone."""
+        with self.db:
+            self.db.executemany(
+                "insert or ignore into users (username, name, role, desk, hostel, password, created_at)"
+                " values (?,?,?,?,?,?,?)",
+                [(u["username"], u["name"], u["role"], u.get("desk"), u.get("hostel"), u["password"], now())
+                 for u in users])
+
+    def user(self, username: str) -> dict | None:
+        r = self.db.execute("select * from users where username = ?", (username,)).fetchone()
+        return dict(r) if r else None
+
+    def add_session(self, token: str, username: str, expires_at: str) -> None:
+        with self.db:
+            self.db.execute("delete from sessions where expires_at < ?", (now(),))
+            self.db.execute("insert into sessions (token, username, expires_at) values (?,?,?)",
+                            (token, username, expires_at))
+
+    def session_user(self, token: str) -> dict | None:
+        r = self.db.execute(
+            "select u.* from sessions s join users u on u.username = s.username"
+            " where s.token = ? and s.expires_at > ?", (token, now())).fetchone()
+        return dict(r) if r else None
+
+    def drop_session(self, token: str) -> None:
+        with self.db:
+            self.db.execute("delete from sessions where token = ?", (token,))
+
+    # Part 18: trial results.
+    def add_trial_result(self, row: dict) -> None:
+        with self.db:
+            self.db.execute(
+                "insert into trial_results (at, participant, scenario_id, form, seconds, topic_id, correct)"
+                " values (?,?,?,?,?,?,?)",
+                (now(), row["participant"], row["scenario_id"], row["form"], row["seconds"], row["topic_id"],
+                 int(row["correct"])))
+
+    def trial_results(self) -> list[dict]:
+        return [dict(r) for r in self.db.execute("select * from trial_results order by id")]
+
     def reset(self) -> None:
+        """Empty the demo requests and trial results. Accounts stay, so nobody is signed out."""
         with self.db:
             self.db.execute("delete from events")
             self.db.execute("delete from requests")
+            self.db.execute("delete from trial_results")

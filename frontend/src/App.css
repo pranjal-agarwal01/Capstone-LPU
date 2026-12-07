@@ -223,3 +223,45 @@ select:disabled { background: var(--surface); color: var(--ink-soft); }
 .dashboard table { border-collapse: collapse; width: 100%; background: var(--card); }
 .dashboard th, .dashboard td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .dashboard .num { text-align: right; }
+
+/* Part 19: sign-in, who is signed in, a student's own requests */
+.button.small { min-height: 36px; padding: 6px 12px; }
+a.button { display: inline-flex; align-items: center; text-decoration: none; color: inherit; }
+a.button.primary { color: var(--card); }
+.who { display: flex; align-items: center; gap: 12px; }
+.who > span { display: flex; flex-direction: column; line-height: 1.2; text-align: right; }
+.who small { color: var(--ink-soft); font-size: var(--step--1); }
+.login { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: start; }
+@media (max-width: 900px) { .login { grid-template-columns: 1fr; gap: 32px; } }
+.login section { max-width: 440px; }
+.login .segmented { display: inline-flex; margin-bottom: 20px; }
+.demo-accounts { background: var(--surface); border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.demo-accounts ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.demo-accounts code { font-weight: 700; color: var(--ink); background: var(--card); padding: 1px 6px; border-radius: 4px; }
+.account {
+  width: 100%; display: grid; grid-template-columns: auto auto 1fr; gap: 4px 10px; align-items: baseline; text-align: left;
+  padding: 10px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); cursor: pointer; min-height: 44px;
+}
+.account:hover { border-color: var(--route); }
+.account small { color: var(--ink-soft); }
+.badge.open { color: var(--focus); }
+.badge.done { color: var(--ok); background: var(--ok-tint); }
+.title-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 8px; }
+.reply { margin: 4px 0 0; padding: 10px 14px; border-left: 4px solid var(--ok); background: var(--ok-tint); border-radius: 0 6px 6px 0; max-width: 75ch; overflow-wrap: anywhere; }
+.reply span { display: block; font-size: var(--step--1); font-weight: 700; color: var(--ok); }
+.reply-form { max-width: 640px; margin-top: 6px; }
+.reply-form .field { margin-bottom: 8px; }
+.small { font-size: var(--step--1); }
+
+/* Parts 15 and 18: learning, evaluation and the form trial */
+.dashboard h3 { margin: 28px 0 10px; font-size: var(--step-1); }
+.dashboard caption { text-align: left; padding: 8px 0; color: var(--ink-soft); caption-side: top; }
+.learning { margin-top: 32px; padding-top: 8px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.learning .table-wrap { width: 100%; }
+.escalated { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.escalated li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; }
+.evaluation .lede { max-width: 70ch; }
+.trial-intro, .trial-step { max-width: 720px; }
+.trial-intro .lede { max-width: 70ch; }
+.situation { margin: 12px 0 20px; padding: 16px 18px; background: var(--surface); border-radius: 8px; font-size: var(--step-1); line-height: 1.45; overflow-wrap: anywhere; }
+.trial-step .manual { border-top: 0; padding-top: 0; }

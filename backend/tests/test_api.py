@@ -1,20 +1,7 @@
-"""API tests for Parts 8–10. Run from the backend folder: python -m pytest -q"""
-import sys
-from pathlib import Path
+"""API tests for Parts 8–10. Run from the backend folder: python -m pytest -q
 
-import pytest
-from fastapi.testclient import TestClient
-
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-import app as app_module  # noqa: E402
-from store import Store  # noqa: E402
-
-
-@pytest.fixture()
-def client(tmp_path, monkeypatch):
-    monkeypatch.setattr(app_module, "store", Store(tmp_path / "test.db"))
-    monkeypatch.setattr(app_module, "fallback", None)
-    return TestClient(app_module.app)
+The `client` fixture (tests/conftest.py) is signed in as the admin, who can act for any desk.
+"""
 
 
 def test_routes_a_maintenance_request_to_the_block_desk(client):

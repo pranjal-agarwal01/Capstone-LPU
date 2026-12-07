@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { api, pct, placeLabel } from "./api.js";
+import { api, formatWhen, pct, placeLabel } from "./api.js";
 import RouteLine from "./RouteLine.jsx";
 
 const EXAMPLES = [
@@ -32,13 +32,10 @@ const DECISION_TEXT = {
   unsure: "We're not sure where this goes. Pick the closest match below, or choose by hand.",
 };
 
-const formatWhen = (iso) =>
-  new Date(iso).toLocaleString(undefined, { weekday: "short", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
-
-export default function Portal({ meta }) {
+export default function Portal({ meta, user }) {
   const [subject, setSubject] = useState("");
   const [description, setDescription] = useState("");
-  const [hostel, setHostel] = useState("");
+  const [hostel, setHostel] = useState(user?.hostel ?? ""); // Part 19: from the student's profile
   const [routing, setRouting] = useState(null);
   const [routeError, setRouteError] = useState("");
   const [updating, setUpdating] = useState(false);
@@ -150,9 +147,16 @@ export default function Portal({ meta }) {
           {filed.desk === "TRIAGE" ? ", where a person will read it and send it to the right desk." : "."} If that
           desk finds it isn't theirs, they can pass it on in one click, and you won't have to file it again.
         </p>
-        <button className="button primary" onClick={startOver}>
-          Log another request
-        </button>
+        <div className="actions">
+          {user?.role === "student" ? (
+            <a className="button primary" href="#/my">
+              Track it in My requests
+            </a>
+          ) : null}
+          <button className={`button${user?.role === "student" ? "" : " primary"}`} onClick={startOver}>
+            Log another request
+          </button>
+        </div>
       </section>
     );
   }
@@ -194,7 +198,7 @@ export default function Portal({ meta }) {
               <option key={h}>{h}</option>
             ))}
           </select>
-          <small>In RMS this comes from your profile. Hostel and room-repair requests use it.</small>
+          <small>Filled in from your profile. Hostel and room-repair requests use it.</small>
         </label>
 
         <div className="examples">
@@ -324,8 +328,8 @@ export default function Portal({ meta }) {
 }
 
 // The old way: Category type → Master → Category → Sub Category, for when the suggestions miss.
-function ManualPicker({ active, onPick }) {
-  const [open, setOpen] = useState(false);
+export function ManualPicker({ active, onPick, summary = "Choose the category by hand", startOpen = false }) {
+  const [open, setOpen] = useState(startOpen);
   const [tree, setTree] = useState(null);
   const [sel, setSel] = useState({ type: "", master: "", category: "", sub: "" });
 
@@ -357,7 +361,7 @@ function ManualPicker({ active, onPick }) {
 
   return (
     <details className={`manual ${active ? "active" : ""}`} open={open} onToggle={(e) => setOpen(e.currentTarget.open)}>
-      <summary>Choose the category by hand</summary>
+      <summary>{summary}</summary>
       {tree ? (
         <div className="cascade">
           <Select label="Category type" value={sel.type} onChange={(v) => set("type", v)}

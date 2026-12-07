@@ -9,15 +9,17 @@ import json
 from pathlib import Path
 
 import joblib
+from sklearn.base import clone
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
-from sklearn.pipeline import FeatureUnion, make_pipeline
+from sklearn.pipeline import FeatureUnion, Pipeline, make_pipeline
 
 ROOT = Path(__file__).resolve().parent.parent
 CARDS_FILE = ROOT / "data" / "route_cards" / "route_cards.json"
 # Training takes ~30 s, so Render's build step trains once (python backend/ml_router.py) and the
 # server loads the saved model. Retrained automatically if the route cards are newer than it.
 MODEL_FILE = Path(__file__).with_name("ml_model.joblib")
+CORRECTION_WEIGHT = 3.0  # Part 15: a staff correction counts three times a route card example
 
 
 def training_texts(card: dict, topic) -> list[str]:
@@ -27,22 +29,52 @@ def training_texts(card: dict, topic) -> list[str]:
     return [t for t in texts if t.strip()]
 
 
+def card_training_set(topics: dict, cards_file: Path = CARDS_FILE) -> tuple[list[str], list[str]]:
+    cards = {c["topic_id"]: c for c in json.loads(cards_file.read_text(encoding="utf-8"))}
+    x, y = [], []
+    for tid, topic in topics.items():
+        for text in training_texts(cards.get(tid, {}), topic):
+            x.append(text)
+            y.append(tid)
+    return x, y
+
+
 class MLRouter:
-    def __init__(self, topics: dict, cards_file: Path = CARDS_FILE, model_file: Path = MODEL_FILE):
-        fresh = model_file.exists() and model_file.stat().st_mtime >= cards_file.stat().st_mtime
-        self.model = joblib.load(model_file) if fresh else self._train(topics, cards_file)
-        if not fresh:
-            joblib.dump(self.model, model_file)
+    def __init__(self, topics: dict, cards_file: Path = CARDS_FILE, model_file: Path = MODEL_FILE, model=None):
+        if model is None:
+            fresh = model_file.exists() and model_file.stat().st_mtime >= cards_file.stat().st_mtime
+            model = joblib.load(model_file) if fresh else self._train(topics, cards_file)
+            if not fresh:
+                joblib.dump(model, model_file)
+        self.model = model
         self.classes = list(self.model.classes_)
+        self.corrections_learned = 0
+
+    def retrained(self, topics: dict, corrections: list[tuple[str, str]], weight: float = CORRECTION_WEIGHT,
+                  cards_file: Path = CARDS_FILE) -> "MLRouter":
+        """Part 15: a new classifier trained on the route cards plus staff corrections.
+
+        The text features stay as they are (so the vocabulary does not drift) and the classifier
+        starts from its current weights, which takes seconds instead of a full retrain. Each
+        correction counts `weight` times a route card example, because staff chose it for a real
+        request. The current model is left untouched, so the app can compare before and after.
+        """
+        features, current = self.model.steps[0][1], self.model.steps[-1][1]
+        x, y = card_training_set(topics, cards_file)
+        known = [(text, tid) for text, tid in corrections if tid in set(self.classes)]
+        x += [text for text, _ in known]
+        y += [tid for _, tid in known]
+        weights = [1.0] * (len(y) - len(known)) + [weight] * len(known)
+        clf = clone(current).set_params(warm_start=True)
+        clf.coef_, clf.intercept_ = current.coef_.copy(), current.intercept_.copy()
+        clf.fit(features.transform(x), y, sample_weight=weights)
+        new = MLRouter(topics, model=Pipeline([("features", features), ("classifier", clf)]))
+        new.corrections_learned = len(known)
+        return new
 
     @staticmethod
     def _train(topics: dict, cards_file: Path):
-        cards = {c["topic_id"]: c for c in json.loads(cards_file.read_text(encoding="utf-8"))}
-        x, y = [], []
-        for tid, topic in topics.items():
-            for text in training_texts(cards.get(tid, {}), topic):
-                x.append(text)
-                y.append(tid)
+        x, y = card_training_set(topics, cards_file)
         features = FeatureUnion([
             ("words", TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True, min_df=1)),
             ("chars", TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), sublinear_tf=True, min_df=2)),

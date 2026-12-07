@@ -8,3 +8,4 @@ backend/rms_demo.db
 backend/.env
 backend/ml_model.joblib
 reports/
+.venv/

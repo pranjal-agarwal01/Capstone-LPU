@@ -6,23 +6,14 @@ from pathlib import Path
 
 import httpx
 import pytest
-from fastapi.testclient import TestClient
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import app as app_module  # noqa: E402
 import foundry_fallback  # noqa: E402
 import urgency  # noqa: E402
-from store import Store  # noqa: E402
 
 TIMETABLE = "aai/academics/academics-concerns/time-table"
-
-
-@pytest.fixture()
-def client(tmp_path, monkeypatch):
-    monkeypatch.setattr(app_module, "store", Store(tmp_path / "test.db"))
-    monkeypatch.setattr(app_module, "fallback", None)
-    monkeypatch.setattr(app_module, "ai_cache", {})
-    return TestClient(app_module.app)
+# The `client` fixture (tests/conftest.py) is signed in as the admin, who can act for any desk.
 
 
 # Part 11: the ML classifier copes with wording the rules engine has no keyword for.

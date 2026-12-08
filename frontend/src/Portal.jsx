@@ -1,31 +1,21 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { api, formatWhen, pct, placeLabel } from "./api.js";
 import { AttachmentList, AttachmentPicker, uploadFiles } from "./Attachments.jsx";
 import RouteLine from "./RouteLine.jsx";
 
+// Students type the problem once, in their own words; the agent writes it up (see drafting.py).
 const EXAMPLES = [
   {
     label: "KYC duty leave",
-    subject: "Duty leaves not punched",
-    description:
-      "I have attended many placement drives and KYC sessions in the last 3 months but my duty leaves are still not punched and my attendance is showing low.",
+    query: "attended many placement drives and KYC sessions in last 3 months but duty leaves still not punched, attendance showing low",
   },
-  {
-    label: "Fee paid, still pending",
-    subject: "Fee not updated",
-    description: "I paid the semester fee through net banking 5 days ago, amount was deducted but UMS still shows it as pending.",
-  },
-  {
-    label: "Tap leaking in hostel",
-    subject: "Tap leakage",
-    description: "The washroom tap on our floor has been leaking since yesterday, water is spreading in the corridor.",
-  },
-  {
-    label: "Short and vague",
-    subject: "slow",
-    description: "wifi very slow in room",
-  },
+  { label: "Fee paid, still pending", query: "paid sem fee by net banking 5 days ago, money deducted but UMS still shows pending" },
+  { label: "Tap leaking in hostel", query: "washroom tap on our floor leaking since yesterday, water spreading in corridor" },
+  { label: "Hinglish", query: "room ka fan nhi chal raha 2 din se, garmi bahut hai" },
 ];
+
+const deskLine = (s) =>
+  s.desk === "TRIAGE" ? "the triage desk" : s.desk_name ? `${s.desk_name}, ${s.desk_label}` : `desk ${s.desk}, ${s.desk_label ?? ""}`;
 
 const DECISION_TEXT = {
   auto: "We're confident about this one. You can still pick something else below.",
@@ -34,8 +24,13 @@ const DECISION_TEXT = {
 };
 
 export default function Portal({ meta, user }) {
-  const [subject, setSubject] = useState("");
+  const [query, setQuery] = useState(""); // the student's own words
+  const [subject, setSubject] = useState(""); // written up by the agent, editable
   const [description, setDescription] = useState("");
+  const [composed, setComposed] = useState(null); // { by: "ai" | "tidy" } once the agent has written it up
+  const [composing, setComposing] = useState(false);
+  const edited = useRef(false); // the student changed the write-up, so the agent leaves it alone
+  const topTitle = useRef(null);
   const [hostel, setHostel] = useState(user?.hostel ?? ""); // Part 19: from the student's profile
   const [routing, setRouting] = useState(null);
   const [routeError, setRouteError] = useState("");
@@ -53,17 +48,17 @@ export default function Portal({ meta, user }) {
   const [answersDismissed, setAnswersDismissed] = useState(false);
   const [answered, setAnswered] = useState(null);
 
-  const text = `${subject} ${description}`.trim();
+  const text = query.trim();
 
   useEffect(() => {
     setAnswersDismissed(false);
-    if (description.trim().length < 8) {
+    if (query.trim().length < 8) {
       setAnswers(null);
       return;
     }
     const ctrl = new AbortController();
     const timer = setTimeout(() => {
-      api("/answers", { body: { subject, description }, signal: ctrl.signal })
+      api("/answers", { body: { description: query }, signal: ctrl.signal })
         .then((r) => setAnswers(r.answers.length ? r : null))
         .catch(() => setAnswers(null)); // routing still works without answers
     }, 450);
@@ -71,7 +66,32 @@ export default function Portal({ meta, user }) {
       clearTimeout(timer);
       ctrl.abort();
     };
-  }, [subject, description]);
+  }, [query]);
+
+  // The agent writes the subject and description once the student pauses.
+  useEffect(() => {
+    if (query.trim().split(/\s+/).length < 3 || edited.current) {
+      if (!query.trim()) setComposed(null);
+      return;
+    }
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => {
+      setComposing(true);
+      api("/compose", { body: { query, title: topTitle.current }, signal: ctrl.signal })
+        .then((r) => {
+          if (edited.current) return;
+          setSubject(r.subject);
+          setDescription(r.description);
+          setComposed({ by: r.by });
+        })
+        .catch(() => {})
+        .finally(() => setComposing(false));
+    }, 1100);
+    return () => {
+      clearTimeout(timer);
+      ctrl.abort();
+    };
+  }, [query]);
 
   const answerFeedback = (helpful) => {
     const top = answers?.answers[0];
@@ -82,13 +102,13 @@ export default function Portal({ meta, user }) {
 
   // Route as the student types, so the categories fill themselves in.
   useEffect(() => {
-    if (description.trim().length < 3) {
+    if (query.trim().length < 3) {
       setRouting(null);
       setUpdating(false);
       return;
     }
     const ctrl = new AbortController();
-    const body = { subject, description, hostel: hostel || null };
+    const body = { description: query, hostel: hostel || null };
     let aiTimer;
     setUpdating(true);
     setAskingAi(false);
@@ -96,11 +116,12 @@ export default function Portal({ meta, user }) {
       api("/route", { body, signal: ctrl.signal })
         .then((r) => {
           setRouting(r);
+          topTitle.current = r.suggestions[0]?.title ?? null;
           setRouteError("");
           setUpdating(false);
           // The fast answer comes from the rules engine and ML classifier. When they are unsure,
           // ask the AI once the student has stopped typing for a moment.
-          if (meta.ai && r.decision !== "auto" && description.trim().length >= 12) {
+          if (meta.ai && r.decision !== "auto" && query.trim().length >= 12) {
             setAskingAi(true);
             aiTimer = setTimeout(() => {
               api("/route", { body: { ...body, use_ai: true }, signal: ctrl.signal })
@@ -121,7 +142,7 @@ export default function Portal({ meta, user }) {
       clearTimeout(aiTimer);
       ctrl.abort();
     };
-  }, [subject, description, hostel, meta.ai]);
+  }, [query, hostel, meta.ai]);
 
   const suggestions = routing?.suggestions ?? [];
   const chosen =
@@ -135,8 +156,11 @@ export default function Portal({ meta, user }) {
   const path = choice?.kind === "manual" ? choice.path : chosen?.path;
 
   const loadExample = (ex) => {
-    setSubject(ex.subject);
-    setDescription(ex.description);
+    edited.current = false;
+    setQuery(ex.query);
+    setSubject("");
+    setDescription("");
+    setComposed(null);
     setChoice(null);
     setPlace("");
     setFiled(null);
@@ -146,7 +170,14 @@ export default function Portal({ meta, user }) {
     e.preventDefault();
     setFiling(true);
     setFileError("");
-    const body = { subject, description, hostel: hostel || null, place: place || null };
+    const words = query.trim().split(/\s+/);
+    const body = {
+      query,
+      subject: subject.trim() || chosen?.title || words.slice(0, 8).join(" "),
+      description: description.trim() || query.trim(),
+      hostel: hostel || null,
+      place: place || null,
+    };
     if (choice?.kind === "manual") body.route_id = choice.routeId;
     else body.topic_id = chosen?.topic_id ?? null;
     try {
@@ -162,6 +193,9 @@ export default function Portal({ meta, user }) {
   };
 
   const startOver = () => {
+    edited.current = false;
+    setQuery("");
+    setComposed(null);
     setSubject("");
     setDescription("");
     setChoice(null);
@@ -199,9 +233,9 @@ export default function Portal({ meta, user }) {
         </h2>
         <RouteLine path={filed.suggestions.find((s) => s.topic_id === filed.topic_id)?.path ?? path} tone="done" />
         <p>
-          It is with desk <strong>{filed.desk}</strong>
-          {filed.desk === "TRIAGE" ? ", where a person will read it and send it to the right desk." : "."} If that
-          desk finds it isn't theirs, they can pass it on in one click, and you won't have to file it again.
+          It is with <strong>{deskLine(filed)}</strong>
+          {filed.desk === "TRIAGE" ? ", where a person will read it and send it to the right department." : "."} If it
+          isn't theirs, they forward it in one click, you get a message, and you won't have to file it again.
         </p>
         <AttachmentList items={filed.attachments} />
         {uploadProblems.length ? (
@@ -227,30 +261,50 @@ export default function Portal({ meta, user }) {
     <form className="portal" onSubmit={file}>
       <section className="describe" aria-labelledby="describe-title">
         <h2 id="describe-title">What's the problem?</h2>
-        <p className="lede">Describe it in your own words. We'll find the right category and desk for you.</p>
+        <p className="lede">
+          Write it the way you'd say it, in English or Hinglish. We write it up, pick the category and send it to the
+          person who can solve it.
+        </p>
 
         <label className="field">
-          <span>Subject</span>
-          <input name="subject" value={subject} onChange={(e) => setSubject(e.target.value)} maxLength={150} autoComplete="off" />
-        </label>
-
-        <label className="field">
-          <span>Description</span>
+          <span>Your problem</span>
           <textarea
-            name="description"
+            name="query"
             autoComplete="off"
             minLength={3}
-            rows={6}
-            value={description}
-            onChange={(e) => setDescription(e.target.value)}
-            maxLength={500}
+            rows={5}
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            maxLength={1000}
             required
-            aria-describedby="desc-help"
+            aria-describedby="query-help"
+            placeholder="e.g. fan not working in my room since yesterday"
           />
-          <small id="desc-help">
-            Say what happened, where, and since when. {500 - description.length} characters left.
-          </small>
+          <small id="query-help">What happened, where, and since when. {1000 - query.length} characters left.</small>
         </label>
+
+        {composed || composing ? (
+          <fieldset className="write-up" aria-busy={composing}>
+            <legend>Your request, written up for the department</legend>
+            <p className="muted small" aria-live="polite">
+              {composing && !composed
+                ? "Writing it up…"
+                : composed?.by === "ai"
+                  ? "Written by the assistant from your words. Change anything before you file."
+                  : "Tidied from your words. Change anything before you file."}
+            </p>
+            <label className="field">
+              <span>Subject</span>
+              <input name="subject" value={subject} maxLength={150} autoComplete="off"
+                onChange={(e) => ((edited.current = true), setSubject(e.target.value))} />
+            </label>
+            <label className="field">
+              <span>Description</span>
+              <textarea name="description" rows={4} value={description} maxLength={500}
+                onChange={(e) => ((edited.current = true), setDescription(e.target.value))} />
+            </label>
+          </fieldset>
+        ) : null}
 
         <label className="field">
           <span>Your hostel</span>
@@ -340,7 +394,8 @@ export default function Portal({ meta, user }) {
             {askingAi ? <p className="muted">Not sure yet, asking the AI…</p> : null}
             {chosen.desk ? (
               <p className="desk-line">
-                Goes to desk <strong>{chosen.desk}</strong>
+                Goes to <strong>{chosen.desk_name || `desk ${chosen.desk}`}</strong>
+                {chosen.desk_name ? <span className="muted">, {chosen.desk_label}</span> : null}
                 {chosen.place_source === "profile" ? `, ${chosen.place}, from your profile` : chosen.place ? `, ${chosen.place}` : ""}
               </p>
             ) : null}
@@ -390,6 +445,7 @@ export default function Portal({ meta, user }) {
                   <small>
                     {s.path[1]}, {s.path[2]} ({pct(s.confidence)})
                   </small>
+                  {s.desk ? <small className="goes-to">Goes to {s.desk_name || `desk ${s.desk}`}</small> : null}
                 </span>
               </label>
             ))}

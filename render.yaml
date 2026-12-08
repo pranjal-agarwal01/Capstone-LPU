@@ -21,3 +21,11 @@ services:
         sync: false
       - key: FOUNDRY_MAX_CALLS_PER_HOUR
         value: "300"
+      # A lasting PostgreSQL database (Neon, Supabase or Render Postgres). Without it every restart wipes the data.
+      - key: DATABASE_URL
+        sync: false
+      # Staff names: upload data/raw/desks.csv as a Secret File named desks.csv (it is not in git).
+      - key: STAFF_FILE
+        value: /etc/secrets/desks.csv
+      - key: DEMO_PASSWORD
+        sync: false

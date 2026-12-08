@@ -34,7 +34,8 @@ def test_sign_in_me_and_sign_out(anon):
     assert anon.post("/api/auth/login", json={"username": "nobody", "password": "demo123"}).status_code == 401
     h = sign_in(anon, STUDENT)
     me = anon.get("/api/auth/me", headers=h).json()
-    assert me == {"username": STUDENT, "name": me["name"], "role": "student", "desk": None, "hostel": "Boys Hostel-04"}
+    assert me == {"username": STUDENT, "name": me["name"], "role": "student", "desk": None, "hostel": "Boys Hostel-04",
+                  "desks": []}
     assert sign_in(anon, "triage")  # desk codes work in any case
     anon.post("/api/auth/logout", headers=h)
     assert anon.get("/api/auth/me", headers=h).status_code == 401
@@ -56,9 +57,12 @@ def test_register_a_student(anon):
     assert r.status_code == 200 and r.json()["user"]["role"] == "student" and r.json()["token"]
     assert anon.post("/api/auth/register", json=body).status_code == 409
     assert anon.post("/api/auth/register", json={**body, "username": "12AB"}).status_code == 422
-    assert anon.post("/api/auth/register", json={**body, "username": "87654321", "password": "123"}).status_code == 422
     assert anon.post("/api/auth/register", json={**body, "username": "87654321", "hostel": "Nowhere"}).status_code == 400
-    assert sign_in(anon, "12345678", "pass1234")
+    # Demo rule: every account uses the shared password, whatever the student typed.
+    assert sign_in(anon, "12345678")
+    assert anon.post("/api/auth/login", json={"username": "12345678", "password": "pass1234"}).status_code == 401
+    no_password = anon.post("/api/auth/register", json={"username": "87654321", "name": "Another Student"})
+    assert no_password.status_code == 200 and sign_in(anon, "87654321")
 
 
 def test_each_role_sees_only_what_it_should(anon):

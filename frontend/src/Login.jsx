@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { api } from "./api.js";
 
-// Part 19: students sign in with their registration number, staff with their desk code.
+// Part 19: students sign in with their registration number, staff with their desk code, staff ID or name.
+// Demo rule: every account uses the one shared password.
 export default function Login({ meta, onSignedIn }) {
   const [mode, setMode] = useState("signin");
   const [username, setUsername] = useState("");
@@ -26,13 +27,16 @@ export default function Login({ meta, onSignedIn }) {
   const submit = (e) => {
     e.preventDefault();
     if (mode === "signin") go("/auth/login", { username, password });
-    else go("/auth/register", { username, name, password, hostel: hostel || null });
+    else go("/auth/register", { username, name, hostel: hostel || null });
   };
 
   const demoAccounts = demo.password
     ? [
         ...demo.students.map((s) => ({ username: s.username, label: s.name, kind: "Student" })),
         { username: demo.staff_example, label: "Triage desk (any desk code works, e.g. D08)", kind: "Staff" },
+        ...(demo.staff_named_example
+          ? [{ username: demo.staff_named_example.name, label: `Staff can also sign in by name (${demo.staff_named_example.username})`, kind: "Staff" }]
+          : []),
         { username: demo.admin, label: "Every desk, dashboard, evaluation, learning", kind: "Admin" },
       ]
     : [];
@@ -53,12 +57,12 @@ export default function Login({ meta, onSignedIn }) {
         <h2 id="signin-title">{mode === "signin" ? "Sign in" : "Create a student account"}</h2>
         <p className="lede">
           {mode === "signin"
-            ? "Students use their registration number. Staff use their desk code."
+            ? "Students use their registration number. Staff use their desk code, staff ID or name."
             : "Use your 8-digit registration number. Your hostel places hostel and room-repair requests."}
         </p>
         <form onSubmit={submit}>
           <label className="field">
-            <span>{mode === "signin" ? "Registration number or desk code" : "Registration number"}</span>
+            <span>{mode === "signin" ? "Registration number, staff ID or name" : "Registration number"}</span>
             <input
               name="username"
               value={username}
@@ -86,20 +90,25 @@ export default function Login({ meta, onSignedIn }) {
               </label>
             </>
           ) : null}
-          <label className="field">
-            <span>Password</span>
-            <input
-              name="password"
-              type="password"
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              autoComplete={mode === "signin" ? "current-password" : "new-password"}
-              required
-              minLength={mode === "register" ? 6 : 1}
-              maxLength={128}
-            />
-            {mode === "register" ? <small>At least 6 characters.</small> : null}
-          </label>
+          {mode === "signin" ? (
+            <label className="field">
+              <span>Password</span>
+              <input
+                name="password"
+                type="password"
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                autoComplete="current-password"
+                required
+                maxLength={128}
+              />
+            </label>
+          ) : (
+            <p className="muted small">
+              Demo accounts share one password{demo.password ? <> (<code>{demo.password}</code>)</> : ""}, so you don't
+              choose one. Don't use your UMS password here.
+            </p>
+          )}
           {error ? <p className="error" role="alert">{error}</p> : null}
           <button className="button primary" disabled={busy}>
             {busy ? "One moment…" : mode === "signin" ? "Sign in" : "Create account"}

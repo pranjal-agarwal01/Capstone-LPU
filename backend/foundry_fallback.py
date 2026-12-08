@@ -59,22 +59,39 @@ class FoundryFallback:
         return len(self.calls) < MAX_CALLS_PER_HOUR
 
     def classify(self, text: str, examples: list[tuple[str, str]] = ()) -> dict:
-        if not self._allowed():
-            raise RuntimeError("Hourly AI call limit reached")
-        self.calls.append(time.time())
         messages = [{"role": "system", "content": self.system}]
         for ex_text, ex_topic in examples:  # staff corrections, newest first
             messages.append({"role": "user", "content": mask(ex_text)})
             messages.append({"role": "assistant", "content": json.dumps(
                 {"topic_id": ex_topic, "confidence": 0.9, "alternatives": [], "reason": "Staff moved a request like this here."})})
         messages.append({"role": "user", "content": mask(text)})
-        body = {"messages": messages, "temperature": 0, "response_format": {"type": "json_object"}}
+        out = json.loads(self._chat(messages, 300, temperature=0))
+        if out.get("topic_id") not in self.topics:
+            raise ValueError("The model named a topic that does not exist")
+        out["alternatives"] = [a for a in out.get("alternatives", []) if a in self.topics and a != out["topic_id"]][:2]
+        out["confidence"] = float(out.get("confidence", 0.5))
+        out["reason"] = str(out.get("reason", ""))[:300]
+        return out
+
+    def complete_json(self, system: str, user: str, max_tokens: int = 500) -> dict:
+        """One JSON answer to a prompt: the drafting agent's subjects, descriptions and replies (drafting.py).
+        The caller masks personal details first."""
+        from drafting import parse_json
+
+        return parse_json(self._chat([{"role": "system", "content": system}, {"role": "user", "content": user}],
+                                     max_tokens, temperature=0.3))
+
+    def _chat(self, messages: list[dict], max_tokens: int, temperature: float) -> str:
+        if not self._allowed():
+            raise RuntimeError("Hourly AI call limit reached")
+        self.calls.append(time.time())
+        body = {"messages": messages, "temperature": temperature, "response_format": {"type": "json_object"}}
         if self.url.split("?")[0].endswith("/models/chat/completions"):
             body["model"] = self.deployment
-            body["max_tokens"] = 300
+            body["max_tokens"] = max_tokens
         else:
             # Newer OpenAI models take max_completion_tokens; reasoning models spend part of it thinking.
-            body["max_completion_tokens"] = 2000
+            body["max_completion_tokens"] = max(2000, max_tokens * 4)
         for name in self.unsupported:
             body.pop(name, None)
         r = httpx.post(self.url, headers=self.headers, json=body, timeout=TIMEOUT_S)
@@ -87,13 +104,7 @@ class FoundryFallback:
             self.last_error = f"HTTP {r.status_code}: {_error_message(r)}"
         r.raise_for_status()
         self.last_error = None
-        out = json.loads(r.json()["choices"][0]["message"]["content"])
-        if out.get("topic_id") not in self.topics:
-            raise ValueError("The model named a topic that does not exist")
-        out["alternatives"] = [a for a in out.get("alternatives", []) if a in self.topics and a != out["topic_id"]][:2]
-        out["confidence"] = float(out.get("confidence", 0.5))
-        out["reason"] = str(out.get("reason", ""))[:300]
-        return out
+        return r.json()["choices"][0]["message"]["content"]
 
 
 def _error(r: httpx.Response) -> dict:

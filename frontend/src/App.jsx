@@ -5,26 +5,30 @@ import Console from "./Console.jsx";
 import Dashboard from "./Dashboard.jsx";
 import Evaluation from "./Evaluation.jsx";
 import Login from "./Login.jsx";
+import Messages from "./Messages.jsx";
 import MyRequests from "./MyRequests.jsx";
 import Portal from "./Portal.jsx";
 import Trial from "./Trial.jsx";
+import Users from "./Users.jsx";
 
 const PAGES = {
   "#/": "Log a request",
   "#/my": "My requests",
+  "#/inbox": "Messages",
   "#/staff": "Staff console",
   "#/dashboard": "Dashboard",
   "#/evaluation": "Evaluation",
   "#/circulars": "Circulars",
+  "#/users": "Users",
   "#/trial": "Form trial",
   "#/login": "Sign in",
 };
 // Part 19: what each kind of account can open. The form trial needs no account.
 const MENU = {
   none: ["#/login", "#/trial"],
-  student: ["#/", "#/my"],
+  student: ["#/", "#/my", "#/inbox"],
   staff: ["#/staff", "#/dashboard", "#/evaluation"],
-  admin: ["#/", "#/staff", "#/dashboard", "#/evaluation", "#/circulars", "#/trial"],
+  admin: ["#/", "#/staff", "#/users", "#/dashboard", "#/evaluation", "#/circulars", "#/trial"],
 };
 const DOCS = import.meta.env.DEV ? "http://localhost:8000/docs" : "/docs";
 
@@ -43,6 +47,7 @@ export default function App() {
   const [meta, setMeta] = useState(null);
   const [user, setUser] = useState(undefined); // undefined while checking, null when signed out
   const [error, setError] = useState("");
+  const [unseen, setUnseen] = useState(0); // students: messages not read yet
 
   useEffect(() => {
     api("/meta")
@@ -62,6 +67,16 @@ export default function App() {
     window.addEventListener(SIGNED_OUT, onSignedOut);
     return () => window.removeEventListener(SIGNED_OUT, onSignedOut);
   }, []);
+
+  // Students hear about forwards and replies: check for new messages now and every 30 seconds.
+  useEffect(() => {
+    if (user?.role !== "student") return;
+    const check = () => api("/notifications").then((d) => setUnseen(d.unseen)).catch(() => {});
+    check();
+    const timer = setInterval(check, 30_000);
+    return () => clearInterval(timer);
+  }, [user]);
+  const markSeen = useCallback(() => setUnseen(0), []);
 
   const menu = MENU[user?.role ?? "none"];
   const page = menu.includes(hash) ? hash : menu[0];
@@ -92,8 +107,12 @@ export default function App() {
     switch (page) {
       case "#/my":
         return <MyRequests />;
+      case "#/inbox":
+        return <Messages onSeen={markSeen} />;
       case "#/staff":
-        return <Console user={user} />;
+        return <Console user={user} meta={meta} />;
+      case "#/users":
+        return <Users meta={meta} />;
       case "#/dashboard":
         return <Dashboard meta={meta} user={user} />;
       case "#/evaluation":
@@ -127,6 +146,11 @@ export default function App() {
             {menu.map((h) => (
               <a key={h} href={h} aria-current={page === h ? "page" : undefined}>
                 {PAGES[h]}
+                {h === "#/inbox" && unseen ? (
+                  <span className="count" aria-label={`${unseen} new`}>
+                    {unseen}
+                  </span>
+                ) : null}
               </a>
             ))}
           </nav>

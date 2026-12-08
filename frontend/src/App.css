@@ -298,3 +298,27 @@ a.button.primary { color: var(--card); }
 .circular-text { white-space: pre-wrap; overflow-wrap: anywhere; font-family: inherit; font-size: var(--step--1); background: var(--surface); padding: 12px; border-radius: 6px; max-height: 320px; overflow: auto; }
 .demo-data-actions { display: flex; flex-wrap: wrap; gap: 0 24px; }
 .mock-notice { border-left: 3px solid var(--warn); background: var(--warn-tint); }
+
+/* Agent upgrade: the student's write-up, staff review, messages, users. */
+.write-up { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px 4px; margin: 0 0 18px; background: var(--card); }
+.write-up legend { font-weight: 700; padding: 0 6px; }
+.write-up .muted { margin: 0 0 10px; }
+.option .goes-to { color: var(--ink); }
+.review { margin-top: 10px; display: grid; gap: 10px; }
+.ticket-actions.secondary { margin-top: 0; }
+.draft-source { margin-left: 10px; color: var(--ink-soft); font-weight: 400; font-size: var(--step--1); }
+.forward { border-top: 1px dashed var(--line); padding-top: 10px; max-width: 760px; }
+.forward .manual { border-top: 0; padding-top: 0; margin-bottom: 10px; }
+nav a .count { display: inline-block; min-width: 20px; margin-left: 6px; padding: 0 6px; border-radius: 999px; background: var(--route); color: #fff; font-size: var(--step--1); font-weight: 700; text-align: center; line-height: 20px; }
+.message-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; max-width: 760px; }
+.message-list li { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+.message-list li.unseen { border-left: 3px solid var(--route); border-radius: 0 8px 8px 0; }
+.message-list p { margin: 6px 0 4px; }
+.user-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin: 8px 0 16px; }
+.user-form .field { margin: 0; flex: 1 1 180px; }
+.user-form .button { flex: none; }
+.users table { border-collapse: collapse; width: 100%; background: var(--card); margin-top: 12px; }
+.users th, .users td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+.users caption { text-align: left; color: var(--ink-soft); padding: 4px 0; }
+.users td.num { text-align: right; white-space: nowrap; }
+.confirm-inline { display: inline-flex; gap: 8px; align-items: center; }

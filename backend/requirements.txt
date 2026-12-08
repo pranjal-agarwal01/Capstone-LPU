@@ -9,3 +9,4 @@ tokenizers>=0.15
 huggingface_hub>=0.20  # downloads the model once (python backend/semantic.py)
 numpy>=1.26
 pypdf>=4               # Part 17: reads circulars uploaded as PDF
+psycopg[binary]>=3.2  # PostgreSQL, when DATABASE_URL is set (a lasting database for the hosted demo)

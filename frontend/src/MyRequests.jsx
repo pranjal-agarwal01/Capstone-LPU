@@ -54,14 +54,14 @@ export default function MyRequests() {
             <p className="filed-as">
               {r.status === "open" ? (
                 <>
-                  Now with <strong translate="no">{r.desk}</strong>, {r.desk_label}.
+                  Now with <strong>{r.desk_name || `desk ${r.desk}`}</strong>, {r.desk_label}.
                   {r.respond_by ? ` They should respond by ${formatWhen(r.respond_by)}.` : ""}
                 </>
               ) : (
-                <>Resolved by {r.desk} {timeAgo(r.events.at(-1).at)}.</>
+                <>Resolved by {r.desk_name || r.desk} {timeAgo(r.events.at(-1).at)}.</>
               )}
             </p>
-            <Journey events={r.events} />
+            <Journey events={r.events} names={r.desk_names} />
             <AttachmentList items={r.attachments} />
             {r.status === "open" ? <AddAttachment requestId={r.id} count={r.attachments.length} onAdded={load} /> : null}
             {r.events.some((e) => e.kind === "moved") ? (
@@ -71,7 +71,7 @@ export default function MyRequests() {
             ) : null}
             {r.reply ? (
               <blockquote className="reply">
-                <span>Reply from {r.desk}</span>
+                <span>Reply from {r.desk_name || r.desk}</span>
                 {r.reply}
               </blockquote>
             ) : null}

@@ -314,10 +314,6 @@ class Store:
             self.db.execute("delete from sessions where username = ?", (username,))
             return self.db.execute("delete from users where username = ?", (username,)).rowcount > 0
 
-    def set_passwords(self, password_hash: str) -> None:
-        """Demo: every account uses the one shared password."""
-        self.db.execute("update users set password = ?", (password_hash,))
-
     def add_session(self, token: str, username: str, expires_at: str) -> None:
         with self.db.transaction():
             self.db.execute("delete from sessions where expires_at < ?", (now(),))

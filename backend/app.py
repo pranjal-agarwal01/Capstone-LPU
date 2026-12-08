@@ -56,6 +56,7 @@ LEARN_KEEP_MARGIN = 0.02    # a retrained model is kept unless it loses more tha
 # have piled up, the ML classifier retrains by itself in the background. AUTO_LEARN=off leaves it to the admin.
 AUTO_LEARN = os.environ.get("AUTO_LEARN", "on").lower() != "off"
 AUTO_LEARN_EVERY = max(1, int(os.environ.get("AUTO_LEARN_EVERY", "5")))
+learn_baseline = 0  # confirmed corrections already in the database at start-up, when they are not relearned then
 
 router = Router()
 store = Store()
@@ -968,6 +969,7 @@ def _learn(corrections: list[tuple[str, str]], test_cases: list[tuple[str, str]]
             ml = after
             eval_state.update(report=None, model=None)  # the replay must be run again on the new model
         learning.update(status="done", finished_at=store_now(), result=result, error=None)
+        memory.trim()  # the training copies are freed; give the memory back on Render's 512 MB
     except Exception as e:  # report it on the page instead of losing it in a thread
         learning.update(status="error", finished_at=store_now(), error=f"{type(e).__name__}: {e}")
 
@@ -990,7 +992,10 @@ def maybe_learn(trigger: str, every: int | None = None) -> bool:
     if not AUTO_LEARN:
         return False
     corrections = store.corrections(limit=10_000, confirmed=True)
-    if not corrections or len(corrections) - ml.corrections_learned < (every or AUTO_LEARN_EVERY):
+    # Count only corrections the model has not seen: those it was trained on, or (after a restart without
+    # relearning) those already in the database when the server started.
+    known = max(ml.corrections_learned, learn_baseline)
+    if not corrections or len(corrections) - known < (every or AUTO_LEARN_EVERY):
         return False
     return _start_learning(corrections, trigger)
 
@@ -1094,11 +1099,17 @@ def load_mock(user: dict = Depends(need("admin"))):
     return {"ok": True, "loaded": load_mock_history(force=True)}
 
 
-# A restarted server starts from the route-card model. With a lasting database (DATABASE_URL) the corrections
-# are still there, so the agent relearns them in the background, unless memory is already tight (Render: 512 MB).
+# A restarted server starts from the route-card model. The corrections are still in the database, and the AI
+# reads them from there on every request, so nothing is lost. Retraining the ML classifier on them at once costs
+# about 190 MB for a minute, which pushed Render's free 512 MB instance to 534 MB, so it is opt-in:
+# LEARN_ON_START=on (and only while memory is below LEARN_ON_START_BELOW_MB). Otherwise the classifier retrains
+# when AUTO_LEARN_EVERY new corrections have come in since the start.
+LEARN_ON_START = os.environ.get("LEARN_ON_START", "off").lower() == "on"
 LEARN_ON_START_BELOW_MB = float(os.environ.get("LEARN_ON_START_BELOW_MB", "330"))
-if AUTO_LEARN and (memory.status()["memory_mb"] or 0) < LEARN_ON_START_BELOW_MB:
+if AUTO_LEARN and LEARN_ON_START and (memory.status()["memory_mb"] or 0) < LEARN_ON_START_BELOW_MB:
     maybe_learn("the server restarted with corrections already in the database", every=1)
+else:
+    learn_baseline = len(store.corrections(limit=10_000, confirmed=True))
 
 # The built React site (npm run build) is served from the same address, so one Render service runs it all.
 SITE = ROOT / "frontend" / "dist"

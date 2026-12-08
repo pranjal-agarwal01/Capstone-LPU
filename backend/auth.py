@@ -87,7 +87,6 @@ def seed_demo_accounts(store: Store, desks: dict[str, str], people=None) -> None
         for desk in desks:
             if desk in current and people.first(desk) and current[desk] != people.first(desk):
                 store.update_user_name(desk, people.first(desk))
-    store.set_passwords(pw)  # one password for everyone, also after DEMO_PASSWORD changes
 
 
 def public_user(u: dict) -> dict:
@@ -109,9 +108,15 @@ def find_user(store: Store, login_as: str) -> dict | None:
     return None
 
 
+def password_ok(password: str) -> bool:
+    """Demo rule: every account uses the shared password. Checked against this server's DEMO_PASSWORD rather
+    than a stored hash, so a local copy and the hosted demo can share one database and keep their own passwords."""
+    return hmac.compare_digest(password.encode(), demo_password().encode())
+
+
 def login(store: Store, username: str, password: str) -> dict | None:
     u = find_user(store, username)
-    if not u or not check_password(password, u["password"]):
+    if not u or not password_ok(password):
         return None
     token = secrets.token_urlsafe(32)
     expires = (datetime.now(IST) + timedelta(days=SESSION_DAYS)).isoformat(timespec="seconds")

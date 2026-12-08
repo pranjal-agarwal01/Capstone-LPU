@@ -57,7 +57,7 @@ Locally the app keeps everything in `backend/rms_demo.db` (SQLite). Render's fre
 | Supabase | 0.5 GB | The project pauses after a week without use; restore it from the dashboard |
 | Render Postgres | 1 GB | The free database expires 30 days after it is created |
 
-0.5 GB holds hundreds of thousands of requests without attachments; attachments (up to 2 MB each) fill it fastest. With a lasting database, staff corrections survive restarts, and a restarted server relearns them in the background (`LEARN_ON_START_BELOW_MB`, default 330, skips that when memory is already tight).
+0.5 GB holds hundreds of thousands of requests without attachments; attachments (up to 2 MB each) fill it fastest. With a lasting database, staff corrections survive restarts: the AI reads them from the database on every request, and the ML classifier retrains once `AUTO_LEARN_EVERY` new ones have come in since the start. Retraining at start-up as well (`LEARN_ON_START=on`) is off by default, because retraining briefly needs about 190 MB, which took Render's free 512 MB instance to 534 MB.
 
 ## Run it
 

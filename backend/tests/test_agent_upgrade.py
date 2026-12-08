@@ -184,6 +184,19 @@ def test_a_resolved_forward_starts_learning_once_enough_pile_up(anon, monkeypatc
     assert started == ["a forwarded request was resolved"]
 
 
+def test_corrections_already_there_at_start_wait_for_new_ones(anon, monkeypatch):
+    """After a restart without relearning, only corrections that came in since count toward a retrain."""
+    started = []
+    monkeypatch.setattr(app_module, "AUTO_LEARN", True)
+    monkeypatch.setattr(app_module, "AUTO_LEARN_EVERY", 2)
+    monkeypatch.setattr(app_module, "_start_learning", lambda corrections, trigger, wait=False: started.append(trigger))
+    monkeypatch.setattr(app_module.store, "corrections", lambda limit=6, confirmed=False: [("t", "x")] * 9)
+    monkeypatch.setattr(app_module, "learn_baseline", 9)  # 9 were in the database when the server started
+    assert app_module.maybe_learn("test") is False
+    monkeypatch.setattr(app_module.store, "corrections", lambda limit=6, confirmed=False: [("t", "x")] * 11)
+    assert app_module.maybe_learn("test") is not False and started == ["test"]
+
+
 def test_no_learning_when_it_is_switched_off(anon, monkeypatch):
     monkeypatch.setattr(app_module, "AUTO_LEARN", False)
     assert app_module.maybe_learn("test", every=1) is False

@@ -16,7 +16,9 @@ from fastapi.testclient import TestClient
 os.environ["SEMANTIC_MATCHER"] = "off"
 os.environ["MOCK_DEMO_DATA"] = "off"  # tests start from an empty database
 os.environ["AUTO_LEARN"] = "off"  # no background retrains between tests unless a test turns it on
-os.environ.pop("DATABASE_URL", None)  # tests always run on SQLite files of their own
+# Tests always run on SQLite files of their own, never on backend/.env's DATABASE_URL (the shared demo database):
+# an empty value blocks app.py from filling it in from .env, and store.py treats empty as "not set".
+os.environ["DATABASE_URL"] = ""
 # Not the dev server's backend/rms_demo.db: a running server would hold its lock.
 os.environ["RMS_SQLITE_FILE"] = str(Path(__import__("tempfile").gettempdir()) / f"rms_test_import_{os.getpid()}.db")
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -61,6 +63,7 @@ def anon(tmp_path, monkeypatch):
     monkeypatch.setattr(app_module, "fallback", None)
     monkeypatch.setattr(app_module, "ai_cache", {})
     monkeypatch.setattr(app_module, "ml", app_module.ml)  # a retrain in one test must not leak into the next
+    monkeypatch.setattr(app_module, "learn_baseline", 0)
     monkeypatch.setattr(app_module, "learning", {"status": "idle", "started_at": None, "finished_at": None,
                                                  "result": None, "error": None, "trigger": None})
     monkeypatch.setattr(app_module, "eval_state", {"status": "idle", "report": None, "model": None, "error": None,

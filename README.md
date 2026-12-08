@@ -59,7 +59,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173 and pick a demo account on the sign-in page. As a student, use the examples on **Log a request**, then **My requests**. Sign in as the desk it went to (or as `admin`) for the **Staff console**, **Dashboard** and **Evaluation**; `admin` also has **Circulars**. Ask a question such as "How do I download my fee receipt?" on **Log a request** to see an instant answer. Staff and the admin can download requests as CSV (no request text, no student ids). Tests: `cd backend` then `python -m pytest -q` (49 tests; the real-model test is skipped until `python semantic.py` has run).
+Open http://localhost:5173 and pick a demo account on the sign-in page. As a student, use the examples on **Log a request**, then **My requests**. Sign in as the desk it went to (or as `admin`) for the **Staff console**, **Dashboard** and **Evaluation**; `admin` also has **Circulars**. Ask a question such as "How do I download my fee receipt?" on **Log a request** to see an instant answer. Staff and the admin can download requests as CSV (no request text, no student ids). Tests: `cd backend` then `python -m pytest -q` (50 tests; the real-model test is skipped until `python semantic.py` has run).
 
 ## Analysis
 

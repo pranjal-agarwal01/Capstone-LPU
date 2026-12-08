@@ -45,8 +45,9 @@ class MLRouter:
         if model is None:
             fresh = model_file.exists() and model_file.stat().st_mtime >= cards_file.stat().st_mtime
             model = joblib.load(model_file) if fresh else self._train(topics, cards_file)
-            if not fresh:
-                joblib.dump(model, model_file)
+            save = not fresh or model.steps[-1][1].coef_.dtype != np.float32
+        else:
+            save = False
         self.model = model
         clf = self.model.steps[-1][1]
         # 305 topics x 42k features: float32 halves the weights (100 MB -> 50 MB) with the same answers,
@@ -54,6 +55,8 @@ class MLRouter:
         # Column order, so that coef_.T (what predict multiplies by) is row order and is not copied per call.
         clf.coef_ = np.asfortranarray(clf.coef_, dtype=np.float32)
         clf.intercept_ = clf.intercept_.astype(np.float32)
+        if save:  # saved already converted, so start-up never holds the float64 weights as well
+            joblib.dump(model, model_file)
         self.classes = list(self.model.classes_)
         self.corrections_learned = 0
 

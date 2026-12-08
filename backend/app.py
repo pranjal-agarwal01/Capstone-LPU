@@ -26,6 +26,15 @@ if ENV_FILE.exists():
         if sep and not key.strip().startswith("#"):
             os.environ.setdefault(key.strip(), value.strip())
 
+# Render's free tier has 512 MB and a tenth of a CPU. Numeric libraries otherwise start one worker
+# thread per host core, each with its own buffers, which buys nothing on a tenth of a CPU.
+for _var in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
+    os.environ.setdefault(_var, "1")
+
+import memory  # noqa: E402
+
+memory.limit_malloc_arenas()
+
 import answers as answers_module  # noqa: E402
 import auth  # noqa: E402
 import claude_fallback  # noqa: E402
@@ -52,6 +61,9 @@ ENGINE = ("rules v0 + ML v1" + (" + semantic v2" if semantic else "")
           + (f" + AI: {fallback.label}" if fallback else ""))
 AI_BELOW = AUTO_ROUTE_AT  # ask the AI when the blend is less sure than this
 ai_cache: dict[str, dict] = {}
+# Routing and answer matching run one request at a time. They are CPU-bound, so with a tenth of a CPU
+# running them in parallel is no faster, and each parallel run holds its own working memory.
+compute = threading.Lock()
 
 taxonomy_tree = json.loads((ROOT / "data" / "taxonomy" / "rms_taxonomy.json").read_text(encoding="utf-8"))
 topic_of_route = {r["route_id"]: (t.topic_id, place or None) for t in router.topics.values() for place, r in t.routes.items()}
@@ -97,6 +109,7 @@ def reload_answers() -> None:
 
 
 reload_answers()
+memory.trim()  # loading the models leaves freed memory behind; hand it back before serving
 
 app = FastAPI(
     title="RMS Routing API",
@@ -242,7 +255,9 @@ def _suggest(text: str, hostel: str | None, exclude_desks: set[str] | None = Non
     """Rules engine (Part 8) + ML classifier (Part 11), see engines.py; the AI (Part 13) when unsure."""
     profile = {"hostel": hostel} if hostel else {}
     out = []
-    for t, conf, s in combine(router, ml, text, k, exclude_desks, semantic=semantic):
+    with compute:
+        ranked = combine(router, ml, text, k, exclude_desks, semantic=semantic)
+    for t, conf, s in ranked:
         reason = explain(s) if s else f"Reads like other requests about {t.title or t.sub_category}."
         out.append(_card(t, conf, reason, s.matched if s else [], "rules+ml" if s else "ml", text, profile))
     if use_ai and fallback and not exclude_desks and (not out or out[0]["confidence"] < AI_BELOW):
@@ -268,6 +283,7 @@ def meta():
         "thresholds": {"auto_route": AUTO_ROUTE_AT, "confirm": CONFIRM_AT, "ai_below": AI_BELOW},
         "topics": len(router.topics),
         "route_cards": router.cards_loaded,
+        "server": memory.status(),
         "places": {
             "hostel": by_kind["hostel"],
             "library": by_kind["library"],
@@ -587,7 +603,9 @@ def _circular_view(d: dict, with_text: bool = False) -> dict:
 def find_answers(q: AnswerQuery):
     """Passages from the circulars that may answer this before a ticket is filed. Open to everyone,
     nothing is stored."""
-    return {**answer_index.find(_text(q.subject, q.description)), "method": answer_index.method}
+    with compute:
+        found = answer_index.find(_text(q.subject, q.description))
+    return {**found, "method": answer_index.method}
 
 
 @app.post("/api/answers/feedback", tags=["instant answers"])

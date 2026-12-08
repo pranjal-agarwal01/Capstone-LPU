@@ -113,3 +113,9 @@ def test_ml_predict_does_not_copy_the_weights():
         tracemalloc.stop()
     assert peak < 5 * 2**20, f"one prediction used {peak / 2**20:.0f} MB"
     assert best.startswith("aai/fee-and-accounts/")
+
+
+def test_meta_reports_server_status(client):
+    server = client.get("/api/meta").json()["server"]
+    assert set(server) == {"commit", "started_at", "uptime_s", "memory_mb", "peak_memory_mb"}
+    assert server["uptime_s"] >= 0

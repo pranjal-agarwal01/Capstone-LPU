@@ -53,8 +53,11 @@ TRIAGE = "TRIAGE"
 ESCALATE_TIMES = 2          # an unanswered request is escalated at most twice, then stays flagged overdue
 LEARN_KEEP_MARGIN = 0.02    # a retrained model is kept unless it loses more than this on the test half
 # The learning agent: once this many new confirmed corrections (moved by staff, then resolved by the new desk)
-# have piled up, the ML classifier retrains by itself in the background. AUTO_LEARN=off leaves it to the admin.
-AUTO_LEARN = os.environ.get("AUTO_LEARN", "on").lower() != "off"
+# have piled up, the ML classifier retrains by itself in the background. Off by default for now (AUTO_LEARN=on turns
+# it on): retraining needs about 190 MB more for a minute on Render's 512 MB free instance, so the hosted demo keeps
+# the model trained on the route cards. Staff corrections still reach the AI as worked examples on every request,
+# and the admin can still retrain by hand from the Dashboard.
+AUTO_LEARN = os.environ.get("AUTO_LEARN", "off").lower() == "on"
 AUTO_LEARN_EVERY = max(1, int(os.environ.get("AUTO_LEARN_EVERY", "5")))
 learn_baseline = 0  # confirmed corrections already in the database at start-up, when they are not relearned then
 

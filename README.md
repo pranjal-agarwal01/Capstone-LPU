@@ -24,8 +24,9 @@ Staff (signed in by desk code, staff ID or name) see the agent's suggested reply
    └─ forward                 "Not my department" (the router's next guess) or a department staff choose
 The student gets a message at each step: sent to whom, forwarded to whom, resolved with the reply
 No answer by the respond-by time ──► priority raised and flagged to the admin (at most twice)
-Forwarded, then resolved by the new desk ──► a confirmed correction: the AI uses it at once, and after every
-   AUTO_LEARN_EVERY (default 5) of them the ML classifier retrains by itself (kept only if not worse on the test set)
+Forwarded, then resolved by the new desk ──► a confirmed correction: the AI uses it at once as a worked example.
+   Retraining the ML classifier on them is off for now (AUTO_LEARN=on retrains after every AUTO_LEARN_EVERY of them;
+   the admin can also retrain by hand), to stay inside Render's free 512 MB
 ```
 
 - Most routes repeat one issue per building ("Mess" exists once per hostel), so the router picks the topic and the place separately, then joins them into the RMS route and its desk.
@@ -57,7 +58,7 @@ Locally the app keeps everything in `backend/rms_demo.db` (SQLite). Render's fre
 | Supabase | 0.5 GB | The project pauses after a week without use; restore it from the dashboard |
 | Render Postgres | 1 GB | The free database expires 30 days after it is created |
 
-0.5 GB holds hundreds of thousands of requests without attachments; attachments (up to 2 MB each) fill it fastest. With a lasting database, staff corrections survive restarts: the AI reads them from the database on every request, and the ML classifier retrains once `AUTO_LEARN_EVERY` new ones have come in since the start. Retraining at start-up as well (`LEARN_ON_START=on`) is off by default, because retraining briefly needs about 190 MB, which took Render's free 512 MB instance to 534 MB.
+0.5 GB holds hundreds of thousands of requests without attachments; attachments (up to 2 MB each) fill it fastest. With a lasting database, staff corrections survive restarts, and the AI reads them from the database on every request. Retraining the ML classifier on them is off by default for now (`AUTO_LEARN=on`, and `LEARN_ON_START=on` to also retrain at start-up), because retraining briefly needs about 190 MB more on Render's free 512 MB instance.
 
 ## Run it
 

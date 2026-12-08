@@ -26,6 +26,20 @@ DATASET = ROOT / "data" / "dataset" / "requests.csv"
 CONFUSION = ROOT / "analysis" / "output" / "confusion_map.json"
 TRIAL_SIZE = 8                 # situations per participant: half on each form
 DEFAULT_DAYS_PER_FORWARD = 3.4  # Part 5, used when confusion_map.json is missing
+MOCK_EVAL = ROOT / "analysis" / "output" / "mock_eval.json"
+MOCK_STATS = ROOT / "analysis" / "output" / "mock_dataset_stats.json"
+
+
+def mock_report() -> dict | None:
+    """The mock dataset's numbers (analysis/evaluate_mock.py), worked out offline: replaying 520 requests on
+    Render's tenth of a CPU would take minutes. MOCK data, shown on the page as such."""
+    try:
+        ev = json.loads(MOCK_EVAL.read_text(encoding="utf-8"))
+        st = json.loads(MOCK_STATS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    keep = ("requests", "split", "maintenance_share", "misroute_rate", "days", "deadlines")
+    return {"dataset": {k: st[k] for k in keep if k in st}, "eval": ev}
 
 
 def synthetic_test_cases() -> list[dict]:

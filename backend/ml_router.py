@@ -84,8 +84,13 @@ class MLRouter:
         return new
 
     @staticmethod
-    def _train(topics: dict, cards_file: Path):
+    def _train(topics: dict, cards_file: Path, extra: list[tuple[str, str]] | None = None):
+        """extra: more (text, topic_id) pairs, e.g. labelled requests from a register."""
         x, y = card_training_set(topics, cards_file)
+        for text, tid in extra or []:
+            if tid in topics:
+                x.append(text)
+                y.append(tid)
         features = FeatureUnion([
             ("words", TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True, min_df=1)),
             ("chars", TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), sublinear_tf=True, min_df=2)),

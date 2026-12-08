@@ -1,0 +1,3194 @@
+{
+ "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/internet-access-speed-any-other": [
+  {
+   "style": "formal",
+   "subject": "Very slow internet in hostel",
+   "text": "Respected sir/ma'am, the internet speed in {hostel} has been extremely slow for the past one week, especially in the evenings. I am unable to attend online classes or download study material. Kindly look into this and improve the bandwidth at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Websites not opening on campus network",
+   "text": "Respected sir/ma'am, my laptop connects to the campus network but several websites, including the course portal and video sites, do not open at all. Other students in my section face the same problem. Kindly check whether any restriction has been applied by mistake."
+  },
+  {
+   "style": "informal",
+   "subject": "net slow after 8pm",
+   "text": "net is sooo slow in {hostel} after 8 pm, even whatsapp images dont load. can someone fix this pls"
+  },
+  {
+   "style": "informal",
+   "subject": "connected but no internet",
+   "text": "my phone shows wifi connected but no internet access, been like this since morning, restarting did nothing"
+  },
+  {
+   "style": "short",
+   "subject": "slow internet",
+   "text": "internet very slow"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Internet bahut slow hai",
+   "text": "sir {hostel} mein internet bahut slow chal raha hai, video call bhi beech mein cut ho jati hai. please bandwidth badha do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Sites open nahi ho rahi",
+   "text": "mera laptop wifi se connect to hota hai par koi site open nahi hoti, sirf whatsapp chal raha hai. kya block lag gaya hai?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Internet drops during online test",
+   "text": "Respected sir, I have an online assessment for {course} on {date} and the internet keeps dropping every few minutes. Please fix the connection before then, otherwise I will miss the exam window."
+  }
+ ],
+ "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/lpu-email-password": [
+  {
+   "style": "formal",
+   "subject": "Forgot official email password",
+   "text": "Respected sir/ma'am, I have forgotten the password of my university email account and the self-service reset page is not accepting my details. I need access to my mailbox for receiving notices from faculty. Kindly reset the password for me."
+  },
+  {
+   "style": "formal",
+   "subject": "Email account locked after attempts",
+   "text": "Respected sir/ma'am, my university mail account got locked after I entered a wrong password a few times. Now it shows a message to contact the IT team. Kindly unlock it so that I can read the important mails from my department."
+  },
+  {
+   "style": "informal",
+   "subject": "reset otp going to old number",
+   "text": "password reset for my college mail is sending otp to my old number which i dont use now. how do i change it"
+  },
+  {
+   "style": "informal",
+   "subject": "temp password not working",
+   "text": "got a temporary password for my new mail id but it says incorrect everytime i try to login, tried 3 times"
+  },
+  {
+   "style": "short",
+   "subject": "mail password reset",
+   "text": "college mail password reset needed"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Mail ka password bhool gaya",
+   "text": "sir mera college email ka password yaad nahi aa raha, reset wale link pe click karta hu to error aata hai. help kijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Teams login nahi ho raha",
+   "text": "mail id se Teams mein login nahi ho raha, bol raha hai password expire ho gaya hai. naya password kaise banau?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Need mail access for submission",
+   "text": "Sir, my project submission link has been sent to my university mail and the deadline is {date}. I cannot log in because the password is not working. Please reset it urgently, today if possible."
+  }
+ ],
+ "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/network-cabling-rectification-network-nodes-lan-ip-phone-any-other": [
+  {
+   "style": "formal",
+   "subject": "LAN port in room not working",
+   "text": "Respected sir/ma'am, the LAN port in my room {room} of {hostel} has stopped giving any connection. I have tested it with two different cables and laptops. Kindly send a technician to check the wiring and the switch at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "IP phone in department dead",
+   "text": "Respected sir/ma'am, the IP phone in our department lab in block {block} has no dial tone since Monday. Students are unable to reach the faculty on the intercom. Kindly get the phone and its cabling checked and repaired."
+  },
+  {
+   "style": "informal",
+   "subject": "network point loose",
+   "text": "the lan socket on the wall in our lab is hanging loose and the cable keeps coming out, someone pls fix it"
+  },
+  {
+   "style": "informal",
+   "subject": "need new lan point",
+   "text": "we are 3 people in {room} and only one lan point works. can a new network node be fixed here?"
+  },
+  {
+   "style": "short",
+   "subject": "lan port dead",
+   "text": "lan port not working"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Room ka LAN point kharab",
+   "text": "sir {room} ka LAN point kaam nahi kar raha, cable laga ke dekha par link light hi nahi jal rahi. technician bhej do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lab ke computers ka network gaya",
+   "text": "block {block} ke lab mein sab computers ka network nahi aa raha, shayad cable kat gayi hai. koi dekh lo please"
+  },
+  {
+   "style": "urgent",
+   "subject": "Lab network down before practical",
+   "text": "Our lab in block {block} has no network on any system and the practical exam for {course} is on {date}. Kindly get the cabling and nodes repaired before that, otherwise the batch cannot appear."
+  }
+ ],
+ "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/reliance-jio-wi-fi-setup": [
+  {
+   "style": "formal",
+   "subject": "Help with Jio wifi registration",
+   "text": "Respected sir/ma'am, I am a new student and I am unable to connect my phone to the Jio wifi network in my hostel. The login page does not open after connecting. Kindly guide me on the setup or arrange someone from the IT team to help."
+  },
+  {
+   "style": "formal",
+   "subject": "Jio wifi device limit reached",
+   "text": "Respected sir/ma'am, whenever I try to log in to the Jio wifi it says that the maximum number of devices has been reached, though I have only one phone and one laptop. Kindly clear my old device entries so that I can connect."
+  },
+  {
+   "style": "informal",
+   "subject": "jio wifi otp not coming",
+   "text": "trying to login to jio wifi but otp never comes on my number, tried like 5 times"
+  },
+  {
+   "style": "informal",
+   "subject": "jio wifi in new room",
+   "text": "i shifted to a new room yesterday and jio wifi is not connecting there, was fine in my old room"
+  },
+  {
+   "style": "short",
+   "subject": "jio wifi login",
+   "text": "jio wifi login not opening"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Jio wifi setup kaise kare",
+   "text": "sir naye student hai, Jio wifi ka setup kaise karna hai? mobile connect karne pe kuch aata hi nahi"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Jio wifi pe login page nahi khulta",
+   "text": "wifi connected dikha raha hai par browser mein login page open nahi hota, phone aur laptop dono pe same problem hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Jio wifi needed for class link",
+   "text": "Our online class link for {course} is on {date} and I cannot get the Jio wifi to authenticate on my laptop. Please help me set it up before then, as there is no other connection in my room."
+  }
+ ],
+ "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/special-access-for-academic-purposes": [
+  {
+   "style": "formal",
+   "subject": "Access to blocked research sites",
+   "text": "Respected sir/ma'am, I am working on my final year research paper and need access to a few journal websites which are currently blocked on the campus network. Kindly allow access for academic purposes for the duration of my project."
+  },
+  {
+   "style": "formal",
+   "subject": "Ports required for project work",
+   "text": "Respected sir/ma'am, for my capstone project I need outgoing access on certain ports to connect to a remote server and a code repository, which are not working on the campus network. Kindly grant the required access with my guide's approval."
+  },
+  {
+   "style": "informal",
+   "subject": "github blocked on wifi",
+   "text": "github and stackoverflow are not opening on college wifi, i need them for my assignment, can they be unblocked"
+  },
+  {
+   "style": "informal",
+   "subject": "need vpn for lab work",
+   "text": "our professor asked us to use a remote lab but it needs vpn, which isnt allowed on campus net. who gives permission"
+  },
+  {
+   "style": "short",
+   "subject": "unblock academic website",
+   "text": "please unblock coursera website"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Research site block hai",
+   "text": "sir research ke liye IEEE aur kuch journals chahiye par campus net pe block dikha rahe hai. academic access mil sakta hai kya"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hackathon ke liye port open karwao",
+   "text": "hackathon ke liye humein kuch ports aur cloud services use karni hai jo wifi pe band hai. please temporary access de do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Need access for paper submission",
+   "text": "My research paper submission portal is blocked on the university network and the last date is {date}. Please give me temporary academic access by tomorrow or I will miss the deadline."
+  }
+ ],
+ "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-password": [
+  {
+   "style": "formal",
+   "subject": "Cannot login to UMS, forgot password",
+   "text": "Respected sir/ma'am, I have forgotten my UMS password and the forgot password option shows an error every time. I am not able to check my attendance or fee status. Kindly reset my password or guide me on the correct procedure."
+  },
+  {
+   "style": "formal",
+   "subject": "UMS account blocked",
+   "text": "Respected sir/ma'am, my UMS account has been blocked after a few incorrect login attempts. I have not shared my credentials with anyone. Kindly unblock it and reset the password so that I can access the student portal again."
+  },
+  {
+   "style": "informal",
+   "subject": "ums password reset link expired",
+   "text": "i got the password reset link but it says expired when i open it, even though i clicked within a minute"
+  },
+  {
+   "style": "informal",
+   "subject": "first time ums login",
+   "text": "just got admission and dont know my ums password, default one isnt working. what to do"
+  },
+  {
+   "style": "short",
+   "subject": "UMS login problem",
+   "text": "UMS wrong password error"
+  },
+  {
+   "style": "hinglish",
+   "subject": "UMS password bhool gaya",
+   "text": "sir mera UMS ka password bhul gaya hu aur OTP bhi nahi aa raha. kaise reset karu?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Password change nahi ho raha",
+   "text": "UMS mein password change karne ki koshish kar raha hu par bar bar invalid old password dikha raha hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Need UMS for exam admit card",
+   "text": "I cannot log in to UMS because the password has been locked, and I need to download my admit card for the exam on {date}. Please reset the password today."
+  }
+ ],
+ "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/ums-software-issue-any-other": [
+  {
+   "style": "formal",
+   "subject": "UMS page not loading properly",
+   "text": "Respected sir/ma'am, since yesterday the UMS dashboard opens as a blank page after login and none of the menus appear. I have tried different browsers and devices. Kindly look into the issue and fix it so that I can access my details."
+  },
+  {
+   "style": "formal",
+   "subject": "Attendance not visible in UMS",
+   "text": "Respected sir/ma'am, my attendance for {course} is not being displayed on UMS and the section shows a technical error message. I need to verify my attendance percentage before the exams. Kindly resolve this software issue."
+  },
+  {
+   "style": "informal",
+   "subject": "ums app keeps crashing",
+   "text": "the ums app on my phone crashes right after i open it, reinstalled twice still same"
+  },
+  {
+   "style": "informal",
+   "subject": "photo upload error in ums",
+   "text": "cant upload my photo in ums profile, it says file error even though size is under 100kb"
+  },
+  {
+   "style": "short",
+   "subject": "UMS error",
+   "text": "UMS page showing error"
+  },
+  {
+   "style": "hinglish",
+   "subject": "UMS timetable nahi dikh raha",
+   "text": "sir UMS mein mera timetable nahi dikh raha, bas blank aa raha hai. baaki sab options chal rahe hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Fee page pe error",
+   "text": "UMS ke fee wale page pe click karta hu to server error aa jata hai, payment kaise karu"
+  },
+  {
+   "style": "urgent",
+   "subject": "UMS down during fee payment",
+   "text": "The UMS fee payment page throws an error and the last date for paying without a fine is {date}. Kindly fix the software issue by tomorrow or waive the late fee for me."
+  }
+ ],
+ "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/wi-fi-signals-connectivity-any-other": [
+  {
+   "style": "formal",
+   "subject": "No wifi signal in room",
+   "text": "Respected sir/ma'am, there is no wifi signal at all in room {room} of {hostel}, while students on the other floor get good connectivity. Kindly install or repair the access point near our corridor so that we can use the internet."
+  },
+  {
+   "style": "formal",
+   "subject": "Wifi disconnects in classroom",
+   "text": "Respected sir/ma'am, in our classroom in block {block} the wifi connection drops again and again during lectures. Many students cannot access the online material shared by faculty. Kindly check the access points in that area and improve the signal."
+  },
+  {
+   "style": "informal",
+   "subject": "wifi keeps disconnecting",
+   "text": "wifi in {hostel} disconnects every 10 mins and i have to login again and again, super annoying"
+  },
+  {
+   "style": "informal",
+   "subject": "cant see lpu wifi network",
+   "text": "my laptop is not even showing the college wifi name in the list, other networks are visible"
+  },
+  {
+   "style": "short",
+   "subject": "wifi signal weak",
+   "text": "wifi signal very weak"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Room mein wifi signal nahi",
+   "text": "sir {room} mein wifi ka signal bilkul nahi aata, bahar corridor mein thoda aata hai. router lagwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Wifi authentication failed",
+   "text": "wifi connect karne pe authentication failed aa raha hai, password sahi dala hai phir bhi. kya karu"
+  },
+  {
+   "style": "urgent",
+   "subject": "No wifi before online exam",
+   "text": "There is no wifi signal in my room {room} and I have an online test on {date}. Please fix the access point in {hostel} before then, as I cannot write the exam without internet."
+  }
+ ],
+ "aai/library/any-library/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Rude behaviour by library staff",
+   "text": "Respected sir/ma'am, when I asked the staff member at the issue counter of {library} about a book, he spoke very rudely and told me not to waste his time. I request that the matter be looked into and the staff be advised to behave politely."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff refused to help",
+   "text": "Respected sir/ma'am, the librarian at {library} refused to help me find a reference book and asked me to search on my own, though I told them I was new. I request that the staff be instructed to assist students properly."
+  },
+  {
+   "style": "informal",
+   "subject": "shouted at me at library",
+   "text": "the person at the counter in {library} shouted at me in front of everyone just for asking about my card, felt really bad"
+  },
+  {
+   "style": "informal",
+   "subject": "staff ignoring students",
+   "text": "library staff keeps chatting on phone and ignores us at the desk for 15 mins, when we ask they get irritated"
+  },
+  {
+   "style": "short",
+   "subject": "library staff rude",
+   "text": "library staff rude behaviour"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Library staff ne badtameezi ki",
+   "text": "sir {library} ke counter pe staff ne bahut rudely baat ki, sirf ek book return karni thi. thoda samjhao unko"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Staff madad nahi karte",
+   "text": "library mein book dhundhne ke liye pucha to staff ne bola khud dekho, koi help nahi karte. ye sahi nahi hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff misbehaved, need action",
+   "text": "The library staff at the baggage counter misbehaved with me today and held back my bag, and I have a lab exam on {date}. Please act on this by tomorrow and ensure I get my belongings on time."
+  }
+ ],
+ "aai/library/any-library/library-fines-issue-returns-no-dues-clearance": [
+  {
+   "style": "formal",
+   "subject": "Fine charged though book returned",
+   "text": "Respected sir/ma'am, I returned the book to {library} on time but a fine of {amount} is still showing against my account. I have the receipt with me. Kindly verify the record and remove the wrong fine."
+  },
+  {
+   "style": "formal",
+   "subject": "Library dues clearance pending",
+   "text": "Respected sir/ma'am, I have returned all the books issued to me but the library clearance for my course completion is still showing pending. Kindly update the status so that my clearance process can be completed."
+  },
+  {
+   "style": "informal",
+   "subject": "book not showing returned",
+   "text": "returned my book 2 weeks ago but system still shows issued and fine keeps increasing. pls check"
+  },
+  {
+   "style": "informal",
+   "subject": "lost a book, what to pay",
+   "text": "i lost a library book by mistake, how much do i need to pay and is there any way to reduce it"
+  },
+  {
+   "style": "short",
+   "subject": "library fine issue",
+   "text": "wrong library fine showing"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Fine galat lag gaya",
+   "text": "sir maine book time pe wapas kar di thi par {amount} ka fine lag gaya hai. please check karke hata do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Library no dues nahi mil raha",
+   "text": "mera library ka no dues certificate nahi ban raha, system mein ek book abhi bhi issued dikha rahi hai jo maine wapas ki thi"
+  },
+  {
+   "style": "urgent",
+   "subject": "Library no dues for degree",
+   "text": "I need the library no dues clearance for my degree process and the last date is {date}. A wrong pending fine is blocking it. Please correct this within tomorrow so that I can submit the form."
+  }
+ ],
+ "aai/library/any-library/library-resources-books-newspapers-journals-magazines-e-resources-computer-center-plagiarism-detection-software": [
+  {
+   "style": "formal",
+   "subject": "E-resource login not working",
+   "text": "Respected sir/ma'am, I am not able to log in to the online journal and e-book portal provided by the library, and it shows an invalid credentials message. Kindly provide me working access so that I can prepare my assignments."
+  },
+  {
+   "style": "formal",
+   "subject": "Required textbook not available",
+   "text": "Respected sir/ma'am, the prescribed textbook for {course} is not available in {library} and only one copy is there for the whole batch. Kindly arrange more copies or an online version so that all students can study from it."
+  },
+  {
+   "style": "informal",
+   "subject": "turnitin account not opening",
+   "text": "need to check plagiarism for my report but the software link from library is not opening, says no access"
+  },
+  {
+   "style": "informal",
+   "subject": "computer center pcs not working",
+   "text": "most of the pcs in the library computer center are hanging or switched off, hardly 3 working for 50 students"
+  },
+  {
+   "style": "short",
+   "subject": "journals access",
+   "text": "need journal access"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Plagiarism check ka access nahi",
+   "text": "sir thesis ke liye plagiarism report chahiye par library wala software login nahi ho raha. access de do please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Newspaper aur magazines nahi aate",
+   "text": "{library} mein aajkal newspaper aur magazines nahi aa rahe, competitive exam ke liye zaroorat hoti hai. dobara start karwao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Plagiarism report needed before submission",
+   "text": "I need a plagiarism report for my dissertation to submit by {date} but the detection software is not giving me access. Kindly activate my account by tomorrow so that I can upload it in time."
+  }
+ ],
+ "aai/library/any-library/library-timings-library-discipline-baggage-counter": [
+  {
+   "style": "formal",
+   "subject": "Library closing too early",
+   "text": "Respected sir/ma'am, {library} closes by early evening even during the exam period, which makes it difficult for hostel students to study there. I request you to extend the library timings for the examination days."
+  },
+  {
+   "style": "formal",
+   "subject": "Baggage counter always full",
+   "text": "Respected sir/ma'am, the baggage counter at {library} is always full by the afternoon and students are told to keep their bags outside. This is unsafe for our laptops. Kindly arrange more space or lockers."
+  },
+  {
+   "style": "informal",
+   "subject": "noise in reading hall",
+   "text": "some students keep talking loudly and on call in the reading hall of {library}, staff doesnt stop them. cant study"
+  },
+  {
+   "style": "informal",
+   "subject": "library open on sunday?",
+   "text": "is the library open on sundays and holidays? timings on the notice board and what the guard says are different"
+  },
+  {
+   "style": "short",
+   "subject": "library timing extension",
+   "text": "library timing extend please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Library jaldi band ho jati hai",
+   "text": "sir {library} bahut jaldi band ho jati hai, exam ke time raat tak khula rakho please taaki hum padh sake"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Baggage counter pe token problem",
+   "text": "baggage counter pe bag rakhne ke liye token nahi dete aur bolte hai counter full hai. laptop bahar chhodna padta hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Extend library hours for exams",
+   "text": "Our end term exams start on {date} and the library closes early every day. Please extend the timings at {library} from tomorrow so that we can prepare, as hostel rooms are very noisy."
+  }
+ ],
+ "aai/pep-centre-for-professional-enhancement/pep-classes/classes-schedule": [
+  {
+   "style": "formal",
+   "subject": "PEP class timing clash",
+   "text": "Respected sir/ma'am, my PEP class timing overlaps with my regular lecture of {course} on Tuesdays and Thursdays. I am unable to attend both. Kindly change my PEP slot to another time so that I do not lose attendance in either class."
+  },
+  {
+   "style": "formal",
+   "subject": "PEP schedule not available",
+   "text": "Respected sir/ma'am, I have not received the schedule for my PEP classes this term and I do not know when the sessions start. Kindly share the timetable with the venue so that I can plan my day properly."
+  },
+  {
+   "style": "informal",
+   "subject": "pep class cancelled no info",
+   "text": "went to the pep class and nobody was there, no message about cancellation anywhere. is it rescheduled?"
+  },
+  {
+   "style": "informal",
+   "subject": "wrong pep section",
+   "text": "i think i have been put in the wrong pep section, my friends from my batch are in a different slot"
+  },
+  {
+   "style": "short",
+   "subject": "pep timetable",
+   "text": "pep timetable not updated"
+  },
+  {
+   "style": "hinglish",
+   "subject": "PEP class ka time clash",
+   "text": "sir mera PEP class aur theory class ek hi time pe hai, dono nahi attend kar sakta. slot change kar do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "PEP schedule pata nahi",
+   "text": "PEP ki classes kab se hai koi bata nahi raha, UMS mein bhi time nahi dikha raha. schedule share kar do"
+  },
+  {
+   "style": "urgent",
+   "subject": "PEP slot change before term test",
+   "text": "My PEP class is clashing with the lab for {course} and the assessment is on {date}. Kindly change my PEP slot by tomorrow, as I cannot afford to miss either session."
+  }
+ ],
+ "aai/pep-centre-for-professional-enhancement/pep-classes/pep-classes-duty-leaves": [
+  {
+   "style": "formal",
+   "subject": "Duty leave for PEP missing",
+   "text": "Respected sir/ma'am, I attended the PEP session conducted during my regular class hours on {date} but the duty leave has not been marked in my attendance. Kindly update my record so that my attendance does not fall short."
+  },
+  {
+   "style": "formal",
+   "subject": "Attendance short because of PEP",
+   "text": "Respected sir/ma'am, my theory attendance is getting reduced because the PEP classes are held in the same slot, and no duty leave is being given for it. Kindly look into it and give the due leave to affected students."
+  },
+  {
+   "style": "informal",
+   "subject": "dl not given for pep",
+   "text": "was in pep training all day last week but dl not showing in ums, faculty says no info from pep"
+  },
+  {
+   "style": "informal",
+   "subject": "dl list not forwarded",
+   "text": "pep coordinator said they have sent the dl list but my section teacher says not received. attendance is getting affected"
+  },
+  {
+   "style": "short",
+   "subject": "pep duty leave",
+   "text": "pep duty leave not applied"
+  },
+  {
+   "style": "hinglish",
+   "subject": "PEP ka duty leave nahi laga",
+   "text": "sir PEP class ke time ki attendance theory mein absent lagi hai, duty leave nahi mila. please update kar do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Attendance kam ho rahi hai",
+   "text": "PEP ki wajah se meri {course} ki classes miss ho rahi hai aur attendance shortage aa rahi hai. DL dilwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "DL needed before attendance cutoff",
+   "text": "The attendance cutoff for the exam is {date} and my PEP duty leaves are still not reflected. Please get them updated by tomorrow, otherwise I will be debarred from the exam."
+  }
+ ],
+ "aai/pep-centre-for-professional-enhancement/assessment-test/test-interface-issue": [
+  {
+   "style": "formal",
+   "subject": "Test page froze during assessment",
+   "text": "Respected sir/ma'am, during the PEP assessment test today the screen froze midway and I could not move to the next question. The timer kept running and the test closed automatically. Kindly allow me a re-attempt as the fault was in the interface."
+  },
+  {
+   "style": "formal",
+   "subject": "Camera not detected in test",
+   "text": "Respected sir/ma'am, the online assessment platform is not detecting my webcam even after I gave all the permissions, so I cannot start the test. Kindly guide me on how to resolve this or arrange another attempt."
+  },
+  {
+   "style": "informal",
+   "subject": "answers not saved in test",
+   "text": "i selected all answers but after submit it showed only half attempted, the answers were not saved. need to check"
+  },
+  {
+   "style": "informal",
+   "subject": "submit button not working",
+   "text": "the submit button on the pep test did nothing, i clicked many times and then time got over"
+  },
+  {
+   "style": "short",
+   "subject": "test not loading",
+   "text": "assessment test not loading"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Test mein question load nahi hue",
+   "text": "sir assessment test mein questions load hi nahi ho rahe the, sirf blank screen thi. dobara attempt dilwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Test beech mein band ho gaya",
+   "text": "test dete waqt page apne aap refresh ho gaya aur login out ho gaya, marks zero dikh rahe hai. please check karo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Test interface bug, retest needed",
+   "text": "The test interface crashed in my PEP assessment and results are to be declared on {date}. Please arrange a re-attempt before that, otherwise my score will be recorded as zero."
+  }
+ ],
+ "aai/pep-centre-for-professional-enhancement/practice-platform/login-credential-issue": [
+  {
+   "style": "formal",
+   "subject": "Practice platform login not working",
+   "text": "Respected sir/ma'am, I am unable to log in to the practice platform for coding and aptitude tests using the credentials sent to me. It shows invalid user every time. Kindly verify my account and share working login details."
+  },
+  {
+   "style": "formal",
+   "subject": "Account not created on platform",
+   "text": "Respected sir/ma'am, other students in my section received their login ids for the online practice platform but I have not got any mail. Kindly create my account so that I can start the practice and tests."
+  },
+  {
+   "style": "informal",
+   "subject": "practice portal wrong password",
+   "text": "the password given by pep for practice portal doesnt work and forgot password link sends nothing"
+  },
+  {
+   "style": "informal",
+   "subject": "registered with wrong email",
+   "text": "my account on the practice site got created with a wrong mail id so i cant receive anything. how to change"
+  },
+  {
+   "style": "short",
+   "subject": "platform login issue",
+   "text": "practice portal login failed"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Practice platform ka ID nahi mila",
+   "text": "sir practice platform ka login ID abhi tak nahi mila, baaki sabko mil gaya hai. mera bhi bana do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Login karte hi error aata hai",
+   "text": "credentials dalte hi account locked ka message aa raha hai, maine to pehli baar login kiya hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Login issue before mock test",
+   "text": "There is a mock test on the practice platform on {date} and I am not able to log in with my credentials. Kindly fix my account by tomorrow so I do not miss the test."
+  }
+ ],
+ "aai/pep-centre-for-professional-enhancement/skill-development-courses/certificates": [
+  {
+   "style": "formal",
+   "subject": "Course certificate not issued",
+   "text": "Respected sir/ma'am, I completed the skill development course last term and cleared the final test, but I have not yet received my certificate. Kindly issue it or tell me how I can download it from the portal."
+  },
+  {
+   "style": "formal",
+   "subject": "Name spelling wrong on certificate",
+   "text": "Respected sir/ma'am, the certificate issued for my skill course has a spelling mistake in my name, which will cause problems for my applications. Kindly issue a corrected certificate at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "certificate link not working",
+   "text": "got a mail for my skill course certificate but the download link gives 404 error"
+  },
+  {
+   "style": "informal",
+   "subject": "grade missing in certificate",
+   "text": "my certificate doesnt show the grade or hours of the course, which companies ask for. can it be added"
+  },
+  {
+   "style": "short",
+   "subject": "skill course certificate",
+   "text": "course certificate not received"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Course ka certificate nahi mila",
+   "text": "sir skill development course khatam hue 2 mahine ho gaye par certificate abhi tak nahi mila. kab tak milega?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Certificate mein naam galat",
+   "text": "mere certificate mein naam ki spelling galat aa gayi hai, correct karke dobara issue kar do please"
+  },
+  {
+   "style": "urgent",
+   "subject": "Certificate needed for application",
+   "text": "I need my skill course certificate for an internship application closing on {date}. It has not been issued yet. Please share it by tomorrow so that I can attach it in time."
+  }
+ ],
+ "aai/pep-centre-for-professional-enhancement/skill-development-courses/classes-schedule": [
+  {
+   "style": "formal",
+   "subject": "Skill course timetable not shared",
+   "text": "Respected sir/ma'am, I enrolled for a skill development course but no timetable has been shared and I do not know which room to go to. Kindly send me the class schedule so that I can start attending."
+  },
+  {
+   "style": "formal",
+   "subject": "Skill class clashes with lectures",
+   "text": "Respected sir/ma'am, the skill development class timing clashes with my lab session of {course}. Kindly shift me to some other batch of the same course or change the slot so that I can attend both."
+  },
+  {
+   "style": "informal",
+   "subject": "enrolled but not in batch",
+   "text": "i paid and enrolled for the skill course but my name is not in any batch list. classes already started"
+  },
+  {
+   "style": "informal",
+   "subject": "class time changed suddenly",
+   "text": "the trainer changed the timing of the course class to early morning without informing, half the class missed it"
+  },
+  {
+   "style": "short",
+   "subject": "skill class timing",
+   "text": "skill class timing changed?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Skill course ki class kab hai",
+   "text": "sir skill course ki classes kab aur kahan hai koi batata nahi. batch mein bhi add nahi kiya"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Class cancel ho gayi bina bataye",
+   "text": "aaj skill course ki class cancel ho gayi par kisi ne message nahi kiya, hum {block} tak chal ke gaye the"
+  },
+  {
+   "style": "urgent",
+   "subject": "Skill course batch to be fixed now",
+   "text": "The skill course test is on {date} but I have not been added to any batch and I have not attended a single class. Please add me and share the schedule by tomorrow."
+  }
+ ],
+ "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/duty-leaves": [
+  {
+   "style": "formal",
+   "subject": "Duty leave for mock drive",
+   "text": "Respected sir/ma'am, I participated in the mock placement drive organised on {date} during my class hours, but the duty leave has not been updated in my attendance. Kindly look into it and mark the leave for me."
+  },
+  {
+   "style": "formal",
+   "subject": "DL for workshop attendance",
+   "text": "Respected sir/ma'am, I attended a two-day workshop organised by the department and submitted the participation proof, but the duty leave is still not reflected. Kindly update it as my attendance is going below the required level."
+  },
+  {
+   "style": "informal",
+   "subject": "event dl not showing",
+   "text": "attended the university event as volunteer all day but dl isnt there in ums, only absent"
+  },
+  {
+   "style": "informal",
+   "subject": "dl for mock interview",
+   "text": "had mock interviews scheduled by pep in the morning, teachers marked me absent. need dl for that"
+  },
+  {
+   "style": "short",
+   "subject": "event duty leave",
+   "text": "duty leave for workshop"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Mock drive ka DL nahi laga",
+   "text": "sir mock drive mein gaya tha {date} ko, par attendance mein DL nahi laga hai. update kar do please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Workshop ke DL ke liye kya karu",
+   "text": "workshop attend kiya tha aur certificate bhi hai, DL lagwane ke liye kise dikhana hai? koi response nahi de raha"
+  },
+  {
+   "style": "urgent",
+   "subject": "Event DL needed, attendance shortage",
+   "text": "My attendance is below the limit and the duty leave for the event I attended is not added. The exam eligibility list comes out on {date}. Kindly update the DL by tomorrow."
+  }
+ ],
+ "aai/pep-centre-for-professional-enhancement/event-workshop-activities-mock-drives/schedule-venue": [
+  {
+   "style": "formal",
+   "subject": "Venue of mock drive not informed",
+   "text": "Respected sir/ma'am, I have been shortlisted for the mock drive but the venue and reporting time have not been communicated to us. Kindly share the exact location and schedule so that all students can reach on time."
+  },
+  {
+   "style": "formal",
+   "subject": "Workshop venue changed",
+   "text": "Respected sir/ma'am, the workshop for our batch was supposed to be in the auditorium but we were told at the last minute that the venue was changed, and several students went to the wrong place. Kindly share the updated schedule and venue properly."
+  },
+  {
+   "style": "informal",
+   "subject": "where is the event happening",
+   "text": "the activity day poster says only block {block} but no room number or time. can someone tell where exactly"
+  },
+  {
+   "style": "informal",
+   "subject": "timing different on notice and ums",
+   "text": "mock drive time on the notice board is 10 am but ums says 2 pm. which one is correct"
+  },
+  {
+   "style": "short",
+   "subject": "event venue",
+   "text": "workshop venue not shared"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Mock drive ka venue nahi pata",
+   "text": "sir mock drive kahan hai aur kitne baje reporting karni hai, kisi ne bataya nahi. message bhej do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Workshop ka time aur jagah change",
+   "text": "workshop ki jagah badal gayi thi par humein pata hi nahi chala, hum purane hall mein baithe rahe. schedule sahi se batao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Need venue details for tomorrow",
+   "text": "The mock drive is tomorrow, {date}, and I still have no confirmation of the venue or reporting time. Please share the details today so that I do not miss it."
+  }
+ ],
+ "aai/pep-centre-for-professional-enhancement/behaviour-of-staff/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "PEP trainer misbehaved in class",
+   "text": "Respected sir/ma'am, the trainer taking our PEP session spoke to me in a very insulting manner in front of the whole class when I asked a doubt. I request you to look into it and ensure students are treated with respect."
+  },
+  {
+   "style": "formal",
+   "subject": "Unfair treatment by PEP staff",
+   "text": "Respected sir/ma'am, the PEP coordinator refused to listen to my problem regarding attendance and told me to leave the room. I felt humiliated. I request that the matter be reviewed and the staff be counselled."
+  },
+  {
+   "style": "informal",
+   "subject": "trainer taunting students",
+   "text": "our pep trainer keeps taunting students who are weak in english, many of us feel scared to ask anything"
+  },
+  {
+   "style": "informal",
+   "subject": "staff not marking attendance",
+   "text": "the pep staff deliberately doesnt mark attendance for some of us when we come 2 mins late, rude about it also"
+  },
+  {
+   "style": "short",
+   "subject": "pep staff behaviour",
+   "text": "pep staff rude to students"
+  },
+  {
+   "style": "hinglish",
+   "subject": "PEP trainer ne insult kiya",
+   "text": "sir PEP ke trainer ne sabke saamne mujhe daanta aur bahut rudely baat ki, bas ek doubt pucha tha"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Staff bhedbhav karta hai",
+   "text": "PEP wale kuch students ko hi favour karte hai, baaki ki baat sunte bhi nahi. ye sahi nahi hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Complaint against trainer, need action",
+   "text": "The PEP trainer misbehaved and threatened to fail me, and my assessment is on {date}. Kindly look into this before then and make sure I am evaluated fairly."
+  }
+ ],
+ "aai/pep-centre-for-professional-enhancement/academic-benefit/competitive-exam": [
+  {
+   "style": "formal",
+   "subject": "Benefit for clearing competitive exam",
+   "text": "Respected sir/ma'am, I have qualified a national level competitive examination and have been told that the university gives an academic benefit for it. Kindly let me know the process to claim it and the documents I should submit."
+  },
+  {
+   "style": "formal",
+   "subject": "Benefit not reflected in UMS",
+   "text": "Respected sir/ma'am, I submitted my scorecard of a competitive exam to the PEP office last month for the academic benefit, but nothing has been updated in my record. Kindly verify and apply the benefit at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "gate score benefit query",
+   "text": "i cleared gate this year, does the university give any marks or credit benefit? who do i submit scorecard to"
+  },
+  {
+   "style": "informal",
+   "subject": "ielts benefit not added",
+   "text": "gave ielts result to pep but still no benefit in my record, they keep saying will do soon"
+  },
+  {
+   "style": "short",
+   "subject": "exam scorecard benefit",
+   "text": "scorecard benefit claim"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Competitive exam ka benefit",
+   "text": "sir maine national level exam clear kiya hai, university mein iska koi benefit milta hai kya? kaise claim karu"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Scorecard jama kiya par benefit nahi mila",
+   "text": "scorecard PEP office mein jama kar diya tha par UMS mein kuch update nahi hua. please dekh lijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Claim benefit before result processing",
+   "text": "Results are being processed on {date} and the academic credit for my GATE qualification has not been added yet. Please update it by tomorrow, otherwise I will lose the credit this term."
+  }
+ ],
+ "aai/pep-centre-for-professional-enhancement/academic-benefit/placement-internship": [
+  {
+   "style": "formal",
+   "subject": "Internship benefit not given",
+   "text": "Respected sir/ma'am, I completed an internship through the PEP programme and submitted the completion letter, but the academic benefit due for it is not shown in my record. Kindly review my case and update it."
+  },
+  {
+   "style": "formal",
+   "subject": "Benefit for placement offer",
+   "text": "Respected sir/ma'am, I have received a placement offer and was told there is an academic benefit available for placed students. Kindly guide me on the procedure and the documents to submit to avail it."
+  },
+  {
+   "style": "informal",
+   "subject": "internship credits missing",
+   "text": "submitted my internship certificate long back but credits are not showing in ums. who handles this"
+  },
+  {
+   "style": "informal",
+   "subject": "asked to submit offer letter again",
+   "text": "pep keeps asking me to submit my offer letter again and again for the benefit, i already gave it twice"
+  },
+  {
+   "style": "short",
+   "subject": "internship benefit",
+   "text": "internship benefit not updated"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Internship ka benefit nahi mila",
+   "text": "sir internship complete ho gayi aur certificate bhi jama kiya par benefit UMS mein nahi aaya. kab tak update hoga"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Placement ke baad benefit kaise le",
+   "text": "mera placement ho gaya hai, sunna hai ki academic benefit milta hai, uske liye kya process hai? koi batata nahi"
+  },
+  {
+   "style": "urgent",
+   "subject": "Benefit needed before results",
+   "text": "My internship benefit is not shown and the term result will be declared on {date}. Kindly apply it by tomorrow so that it gets counted in my marks."
+  }
+ ],
+ "aai/pep-centre-for-professional-enhancement/career-campus-motivation/mittal-school-of-business": [
+  {
+   "style": "formal",
+   "subject": "Career campus session schedule",
+   "text": "Respected sir/ma'am, I am a student of the business school and I want to know the schedule of the career campus motivation sessions for our programme. No information has been shared with our section so far. Kindly share the dates and venue."
+  },
+  {
+   "style": "formal",
+   "subject": "Attendance for career session",
+   "text": "Respected sir/ma'am, I attended the career campus motivation session for management students but my attendance was not recorded because the sheet was not circulated. Kindly update my attendance for that session."
+  },
+  {
+   "style": "informal",
+   "subject": "mba career session timing",
+   "text": "is the career campus thing compulsory for mba first years? nobody told us time or where it is"
+  },
+  {
+   "style": "informal",
+   "subject": "session certificate missing",
+   "text": "attended the whole motivation program for business school students but no participation certificate given yet"
+  },
+  {
+   "style": "short",
+   "subject": "career campus session",
+   "text": "career campus schedule needed"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Career campus ka schedule",
+   "text": "sir business school ke liye career campus motivation ki sessions kab hai? humein koi information nahi mili"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Session ki attendance nahi lagi",
+   "text": "career campus session attend kiya tha par attendance sheet circulate hi nahi hui, ab absent dikha raha hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Session attendance needed by date",
+   "text": "The career campus session attendance is required for my internal marks and the list closes on {date}. Please update mine by tomorrow, as I was present throughout."
+  }
+ ],
+ "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/any-other-ph-d-queries": [
+  {
+   "style": "formal",
+   "subject": "Ph.D query about registration process",
+   "text": "Respected sir/ma'am, I am a research scholar and I have a doubt about the next steps in my Ph.D programme after the first semester. I could not find the information on the portal. Kindly guide me or connect me with the concerned officer."
+  },
+  {
+   "style": "formal",
+   "subject": "Ph.D documents verification pending",
+   "text": "Respected sir/ma'am, I submitted my documents for verification at the research centre two months ago but have received no confirmation. I need this to proceed with the next stage of my research. Kindly update me on the status."
+  },
+  {
+   "style": "informal",
+   "subject": "phd notification not received",
+   "text": "no one is replying to my mails to the phd office, i just want to know the next date for scholars"
+  },
+  {
+   "style": "informal",
+   "subject": "phd id card not made",
+   "text": "joined as research scholar 3 months back but still no id card or library access for phd students"
+  },
+  {
+   "style": "short",
+   "subject": "phd general query",
+   "text": "phd doubt, need guidance"
+  },
+  {
+   "style": "hinglish",
+   "subject": "PhD ke baare mein sawal",
+   "text": "sir main PhD scholar hu, next stage ka process samajh nahi aa raha. portal pe kuch clear nahi likha hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "PhD office se reply nahi aata",
+   "text": "PhD office ko kai baar mail kiya par koi jawab nahi mila. document verification ka status pata nahi chal raha"
+  },
+  {
+   "style": "urgent",
+   "subject": "Ph.D matter needs reply by date",
+   "text": "My Ph.D document verification is pending and the next stage notification closes on {date}. Kindly give me an update by tomorrow so that I do not miss the window."
+  }
+ ],
+ "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Staff behaviour at research centre",
+   "text": "Respected sir/ma'am, the staff member at the research degree counter behaved very rudely when I asked about my file status and refused to give me any information. I request that the matter be looked into and staff be advised to respond politely."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff not cooperating with scholars",
+   "text": "Respected sir/ma'am, whenever I visit the Ph.D centre the staff keep sending me from one table to another without any proper answer. This has wasted many days of my research time. I request you to ask them to cooperate."
+  },
+  {
+   "style": "informal",
+   "subject": "phd office staff arrogant",
+   "text": "phd centre staff talks very arrogantly to scholars, as if they are doing a favour by taking our forms"
+  },
+  {
+   "style": "informal",
+   "subject": "staff refused to accept form",
+   "text": "they refused to accept my form saying come tomorrow, third time this week, rude also"
+  },
+  {
+   "style": "short",
+   "subject": "phd staff behaviour",
+   "text": "phd staff misbehaving"
+  },
+  {
+   "style": "hinglish",
+   "subject": "PhD staff ka behaviour",
+   "text": "sir PhD office ke staff bahut rudely baat karte hai, file ka status puchha to chilla diye. please dekhiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Baar baar chakkar lagwate hai",
+   "text": "PhD centre mein form jama karne gaya to bole kal aao, teen baar ho gaya. staff cooperate nahi karta"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff refusing form before deadline",
+   "text": "The staff at the Ph.D centre refused to accept my form and the submission deadline is {date}. Kindly intervene by tomorrow so that my form is accepted on time."
+  }
+ ],
+ "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/course-work": [
+  {
+   "style": "formal",
+   "subject": "Ph.D course work subject not allotted",
+   "text": "Respected sir/ma'am, I have not been allotted the subjects for this term of my Ph.D programme and I am unable to attend the lectures. Kindly allot the courses and share the timetable at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Course work marks not updated",
+   "text": "Respected sir/ma'am, I completed the research methodology course work and appeared in the exam, but my marks are not updated in my record. Kindly verify and update the result so that I can move ahead."
+  },
+  {
+   "style": "informal",
+   "subject": "coursework exemption doubt",
+   "text": "i did mtech from a good college, can i get exemption from some phd coursework papers? who do i ask"
+  },
+  {
+   "style": "informal",
+   "subject": "coursework class timing",
+   "text": "phd coursework classes timing keeps changing and nobody informs the scholars. missed 2 classes already"
+  },
+  {
+   "style": "short",
+   "subject": "phd coursework marks",
+   "text": "phd coursework result missing"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Coursework ke subject nahi mile",
+   "text": "sir PhD coursework ke subjects abhi tak allot nahi hue, classes shuru ho gayi hai. jaldi allot kar do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Coursework ka result nahi aaya",
+   "text": "research methodology ka exam diya tha par marks UMS mein nahi dikh rahe, aage ka kaam ruka hua hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Coursework result needed for term registration",
+   "text": "My Ph.D coursework result is not updated and I need it for registration, which closes on {date}. Please fix this by tomorrow or I will lose the term."
+  }
+ ],
+ "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/international-research-exchange-programme-international-co-supervision-programme": [
+  {
+   "style": "formal",
+   "subject": "Exchange programme application",
+   "text": "Respected sir/ma'am, I wish to apply for the international research exchange opportunity during my Ph.D and want to know the eligibility, the funding and the procedure. Kindly share the guidelines and the contact person for this."
+  },
+  {
+   "style": "formal",
+   "subject": "Co-supervision approval pending",
+   "text": "Respected sir/ma'am, a professor from a foreign university has agreed to co-supervise my research, but the approval from the university is still pending after my application. Kindly update me on the status and next steps."
+  },
+  {
+   "style": "informal",
+   "subject": "visa letter for research visit",
+   "text": "need a letter from the university for my research visit abroad, who issues it and how long it takes"
+  },
+  {
+   "style": "informal",
+   "subject": "mou not found for the university",
+   "text": "i want to go to a partner university for 3 months but cant find info about mou and funding anywhere"
+  },
+  {
+   "style": "short",
+   "subject": "co-supervision programme",
+   "text": "international co-supervision details needed"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Research exchange ke liye apply",
+   "text": "sir international research exchange ke liye kaise apply karte hai? eligibility aur funding ki details nahi mil rahi"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Co-supervisor approval ka status",
+   "text": "foreign professor ne co-supervise karne ko haan bol diya hai par university se approval nahi aaya. status bata do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Approval needed for exchange visit",
+   "text": "My exchange visit abroad starts on {date} and the university approval letter has not been issued yet. Please process it by tomorrow so that I can get my visa on time."
+  }
+ ],
+ "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-govt-agency": [
+  {
+   "style": "formal",
+   "subject": "Government fellowship document issue",
+   "text": "Respected sir/ma'am, I have been selected for a fellowship by a government agency and the funding agency asked for a joining certificate from the university, which I am yet to receive. Kindly issue it so that my fellowship is not delayed."
+  },
+  {
+   "style": "formal",
+   "subject": "Fellowship amount not released",
+   "text": "Respected sir/ma'am, my government fellowship instalment for the last three months has not been received. The agency says they are waiting for the university's utilisation or attendance report. Kindly send the pending report so that the funds are released."
+  },
+  {
+   "style": "informal",
+   "subject": "fellowship forms need signature",
+   "text": "my jrf paperwork needs signature from the university but office keeps saying person is on leave, who else can sign"
+  },
+  {
+   "style": "informal",
+   "subject": "stipend delayed since months",
+   "text": "agency stipend is stuck since 3 months because university didnt send some report, how do i follow up"
+  },
+  {
+   "style": "short",
+   "subject": "JRF paperwork",
+   "text": "fellowship paperwork pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Fellowship ka joining certificate",
+   "text": "sir government fellowship ke liye joining certificate chahiye jo university se milna hai. abhi tak nahi mila"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Stipend nahi aaya",
+   "text": "fellowship ki stipend 3 mahine se nahi aayi, agency bol rahi hai university ki report nahi mili. report bhej do please"
+  },
+  {
+   "style": "urgent",
+   "subject": "Fellowship report needed by deadline",
+   "text": "The funding agency needs the university's report by {date} to release my fellowship, and it has not been sent. Kindly forward it by tomorrow or my funding will be stopped."
+  }
+ ],
+ "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-scholarship-fellowship-offered-by-lpu": [
+  {
+   "style": "formal",
+   "subject": "University fellowship eligibility",
+   "text": "Respected sir/ma'am, I want to know if I am eligible for the university's own research fellowship and what the amount and conditions are. I could not find the details on the website. Kindly share the guidelines and the application process."
+  },
+  {
+   "style": "formal",
+   "subject": "University scholarship not credited",
+   "text": "Respected sir/ma'am, I was granted a research scholarship by the university but the monthly amount of {amount} has not been credited in my account for two months. Kindly check and release the pending payments."
+  },
+  {
+   "style": "informal",
+   "subject": "fellowship deducted from fees",
+   "text": "my fellowship is supposed to be paid but instead they adjusted it against fees without telling me. how is this calculated"
+  },
+  {
+   "style": "informal",
+   "subject": "scholarship renewal procedure",
+   "text": "how do i renew my university research scholarship for next year, nothing on portal about it"
+  },
+  {
+   "style": "short",
+   "subject": "phd scholarship amount",
+   "text": "phd scholarship not credited"
+  },
+  {
+   "style": "hinglish",
+   "subject": "University fellowship ka paisa",
+   "text": "sir university wali research fellowship ka {amount} 2 mahine se account mein nahi aaya. please check kar lo"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Scholarship renew kaise hogi",
+   "text": "meri scholarship agle saal renew kaise hogi, koi form ya process hai kya? kuch pata nahi chal raha"
+  },
+  {
+   "style": "urgent",
+   "subject": "Pending fellowship, rent due",
+   "text": "My university fellowship is pending for two months and I need to pay my rent and fees by {date}. Please release the amount urgently, at least before the end of this week."
+  }
+ ],
+ "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/ph-d-term-registration": [
+  {
+   "style": "formal",
+   "subject": "Unable to complete term registration",
+   "text": "Respected sir/ma'am, I am trying to complete the term registration for my Ph.D but the portal does not allow me to proceed and shows a pending dues error, though I have cleared all fees. Kindly resolve this so that I can register."
+  },
+  {
+   "style": "formal",
+   "subject": "Registration for late term",
+   "text": "Respected sir/ma'am, I could not register for this term on time because I was away for fieldwork with my supervisor's permission. Kindly allow me to complete the registration late and tell me the procedure."
+  },
+  {
+   "style": "informal",
+   "subject": "term registration button disabled",
+   "text": "the registration option for phd term is greyed out for me, other scholars can see it"
+  },
+  {
+   "style": "informal",
+   "subject": "fee paid but registration pending",
+   "text": "i paid the phd term fee last week but status still shows registration pending"
+  },
+  {
+   "style": "short",
+   "subject": "phd term registration",
+   "text": "term registration not opening"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Term registration nahi ho raha",
+   "text": "sir PhD term registration karte waqt dues pending ka error aa raha hai, fees to bhar di hai. check karo"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Registration late ho gaya",
+   "text": "fieldwork ki wajah se is term ka registration miss ho gaya, guide ne permission di thi. late karne ka process batao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Registration closes on date",
+   "text": "Ph.D term registration closes on {date} and I am getting an error even after paying the fees. Please fix it by tomorrow, otherwise my term will be counted as a gap."
+  }
+ ],
+ "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/pre-submission-final-thesis-submission": [
+  {
+   "style": "formal",
+   "subject": "Thesis submission date extension",
+   "text": "Respected sir/ma'am, I am unable to complete my thesis within the given timeline because of delays in my experimental work. Kindly guide me on the procedure to request an extension for the final thesis submission."
+  },
+  {
+   "style": "formal",
+   "subject": "Pre-submission seminar scheduling",
+   "text": "Respected sir/ma'am, I have completed my thesis writing and want to schedule my pre-submission presentation, but I have not received any date from the centre despite sending the request a month ago. Kindly fix the date."
+  },
+  {
+   "style": "informal",
+   "subject": "thesis format doubts",
+   "text": "is there a fixed format for the final thesis, margin, binding etc. cant find it, the old one on site is outdated"
+  },
+  {
+   "style": "informal",
+   "subject": "how many copies to submit",
+   "text": "how many hard copies of thesis are to be submitted and where, the office is giving different answers"
+  },
+  {
+   "style": "short",
+   "subject": "thesis submission",
+   "text": "final thesis submission process"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Thesis submit kaise kare",
+   "text": "sir final thesis submit karne ka process kya hai? kitni copies aur kaunse documents lagenge, kuch clear nahi hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Pre-submission ki date nahi mil rahi",
+   "text": "thesis likh liya hai par pre submission presentation ki date nahi mil rahi, ek mahine se bol rahe hai wait karo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Thesis submission last date",
+   "text": "My thesis submission last date is {date} and my pre-submission clearance has not come yet. Kindly expedite the process by tomorrow so that I can submit within the time."
+  }
+ ],
+ "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/research-contingency-grant": [
+  {
+   "style": "formal",
+   "subject": "Contingency grant not released",
+   "text": "Respected sir/ma'am, I applied for the research contingency grant for purchasing materials and conference expenses, but the amount has not been released yet. Kindly update me on the status of my application."
+  },
+  {
+   "style": "formal",
+   "subject": "Reimbursement of research expenses",
+   "text": "Respected sir/ma'am, I spent {amount} on chemicals and journal charges from my own pocket and submitted the bills for reimbursement under the research grant, but I have not received the money. Kindly process my claim."
+  },
+  {
+   "style": "informal",
+   "subject": "grant bills rejected",
+   "text": "they rejected my bills saying format wrong but never told what format they want, can someone tell"
+  },
+  {
+   "style": "informal",
+   "subject": "how much grant per year",
+   "text": "how much contingency can a phd scholar claim per year? seniors say different amounts"
+  },
+  {
+   "style": "short",
+   "subject": "research grant",
+   "text": "contingency grant claim pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Contingency grant ka paisa",
+   "text": "sir research contingency grant ke liye apply kiya tha par abhi tak paisa nahi mila. status bata do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bills ka reimbursement",
+   "text": "maine {amount} ke bills jama kiye the reimbursement ke liye, 2 mahine ho gaye paisa nahi aaya. please process karo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Grant needed for conference",
+   "text": "I need my contingency grant released before the conference registration closes on {date}. It is still pending. Please approve it by tomorrow so that I can pay the fee."
+  }
+ ],
+ "aai/ph-d-centre-for-research-degree-programmes/ph-d-centre-for-research-degree-programmes/supervisor-interaction-allocation": [
+  {
+   "style": "formal",
+   "subject": "Supervisor allocation delayed",
+   "text": "Respected sir/ma'am, I joined the Ph.D programme two months ago but a supervisor has not been allotted to me yet. Because of this I cannot start my literature review or register my topic. Kindly allot a supervisor at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Supervisor not responding",
+   "text": "Respected sir/ma'am, my supervisor has not responded to my mails or given me a meeting for the last two months, which is affecting my research progress. Kindly intervene and arrange a meeting or suggest an alternative."
+  },
+  {
+   "style": "informal",
+   "subject": "want to change guide",
+   "text": "my research area doesnt match my guide any more and he is not interested. how can i request change of supervisor"
+  },
+  {
+   "style": "informal",
+   "subject": "co-guide not assigned",
+   "text": "my topic needs a co-guide from another dept but no one is assigning it, what is the procedure"
+  },
+  {
+   "style": "short",
+   "subject": "supervisor change",
+   "text": "supervisor allocation pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Supervisor allot nahi hua",
+   "text": "sir PhD join kiye 2 mahine ho gaye par abhi tak koi supervisor allot nahi hua. kaam shuru nahi kar pa raha"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Guide reply nahi karte",
+   "text": "mere supervisor ne 2 mahine se na mail ka reply diya na meeting di. research ruka hua hai, kya karu"
+  },
+  {
+   "style": "urgent",
+   "subject": "Supervisor needed for topic submission",
+   "text": "The research topic submission is due on {date} and I still do not have a supervisor allotted. Please allot one by tomorrow so that I can submit my proposal."
+  }
+ ],
+ "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/annual-seminar": [
+  {
+   "style": "formal",
+   "subject": "Annual seminar date not announced",
+   "text": "Respected sir/ma'am, I have completed one year of my Ph.D programme but the schedule of the annual seminar has not been announced yet. Kindly share the date, the format and the panel details so that I can prepare."
+  },
+  {
+   "style": "formal",
+   "subject": "Annual seminar result not declared",
+   "text": "Respected sir/ma'am, I gave my annual seminar presentation last month, but the evaluation result and the panel's remarks have not been shared with me. Kindly share the outcome as I need it for my next term registration."
+  },
+  {
+   "style": "informal",
+   "subject": "seminar slot clash",
+   "text": "my seminar slot is same time as my teaching duty, can the slot be changed, who do i mail"
+  },
+  {
+   "style": "informal",
+   "subject": "panel member absent",
+   "text": "one of the experts didnt turn up for my seminar and they said they will mark it later, nothing since"
+  },
+  {
+   "style": "short",
+   "subject": "seminar date",
+   "text": "yearly seminar date pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Annual seminar kab hoga",
+   "text": "sir saal bhar ho gaya hai mera, presentation ki date abhi tak announce nahi hui hai. jaldi bata do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Seminar ka result nahi mila",
+   "text": "seminar diye ek mahina ho gaya par result aur panel ke remarks abhi tak nahi mile. aage ka kaam ruka hua hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Seminar result needed for registration",
+   "text": "My yearly presentation outcome is not yet declared and the term registration deadline is {date}. Kindly declare the result by tomorrow so that I am not blocked."
+  }
+ ],
+ "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Evaluation cell staff rude",
+   "text": "Respected sir/ma'am, the staff in the research degree evaluation cell spoke to me in a very rude manner when I asked about the status of my evaluation and said they have no time for scholars. I request that the matter be looked into."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff not giving information",
+   "text": "Respected sir/ma'am, whenever I call the evaluation cell the staff do not answer, and when I visit, they refuse to tell me anything about my file. I request that they be instructed to provide proper information to scholars."
+  },
+  {
+   "style": "informal",
+   "subject": "cell staff not picking calls",
+   "text": "evaluation cell staff never picks up the phone and when we go in person they say come later"
+  },
+  {
+   "style": "informal",
+   "subject": "staff said wrong things",
+   "text": "the clerk in the evaluation cell told me my file is lost and then found it after i argued. very careless and rude"
+  },
+  {
+   "style": "short",
+   "subject": "evaluation cell staff",
+   "text": "cell staff rude behaviour"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Evaluation cell ka staff rude hai",
+   "text": "sir evaluation cell mein file ka status puchha to staff ne bahut rudely jawab diya. thoda dekh lijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Staff phone nahi uthate",
+   "text": "evaluation cell mein kai baar call kiya, koi phone nahi uthata, jao to bolte hai baad mein aana. kaise kaam hoga"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff blocking my file before deadline",
+   "text": "The cell staff refuse to forward my file and my viva has to be held by {date}. Kindly take action by tomorrow and ensure that my file moves forward."
+  }
+ ],
+ "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/certificates": [
+  {
+   "style": "formal",
+   "subject": "Certificate from evaluation cell pending",
+   "text": "Respected sir/ma'am, I have requested a bonafide and course completion certificate from the research evaluation cell, but it has not been issued for the last three weeks. Kindly issue the certificate as I need it for my job application."
+  },
+  {
+   "style": "formal",
+   "subject": "Correction in certificate details",
+   "text": "Respected sir/ma'am, my Ph.D related certificate shows the wrong title of my research and a spelling error in my father's name. Kindly correct the details and issue a fresh copy."
+  },
+  {
+   "style": "informal",
+   "subject": "need provisional certificate",
+   "text": "need a provisional certificate after my viva, who issues it and how many days does it take"
+  },
+  {
+   "style": "informal",
+   "subject": "certificate says wrong department",
+   "text": "the certificate they gave has my old department name. need it changed, how"
+  },
+  {
+   "style": "short",
+   "subject": "phd certificate",
+   "text": "certificate not issued yet"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Certificate abhi tak nahi mila",
+   "text": "sir bonafide certificate ke liye 3 hafte pehle apply kiya tha, evaluation cell se abhi tak nahi mila. jaldi dedo"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Certificate mein galti",
+   "text": "mere certificate mein research ka title galat likha hai, kripya sahi karke naya certificate de do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Certificate needed for joining",
+   "text": "I have to submit my provisional certificate for my new job joining on {date} and it has not been issued yet. Please issue it by tomorrow."
+  }
+ ],
+ "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/etp": [
+  {
+   "style": "formal",
+   "subject": "ETP evaluation result not declared",
+   "text": "Respected sir/ma'am, I appeared in the end term practical for my Ph.D course work last month but the result has not been declared yet. Kindly update the marks so that I can proceed to the next stage."
+  },
+  {
+   "style": "formal",
+   "subject": "Request to reschedule ETP",
+   "text": "Respected sir/ma'am, I am unable to appear in my end term practical scheduled this week due to a medical emergency and I have attached the report. Kindly allow me to take the practical at a later date."
+  },
+  {
+   "style": "informal",
+   "subject": "etp marks wrongly entered",
+   "text": "my etp marks show 0 on portal but i did the practical. examiner said he gave marks, entry error maybe"
+  },
+  {
+   "style": "informal",
+   "subject": "etp venue not mentioned",
+   "text": "practical for our batch is tomorrow but lab and time are not mentioned anywhere on the datesheet"
+  },
+  {
+   "style": "short",
+   "subject": "ETP marks",
+   "text": "ETP marks not updated"
+  },
+  {
+   "style": "hinglish",
+   "subject": "ETP ka result nahi aaya",
+   "text": "sir end term practical diye 1 mahina ho gaya par result nahi aaya, marks bhi nahi dikh rahe. check karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "ETP reschedule karwana hai",
+   "text": "tabiyat kharab hone ki wajah se practical nahi de paunga, medical report laga di hai. kya baad mein date mil sakti hai?"
+  },
+  {
+   "style": "urgent",
+   "subject": "ETP date change needed urgently",
+   "text": "My end term practical is on {date} and I have a medical emergency in the family. Please reschedule it by tomorrow or allow me to appear in the next slot."
+  }
+ ],
+ "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/etr": [
+  {
+   "style": "formal",
+   "subject": "End term report result not shown",
+   "text": "Respected sir/ma'am, I submitted my end term research report to the evaluation cell more than a month ago but no result or remark has been shared. Kindly let me know the status of the evaluation and when I can expect the outcome."
+  },
+  {
+   "style": "formal",
+   "subject": "Resubmission of research report",
+   "text": "Respected sir/ma'am, my end term research report was returned with some corrections and I have made the changes as suggested by my guide. Kindly tell me the procedure and the last date to resubmit it for evaluation."
+  },
+  {
+   "style": "informal",
+   "subject": "etr marks not on portal",
+   "text": "end term report was evaluated last month i heard but marks arent on the portal yet. who updates it"
+  },
+  {
+   "style": "informal",
+   "subject": "report evaluator not assigned",
+   "text": "my research report is lying with the cell since weeks, they say evaluator isnt assigned yet"
+  },
+  {
+   "style": "short",
+   "subject": "ETR status",
+   "text": "ETR result not declared"
+  },
+  {
+   "style": "hinglish",
+   "subject": "ETR ka result",
+   "text": "sir end term report jama kiye hue 1 mahina ho gaya, evaluation ka koi update nahi hai. status bata do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Report dobara jama karni hai",
+   "text": "meri research report corrections ke saath wapas aayi hai, kya process hai resubmit karne ka? last date kya hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "ETR result needed for registration",
+   "text": "My end term report result is needed for next term registration and the portal closes on {date}. The evaluation is still pending. Please get it done by tomorrow."
+  }
+ ],
+ "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/phd-certifcate-issuance": [
+  {
+   "style": "formal",
+   "subject": "Degree certificate not issued after viva",
+   "text": "Respected sir/ma'am, my Ph.D viva voce was successfully completed three months ago but I have not yet received the degree certificate or the provisional certificate. Kindly inform me about the status and the expected date of issuance."
+  },
+  {
+   "style": "formal",
+   "subject": "Convocation Ph.D certificate details",
+   "text": "Respected sir/ma'am, I want to know the procedure for getting my Ph.D degree issued in the upcoming convocation and the fees, if any, to be paid. I could not find the information on the portal. Kindly guide me."
+  },
+  {
+   "style": "informal",
+   "subject": "provisional certificate pending",
+   "text": "phd awarded in the last meeting but still no provisional certificate, the office keeps saying under process"
+  },
+  {
+   "style": "informal",
+   "subject": "lost phd certificate copy",
+   "text": "lost my original phd degree copy, how to apply for duplicate, what documents are needed"
+  },
+  {
+   "style": "short",
+   "subject": "phd degree issuance",
+   "text": "phd degree not issued"
+  },
+  {
+   "style": "hinglish",
+   "subject": "PhD degree kab milegi",
+   "text": "sir viva ke 3 mahine ho gaye par PhD ka certificate abhi tak nahi mila. kab tak milega, koi date batao"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Convocation ke liye degree",
+   "text": "convocation mein PhD degree lene ka process kya hai, fees lagti hai kya? portal pe kuch clear nahi hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Degree certificate needed for job",
+   "text": "I need my Ph.D certificate for a faculty position and the joining date is {date}. It has not been issued yet. Kindly issue at least a provisional one by tomorrow."
+  }
+ ],
+ "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/pre-submission-evaluation-related": [
+  {
+   "style": "formal",
+   "subject": "Pre-submission evaluation panel not formed",
+   "text": "Respected sir/ma'am, I have applied for my pre-submission evaluation but the panel of examiners has not been constituted yet and I have no date. Kindly expedite so that I can submit my thesis within the timeline."
+  },
+  {
+   "style": "formal",
+   "subject": "Remarks from pre-submission not received",
+   "text": "Respected sir/ma'am, my pre-submission presentation was held two weeks ago, but I have not received the written remarks from the panel. Kindly share them as I cannot start the corrections without them."
+  },
+  {
+   "style": "informal",
+   "subject": "pre submission slides format",
+   "text": "is there a particular ppt format for the pre submission evaluation? cant find any guidelines"
+  },
+  {
+   "style": "informal",
+   "subject": "examiner not available",
+   "text": "my external examiner is traveling and pre-submission is stuck, can we change examiner or do online"
+  },
+  {
+   "style": "short",
+   "subject": "pre-submission panel",
+   "text": "pre-submission date not fixed"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Pre-submission ka panel",
+   "text": "sir pre submission evaluation ke liye panel abhi tak nahi bana, date bhi nahi mili. thesis submit karna hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Panel ke remarks nahi mile",
+   "text": "pre submission presentation hue 2 hafte ho gaye par panel ke remarks nahi mile. corrections kaise shuru karu"
+  },
+  {
+   "style": "urgent",
+   "subject": "Pre-submission needed this week",
+   "text": "My pre-submission evaluation has to be done before {date} for thesis submission and no panel has been formed. Kindly arrange it urgently by tomorrow."
+  }
+ ],
+ "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/sas": [
+  {
+   "style": "formal",
+   "subject": "SAS date and schedule",
+   "text": "Respected sir/ma'am, I have completed the prerequisites for my SAS presentation but the schedule has not been announced to us. Kindly share the date, venue and the format of the presentation so that I can prepare properly."
+  },
+  {
+   "style": "formal",
+   "subject": "SAS result not communicated",
+   "text": "Respected sir/ma'am, I presented my work in the synopsis seminar last week, but the result has not been communicated yet. Kindly share the evaluation outcome and any suggestions given by the panel as I need them for the next stage."
+  },
+  {
+   "style": "informal",
+   "subject": "sas form submission",
+   "text": "where to submit the form for the seminar and does it need guide signature? the cell says one thing and dept says another"
+  },
+  {
+   "style": "informal",
+   "subject": "sas presentation clash",
+   "text": "my presentation slot is clashing with my conference travel, can i get another date?"
+  },
+  {
+   "style": "short",
+   "subject": "SAS schedule",
+   "text": "SAS schedule not announced"
+  },
+  {
+   "style": "hinglish",
+   "subject": "SAS ki date kab aayegi",
+   "text": "sir synopsis presentation ki date abhi tak nahi aayi, humein tayyari karni hai. schedule share kar do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "SAS ka result nahi bataya",
+   "text": "seminar presentation diye hue ek hafta ho gaya par result abhi tak nahi bataya. kab tak aayega"
+  },
+  {
+   "style": "urgent",
+   "subject": "SAS reschedule for conference",
+   "text": "My seminar is scheduled for {date} but I have to travel for a conference approved by my guide. Please reschedule it to a later date by tomorrow."
+  }
+ ],
+ "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/thesis-evaluation-related": [
+  {
+   "style": "formal",
+   "subject": "Thesis evaluation taking too long",
+   "text": "Respected sir/ma'am, I submitted my Ph.D thesis for evaluation four months ago but the reports from the external examiners have not been received yet. Kindly follow up with the examiners and update me on the status."
+  },
+  {
+   "style": "formal",
+   "subject": "Examiner comments need clarification",
+   "text": "Respected sir/ma'am, the examiner reports on my thesis have been received but some of the comments are unclear. Kindly tell me the procedure for responding to the comments and scheduling the next step of the evaluation."
+  },
+  {
+   "style": "informal",
+   "subject": "thesis stuck with examiner",
+   "text": "my thesis is with an external examiner since 4 months and cell says they cant do anything. what can i do"
+  },
+  {
+   "style": "informal",
+   "subject": "report copy needed",
+   "text": "can i get a copy of the examiners report for my thesis so i can prepare for viva, they said not allowed?"
+  },
+  {
+   "style": "short",
+   "subject": "thesis evaluation delay",
+   "text": "thesis evaluation still pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Thesis evaluation mein deri",
+   "text": "sir thesis evaluation ke liye bheje 4 mahine ho gaye par examiner ki report nahi aayi. please follow up karo"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Examiner ke comments samajh nahi aaye",
+   "text": "examiner ne jo comments diye hai unka jawab kaise dena hai, kya format hai? viva ki date bhi chahiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Thesis report pending, job joining",
+   "text": "The thesis evaluation report is pending and I have a job joining on {date} for which I need my viva done. Please expedite with the examiners by tomorrow."
+  }
+ ],
+ "aai/ph-d-research-degree-evaluation-cell/ph-d-research-degree-evaluation-cell/title-objective-modification-seminar-evaluation": [
+  {
+   "style": "formal",
+   "subject": "Change in research title request",
+   "text": "Respected sir/ma'am, my research has taken a different direction and I want to modify the title and the objectives of my work with my guide's approval. Kindly tell me the procedure and when the evaluation seminar for it will be held."
+  },
+  {
+   "style": "formal",
+   "subject": "Modification seminar result pending",
+   "text": "Respected sir/ma'am, I presented my modified title and objectives in the seminar two weeks ago, but the committee's decision has not been communicated yet. Kindly share the outcome so that I can continue my work."
+  },
+  {
+   "style": "informal",
+   "subject": "title change form",
+   "text": "where do i get the form for changing my thesis title and who has to sign it"
+  },
+  {
+   "style": "informal",
+   "subject": "modification not approved",
+   "text": "my new objectives were presented but still not approved in system, guide says all ok. what is the hold up"
+  },
+  {
+   "style": "short",
+   "subject": "title change seminar",
+   "text": "title modification approval pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Title change karna hai",
+   "text": "sir mere research ka title aur objectives badalne hai, guide ne haan kar diya hai. seminar kab hoga aur process kya hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Approval abhi tak nahi aaya",
+   "text": "modification seminar ho gaya par committee ka decision nahi aaya, system mein purana title hi dikha raha hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Approval needed before thesis submission",
+   "text": "My modified research title must be approved before I can submit my thesis on {date}, but the evaluation is pending. Kindly clear it by tomorrow."
+  }
+ ],
+ "aai/placements-career-services/career-services-policy-registration/career-services-policy-registration": [
+  {
+   "style": "formal",
+   "subject": "Registration for placement services",
+   "text": "Respected sir/ma'am, I want to register for the career services of the university and agree to the placement policy, but I am not able to find the registration option on my portal. Kindly guide me on how to complete this process."
+  },
+  {
+   "style": "formal",
+   "subject": "Policy form not accepted",
+   "text": "Respected sir/ma'am, I filled and submitted the career services policy form but the status is showing as rejected without any reason. Kindly tell me the issue so that I can correct it and complete the registration for upcoming drives."
+  },
+  {
+   "style": "informal",
+   "subject": "not registered for placements",
+   "text": "classmates all got registered for career services but my name isnt on the list, did i miss something"
+  },
+  {
+   "style": "informal",
+   "subject": "policy document unclear",
+   "text": "the placement policy has many conditions and i dont understand the one on offers, who can explain it"
+  },
+  {
+   "style": "short",
+   "subject": "placement registration",
+   "text": "placement registration not showing"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Placement registration kaise kare",
+   "text": "sir career services policy mein registration kaise karna hai? portal pe option nahi dikh raha, drives shuru ho rahe hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Form reject ho gaya",
+   "text": "policy registration ka form reject dikha raha hai par reason nahi likha. kya galti hui, batao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Registration last date for drives",
+   "text": "The last date for placement registration is {date} and the portal is not accepting my policy form. Kindly fix this by tomorrow so that I can sit for the upcoming drives."
+  }
+ ],
+ "aai/placements-career-services/ojt-internship-request/student-s-school": [
+  {
+   "style": "formal",
+   "subject": "Request for OJT letter",
+   "text": "Respected sir/ma'am, I have got an on-the-job training opportunity in a company and need the university's official request letter to be issued. Kindly let me know the process and issue the letter before my joining."
+  },
+  {
+   "style": "formal",
+   "subject": "OJT approval pending",
+   "text": "Respected sir/ma'am, I submitted my internship request along with the offer letter two weeks ago, but the approval has not been given. Kindly review my request as the company is waiting for the confirmation from the university."
+  },
+  {
+   "style": "informal",
+   "subject": "company needs noc",
+   "text": "the company asked for noc from the college for internship, how do i apply and how long will it take"
+  },
+  {
+   "style": "informal",
+   "subject": "request status stuck",
+   "text": "my ojt request shows 'in process' since 10 days, dont know who has it"
+  },
+  {
+   "style": "short",
+   "subject": "OJT request",
+   "text": "internship request not approved"
+  },
+  {
+   "style": "hinglish",
+   "subject": "OJT ke liye letter chahiye",
+   "text": "sir mujhe company mein OJT mil gayi hai, college se request letter chahiye. kaise apply karu"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Request approve nahi hui",
+   "text": "internship request 2 hafte pehle submit ki thi, abhi tak approval nahi mila aur company confirmation maang rahi hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "OJT letter needed before joining",
+   "text": "My internship starts on {date} and the company needs the university's OJT letter before that. It has not been issued yet. Please process it by tomorrow."
+  }
+ ],
+ "aai/placements-career-services/drive-registration-results-offer-letter-joining-status/student-s-school": [
+  {
+   "style": "formal",
+   "subject": "Unable to register for placement drive",
+   "text": "Respected sir/ma'am, I am eligible for the upcoming placement drive of a company but the registration option does not appear on my dashboard. Kindly check my eligibility and allow me to register before the drive."
+  },
+  {
+   "style": "formal",
+   "subject": "Offer letter not uploaded",
+   "text": "Respected sir/ma'am, I was selected in a company's placement drive and received the offer, but my offer letter has not been updated in my placement record. Kindly update it as I need it for my joining formalities."
+  },
+  {
+   "style": "informal",
+   "subject": "result not declared",
+   "text": "drive was last week and i cleared all the rounds but my name isnt in the results list yet"
+  },
+  {
+   "style": "informal",
+   "subject": "joining status wrong",
+   "text": "my joining status is showing not joined but i have already joined the company"
+  },
+  {
+   "style": "short",
+   "subject": "drive result",
+   "text": "drive result not updated"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Drive mein register nahi ho raha",
+   "text": "sir company ki drive ke liye register karna hai par option hi nahi dikh raha. eligible hu phir bhi"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Offer letter update nahi hua",
+   "text": "selection ho gaya par offer letter abhi tak system mein update nahi hua, joining ke liye chahiye hoga"
+  },
+  {
+   "style": "urgent",
+   "subject": "Drive registration closes today",
+   "text": "The placement drive is on {date} and registration closes tonight but my profile does not show the register button. Please enable it today so that I can participate."
+  }
+ ],
+ "aai/placements-career-services/placement-drive-duty-leaves/placement-drive-duty-leaves": [
+  {
+   "style": "formal",
+   "subject": "Duty leave for placement drive",
+   "text": "Respected sir/ma'am, I attended a placement drive of a company on {date} during class hours but the duty leave has not been added to my attendance. Kindly update it as I am facing attendance shortage in my courses."
+  },
+  {
+   "style": "formal",
+   "subject": "DL for multiple rounds",
+   "text": "Respected sir/ma'am, I had to attend three rounds of the placement process on different days, and my teachers have marked me absent. Kindly provide the duty leave for all of them with the relevant details."
+  },
+  {
+   "style": "informal",
+   "subject": "drive dl not forwarded",
+   "text": "went to the drive but faculty says placement cell hasnt sent dl list, attendance is dropping"
+  },
+  {
+   "style": "informal",
+   "subject": "dl for travel to interview",
+   "text": "had to travel 2 days to another city for final interview, can i get dl for travel days too"
+  },
+  {
+   "style": "short",
+   "subject": "placement drive DL",
+   "text": "drive duty leave pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Drive ka duty leave",
+   "text": "sir placement drive attend ki thi par DL attendance mein nahi lagi, teachers absent mark kar rahe hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Interview ke liye DL",
+   "text": "interview ke 3 rounds the alag alag din, teachers sab ke liye absent daal rahe hai. placement cell se DL dilwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "DL needed before attendance cutoff",
+   "text": "Placement drive duty leave is not marked and the attendance cutoff for the exam is {date}. Kindly get it updated by tomorrow, else I will not be allowed to sit for the exam."
+  }
+ ],
+ "aai/placements-career-services/behavior-of-staff/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Placement staff behaved rudely",
+   "text": "Respected sir/ma'am, I visited the placement office to enquire about my registration and the staff member there spoke to me very rudely and refused to answer my questions. I request that it be looked into and the staff be advised accordingly."
+  },
+  {
+   "style": "formal",
+   "subject": "Unequal treatment by placement team",
+   "text": "Respected sir/ma'am, I feel the placement staff gives preference to some students for drive opportunities and does not respond to the rest of us. I request that the matter be reviewed and all students be treated equally."
+  },
+  {
+   "style": "informal",
+   "subject": "placement officer laughed at me",
+   "text": "the placement officer laughed when i said my cgpa and said i have no chance. this is so demotivating"
+  },
+  {
+   "style": "informal",
+   "subject": "no response to mails",
+   "text": "emailed the placement cell 6 times, no reply, and when we visit they say go and mail"
+  },
+  {
+   "style": "short",
+   "subject": "placement staff behaviour",
+   "text": "placement staff misbehaved"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Placement staff ka behaviour",
+   "text": "sir placement office mein jab gaya to staff ne bahut rudely baat ki aur koi jawab nahi diya. please dekhiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Kuch students ko favour",
+   "text": "placement wale kuch hi students ko drives ki info dete hai, baaki ko ignore karte hai. sabko barabar mauka milna chahiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff refused to update my profile",
+   "text": "Placement staff refused to update my profile and the drive closes on {date}. Kindly take action by tomorrow so that I do not miss the opportunity."
+  }
+ ],
+ "aai/placements-career-services/exit-from-placement-services/student-s-school": [
+  {
+   "style": "formal",
+   "subject": "Request to opt out of placements",
+   "text": "Respected sir/ma'am, I have decided to pursue higher studies and wish to opt out of the university placement services. Kindly tell me the procedure to withdraw my registration and whether any fee or penalty applies."
+  },
+  {
+   "style": "formal",
+   "subject": "Exit approval pending",
+   "text": "Respected sir/ma'am, I submitted my application to exit the placement services a month ago but I am still receiving drive notifications and the status has not changed. Kindly process my request and confirm in writing."
+  },
+  {
+   "style": "informal",
+   "subject": "want to leave placement process",
+   "text": "i got a startup offer and dont want to sit for drives anymore, how do i exit and is there any penalty"
+  },
+  {
+   "style": "informal",
+   "subject": "still getting drive mails",
+   "text": "i already opted out of placements but still getting drive mails and being shown as eligible"
+  },
+  {
+   "style": "short",
+   "subject": "exit placements",
+   "text": "opt out of placement"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Placement se exit lena hai",
+   "text": "sir mujhe aage padhna hai isliye placement services se exit lena hai. process kya hai aur koi penalty lagegi kya"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Exit approve nahi hua",
+   "text": "exit ki application diye ek mahina ho gaya par ab bhi drive ke mails aa rahe hai. please request process kar do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Exit needed before drive",
+   "text": "I want to exit from placement services before the next drive on {date} as I am joining my family business. Please process the request by tomorrow."
+  }
+ ],
+ "aai/placements-career-services/summer-training-internship-4-6-weeks/student-s-school": [
+  {
+   "style": "formal",
+   "subject": "Summer internship permission",
+   "text": "Respected sir/ma'am, I have found a six-week summer internship at a company and need the university's permission and the training letter. Kindly tell me the process and the documents required for approval."
+  },
+  {
+   "style": "formal",
+   "subject": "Summer training report submission",
+   "text": "Respected sir/ma'am, I completed my summer training and I am not sure how and where to submit the report and the certificate. Kindly share the format and the last date for submission along with the evaluation process."
+  },
+  {
+   "style": "informal",
+   "subject": "summer training credit",
+   "text": "will the 6 week summer internship give credits? and need approval before or after joining?"
+  },
+  {
+   "style": "informal",
+   "subject": "company changed after approval",
+   "text": "the company where i got summer training approval has cancelled, got another one, how to change in system"
+  },
+  {
+   "style": "short",
+   "subject": "summer training letter",
+   "text": "summer internship approval needed"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Summer training ki permission",
+   "text": "sir 6 hafte ki summer internship mil gayi hai, uske liye college se permission aur letter chahiye. process batao"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Summer training report kaise jama kare",
+   "text": "summer training pura ho gaya, report aur certificate kahan aur kaise jama karna hai? format bhi nahi mila"
+  },
+  {
+   "style": "urgent",
+   "subject": "Summer training letter before joining",
+   "text": "My summer training starts on {date} and the company needs the university letter before that. It has not been issued yet. Please issue it by tomorrow."
+  }
+ ],
+ "aai/placements-career-services/proration-rescheduling-of-exams/proration-of-mte": [
+  {
+   "style": "formal",
+   "subject": "Mid term exam proration request",
+   "text": "Respected sir/ma'am, my mid term exam of {course} clashes with the placement drive of a company on {date}. I request that my exam be prorated or rescheduled, and I am attaching the drive schedule as proof."
+  },
+  {
+   "style": "formal",
+   "subject": "Proration of MTE not reflected",
+   "text": "Respected sir/ma'am, I attended a placement process during my mid term exam and was granted proration for it, but my marks of that paper show as absent in the result. Kindly update my record with the approved proration."
+  },
+  {
+   "style": "informal",
+   "subject": "mte clash with interview",
+   "text": "my mid term exam is on the same day as the final interview round, can i get proration or retest"
+  },
+  {
+   "style": "informal",
+   "subject": "mte proration marks zero",
+   "text": "they allowed proration for mte but result still shows 0 and absent. who corrects this"
+  },
+  {
+   "style": "short",
+   "subject": "MTE proration",
+   "text": "MTE proration needed"
+  },
+  {
+   "style": "hinglish",
+   "subject": "MTE aur drive ek hi din",
+   "text": "sir mera MTE aur company ki drive ek hi din hai. proration ya reschedule ho sakta hai kya? schedule laga raha hu"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Proration ke baad bhi absent",
+   "text": "MTE ke liye proration approve hua tha par result mein absent dikha raha hai. please update kar do"
+  },
+  {
+   "style": "urgent",
+   "subject": "MTE clash, need proration",
+   "text": "My mid term exam is on {date} and the same day I have the final round of a placement drive. Kindly approve proration by tomorrow so that I do not lose the offer."
+  }
+ ],
+ "aai/placements-career-services/proration-rescheduling-of-exams/rescheduling-of-ete-etp": [
+  {
+   "style": "formal",
+   "subject": "Reschedule end term exam for placement",
+   "text": "Respected sir/ma'am, my end term exam of {course} is on the same day as the interview of a company that has visited the campus. I request you to reschedule my exam to another day, and I am enclosing the proof of the interview."
+  },
+  {
+   "style": "formal",
+   "subject": "Practical exam rescheduling request",
+   "text": "Respected sir/ma'am, I was selected for the final round of a placement process, which clashes with my end term practical on {date}. Kindly allow me to appear in the practical on another day."
+  },
+  {
+   "style": "informal",
+   "subject": "ete and drive on same day",
+   "text": "ete paper and company test are on the same date. can the ete be shifted? who approves"
+  },
+  {
+   "style": "informal",
+   "subject": "rescheduled date not told",
+   "text": "my ete got approved for rescheduling but no one has told me the new date, exam cell says ask placement"
+  },
+  {
+   "style": "short",
+   "subject": "ETE reschedule",
+   "text": "reschedule my ETE exam"
+  },
+  {
+   "style": "hinglish",
+   "subject": "ETE reschedule karwana hai",
+   "text": "sir end term exam ke din hi company ka interview hai. exam ko doosre din shift kar do please, proof laga raha hu"
+  },
+  {
+   "style": "hinglish",
+   "subject": "ETP ki date change",
+   "text": "ETP aur placement ka final round ek hi din pad raha hai. kya practical baad mein de sakta hu?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Exam clashes with placement test",
+   "text": "My ETE is on {date} and it clashes with an online assessment for a company which is tomorrow. Please reschedule my exam at the earliest so that I can attend both."
+  }
+ ],
+ "aai/placements-career-services/change-of-career-pathway/student-s-school": [
+  {
+   "style": "formal",
+   "subject": "Request to change career pathway",
+   "text": "Respected sir/ma'am, I had opted for the placement pathway earlier but I now wish to switch to higher studies and entrepreneurship. Kindly tell me the process for changing my career pathway and any conditions that apply."
+  },
+  {
+   "style": "formal",
+   "subject": "Career pathway change not updated",
+   "text": "Respected sir/ma'am, my request to change my career pathway was approved but the portal still shows my old choice and I am being included in the placement lists. Kindly update the record at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "want to switch to higher studies",
+   "text": "i chose placement in first year but now want to do ms abroad. can i change my pathway and by when"
+  },
+  {
+   "style": "informal",
+   "subject": "pathway locked",
+   "text": "the option to edit my career pathway is disabled, is there a time window or do i need approval"
+  },
+  {
+   "style": "short",
+   "subject": "change career pathway",
+   "text": "career pathway change request"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Career pathway badalna hai",
+   "text": "sir pehle placement liya tha par ab higher studies karna hai. pathway change karne ka process kya hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Pathway update nahi hua",
+   "text": "career pathway change approve ho gaya tha par portal pe purana hi dikha raha hai, placement list mein naam aa raha hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Pathway change before cutoff",
+   "text": "The last date for changing the career pathway is {date} and the option is locked on my portal. Please unlock it by tomorrow so I can submit my change."
+  }
+ ],
+ "aai/placements-career-services/offer-rejection-request/student-s-school": [
+  {
+   "style": "formal",
+   "subject": "Request to reject placement offer",
+   "text": "Respected sir/ma'am, I have received two placement offers and wish to reject one of them due to the work location and the package. Kindly let me know the procedure for offer rejection and the consequences, if any, as per the policy."
+  },
+  {
+   "style": "formal",
+   "subject": "Offer rejection not processed",
+   "text": "Respected sir/ma'am, I applied for rejection of my offer three weeks ago but the request is still pending and I am being shown as placed in the next drive's eligibility. Kindly process the rejection so that I can sit for other drives."
+  },
+  {
+   "style": "informal",
+   "subject": "can i reject offer",
+   "text": "got an offer with low pay and better one might come. can i reject it and still sit for other companies"
+  },
+  {
+   "style": "informal",
+   "subject": "rejection form pending",
+   "text": "gave offer rejection form long back but placement cell hasnt approved, stuck from other drives"
+  },
+  {
+   "style": "short",
+   "subject": "offer rejection",
+   "text": "reject placement offer process"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Offer reject karna hai",
+   "text": "sir mujhe offer reject karna hai kyunki location door hai. process kya hai aur policy mein koi problem to nahi hogi"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Rejection process nahi hua",
+   "text": "offer rejection ka form 3 hafte pehle diya tha par approve nahi hua, isliye doosri drives mein baith nahi pa raha"
+  },
+  {
+   "style": "urgent",
+   "subject": "Rejection needed before next drive",
+   "text": "I want to reject my current offer before the next drive on {date}, but my request is still pending. Please approve it by tomorrow, otherwise I will be blocked from appearing."
+  }
+ ],
+ "aai/placements-career-services/live-projects/student-s-school": [
+  {
+   "style": "formal",
+   "subject": "Live project allocation",
+   "text": "Respected sir/ma'am, I wish to work on a live project with an industry partner as part of my programme, but I do not know how projects are allotted or whom to contact. Kindly guide me on the process and eligibility."
+  },
+  {
+   "style": "formal",
+   "subject": "Live project hours not counted",
+   "text": "Respected sir/ma'am, I completed the live project assigned to me and submitted the report, but the credit and hours are not reflected in my record. Kindly verify with the project coordinator and update it."
+  },
+  {
+   "style": "informal",
+   "subject": "live project team mismatch",
+   "text": "our live project team has only 2 active members and the rest left, how to ask for replacements"
+  },
+  {
+   "style": "informal",
+   "subject": "company mentor not responding",
+   "text": "the company person for our live project isnt replying and deadline is coming, who can we ask for help"
+  },
+  {
+   "style": "short",
+   "subject": "live project",
+   "text": "live project allotment pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Live project kaise milega",
+   "text": "sir live project karna hai industry ke saath, kaise apply karte hai aur kaun allot karta hai, kuch pata nahi"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Live project ke credits nahi aaye",
+   "text": "live project complete karke report de di hai par credits UMS mein nahi aaye. coordinator se bolo update kar de"
+  },
+  {
+   "style": "urgent",
+   "subject": "Live project report deadline",
+   "text": "The live project report is due on {date} but our project has not been allotted properly and the mentor is not responding. Please help us by tomorrow to avoid losing marks."
+  }
+ ],
+ "aai/placements-career-services/ojt-internship-cancellation/student-s-school": [
+  {
+   "style": "formal",
+   "subject": "Request to cancel OJT",
+   "text": "Respected sir/ma'am, I want to cancel my approved on-the-job training because the company has asked me to relocate to another city, which I cannot do. Kindly tell me the cancellation procedure and whether any penalty applies."
+  },
+  {
+   "style": "formal",
+   "subject": "Internship cancelled by company",
+   "text": "Respected sir/ma'am, the company has cancelled my internship before the start and sent a letter. Kindly cancel my OJT record in the system so that I can apply for another opportunity without any issue."
+  },
+  {
+   "style": "informal",
+   "subject": "want to drop internship",
+   "text": "my internship is very different from what was promised, can i cancel it and what will happen to the approval"
+  },
+  {
+   "style": "informal",
+   "subject": "cancel done but fee deducted",
+   "text": "cancelled my ojt last week and system still shows it active and some charge is pending against it"
+  },
+  {
+   "style": "short",
+   "subject": "OJT cancellation",
+   "text": "cancel my approved internship"
+  },
+  {
+   "style": "hinglish",
+   "subject": "OJT cancel karni hai",
+   "text": "sir company ne dusre sheher bhejne ko bola hai, meri OJT cancel karni hai. kya process hai aur penalty to nahi"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cancellation system mein nahi dikh raha",
+   "text": "company ne internship cancel kar di hai, letter bhi hai. system mein ab bhi active dikha raha hai, hata do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Cancel OJT before it starts",
+   "text": "My OJT is due to start on {date} but the company cancelled it. Kindly process the cancellation by tomorrow so I can apply to another company in time."
+  }
+ ],
+ "aai/placements-career-services/reinstatement-fee-fine/student-s-school": [
+  {
+   "style": "formal",
+   "subject": "Fee to rejoin placement services",
+   "text": "Respected sir/ma'am, I had earlier opted out of placement services and now wish to rejoin them. I was told that a reinstatement fee applies. Kindly tell me the exact amount and the payment procedure so that I can register for drives again."
+  },
+  {
+   "style": "formal",
+   "subject": "Request to waive placement fine",
+   "text": "Respected sir/ma'am, a fine of {amount} was imposed on me for not attending a drive in which I was registered, but I was ill and had a medical certificate. Kindly review my case and waive the fine."
+  },
+  {
+   "style": "informal",
+   "subject": "fine for drive absence",
+   "text": "they charged me a fine for missing a drive but i was in an exam that day, no one asked me anything"
+  },
+  {
+   "style": "informal",
+   "subject": "paid reinstatement but still blocked",
+   "text": "paid the fee to get back into placement list but status still shows debarred, receipt is with me"
+  },
+  {
+   "style": "short",
+   "subject": "placement fine waiver",
+   "text": "placement fine waiver request"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Reinstatement fee kitni hai",
+   "text": "sir dobara placement mein aana hai, reinstatement fee kitni lagegi aur kahan bharni hai? koi clear info nahi"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Placement fine mujhe galat laga",
+   "text": "drive miss karne par {amount} ka fine laga diya, maine medical certificate bhi diya tha. kripya maaf karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Reinstatement needed before drive",
+   "text": "I paid the reinstatement fee but I am still blocked from the placement list, and the drive is on {date}. Please reinstate my profile by tomorrow so that I can participate."
+  }
+ ],
+ "aai/records-and-certificates/records-and-certificates/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Misbehaviour by records section staff",
+   "text": "Respected sir/ma'am, the staff at the records and certificates counter shouted at me when I asked about my pending document, and said that I was disturbing them. I request that the matter be looked into and the staff be advised to behave properly."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff refusing to guide",
+   "text": "Respected sir/ma'am, I visited the records section four times for my transcript, and each time the staff gave me a different answer and sent me back without any help. I request that the staff be instructed to guide students clearly and politely."
+  },
+  {
+   "style": "informal",
+   "subject": "counter staff very rude",
+   "text": "person at the certificate counter threw my file back at me and said fill it again properly, so rude"
+  },
+  {
+   "style": "informal",
+   "subject": "not sharing status",
+   "text": "staff never tell us the status of our documents, say go check on portal, and portal shows nothing"
+  },
+  {
+   "style": "short",
+   "subject": "records staff rude",
+   "text": "records office staff misbehaved"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Records office ka staff badtameez",
+   "text": "sir records section ke counter pe staff ne chilla ke baat ki, bas document ka status puchha tha. dekhiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Chakkar laga rahe hai",
+   "text": "transcript ke liye 4 baar gaya, har baar alag jawab dete hai aur koi help nahi karta. staff ko samjhao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff not accepting my application",
+   "text": "The records staff refused to accept my application and I need my document by {date} for a visa appointment. Please intervene by tomorrow so that my application gets accepted."
+  }
+ ],
+ "aai/records-and-certificates/records-and-certificates/certificates-s-degree-academic-transcript": [
+  {
+   "style": "formal",
+   "subject": "Academic transcript not issued",
+   "text": "Respected sir/ma'am, I applied for my official academic transcript three weeks ago but it has not been issued, and the status on the portal has not changed. I need it for my higher studies application. Kindly issue it at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Degree certificate collection",
+   "text": "Respected sir/ma'am, I completed my programme last year and my degree certificate is yet to be dispatched or made available for collection. Kindly let me know the current status and the procedure to receive it."
+  },
+  {
+   "style": "informal",
+   "subject": "marksheet has wrong cgpa",
+   "text": "my final marksheet shows wrong cgpa, one subject missing in calculation. how to correct and issue again"
+  },
+  {
+   "style": "informal",
+   "subject": "need duplicate marksheet",
+   "text": "lost my semester 3 marksheet, how to get a duplicate and how many days it takes"
+  },
+  {
+   "style": "short",
+   "subject": "transcript request",
+   "text": "transcript not received"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Transcript abhi tak nahi mila",
+   "text": "sir transcript ke liye 3 hafte pehle apply kiya tha, abhi tak nahi mila. higher studies ke liye chahiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Degree kab milegi",
+   "text": "mera course pichle saal complete ho gaya, degree abhi tak nahi aayi. kahan se aur kaise milegi batao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Transcript needed for university deadline",
+   "text": "I need my official transcript for a university admission whose deadline is {date}. It has not been issued yet. Kindly issue it by tomorrow."
+  }
+ ],
+ "aai/records-and-certificates/records-and-certificates/change-in-name-address-contact-no": [
+  {
+   "style": "formal",
+   "subject": "Correction in name spelling",
+   "text": "Respected sir/ma'am, my name is spelt incorrectly in the university records and it is different from my Aadhaar and class 12 certificates. Kindly guide me on the procedure and the documents required to correct it."
+  },
+  {
+   "style": "formal",
+   "subject": "Update of address and contact number",
+   "text": "Respected sir/ma'am, my family has shifted to a new city and I have changed my mobile number. Kindly update my permanent address and contact details in the university records so that I receive all notices and OTPs."
+  },
+  {
+   "style": "informal",
+   "subject": "mobile number not updating",
+   "text": "tried changing my phone number in ums but it says contact the records office. how do i do it"
+  },
+  {
+   "style": "informal",
+   "subject": "parent name wrong",
+   "text": "my fathers name has a spelling error in all my documents, wanna fix before degree is printed"
+  },
+  {
+   "style": "short",
+   "subject": "change mobile number",
+   "text": "update my contact number"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Naam mein spelling galat",
+   "text": "sir mere naam ki spelling records mein galat hai, Aadhaar se match nahi karti. sahi karwane ke liye kya karna hoga"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Mobile number badalna hai",
+   "text": "mera purana number band ho gaya hai aur OTP usi pe aata hai. naya number records mein update kar do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Name correction before degree printing",
+   "text": "The degree printing list closes on {date} and my name is still wrong in the records. Please correct it by tomorrow so that my degree is not issued with a mistake."
+  }
+ ],
+ "aai/records-and-certificates/records-and-certificates/e-sanad": [
+  {
+   "style": "formal",
+   "subject": "E-Sanad degree verification not completed",
+   "text": "Respected sir/ma'am, I applied for the digital verification of my degree through e-Sanad for my employer, but the request has been pending for two weeks. Kindly look into it and complete the verification at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Wrong details in e-Sanad request",
+   "text": "Respected sir/ma'am, I entered wrong details in my digital degree verification application and I am not able to edit it now. Kindly cancel or correct the request so that I can resubmit it with the right information."
+  },
+  {
+   "style": "informal",
+   "subject": "employer cant verify degree online",
+   "text": "my company says degree verification through esanad failed, no record of my certificate, what do i do"
+  },
+  {
+   "style": "informal",
+   "subject": "payment done but request pending",
+   "text": "paid the fee for e sanad request, status still pending after 10 days, no mail or message"
+  },
+  {
+   "style": "short",
+   "subject": "degree verification",
+   "text": "degree verification not done"
+  },
+  {
+   "style": "hinglish",
+   "subject": "E-Sanad ka kaam atka hai",
+   "text": "sir degree verification ke liye e-sanad ki request daali thi, 2 hafte ho gaye abhi pending hai. check karo please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Employer ko verification nahi mila",
+   "text": "company bol rahi hai ki online portal pe meri degree ka record nahi mil raha. university se update karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Verification needed for joining",
+   "text": "My employer needs the degree verification before my joining on {date} and the online request is still pending. Kindly complete it by tomorrow."
+  }
+ ],
+ "aai/records-and-certificates/records-and-certificates/letter-of-recommendation-lor": [
+  {
+   "style": "formal",
+   "subject": "Request for letter of recommendation",
+   "text": "Respected sir/ma'am, I am applying for admission to a master's programme abroad and need a letter of recommendation from the university. Kindly tell me the procedure to request one and how many days it takes to get it issued."
+  },
+  {
+   "style": "formal",
+   "subject": "LOR not received from faculty",
+   "text": "Respected sir/ma'am, I submitted my LOR request through the records section three weeks ago, but I have not received the letter and my professor says he has already signed it. Kindly check where the letter is and issue it."
+  },
+  {
+   "style": "informal",
+   "subject": "lor format required",
+   "text": "universities want lor on letterhead with seal, does the university provide this? how do i apply"
+  },
+  {
+   "style": "informal",
+   "subject": "lor sent to wrong address",
+   "text": "my lor was sent to a wrong email id of the university abroad, can it be resent to the correct one"
+  },
+  {
+   "style": "short",
+   "subject": "LOR request",
+   "text": "LOR not yet issued"
+  },
+  {
+   "style": "hinglish",
+   "subject": "LOR chahiye",
+   "text": "sir MS ke liye LOR chahiye university se, kaise apply karna hai aur kitne din lagenge? kuch pata nahi chal raha"
+  },
+  {
+   "style": "hinglish",
+   "subject": "LOR abhi tak nahi mila",
+   "text": "LOR ki request 3 hafte pehle di thi, professor ne sign bhi kar diya hai par mujhe abhi tak nahi mila"
+  },
+  {
+   "style": "urgent",
+   "subject": "LOR needed for application deadline",
+   "text": "My application deadline for a foreign university is {date} and the LOR has not been issued yet. Kindly issue it by tomorrow so that I can upload it in time."
+  }
+ ],
+ "aai/residential-services/any-hostel/any-other-issue": [
+  {
+   "style": "formal",
+   "subject": "Issue in hostel not covered by categories",
+   "text": "Respected sir/ma'am, there is a problem in {hostel} regarding the common room and the study area that is not being addressed by the warden. I am not sure which department it belongs to. Kindly look into it and take suitable action."
+  },
+  {
+   "style": "formal",
+   "subject": "Lost item in hostel",
+   "text": "Respected sir/ma'am, I lost my laptop charger and a few books in {hostel} two days ago and I suspect someone took them by mistake. Kindly help me trace them or let me know the procedure to report the loss."
+  },
+  {
+   "style": "informal",
+   "subject": "hostel common room locked",
+   "text": "the common room in {hostel} is locked all day, we cant use the tv or study there. who has the key"
+  },
+  {
+   "style": "informal",
+   "subject": "no response from warden",
+   "text": "i told the warden about a problem in my room 3 times already, he just says ok and nothing happens"
+  },
+  {
+   "style": "short",
+   "subject": "hostel problem",
+   "text": "hostel issue, please help"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel mein ek problem hai",
+   "text": "sir {hostel} mein common room ki problem hai, ye kisko bolna hai samajh nahi aa raha. please kisi ko bhej do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Samaan kho gaya",
+   "text": "{hostel} mein meri charger aur kitabein kho gayi hai, shayad kisi ne galti se utha li. kaise dhundhu"
+  },
+  {
+   "style": "urgent",
+   "subject": "Hostel issue needs resolution",
+   "text": "My issue in {hostel}, room {room}, is still not solved and I have exams from {date}. Kindly get it resolved by tomorrow as I cannot study properly in these conditions."
+  }
+ ],
+ "aai/residential-services/any-hostel/attendance-hostel-leaves": [
+  {
+   "style": "formal",
+   "subject": "Hostel leave not approved",
+   "text": "Respected sir/ma'am, I applied for a hostel leave for a family function on {date} but the request is still pending and the gate has no record of approval. Kindly approve my leave so that I can travel home."
+  },
+  {
+   "style": "formal",
+   "subject": "Attendance wrongly marked absent",
+   "text": "Respected sir/ma'am, I was present in my room in {hostel} during the night roll call but I have been marked absent in the hostel attendance. Kindly check the register and correct the record to avoid a penalty."
+  },
+  {
+   "style": "informal",
+   "subject": "late entry marked",
+   "text": "came back 10 mins after the gate time because of the bus and now they marked me with late entry, penalty also"
+  },
+  {
+   "style": "informal",
+   "subject": "leave app stuck",
+   "text": "applied for leave on the app, parent approved it, still shows waiting for warden since 2 days"
+  },
+  {
+   "style": "short",
+   "subject": "hostel leave",
+   "text": "hostel leave not approved"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel leave approve nahi hui",
+   "text": "sir ghar jaana hai {date} ko, leave ki request 2 din se pending hai. warden approve nahi kar rahe, please dekh lo"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Roll call mein absent laga diya",
+   "text": "raat ko main {room} mein hi tha par roll call mein absent mark kar diya. register dekhke sahi karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Leave approval needed today",
+   "text": "My family emergency requires me to travel on {date} and my hostel leave is not approved. Please approve it today, as I cannot get out of {hostel} without it."
+  }
+ ],
+ "aai/residential-services/any-hostel/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Warden behaved rudely",
+   "text": "Respected sir/ma'am, the staff member on duty at {hostel} spoke to me in a disrespectful manner in front of other students when I asked about the water supply in the corridor. I request that this be looked into and staff be advised to behave respectfully."
+  },
+  {
+   "style": "formal",
+   "subject": "Hostel staff biased treatment",
+   "text": "Respected sir/ma'am, the hostel office staff entertain the requests of some students quickly but make others wait for days and speak rudely to us. I request that the matter be reviewed and all students be treated equally."
+  },
+  {
+   "style": "informal",
+   "subject": "warden shouts all the time",
+   "text": "the warden in {hostel} shouts at us for tiny things and even for asking about complaints, scary to approach"
+  },
+  {
+   "style": "informal",
+   "subject": "night guard misbehaves",
+   "text": "the night staff at the {hostel} gate talks very badly to students coming slightly late, abusive language also"
+  },
+  {
+   "style": "short",
+   "subject": "hostel staff rude",
+   "text": "hostel staff misbehaved"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel staff ka behaviour",
+   "text": "sir {hostel} ke staff ne sabke saamne bahut rudely baat ki, sirf pani ki problem batayi thi. please dekhiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Staff favouritism karta hai",
+   "text": "hostel office wale kuch students ka kaam jaldi karte hai aur baaki ko chakkar lagwate hai, upar se badtameezi bhi karte hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff threatening to cancel room",
+   "text": "The staff at {hostel} threatened to cancel my room allotment when I complained, and my exams start on {date}. Please take action by tomorrow so that I am not troubled."
+  }
+ ],
+ "aai/residential-services/any-hostel/cleanliness-housekeeping": [
+  {
+   "style": "formal",
+   "subject": "Washrooms not cleaned regularly",
+   "text": "Respected sir/ma'am, the washrooms on our floor in {hostel} are not being cleaned regularly and there is a foul smell throughout the day. This is a health risk for all the residents. Kindly instruct the housekeeping staff to clean them daily."
+  },
+  {
+   "style": "formal",
+   "subject": "Room not swept for many days",
+   "text": "Respected sir/ma'am, the housekeeping staff has not come to clean our room {room} and the corridor for over a week. Dustbins are overflowing and mosquitoes are increasing. Kindly arrange for regular cleaning."
+  },
+  {
+   "style": "informal",
+   "subject": "dustbin overflowing in corridor",
+   "text": "garbage in the corridor of {hostel} isnt picked for days, smells so bad and flies everywhere"
+  },
+  {
+   "style": "informal",
+   "subject": "water cooler area dirty",
+   "text": "the water cooler area is full of dirt and algae in {hostel}, no one cleans it"
+  },
+  {
+   "style": "short",
+   "subject": "dirty washroom",
+   "text": "washroom not cleaned"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Washroom saaf nahi hote",
+   "text": "sir {hostel} ke washroom roz saaf nahi hote, bahut badbu aati hai. housekeeping wale ko bolo roz saaf kare"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Kamre ki safai nahi hui",
+   "text": "{room} mein ek hafte se jhadu nahi lagi, kachra bhi nahi uthaya. machhar bahut ho gaye hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Cleaning needed before inspection",
+   "text": "The corridor and washrooms of {hostel} are very dirty and there are cases of fever among students. Kindly arrange a thorough cleaning by tomorrow, before the inspection on {date}."
+  }
+ ],
+ "aai/residential-services/any-hostel/medical-issues": [
+  {
+   "style": "formal",
+   "subject": "Delay in medical help in hostel",
+   "text": "Respected sir/ma'am, a student in {hostel} had high fever late at night and it took more than an hour for the hostel staff to arrange transport to the hospital. Kindly ensure that emergency medical support is available round the clock."
+  },
+  {
+   "style": "formal",
+   "subject": "Medicines not available at health centre",
+   "text": "Respected sir/ma'am, I visited the health centre for my stomach infection but the prescribed medicines were not available and I was told to buy them outside. Kindly ensure that essential medicines are stocked for hostel students."
+  },
+  {
+   "style": "informal",
+   "subject": "ambulance not coming",
+   "text": "called the hostel number for an ambulance for my roommate and no one picked up for 20 mins"
+  },
+  {
+   "style": "informal",
+   "subject": "sick leave not accepted",
+   "text": "i was admitted in the health centre for 2 days but hostel is not accepting it as valid leave"
+  },
+  {
+   "style": "short",
+   "subject": "hostel medical emergency",
+   "text": "medical help in hostel"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Raat ko doctor nahi mila",
+   "text": "sir {hostel} mein raat ko roommate ko bahut tez bukhar tha par doctor ya ambulance nahi mili. 24 ghante support hona chahiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Dawai nahi milti",
+   "text": "health centre mein dawai nahi hai, bolte hai bahar se le lo. hostel wale students ke liye zaroori dawaiyan to rakho"
+  },
+  {
+   "style": "urgent",
+   "subject": "Need medical attention, exam on date",
+   "text": "I have severe fever and body ache in {room} of {hostel}, and exams start on {date}. Kindly arrange a doctor today and let me have medical rest or a certificate for the exam."
+  }
+ ],
+ "aai/residential-services/any-hostel/mess": [
+  {
+   "style": "formal",
+   "subject": "Poor quality of mess food",
+   "text": "Respected sir/ma'am, the food served in the mess of {hostel} is of very poor quality for the past few weeks. The dal is watery, the rice is undercooked and vegetables are stale. Kindly look into the matter and improve the food quality."
+  },
+  {
+   "style": "formal",
+   "subject": "Hygiene issue in mess",
+   "text": "Respected sir/ma'am, I found a small insect in my plate in the dining hall of {hostel} today and the serving area is very dirty. Several students have complained of stomach problems. Kindly take strict action and ensure hygiene."
+  },
+  {
+   "style": "informal",
+   "subject": "same menu every day",
+   "text": "the food menu has been serving the same sabzi and rajma every other day, menu on the board is never followed"
+  },
+  {
+   "style": "informal",
+   "subject": "breakfast gets over early",
+   "text": "breakfast finishes before the time, when we reach at 8.30 nothing is left even though timing says till 9"
+  },
+  {
+   "style": "short",
+   "subject": "mess food bad",
+   "text": "hostel food quality bad"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Mess ka khana kharab",
+   "text": "sir {hostel} ke mess ka khana bahut kharab hai, dal paani jaisi aur roti kachchi. thoda dhyan do please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Khane mein keeda mila",
+   "text": "aaj khane mein keeda nikla, kai students ka pet kharab hai. hygiene check karwao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Food poisoning cases, urgent action",
+   "text": "Many students in {hostel} fell ill after eating dinner yesterday. Kindly inspect the kitchen and the food before tomorrow, {date}, as more students may get sick."
+  }
+ ],
+ "aai/residential-services/any-hostel/security-discipline": [
+  {
+   "style": "formal",
+   "subject": "Outsiders entering hostel",
+   "text": "Respected sir/ma'am, I have noticed some outsiders entering {hostel} without any entry at the gate in the evenings. This is a safety concern for all the residents. Kindly strengthen the security checks and monitor the visitors."
+  },
+  {
+   "style": "formal",
+   "subject": "Loud music late at night",
+   "text": "Respected sir/ma'am, some students on our floor play loud music and shout till 2 am every night, which disturbs those who are preparing for exams. I request you to enforce the hostel discipline rules."
+  },
+  {
+   "style": "informal",
+   "subject": "theft in room",
+   "text": "my roommates earphones and cash got stolen from {room} while we were in class, no cctv in corridor"
+  },
+  {
+   "style": "informal",
+   "subject": "ragging by seniors",
+   "text": "some seniors in {hostel} are calling juniors to their rooms at night and making them do stupid stuff, scary"
+  },
+  {
+   "style": "short",
+   "subject": "hostel security",
+   "text": "hostel security lapse"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bahar ke log hostel mein aate hai",
+   "text": "sir {hostel} mein shaam ko bahar ke log bina entry ke aa jate hai, security kuch nahi dekhti. safety ka masla hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Raat ko bahut shor hota hai",
+   "text": "humari floor pe raat 2 baje tak gaane aur shor hota hai, padhai nahi ho paati. discipline ke rules lagwao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Theft in hostel, need CCTV check",
+   "text": "My laptop was stolen from {room} in {hostel} and the exam is on {date}. Kindly check the CCTV and gate records by tomorrow and help me recover it."
+  }
+ ],
+ "aai/residential-services/any-hostel/washing-ironing": [
+  {
+   "style": "formal",
+   "subject": "Clothes lost in laundry",
+   "text": "Respected sir/ma'am, I gave my clothes for washing at the laundry of {hostel} last week, but two shirts and a pair of trousers were not returned. Kindly trace them or arrange compensation as they were new."
+  },
+  {
+   "style": "formal",
+   "subject": "Ironing service delay",
+   "text": "Respected sir/ma'am, the ironing service in {hostel} has been taking more than five days to return the clothes, and sometimes they come back burnt or creased. Kindly ensure timely service and better handling of the clothes."
+  },
+  {
+   "style": "informal",
+   "subject": "clothes torn after washing",
+   "text": "the laundry guy has torn my jeans and says it was already like that, i have the photo from before"
+  },
+  {
+   "style": "informal",
+   "subject": "laundry card scanner not working",
+   "text": "the washing machine in {hostel} takes coins and keeps rejecting my card, 3 machines out of order"
+  },
+  {
+   "style": "short",
+   "subject": "laundry clothes missing",
+   "text": "laundry clothes missing"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Kapde laundry mein kho gaye",
+   "text": "sir {hostel} ki laundry mein dhone diye the, do shirts wapas nahi aayi. dhundh ke dilwa do ya compensation do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Press ke kapde der se aate hai",
+   "text": "iron karne ke liye kapde diye the, 5 din ho gaye wapas nahi aaye. kabhi kabhi jal bhi jate hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Formal clothes needed for interview",
+   "text": "I gave my blazer and formal shirt for ironing and they have not been returned. I have an interview on {date}. Please get them back by tomorrow."
+  }
+ ],
+ "aai/residential-services/residential-services-hostel-allotment-transfer/any-other-issue": [
+  {
+   "style": "formal",
+   "subject": "Query regarding hostel room allotment",
+   "text": "Respected sir/ma'am, I have paid the hostel fee but I am not able to see the allotment status and the hostel office has given me no clarity. Kindly guide me about the next steps or share contact of the person who can help."
+  },
+  {
+   "style": "formal",
+   "subject": "Refund of hostel security deposit",
+   "text": "Respected sir/ma'am, I vacated the hostel a month ago and completed the clearance, but the security deposit of {amount} has not been refunded yet. Kindly process the refund and let me know the expected date."
+  },
+  {
+   "style": "informal",
+   "subject": "hostel noc for off campus",
+   "text": "want to move out of hostel and live off campus, what form is needed and when does the fee get adjusted"
+  },
+  {
+   "style": "informal",
+   "subject": "hostel receipt not found",
+   "text": "cant find my hostel fee receipt anywhere on the portal and need it for reimbursement"
+  },
+  {
+   "style": "short",
+   "subject": "hostel fee query",
+   "text": "hostel allotment query"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel allotment ka status",
+   "text": "sir hostel ki fees bhar di hai par allotment ka status kahin nahi dikh raha. kya karna hoga aage"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Security deposit wapas nahi aaya",
+   "text": "hostel khali kiye hue ek mahina ho gaya, clearance bhi ho gaya par {amount} ka deposit abhi tak wapas nahi aaya"
+  },
+  {
+   "style": "urgent",
+   "subject": "Hostel receipt needed for deadline",
+   "text": "I need my hostel fee receipt for a scholarship form due on {date} but it is not available on the portal. Please issue it by tomorrow."
+  }
+ ],
+ "aai/residential-services/residential-services-hostel-allotment-transfer/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Allotment office staff rude",
+   "text": "Respected sir/ma'am, when I went to the hostel allotment office to ask about my room change request, the staff member behaved very rudely and did not even let me finish. I request that the matter be looked into."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff not responding to requests",
+   "text": "Respected sir/ma'am, the staff at the residential services office make students wait for hours and then ask them to come the next day without taking the application. I request that they be told to behave properly and respond on time."
+  },
+  {
+   "style": "informal",
+   "subject": "office person arrogant",
+   "text": "the person at the hostel office said i dont care about your problem and walked away. never seen such behaviour"
+  },
+  {
+   "style": "informal",
+   "subject": "refused to take application",
+   "text": "refused to even accept my room request form saying the seat is not available, no reason or proper reply"
+  },
+  {
+   "style": "short",
+   "subject": "allotment staff rude",
+   "text": "hostel office staff rude"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel office staff ka behaviour",
+   "text": "sir room change ke liye hostel allotment office gaya to staff ne bahut rudely baat ki aur meri baat bhi nahi suni"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Ghanto wait karwate hai",
+   "text": "residential services office mein 3 ghante wait karwaya aur phir bole kal aana. form bhi nahi liya, ye kya tarika hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff refusing my form before deadline",
+   "text": "The residential office staff refused to accept my room form and the last date for allotment is {date}. Kindly instruct them to take it by tomorrow."
+  }
+ ],
+ "aai/residential-services/residential-services-hostel-allotment-transfer/electricity-bills-issue": [
+  {
+   "style": "formal",
+   "subject": "Electricity bill amount seems wrong",
+   "text": "Respected sir/ma'am, my hostel electricity bill for this month is {amount}, which is far more than the usual amount, even though I used only a laptop and a fan. Kindly check the meter reading and correct the bill."
+  },
+  {
+   "style": "formal",
+   "subject": "Electricity charges split among roommates",
+   "text": "Respected sir/ma'am, the electricity charges for our room {room} are being fully billed to me although three of us stay there, and I could not find the reason. Kindly explain the calculation and divide it equally."
+  },
+  {
+   "style": "informal",
+   "subject": "bill shows previous room",
+   "text": "my electricity bill includes charges from my old room that i shifted out of two months ago"
+  },
+  {
+   "style": "informal",
+   "subject": "how to pay bill online",
+   "text": "cant find a way to pay hostel electricity bill, ums shows nothing, do we pay cash at office?"
+  },
+  {
+   "style": "short",
+   "subject": "electricity bill wrong",
+   "text": "electricity bill amount wrong"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bijli ka bill zyada aaya",
+   "text": "sir is mahine ka bijli ka bill {amount} aaya hai jo bahut zyada hai, humne to bas laptop aur pankha chalaya. meter check karo"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bill sab roommates mein baanto",
+   "text": "{room} mein 3 log rehte hai par sara bill mere naam pe aa raha hai. barabar baant do please"
+  },
+  {
+   "style": "urgent",
+   "subject": "Bill dues blocking exam form",
+   "text": "A wrong electricity bill of {amount} is showing as dues and my exam form is blocked, last date {date}. Please correct the bill by tomorrow."
+  }
+ ],
+ "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-allotment": [
+  {
+   "style": "formal",
+   "subject": "Request for hostel allotment",
+   "text": "Respected sir/ma'am, I have taken admission in the university this session and I need a hostel room as my home is in another state. I have submitted my application and the fee but have not received any allotment. Kindly allot a room soon."
+  },
+  {
+   "style": "formal",
+   "subject": "Room allotted but not confirmed",
+   "text": "Respected sir/ma'am, I received a message that a room has been allotted to me but I cannot see the room number or the hostel block on my portal, and the office says it is under process. Kindly confirm the allotment."
+  },
+  {
+   "style": "informal",
+   "subject": "want a single room",
+   "text": "i have a medical condition and need a single or two sharing room, who do i submit certificate to"
+  },
+  {
+   "style": "informal",
+   "subject": "waitlisted for hostel",
+   "text": "my name is waiting in hostel list for 3 weeks, seniors say rooms are vacant, still not allotted"
+  },
+  {
+   "style": "short",
+   "subject": "hostel room allotment",
+   "text": "hostel allotment pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel allot kar do",
+   "text": "sir naye admission mein hu, dusre state se hu to hostel chahiye. fees aur form de diya hai, room abhi tak allot nahi hua"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Room number nahi dikh raha",
+   "text": "mere phone pe message aaya ki room allot ho gaya, par portal pe room number aur hostel dikh nahi raha. confirm karo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Need hostel before classes start",
+   "text": "Classes start on {date} and I still have no hostel room allotted, and I am staying in a hotel at my own cost. Please allot a room by tomorrow."
+  }
+ ],
+ "aai/residential-services/residential-services-hostel-allotment-transfer/hostel-transfer": [
+  {
+   "style": "formal",
+   "subject": "Request for hostel transfer",
+   "text": "Respected sir/ma'am, I am facing continuous trouble with my roommates in {hostel} and I am unable to concentrate on my studies. Kindly transfer me to a different room or another hostel block as early as possible."
+  },
+  {
+   "style": "formal",
+   "subject": "Transfer to be near academic block",
+   "text": "Respected sir/ma'am, my classes are in block {block} and my present hostel is quite far, which causes me to reach late. Kindly consider transferring me to a hostel closer to my department."
+  },
+  {
+   "style": "informal",
+   "subject": "room swap with friend",
+   "text": "me and my friend want to swap rooms, both agree. what form and who approves it"
+  },
+  {
+   "style": "informal",
+   "subject": "transfer request rejected",
+   "text": "my transfer request got rejected without any reason mentioned, how do i appeal"
+  },
+  {
+   "style": "short",
+   "subject": "hostel transfer request",
+   "text": "need room change"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel change karwana hai",
+   "text": "sir roommates ke saath adjust nahi ho raha, padhai nahi ho pati. dusre kamre ya hostel mein shift kar do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Department ke paas hostel chahiye",
+   "text": "meri classes block {block} mein hai aur hostel bahut door hai, roz late ho jata hu. paas ke hostel mein transfer kar do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Hostel transfer needed urgently",
+   "text": "I need to be transferred out of my room due to a serious conflict, and the semester exams begin on {date}. Please approve the transfer by tomorrow."
+  }
+ ]
+}

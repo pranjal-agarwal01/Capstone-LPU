@@ -1,0 +1,168 @@
+{
+  "responses": 220,
+  "with_a_request": 193,
+  "recent_non_repair": 127,
+  "left_first_desk": {
+    "k": 44,
+    "n": 120,
+    "share": 0.367,
+    "ci95": [
+      0.286,
+      0.456
+    ]
+  },
+  "forwarded_twice_or_more": {
+    "k": 14,
+    "n": 120,
+    "share": 0.117,
+    "ci95": [
+      0.071,
+      0.186
+    ]
+  },
+  "still_not_answered": {
+    "k": 1,
+    "n": 120,
+    "share": 0.008,
+    "ci95": [
+      0.001,
+      0.046
+    ]
+  },
+  "days_to_useful_answer": {
+    "n": 127,
+    "counts": {
+      "Same day": 0,
+      "1-2 days": 17,
+      "3-4 days": 45,
+      "5-7 days": 30,
+      "8-14 days": 29,
+      "More than 14 days": 1,
+      "I never got a useful answer": 5
+    },
+    "median": "5-7 days",
+    "approx_mean_days": 5.8,
+    "over_a_week": {
+      "k": 35,
+      "n": 127,
+      "share": 0.276,
+      "ci95": [
+        0.205,
+        0.359
+      ]
+    }
+  },
+  "days_by_path": {
+    "first_desk": {
+      "n": 75,
+      "counts": {
+        "Same day": 0,
+        "1-2 days": 16,
+        "3-4 days": 43,
+        "5-7 days": 15,
+        "8-14 days": 1,
+        "More than 14 days": 0,
+        "I never got a useful answer": 0
+      },
+      "median": "3-4 days",
+      "approx_mean_days": 3.7,
+      "over_a_week": {
+        "k": 1,
+        "n": 75,
+        "share": 0.013,
+        "ci95": [
+          0.002,
+          0.072
+        ]
+      }
+    },
+    "left_first_desk": {
+      "n": 44,
+      "counts": {
+        "Same day": 0,
+        "1-2 days": 0,
+        "3-4 days": 0,
+        "5-7 days": 14,
+        "8-14 days": 25,
+        "More than 14 days": 1,
+        "I never got a useful answer": 4
+      },
+      "median": "8-14 days",
+      "approx_mean_days": 9.5,
+      "over_a_week": {
+        "k": 30,
+        "n": 44,
+        "share": 0.682,
+        "ci95": [
+          0.534,
+          0.8
+        ]
+      }
+    }
+  },
+  "deadline_missed": {
+    "k": 7,
+    "n": 14,
+    "share": 0.5,
+    "ci95": [
+      0.268,
+      0.732
+    ]
+  },
+  "unsure_of_category": {
+    "k": 56,
+    "n": 127,
+    "share": 0.441,
+    "ci95": [
+      0.358,
+      0.528
+    ]
+  },
+  "left_first_desk_if_unsure": {
+    "k": 30,
+    "n": 53,
+    "share": 0.566,
+    "ci95": [
+      0.433,
+      0.69
+    ]
+  },
+  "left_first_desk_if_sure": {
+    "k": 14,
+    "n": 67,
+    "share": 0.209,
+    "ci95": [
+      0.129,
+      0.321
+    ]
+  },
+  "finding_category_hard": {
+    "k": 93,
+    "n": 220,
+    "share": 0.423,
+    "ci95": [
+      0.359,
+      0.489
+    ],
+    "mean_1_to_5": 3.22
+  },
+  "skipped_filing": {
+    "k": 98,
+    "n": 220,
+    "share": 0.445,
+    "ci95": [
+      0.381,
+      0.512
+    ]
+  },
+  "prefer_describe_first": {
+    "k": 154,
+    "n": 220,
+    "share": 0.7,
+    "ci95": [
+      0.636,
+      0.757
+    ]
+  },
+  "unknown_answers": {}
+}

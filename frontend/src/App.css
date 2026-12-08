@@ -296,3 +296,5 @@ a.button.primary { color: var(--card); }
 .two-up { display: grid; grid-template-columns: 2fr 1fr; gap: 0 16px; }
 @media (max-width: 600px) { .two-up { grid-template-columns: 1fr; } }
 .circular-text { white-space: pre-wrap; overflow-wrap: anywhere; font-family: inherit; font-size: var(--step--1); background: var(--surface); padding: 12px; border-radius: 6px; max-height: 320px; overflow: auto; }
+.demo-data-actions { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.mock-notice { border-left: 3px solid var(--warn); background: var(--warn-tint); }

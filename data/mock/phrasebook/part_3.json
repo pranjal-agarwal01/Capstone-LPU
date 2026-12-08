@@ -1,0 +1,3194 @@
+{
+ "aai/residential-services/residential-services-hostel-allotment-transfer/residential-fee-related-issues": [
+  {
+   "style": "formal",
+   "subject": "Hostel fee deducted twice",
+   "text": "Respected sir/ma'am, I paid my hostel fee of {amount} through the portal last week and the amount was deducted from my bank, but it still shows as unpaid on my account. Kindly check and update the status of my payment."
+  },
+  {
+   "style": "formal",
+   "subject": "Hostel security deposit refund pending",
+   "text": "Respected sir/ma'am, I vacated my hostel room in June after submitting the clearance form, but the security deposit has not been refunded yet. Kindly let me know the status and the expected date of refund to my bank account."
+  },
+  {
+   "style": "informal",
+   "subject": "wrong hostel fee showing",
+   "text": "my hostel fee is showing higher than what was told at allotment, they are charging for ac room but i got non ac. pls check"
+  },
+  {
+   "style": "informal",
+   "subject": "mess charges added in hostel fee",
+   "text": "why is mess charge added again in my hostel dues? i already paid it with the semester fee, now fine is also coming for late payment"
+  },
+  {
+   "style": "short",
+   "subject": "hostel fee mismatch",
+   "text": "hostel fee amount is wrong"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel fee receipt nahi mila",
+   "text": "sir maine hostel fee bhar di thi lekin receipt generate nahi ho rahi aur status pending dikha raha hai, paisa kat gaya hai account se"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Room change ke baad extra fees",
+   "text": "mam mera room transfer hua tha par naye room ki fees ka difference bahut zyada laga diya hai, kya adjust ho sakta hai please batao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Hostel dues blocking exam registration",
+   "text": "Sir, hostel fee of {amount} is showing pending though I already paid it, and because of this my exam form is blocked. Last date is {date}, please clear it urgently."
+  }
+ ],
+ "aai/security-and-safety/any-sector/any-other-issue": [
+  {
+   "style": "formal",
+   "subject": "Unsafe stray dogs near {sector}",
+   "text": "Respected sir/ma'am, a pack of stray dogs roams near {sector} after dark and several students have been chased while returning from classes. I request the security department to take necessary action for our safety."
+  },
+  {
+   "style": "formal",
+   "subject": "Request for CCTV in dark stretch",
+   "text": "Respected sir/ma'am, the walkway behind the academic buildings has no street lights and no camera coverage, which makes it unsafe in the evening. Kindly arrange lighting and surveillance for this stretch at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "strangers roaming near {sector}",
+   "text": "some outsiders keep hanging around {sector} late evening and nobody checks their id at the gate. feels unsafe, pls look into it"
+  },
+  {
+   "style": "informal",
+   "subject": "gate id check not happening",
+   "text": "guards are not checking anyones id card at the side gate anymore, anyone can just walk in. security needs to be tightened"
+  },
+  {
+   "style": "short",
+   "subject": "unsafe lighting",
+   "text": "no light, unsafe road"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Raat ko safety ka issue",
+   "text": "sir raat ko {sector} ke paas bahut andhera rehta hai aur koi guard nahi hota, ladkiyon ko wapas jaate time dar lagta hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bike ghoomne wale outsiders",
+   "text": "mam kuch bahar ke log bike se campus ke andar tez speed me ghoomte hain, kisi ko bhi lag sakti hai, security ko bolo please"
+  },
+  {
+   "style": "urgent",
+   "subject": "Security needed for fest night",
+   "text": "Sir, our society event is on {date} night and a lot of outsiders are expected near {sector}. Please deploy extra guards before the event, it cannot be postponed."
+  }
+ ],
+ "aai/security-and-safety/any-sector/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Rude behaviour of security guard",
+   "text": "Respected sir/ma'am, the security guard at {sector} spoke to me very rudely when I asked about the gate pass and refused to listen to my explanation in front of other students. I request appropriate action."
+  },
+  {
+   "style": "formal",
+   "subject": "Guard misbehaved with female students",
+   "text": "Respected sir/ma'am, a guard posted at {sector} made inappropriate remarks and stared at girls entering after the evening hours. This is not acceptable behaviour from staff and I request an inquiry."
+  },
+  {
+   "style": "informal",
+   "subject": "guard shouting at students",
+   "text": "the guard at the main gate shouted at us for no reason when we were just asking about late entry, very unprofessional"
+  },
+  {
+   "style": "informal",
+   "subject": "security staff demanding money",
+   "text": "a security person asked for money to let my friend's bike inside. thats not ok, someone should talk to them"
+  },
+  {
+   "style": "short",
+   "subject": "guard rude",
+   "text": "guard behaved rudely today"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Guard ne badtameezi ki",
+   "text": "sir {sector} wale guard ne mujhse bahut badtameezi se baat ki aur gate pe rok ke 20 minute khada rakha, bina kisi wajah ke"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Security wale gaali dete hain",
+   "text": "mam raat ko security wale students ko gaali dete hain jab late aate hain, aise baat karna sahi nahi hai, action lijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Guard refused to let me out",
+   "text": "Sir, the guard at {sector} refused to let me leave for the hospital appointment and argued with me. I have another appointment on {date}; please instruct the staff before that."
+  }
+ ],
+ "aai/security-and-safety/any-sector/eve-teasing": [
+  {
+   "style": "formal",
+   "subject": "Harassment by group of boys",
+   "text": "Respected sir/ma'am, a group of boys passes comments and whistles at girls near {sector} every evening. We feel very uncomfortable walking alone, and I request strict action and regular patrolling."
+  },
+  {
+   "style": "formal",
+   "subject": "Being followed on campus road",
+   "text": "Respected sir/ma'am, a student has been following me for the last few days while I walk back to the hostel and tries to talk despite my refusal. I request immediate intervention by the authorities."
+  },
+  {
+   "style": "informal",
+   "subject": "boys passing comments",
+   "text": "some boys keep passing comments on girls near {sector} when we come out of class. it happens daily, please do something"
+  },
+  {
+   "style": "informal",
+   "subject": "someone clicking pics of girls",
+   "text": "i saw a guy secretly taking pictures of girls near the food court. he ran when i looked at him. pls check cctv"
+  },
+  {
+   "style": "short",
+   "subject": "harassment",
+   "text": "boys harassing near {sector}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Ladke comments pass karte hain",
+   "text": "sir {sector} ke paas kuch ladke roz ladkiyon pe comments pass karte hain aur peecha bhi karte hain, humein bahut ajeeb lagta hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Unknown ladka message bhej raha hai",
+   "text": "mam ek ladka baar baar mana karne ke baad bhi mujhe follow karta hai aur campus me rok ke baat karta hai, please jaldi action lo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Repeated harassment, need action",
+   "text": "Sir, I have been harassed near {sector} for a week and he said he will wait for me again tomorrow. Please act before {date}, I am scared to go to class."
+  }
+ ],
+ "aai/security-and-safety/any-sector/fighting": [
+  {
+   "style": "formal",
+   "subject": "Physical fight between students",
+   "text": "Respected sir/ma'am, a serious fight broke out between two groups of students near {sector} yesterday evening and a few students got injured. I request the authorities to take strict action and prevent further incidents."
+  },
+  {
+   "style": "formal",
+   "subject": "Seniors threatening juniors",
+   "text": "Respected sir/ma'am, a group of seniors has been threatening first year students and getting into physical arguments near {sector}. We are worried about escalation and request the administration to intervene."
+  },
+  {
+   "style": "informal",
+   "subject": "fight after cricket match",
+   "text": "there was a big fight after the cricket match near {sector}, chairs thrown and one guy bleeding. security came very late"
+  },
+  {
+   "style": "informal",
+   "subject": "two groups fighting outside",
+   "text": "two groups were abusing and pushing each other outside {sector} at night, felt like it would turn violent. pls send guards"
+  },
+  {
+   "style": "short",
+   "subject": "fight",
+   "text": "students fighting near {sector}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Ladai ho gayi canteen ke paas",
+   "text": "sir canteen ke paas do groups me maar peet ho gayi, ek ladke ko chot lagi hai, security aayi hi nahi time pe"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Raat ko jhagda hua",
+   "text": "mam raat ko {sector} pe kuch ladke aapas me haath chalane lage the, baaki log dar gaye, please inquiry karwa dijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Fight threatened tomorrow",
+   "text": "Sir, some students said they will settle a quarrel with a fight near {sector} on {date} after classes. Please send security in advance before it turns serious."
+  }
+ ],
+ "aai/security-and-safety/any-sector/miscellaneous-issues": [
+  {
+   "style": "formal",
+   "subject": "Lost and found for security desk",
+   "text": "Respected sir/ma'am, I lost my id card near {sector} and want to know whether anything has been deposited with the security desk. Kindly guide me about the procedure and whom to contact for a duplicate card."
+  },
+  {
+   "style": "formal",
+   "subject": "Vehicle parking safety concern",
+   "text": "Respected sir/ma'am, vehicles are parked haphazardly near {sector} blocking the emergency exit path. I request security to look into the parking arrangement as it can be dangerous in case of an emergency."
+  },
+  {
+   "style": "informal",
+   "subject": "visitor entry rules unclear",
+   "text": "my parents are visiting and the gate guard is saying different rules every time for visitor entry. can someone tell the proper process"
+  },
+  {
+   "style": "informal",
+   "subject": "fire exit blocked",
+   "text": "the fire exit door near {sector} is locked with a chain, thats dangerous na. pls get it opened"
+  },
+  {
+   "style": "short",
+   "subject": "gate pass query",
+   "text": "gate pass not working"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Gate pass ka problem",
+   "text": "sir mera gate pass scan nahi ho raha, guard bol raha hai system me entry nahi hai, aap check kar do please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cycle chori ka dar",
+   "text": "mam {sector} ke paas cycle stand pe koi guard nahi hai aur camera bhi band lagta hai, cycles ke lock tod diye jaate hain"
+  },
+  {
+   "style": "urgent",
+   "subject": "Visitor pass needed for family",
+   "text": "Sir, my family is coming on {date} and I need a visitor pass for them. The guard says I need approval from security, please process it before they arrive."
+  }
+ ],
+ "aai/security-and-safety/any-sector/misconduct": [
+  {
+   "style": "formal",
+   "subject": "Students drinking near campus",
+   "text": "Respected sir/ma'am, some students were openly consuming alcohol and creating a nuisance near {sector} late at night. I request the authorities to look into this misconduct and take disciplinary action."
+  },
+  {
+   "style": "formal",
+   "subject": "Ragging of juniors",
+   "text": "Respected sir/ma'am, some senior students are making first year students perform embarrassing tasks and forcing them to follow orders near {sector}. This is ragging, and I request the committee to act confidentially."
+  },
+  {
+   "style": "informal",
+   "subject": "smoking inside block",
+   "text": "people are smoking in the stairwell of {sector} and the smell comes into the classes. no one stops them"
+  },
+  {
+   "style": "informal",
+   "subject": "loud music and hooliganism",
+   "text": "a group plays loud music and drives bikes recklessly near {sector} past midnight, disturbing everyone. pls take action"
+  },
+  {
+   "style": "short",
+   "subject": "ragging",
+   "text": "seniors ragging juniors"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Juniors ko pareshan kar rahe",
+   "text": "sir kuch seniors juniors ko raat ko room me bula ke pareshan karte hain, ragging jaisa hai, hum naam nahi de sakte darr hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Nasha karke ghoom rahe",
+   "text": "mam {sector} ke peeche kuch log nasha karke baithe rehte hain aur aate jaate students ko tang karte hain, dekh lijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Misconduct complaint before event",
+   "text": "Sir, a group was misbehaving with a student volunteer near {sector} and warned of more trouble at the event on {date}. Please take action before the event starts."
+  }
+ ],
+ "aai/security-and-safety/any-sector/receiving-threatening-calls-emails": [
+  {
+   "style": "formal",
+   "subject": "Threatening calls from unknown number",
+   "text": "Respected sir/ma'am, I have been receiving threatening phone calls from an unknown number for the last three days, and the caller knows my hostel and class timings. I request the security team to investigate and guide me."
+  },
+  {
+   "style": "formal",
+   "subject": "Threatening email received",
+   "text": "Respected sir/ma'am, I received an anonymous email on my university id that threatens to leak my personal photos unless I pay money. I have kept the mail safe and request urgent help from the authorities."
+  },
+  {
+   "style": "informal",
+   "subject": "anonymous calls keep coming",
+   "text": "someone keeps calling me from different numbers and abusing. when i block one he calls from another. what should i do, pls help"
+  },
+  {
+   "style": "informal",
+   "subject": "blackmail message on instagram",
+   "text": "got messages from someone saying he will put my pics online if i dont send money. dont know who he is, scared"
+  },
+  {
+   "style": "short",
+   "subject": "threatening calls",
+   "text": "getting threat calls daily"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Dhamki wale calls",
+   "text": "sir mujhe koi unknown number se dhamki wale call aa rahe hain ki campus me dekh lunga, mujhe bahut darr lag raha hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Email me blackmail",
+   "text": "mam mere mail pe ek fake id se dhamki aayi hai ki paise do warna photos viral kar dunga, screenshot mere paas hai, kya karun"
+  },
+  {
+   "style": "urgent",
+   "subject": "Caller threatened me for tomorrow",
+   "text": "Sir, a caller threatened to harm me if I appear for the viva on {date}. I have saved the call log. Please arrange protection and trace the number before that."
+  }
+ ],
+ "aai/security-and-safety/any-sector/theft": [
+  {
+   "style": "formal",
+   "subject": "Laptop stolen from {sector}",
+   "text": "Respected sir/ma'am, my laptop and charger were stolen from my bag in {sector} while I stepped out for a short time. I request the security department to check the camera footage and help me recover it."
+  },
+  {
+   "style": "formal",
+   "subject": "Theft from hostel room",
+   "text": "Respected sir/ma'am, cash of {amount} and my wallet went missing from my locked cupboard in room {room} of {hostel}. I suspect someone entered while we were at class and request an inquiry."
+  },
+  {
+   "style": "informal",
+   "subject": "phone got stolen",
+   "text": "my phone was stolen from the charging point in {sector}, i turned around for two mins and it was gone. can u check cctv"
+  },
+  {
+   "style": "informal",
+   "subject": "bike helmet and bag stolen",
+   "text": "my helmet and the bag kept on my bike seat got stolen from parking near {sector}. no guard was around"
+  },
+  {
+   "style": "short",
+   "subject": "theft",
+   "text": "my wallet got stolen"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Mera laptop chori ho gaya",
+   "text": "sir {sector} se mera laptop bag chori ho gaya, andar mere saare notes aur charger the, please cctv dekh ke pata lagao"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel me chori",
+   "text": "mam {hostel} me kal raat meri cycle aur kuch paise chori ho gaye, darwaza lock tha phir bhi, security se bolo check kare"
+  },
+  {
+   "style": "urgent",
+   "subject": "Stolen id card, exam on {date}",
+   "text": "Sir, my bag with my id card and admit card was stolen near {sector}. My exam is on {date}, so I need security to file the report and help me get a duplicate."
+  }
+ ],
+ "aai/student-relationship-dsr/behaviour-of-staff/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Rude behaviour at DSR counter",
+   "text": "Respected sir/ma'am, when I went to the DSR office to ask about my pending request, the staff member answered rudely and told me to come back later without explaining anything. I request that the matter be looked into."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff ignoring my queries",
+   "text": "Respected sir/ma'am, I have visited the student relationship office thrice and each time the person at the desk ignored my query and kept using the phone. Kindly ensure that students are treated with courtesy."
+  },
+  {
+   "style": "informal",
+   "subject": "staff talked badly to me",
+   "text": "the person at the desk in the dsr office spoke to me in a very rude tone just because i asked a doubt twice"
+  },
+  {
+   "style": "informal",
+   "subject": "no one responds at counter",
+   "text": "went to the office 3 times, every time they say the sir is not there and shout when i ask who else i can meet"
+  },
+  {
+   "style": "short",
+   "subject": "rude staff",
+   "text": "dsr staff very rude"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Staff ka rawaiya",
+   "text": "sir DSR office me jo staff baithe hain wo bahut rudely baat karte hain, bolte hain khud karo ya baad me aao, koi help nahi karte"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hume daant diya",
+   "text": "mam maine apni problem batayi to staff ne mujhe daant diya aur sabke saamne bola ki ye mera kaam nahi hai, bura laga"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff refused to forward request",
+   "text": "Sir, the staff refused to forward my request and spoke rudely when I mentioned my deadline of {date}. Please instruct them to accept it properly, it is time-bound."
+  }
+ ],
+ "aai/student-relationship-dsr/academic-support/additional-tutoring-classes": [
+  {
+   "style": "formal",
+   "subject": "Request for extra classes in {course}",
+   "text": "Respected sir/ma'am, I am finding it difficult to follow {course} because I missed several lectures due to illness. I kindly request you to arrange additional tutoring classes so I can catch up before the exams."
+  },
+  {
+   "style": "formal",
+   "subject": "Tutoring classes not started",
+   "text": "Respected sir/ma'am, I enrolled for the additional tutoring sessions two weeks ago but no timetable or faculty has been assigned yet. Kindly let me know when the classes will begin."
+  },
+  {
+   "style": "informal",
+   "subject": "need extra class for maths",
+   "text": "i am weak in maths and the normal classes go too fast. is there any extra tutoring i can join? please tell the timing"
+  },
+  {
+   "style": "informal",
+   "subject": "extra class timing clashes",
+   "text": "the extra classes are at the same time as my lab so i cant attend. can they change the slot or add one more batch"
+  },
+  {
+   "style": "short",
+   "subject": "extra tutoring",
+   "text": "need extra class for {course}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Extra class chahiye",
+   "text": "sir {course} samajh nahi aa raha, kya koi additional tutoring class hai jisme main join ho sakun, kaise apply karna hai batao"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Tutoring me naam nahi aaya",
+   "text": "mam maine tutoring ke liye form bhara tha par list me mera naam nahi hai aur class shuru bhi ho gayi, kya karun"
+  },
+  {
+   "style": "urgent",
+   "subject": "Tutoring needed before exam",
+   "text": "Sir, my {course} exam is on {date} and I have many topics pending. Please arrange additional tutoring class this week, otherwise I might fail the paper."
+  }
+ ],
+ "aai/student-relationship-dsr/academic-support/recoup-remedial-classes": [
+  {
+   "style": "formal",
+   "subject": "Remedial classes for low attendance",
+   "text": "Respected sir/ma'am, my attendance dropped below the required level in {course} because of a long illness. I request that I be allowed to attend the recoup classes to make up for the missed lectures."
+  },
+  {
+   "style": "formal",
+   "subject": "Recoup class schedule not shared",
+   "text": "Respected sir/ma'am, I have been told that recoup classes will be held for backlog students but I have not received any schedule or venue. Kindly share the timetable and the procedure to register."
+  },
+  {
+   "style": "informal",
+   "subject": "where are recoup classes",
+   "text": "i have a backlog in {course} and heard there are recoup classes. where do i go and who takes them, nothing on the portal"
+  },
+  {
+   "style": "informal",
+   "subject": "recoup class attendance not counted",
+   "text": "i attended all recoup classes but my attendance is not updated. teacher says the system doesnt show it"
+  },
+  {
+   "style": "short",
+   "subject": "recoup classes",
+   "text": "recoup class timing please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Recoup class kab hai",
+   "text": "sir mera attendance kam hai {course} me, recoup class kab hogi aur kaise join karni hai, portal pe kuch nahi dikh raha"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Remedial class me seat nahi",
+   "text": "mam remedial class ke liye register kiya par bola gaya batch full hai, mujhe bahut zaroorat hai kya alag batch ho sakta hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Recoup before backlog exam",
+   "text": "Sir, my backlog exam of {course} is on {date} and recoup classes have not started. Please start them immediately or let me join another batch, only a few days left."
+  }
+ ],
+ "aai/student-relationship-dsr/academic-support/self-learning-material-slm": [
+  {
+   "style": "formal",
+   "subject": "Self learning material not received",
+   "text": "Respected sir/ma'am, I have not received the self learning material for {course} though the semester started a month ago. I request you to provide the material or share the link so that I can prepare in time."
+  },
+  {
+   "style": "formal",
+   "subject": "SLM content incomplete",
+   "text": "Respected sir/ma'am, the self learning material uploaded for {course} has missing units and several blank pages. Kindly provide the complete version of the material at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "slm link not opening",
+   "text": "the link for slm of {course} gives error everytime i open it. tried on phone and laptop both"
+  },
+  {
+   "style": "informal",
+   "subject": "need hard copy of study material",
+   "text": "cant study from the screen for hours, is there a printed copy of the self learning material? where do i collect it"
+  },
+  {
+   "style": "short",
+   "subject": "study material missing",
+   "text": "slm for {course} missing"
+  },
+  {
+   "style": "hinglish",
+   "subject": "SLM download nahi ho raha",
+   "text": "sir {course} ka self learning material download nahi ho raha, bar bar login karne ko bolta hai, kya aap mail pe bhej sakte ho"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Study material purana hai",
+   "text": "mam jo SLM mila hai wo purane syllabus ka hai, naye topics usme nahi hain, updated material kahan se milega"
+  },
+  {
+   "style": "urgent",
+   "subject": "SLM needed before exam",
+   "text": "Sir, I still have no study material for {course} and the exam is on {date}. Please share the SLM today so I can at least revise the units."
+  }
+ ],
+ "aai/student-relationship-dsr/mentorship/mentorship": [
+  {
+   "style": "formal",
+   "subject": "Mentor not responding",
+   "text": "Respected sir/ma'am, my assigned mentor has not responded to my messages or given me any meeting slot for the whole semester. I need guidance on my academics and request that this be looked into."
+  },
+  {
+   "style": "formal",
+   "subject": "Request to change my mentor",
+   "text": "Respected sir/ma'am, my mentor teaches in a different department and is unable to guide me on my course related issues. I kindly request that a mentor from my own branch be assigned to me."
+  },
+  {
+   "style": "informal",
+   "subject": "i dont have a mentor",
+   "text": "everyone in my section has a mentor but my name is not in any list. how do i get one assigned"
+  },
+  {
+   "style": "informal",
+   "subject": "mentor meeting not happening",
+   "text": "mentor never takes the weekly meeting and still marks it done on the portal. thats not fair"
+  },
+  {
+   "style": "short",
+   "subject": "mentor change",
+   "text": "want to change my mentor"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Mentor mil nahi rahe",
+   "text": "sir mere mentor ka office hamesha band milta hai aur phone bhi nahi uthate, mujhe attendance ke liye guidance chahiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Mentor ne approval nahi diya",
+   "text": "mam mere mentor ne mere form pe sign karne se mana kar diya bina wajah bataye, koi aur mentor allot kar do please"
+  },
+  {
+   "style": "urgent",
+   "subject": "Mentor signature needed by {date}",
+   "text": "Sir, my mentor is not available and I need the mentor approval on my form by {date}. Please arrange an alternate mentor or sign it, otherwise my form will be rejected."
+  }
+ ],
+ "aai/student-relationship-dsr/counselling-and-happiness/counselling-and-happiness": [
+  {
+   "style": "formal",
+   "subject": "Request for counselling session",
+   "text": "Respected sir/ma'am, I have been feeling very stressed and anxious for the past few weeks because of academic pressure and I am unable to concentrate. I request an appointment with a counsellor at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Homesickness and low mood",
+   "text": "Respected sir/ma'am, I am a first year student and I feel extremely lonely and homesick, which is affecting my sleep and studies. Kindly guide me on how to speak to a counsellor on campus."
+  },
+  {
+   "style": "informal",
+   "subject": "feeling very low lately",
+   "text": "been feeling down and cant study at all, no motivation. is there someone i can talk to confidentially on campus"
+  },
+  {
+   "style": "informal",
+   "subject": "exam stress too much",
+   "text": "exam stress is killing me, i get panic attacks before papers. how can i book a counselling slot"
+  },
+  {
+   "style": "short",
+   "subject": "counselling appointment",
+   "text": "need to talk to counsellor"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bahut tension ho rahi hai",
+   "text": "sir mujhe pichle kuch dino se bahut tension aur ghabrahat ho rahi hai, kisi se baat karni hai, counsellor se kaise milun"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Roommate issue se stress",
+   "text": "mam roommate ke sath problem ki wajah se mera mood kharab rehta hai aur padhai nahi ho rahi, kya counselling ho sakti hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Need counselling urgently",
+   "text": "Sir, I am extremely distressed and have a major exam on {date}. I need to speak to a counsellor within a day or two, please give me the earliest slot."
+  }
+ ],
+ "aai/student-relationship-dsr/counselling-and-happiness/positive-counseling-cell": [
+  {
+   "style": "formal",
+   "subject": "Positive counselling cell appointment",
+   "text": "Respected sir/ma'am, I would like to attend a session at the positive counselling cell to discuss my low confidence and fear of failing. Kindly tell me the visiting hours and how to book a slot."
+  },
+  {
+   "style": "formal",
+   "subject": "Follow up session not scheduled",
+   "text": "Respected sir/ma'am, I attended a first session at the positive counselling cell, and was told a follow up would be arranged. It has been two weeks and I have not received any call or message about it."
+  },
+  {
+   "style": "informal",
+   "subject": "where is the counselling cell",
+   "text": "i want to visit the positive counselling cell but dont know where it is or if walk in is allowed. someone pls tell"
+  },
+  {
+   "style": "informal",
+   "subject": "counsellor not available",
+   "text": "went to the cell twice and the counsellor was on leave both times, nobody told us. how do i get an appointment"
+  },
+  {
+   "style": "short",
+   "subject": "counselling cell",
+   "text": "book counselling cell slot"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Counselling cell ka time",
+   "text": "sir positive counselling cell kab khula rehta hai, mujhe apni tension ke baare me baat karni hai, appointment lena padta hai kya"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Session ka reminder nahi aaya",
+   "text": "mam mera session tha par mujhe koi mail ya message nahi aaya aur main miss kar gaya, dobara slot de do please"
+  },
+  {
+   "style": "urgent",
+   "subject": "Counselling slot before {date}",
+   "text": "Sir, I need a session at the positive counselling cell before {date} as I have a presentation and feel very anxious. Please confirm a slot soon."
+  }
+ ],
+ "aai/student-relationship-dsr/counselling-and-happiness/workshop-and-traning-cell": [
+  {
+   "style": "formal",
+   "subject": "Registration for soft skills workshop",
+   "text": "Respected sir/ma'am, I want to register for the communication skills workshop announced by the training cell, but the registration form is not opening. Kindly let me know how I can enrol before seats are filled."
+  },
+  {
+   "style": "formal",
+   "subject": "Workshop certificate not issued",
+   "text": "Respected sir/ma'am, I attended the two day personality development workshop last month but I have not received my participation certificate. Kindly issue it as I need it for my record."
+  },
+  {
+   "style": "informal",
+   "subject": "workshop schedule not shared",
+   "text": "they said a stress management workshop is happening but no date or venue is mentioned anywhere. when is it"
+  },
+  {
+   "style": "informal",
+   "subject": "workshop attendance not marked",
+   "text": "i was there the full time at the training workshop but my name is missing in the attendance sheet. pls fix"
+  },
+  {
+   "style": "short",
+   "subject": "workshop registration",
+   "text": "workshop form not opening"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Workshop me kaise judein",
+   "text": "sir training cell ki workshop me hissa lena hai par registration ka link kaam nahi kar raha, kaise register karun batao"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Workshop ka certificate",
+   "text": "mam maine workshop attend ki thi par certificate abhi tak nahi mila, mail bhi check kiya, kab milega"
+  },
+  {
+   "style": "urgent",
+   "subject": "Workshop seat before last date",
+   "text": "Sir, the last date to register for the training workshop is {date} and my form keeps failing. Please add my name manually, I need the session for my placement preparation."
+  }
+ ],
+ "aai/student-relationship-dsr/concern-related-to-pending-registration/concern-related-to-pending-registration": [
+  {
+   "style": "formal",
+   "subject": "Semester registration still pending",
+   "text": "Respected sir/ma'am, my semester registration is showing as pending even though I have paid the fees and submitted all the documents. Kindly look into it so that I am able to see my timetable and attend classes."
+  },
+  {
+   "style": "formal",
+   "subject": "Registration pending due to documents",
+   "text": "Respected sir/ma'am, my registration has been on hold for the last two weeks and I was told some document is missing, but nobody has told me which one. Kindly clarify and help me complete the process."
+  },
+  {
+   "style": "informal",
+   "subject": "registration stuck on pending",
+   "text": "my registration has been stuck on pending since the semester started and i cant see my courses. what is the problem"
+  },
+  {
+   "style": "informal",
+   "subject": "not allowed in class for registration",
+   "text": "teachers say i am not registered so they dont mark my attendance. but i filled everything, status says pending"
+  },
+  {
+   "style": "short",
+   "subject": "registration pending",
+   "text": "registration status still pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Registration pending dikha raha",
+   "text": "sir meri registration pending dikha rahi hai jabki fees jama ho gayi hai, classes me attendance nahi lag rahi, please check karo"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Document verification baaki",
+   "text": "mam bola gaya document verify nahi hua isliye registration ruki hai, maine sab upload kiya hai, kaun sa document missing hai batao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Registration pending, last date {date}",
+   "text": "Sir, my registration is still pending and the last date to complete it is {date}. Without it I cannot appear for the exams, kindly clear it at the earliest."
+  }
+ ],
+ "aai/student-services/transport-services/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Bus driver behaved rudely",
+   "text": "Respected sir/ma'am, the driver of my bus shouted at students and refused to stop at the usual point yesterday when we signalled him. I request the transport department to counsel him about his behaviour."
+  },
+  {
+   "style": "formal",
+   "subject": "Conductor misbehaviour with girls",
+   "text": "Respected sir/ma'am, the conductor on the evening bus makes inappropriate comments and behaves rudely with girl students. I request an inquiry and appropriate action by the transport office."
+  },
+  {
+   "style": "informal",
+   "subject": "driver drives rashly and shouts",
+   "text": "the driver drives very fast and when we asked him to slow down he started abusing us. not ok"
+  },
+  {
+   "style": "informal",
+   "subject": "transport office staff rude",
+   "text": "the person at transport office told me to figure it out myself when i asked about my bus number. really rude"
+  },
+  {
+   "style": "short",
+   "subject": "bus staff rude",
+   "text": "bus conductor misbehaved"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Driver badtameezi karta hai",
+   "text": "sir bus ka driver students se bahut rudely baat karta hai aur kabhi kabhi bina rukay nikal jata hai, please unse baat karo"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Conductor ne paisa maanga",
+   "text": "mam bus conductor ne mujhse extra paise maange aur mana karne pe saath me baithne nahi diya, ye galat hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Driver refused to carry me",
+   "text": "Sir, the driver refused to let me board for no reason and I missed my exam bus. My exam is on {date}; please speak to him so it does not happen again."
+  }
+ ],
+ "aai/student-services/transport-services/pick-up-point-bus-stop": [
+  {
+   "style": "formal",
+   "subject": "Request to add a bus stop",
+   "text": "Respected sir/ma'am, many students live in the colony near the main road, but there is no pick up point for the university bus in that area. I request that a stop be added so that we can board safely."
+  },
+  {
+   "style": "formal",
+   "subject": "Request to change my pick up point",
+   "text": "Respected sir/ma'am, I shifted to a new rented house and my current pick up point is too far from it. I request the transport department to change my pick up point to the stop nearest to my new address."
+  },
+  {
+   "style": "informal",
+   "subject": "bus not stopping at my stop",
+   "text": "the bus skips our stop near the flyover every second day and we have to walk 1 km. can it stop there properly"
+  },
+  {
+   "style": "informal",
+   "subject": "no shelter at bus stop",
+   "text": "there is no shed or seating at our bus stop and it gets super hot waiting for the bus. please arrange something"
+  },
+  {
+   "style": "short",
+   "subject": "pick up point",
+   "text": "change my bus stop"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Pick up point change karwana hai",
+   "text": "sir mera ghar shift ho gaya hai to pick up point bhi badalna hai, naye area me bus aati hai ya nahi, kaise change hoga"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bus stop pe nahi rukti",
+   "text": "mam hamare stop pe bus roz nahi rukti, driver bolta hai stop list me nahi hai, jabki mera pass issue hua hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Bus stop update needed this week",
+   "text": "Sir, my pick up point is wrongly marked and the bus does not stop there. I have a practical exam on {date}, please correct it before that so I can reach on time."
+  }
+ ],
+ "aai/student-services/transport-services/schedule-timing": [
+  {
+   "style": "formal",
+   "subject": "Bus timing not suitable for classes",
+   "text": "Respected sir/ma'am, the morning bus reaches the campus after 9:15 and my classes begin at 9:00, so I am marked late almost daily. I request the transport department to revise the timing of this route."
+  },
+  {
+   "style": "formal",
+   "subject": "Evening buses are too early",
+   "text": "Respected sir/ma'am, the last bus leaves the campus at 4:30 pm though many of our labs run until 5:30. Kindly arrange an additional later trip so that students are not stranded."
+  },
+  {
+   "style": "informal",
+   "subject": "bus always late",
+   "text": "our route bus is late by 20-30 min every day, then we miss the first lecture. can the timing be fixed"
+  },
+  {
+   "style": "informal",
+   "subject": "no bus on saturday",
+   "text": "no bus runs on saturday for our route but we have classes. how are we supposed to come"
+  },
+  {
+   "style": "short",
+   "subject": "bus timing",
+   "text": "bus schedule needs change"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bus time pe nahi aati",
+   "text": "sir hamari route ki bus roz 30 minute late aati hai, pehla lecture nikal jata hai, time table theek karwa do please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Wapsi ki bus nahi hai",
+   "text": "mam lab ke baad 6 baje koi bus nahi milti hai, ek extra trip lagwa do please nahi to auto lena padta hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Special bus needed on {date}",
+   "text": "Sir, we have an exam on {date} at 8 am and the regular bus reaches at 9. Please schedule an early bus for that day, many students from our route are affected."
+  }
+ ],
+ "aai/student-services/transport-services/seat-allocation-de-allocation": [
+  {
+   "style": "formal",
+   "subject": "Bus seat not allotted",
+   "text": "Respected sir/ma'am, I paid the transport fee at the beginning of the semester but I have still not been given a seat or route number. Kindly allot me a seat on the bus at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Request to cancel bus seat",
+   "text": "Respected sir/ma'am, I have moved to the hostel and no longer need the university transport. I request that my bus seat be de-allocated and the unused fee be adjusted or refunded as per the rules."
+  },
+  {
+   "style": "informal",
+   "subject": "bus is overcrowded no seat",
+   "text": "the bus has 20 more students than seats, many travel standing. i have a valid pass but no seat. pls increase buses"
+  },
+  {
+   "style": "informal",
+   "subject": "still shows seat after cancelling",
+   "text": "i cancelled my transport last month but my account still shows the seat and fees are being charged. pls remove"
+  },
+  {
+   "style": "short",
+   "subject": "bus seat",
+   "text": "no bus seat allotted"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Seat allot nahi hui",
+   "text": "sir maine bus ki fees di hai par seat allocate nahi hui aur driver bolta hai list me naam nahi, kab milegi seat"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Seat cancel karni hai",
+   "text": "mam mujhe bus seat cancel karni hai kyunki main hostel me shift ho gaya, process batao aur paise wapas milenge ya nahi"
+  },
+  {
+   "style": "urgent",
+   "subject": "Seat needed from Monday",
+   "text": "Sir, I am a day scholar and still have no bus seat. My internals start on {date}; please allot a seat before then as I have no other way to reach the campus."
+  }
+ ],
+ "aai/student-services/transport-services/transport-fee-charges": [
+  {
+   "style": "formal",
+   "subject": "Transport fee charged wrongly",
+   "text": "Respected sir/ma'am, I opted out of the university bus service this semester, but a transport fee of {amount} has been added to my fee statement. Kindly remove this charge or clarify the reason."
+  },
+  {
+   "style": "formal",
+   "subject": "Transport fee paid but not updated",
+   "text": "Respected sir/ma'am, I paid the transport fee of {amount} online and received a confirmation message, but the portal still shows it as outstanding. Kindly update the status and issue a receipt."
+  },
+  {
+   "style": "informal",
+   "subject": "bus fee increased suddenly",
+   "text": "the bus fee is higher than last sem for the same route and nobody informed us. why the extra amount"
+  },
+  {
+   "style": "informal",
+   "subject": "asked to pay full year bus fee",
+   "text": "i joined mid semester but they are charging the full semester bus fee. should be prorated no"
+  },
+  {
+   "style": "short",
+   "subject": "bus fee issue",
+   "text": "wrong transport fee charged"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Transport fees zyada lagi",
+   "text": "sir bus ki fees pehle se zyada laga di hai bina bataye, kya route change hua hai ya koi naya charge hai batao"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Fees bhar di receipt nahi",
+   "text": "mam transport fees online bhar di thi par receipt nahi aayi, bus pass bhi nahi ban raha, please update kar do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Transport fee blocking bus pass",
+   "text": "Sir, the transport fee {amount} shows pending though paid, and I cannot get my bus pass. I must start traveling by {date}, so please update it quickly."
+  }
+ ],
+ "aai/student-services/house-keeping/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Housekeeping staff rude behaviour",
+   "text": "Respected sir/ma'am, the housekeeping staff member assigned to our floor in {hostel} speaks rudely when asked to clean and has argued with students several times. I request that the supervisor look into this."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff entering room without permission",
+   "text": "Respected sir/ma'am, a housekeeping worker entered my room {room} in {hostel} without knocking while I was changing. This is a serious privacy concern and I request that staff be instructed to follow proper rules."
+  },
+  {
+   "style": "informal",
+   "subject": "cleaning staff abusing",
+   "text": "the cleaning aunty on our floor shouted at us when we asked her to mop properly. very rude"
+  },
+  {
+   "style": "informal",
+   "subject": "staff asks for tips",
+   "text": "housekeeping person asks for money before cleaning the room, says no cleaning otherwise. pls tell them not to"
+  },
+  {
+   "style": "short",
+   "subject": "housekeeping rude",
+   "text": "cleaning staff misbehaved"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Safai wale ka behaviour",
+   "text": "sir {hostel} me safai wale bhaiya roz students se badtameezi se baat karte hain aur complaint karne pe dhamki dete hain"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Room me bina bataye ghus gaye",
+   "text": "mam housekeeping wale bina knock kiye mere room {room} me aa gaye the, ladkiyon ke hostel me aisa nahi hona chahiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff misbehaved, guests coming {date}",
+   "text": "Sir, the housekeeping staff abused us when we asked for cleaning and refused to return. My parents are visiting on {date}; please ask someone to clean the room properly."
+  }
+ ],
+ "aai/student-services/house-keeping/cleanliness-housekeeping": [
+  {
+   "style": "formal",
+   "subject": "Washrooms not cleaned properly",
+   "text": "Respected sir/ma'am, the washrooms on our floor in {hostel} have not been cleaned for the last three days and there is a bad smell and water on the floor. Kindly instruct the housekeeping team to clean regularly."
+  },
+  {
+   "style": "formal",
+   "subject": "Garbage not lifted from corridor",
+   "text": "Respected sir/ma'am, the dustbins near the stairs of {hostel} overflow daily and garbage is not lifted on time, which has made the corridor unhygienic. I request that it be cleaned and collected regularly."
+  },
+  {
+   "style": "informal",
+   "subject": "room not swept for days",
+   "text": "nobody has come to sweep my room {room} for a week, they just skip. pls ask them to come daily"
+  },
+  {
+   "style": "informal",
+   "subject": "dirty classroom in block {block}",
+   "text": "classrooms in block {block} are full of paper scraps and dust, benches not wiped. its hard to sit"
+  },
+  {
+   "style": "short",
+   "subject": "dirty washroom",
+   "text": "washroom very dirty"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Washroom bahut ganda hai",
+   "text": "sir {hostel} ke washroom kai din se saaf nahi hue, badboo aa rahi hai, please safai wale ko bolo"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Kachra nahi uthaya",
+   "text": "mam {block} ke bahar ka kachra do din se pada hai aur dustbin bhar ke bahar gir raha hai, please uthwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Cleaning needed before inspection",
+   "text": "Sir, an inspection is on {date} and the corridors of {hostel} are filthy with overflowing bins. Please arrange deep cleaning before then, students are extremely uncomfortable."
+  }
+ ],
+ "aai/student-services/house-keeping/pest-control": [
+  {
+   "style": "formal",
+   "subject": "Cockroaches in hostel room",
+   "text": "Respected sir/ma'am, there are a large number of cockroaches in my room {room} in {hostel}, especially near the sink and washroom, and they have started coming out during the day. Kindly arrange pest control spraying."
+  },
+  {
+   "style": "formal",
+   "subject": "Mosquito problem in hostel",
+   "text": "Respected sir/ma'am, mosquitoes are breeding in the stagnant water behind {hostel} and many students have fallen sick with fever. I request that fogging and pest control be done urgently."
+  },
+  {
+   "style": "informal",
+   "subject": "rats in mess area",
+   "text": "saw a rat running near the mess kitchen yesterday, ew. pest control needed asap"
+  },
+  {
+   "style": "informal",
+   "subject": "bed bugs in my mattress",
+   "text": "i am getting bitten at night and found tiny bugs on the mattress in room {room}. its bed bugs probably, pls send pest control"
+  },
+  {
+   "style": "short",
+   "subject": "pest control",
+   "text": "cockroaches in room"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Kamre me cheentiyan aur cockroach",
+   "text": "sir mere room {room} me bahut cockroach aur cheentiyan hain, khana rakhna mushkil hai, pest control kab hoga"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Machhar bahut hain",
+   "text": "mam {hostel} ke peeche paani jama hai aur machhar bahut ho gaye hain, raat ko so nahi sakte, fogging karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Pest control urgent before {date}",
+   "text": "Sir, there are rats and cockroaches in our floor and two students already got sick. Parents are visiting on {date}; please schedule pest control before that."
+  }
+ ],
+ "aai/student-services/vendor-and-contractor-management/amusements-shops-q-lounge-bowling-ally-shooting-range": [
+  {
+   "style": "formal",
+   "subject": "Overcharging at bowling alley",
+   "text": "Respected sir/ma'am, the bowling alley is charging {amount} per game which is more than the displayed rate and the staff refused to show a rate list. I request the authorities to check the pricing."
+  },
+  {
+   "style": "formal",
+   "subject": "Q Lounge booking not honoured",
+   "text": "Respected sir/ma'am, I booked a slot at the Q Lounge in advance for our club event but on arrival we were told that the table was already given to someone else. Kindly look into the booking process."
+  },
+  {
+   "style": "informal",
+   "subject": "shooting range closed always",
+   "text": "went to the shooting range three times and its always closed or equipment not working. what are the real timings"
+  },
+  {
+   "style": "informal",
+   "subject": "staff at amusement zone rude",
+   "text": "the guy at the games zone argued about the card balance and wouldnt return the remaining amount"
+  },
+  {
+   "style": "short",
+   "subject": "games zone",
+   "text": "bowling alley rates too high"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bowling ke rate zyada",
+   "text": "sir bowling alley me jo rate board pe likha hai usse zyada paise maange gaye, receipt bhi nahi di, check karo please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Game card ka balance gaya",
+   "text": "mam maine game card recharge kiya tha par balance zero dikha raha hai, shop wale bol rahe hain unhe nahi pata"
+  },
+  {
+   "style": "urgent",
+   "subject": "Booking for club event on {date}",
+   "text": "Sir, our club has booked the Q Lounge for {date} but the staff has not confirmed it. Please confirm the slot before then or tell us an alternate, many guests are invited."
+  }
+ ],
+ "aai/student-services/vendor-and-contractor-management/banks-and-atms": [
+  {
+   "style": "formal",
+   "subject": "ATM out of cash frequently",
+   "text": "Respected sir/ma'am, the ATM near the main gate has been out of cash on most days this month, which is a big problem for students who need money urgently. Kindly ask the bank to refill it regularly."
+  },
+  {
+   "style": "formal",
+   "subject": "Bank branch long waiting time",
+   "text": "Respected sir/ma'am, the bank branch on campus takes over two hours to process simple work like fee deposit or passbook update. I request that more counters be opened during peak hours."
+  },
+  {
+   "style": "informal",
+   "subject": "atm took my card",
+   "text": "the atm swallowed my debit card yesterday evening and the bank is closed. who do i contact in campus"
+  },
+  {
+   "style": "informal",
+   "subject": "money deducted atm but no cash",
+   "text": "tried withdrawing {amount}, money got deducted but cash didnt come out. the atm is in the main building"
+  },
+  {
+   "style": "short",
+   "subject": "atm not working",
+   "text": "campus atm not working"
+  },
+  {
+   "style": "hinglish",
+   "subject": "ATM me paise nahi",
+   "text": "sir campus wale ATM me kai din se paise nahi hain, bahar jaana padta hai, bank wale ko bolo daily bharein"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Account khulne me deri",
+   "text": "mam bank me student account kholne me kaafi time lag raha hai, bar bar document maangte hain, koi fast process ho to batao"
+  },
+  {
+   "style": "urgent",
+   "subject": "ATM card blocked before {date}",
+   "text": "Sir, my card got stuck in the campus ATM and I need cash for fee payment by {date}. Please help me get the card back or a duplicate quickly."
+  }
+ ],
+ "aai/student-services/vendor-and-contractor-management/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Vendor staff rude behaviour",
+   "text": "Respected sir/ma'am, the staff at one of the campus outlets spoke rudely to me when I pointed out a wrong bill and threatened to refuse service in the future. I request the administration to look into the behaviour of vendor staff."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff misbehaviour with girl students",
+   "text": "Respected sir/ma'am, a worker at a vendor shop in the university market behaved inappropriately with girl students while serving them. Kindly take action against this person and ensure a respectful environment."
+  },
+  {
+   "style": "informal",
+   "subject": "shopkeeper abused us",
+   "text": "the shop owner started abusing when we asked him to return the extra change, in front of everyone. not ok"
+  },
+  {
+   "style": "informal",
+   "subject": "canteen guy argued with me",
+   "text": "canteen waiter argued and was shouting because i said food was cold. no manners at all"
+  },
+  {
+   "style": "short",
+   "subject": "vendor staff rude",
+   "text": "vendor behaved very rudely"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Dukandar ka rawaiya",
+   "text": "sir campus ki dukaan wale ne mujhse bahut badtameezi se baat ki jab maine MRP se zyada rate pe sawal kiya, action lijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Waiter ne daanta",
+   "text": "mam canteen ke waiter ne mere dost ko daant diya sirf complaint karne pe, aise staff ko hata dena chahiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Vendor staff threatened us",
+   "text": "Sir, a vendor staff member threatened us when we complained about the overcharge and said he will not allow us again. Our event is on {date}, please resolve this before it."
+  }
+ ],
+ "aai/student-services/vendor-and-contractor-management/food-kiosk": [
+  {
+   "style": "formal",
+   "subject": "Food kiosk selling stale items",
+   "text": "Respected sir/ma'am, I bought a sandwich from the food kiosk near block {block} which was stale and smelled bad, and I felt unwell afterwards. Kindly inspect the kiosk and ensure fresh food is sold."
+  },
+  {
+   "style": "formal",
+   "subject": "Kiosk charging above MRP",
+   "text": "Respected sir/ma'am, the food kiosk near block {block} sells snacks and drinks above MRP and does not give bills when asked. I request the concerned department to check the pricing and billing."
+  },
+  {
+   "style": "informal",
+   "subject": "kiosk closed in lunch hours",
+   "text": "the kiosk near the library is closed during lunch break which is when we need it. whats the point then"
+  },
+  {
+   "style": "informal",
+   "subject": "hair in food at kiosk",
+   "text": "found a hair in my burger at the kiosk. when i told him he just said ok and gave nothing back"
+  },
+  {
+   "style": "short",
+   "subject": "food kiosk",
+   "text": "kiosk food quality bad"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Kiosk ka khana kharab",
+   "text": "sir kiosk se liya hua samosa baasi tha aur pet kharab ho gaya, hygiene bilkul nahi hai wahan, dekh lijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Zyada paise le rahe",
+   "text": "mam kiosk wale MRP se 10 rupaye zyada lete hain aur bill bhi nahi dete, poochne pe bolte hain nahi leni to mat lo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Kiosk food poisoning",
+   "text": "Sir, three of us fell sick after eating from the kiosk today and we have exams on {date}. Please inspect the kiosk immediately and stop the sale of unsafe items."
+  }
+ ],
+ "aai/student-services/vendor-and-contractor-management/hostel-vendors-departmental-stores-canteen-saloons-and-beauty-parlors-others": [
+  {
+   "style": "formal",
+   "subject": "Hostel store charging extra",
+   "text": "Respected sir/ma'am, the departmental store near {hostel} sells daily items at much higher prices than the printed MRP and refuses to issue a bill. I request the authorities to check the store and fix the rates."
+  },
+  {
+   "style": "formal",
+   "subject": "Salon charges not as per list",
+   "text": "Respected sir/ma'am, the saloon in the hostel area charged me {amount} for a haircut when the displayed rate list says much less. I request a review of the pricing and the display of a proper rate card."
+  },
+  {
+   "style": "informal",
+   "subject": "hostel canteen closes too early",
+   "text": "the canteen in {hostel} shuts at 8 even though we get hungry late. can the timing be extended"
+  },
+  {
+   "style": "informal",
+   "subject": "expired stuff in store",
+   "text": "bought a packet of biscuits from the hostel store, it was expired by two weeks. he said sorry mistake. check the shelves pls"
+  },
+  {
+   "style": "short",
+   "subject": "hostel store",
+   "text": "store sells expired items"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel store me expiry wala saman",
+   "text": "sir hostel ki dukaan me expiry date ka saman mil raha hai, maine dahi liya tha wo kharab nikla, please check karwao"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Parlour ke rate zyada",
+   "text": "mam hostel ke parlour me facial ke rate bahut zyada hain aur list nahi lagi, hum students ke liye discount bhi nahi hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Canteen food unsafe, check before {date}",
+   "text": "Sir, the canteen near {hostel} served stale food and several students are unwell. The vendor contract renewal is on {date}; please inspect before it is renewed."
+  }
+ ],
+ "aai/student-services/vendor-and-contractor-management/laundry": [
+  {
+   "style": "formal",
+   "subject": "Clothes lost by laundry",
+   "text": "Respected sir/ma'am, I gave eight items to the laundry service last week but only six were returned, and the staff keep saying they will look for the rest. I request that my clothes be traced or compensated."
+  },
+  {
+   "style": "formal",
+   "subject": "Clothes damaged in laundry",
+   "text": "Respected sir/ma'am, my white shirt and a jacket came back from the laundry with stains and a torn seam. I request the vendor be asked to compensate for the damaged clothes and take more care."
+  },
+  {
+   "style": "informal",
+   "subject": "laundry takes a week",
+   "text": "laundry takes almost a week to return clothes though they promise 2 days. i run out of clothes"
+  },
+  {
+   "style": "informal",
+   "subject": "wrong clothes returned",
+   "text": "got someone else's clothes in my laundry bag and mine are missing. the marking system isnt working"
+  },
+  {
+   "style": "short",
+   "subject": "laundry",
+   "text": "laundry clothes missing"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Laundry me kapde kho gaye",
+   "text": "sir maine laundry me 10 kapde diye the, 7 hi wapas aaye, baaki ke baare me koi jawab nahi dete, please help"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Kapde kharab ho gaye",
+   "text": "mam laundry wale ne meri shirt ka rang kharab kar diya aur bol rahe hain unki galti nahi, mujhe compensation chahiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Need clothes back by {date}",
+   "text": "Sir, my formal clothes are with the laundry for 6 days and I need them for an interview on {date}. Please get them returned before then."
+  }
+ ],
+ "aai/student-services/vendor-and-contractor-management/mess": [
+  {
+   "style": "formal",
+   "subject": "Mess food quality is poor",
+   "text": "Respected sir/ma'am, the food served in the mess of {hostel} is undercooked, oily and sometimes has insects, and the menu is the same most days. I request an inspection and improvement in quality."
+  },
+  {
+   "style": "formal",
+   "subject": "Mess not following menu",
+   "text": "Respected sir/ma'am, the mess in {hostel} does not follow the menu displayed on the notice board and items like paneer or fruit are often missing. Kindly ensure that the printed menu is followed."
+  },
+  {
+   "style": "informal",
+   "subject": "food was finished before 9",
+   "text": "reached the mess at 8:45 and everything was over, they said food is finished. we pay full fees and still sleep hungry"
+  },
+  {
+   "style": "informal",
+   "subject": "dal tastes weird again",
+   "text": "dal in the mess smelled sour today and half the floor got stomach ache. pls check the kitchen"
+  },
+  {
+   "style": "short",
+   "subject": "mess food",
+   "text": "mess food is bad"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Mess ka khana kharab",
+   "text": "sir {hostel} ke mess me khana bahut kharab milta hai, roti kachi hoti hai aur sabzi me baal mila, kuch karo please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Menu follow nahi hota",
+   "text": "mam mess me menu board pe kuch aur likha hota hai aur bante kuch aur hain, sunday ko special bhi nahi aaya"
+  },
+  {
+   "style": "urgent",
+   "subject": "Food poisoning in mess",
+   "text": "Sir, many students of {hostel} fell sick after dinner in the mess last night. Our exams are on {date}; please inspect the mess today and arrange safe food."
+  }
+ ],
+ "aai/student-services/vendor-and-contractor-management/mess-qr-code-scanning": [
+  {
+   "style": "formal",
+   "subject": "Mess QR code not scanning",
+   "text": "Respected sir/ma'am, the QR code on my id card is not getting scanned at the mess entrance of {hostel}, and the staff is not allowing me to enter even though my mess fee is paid. Kindly resolve this."
+  },
+  {
+   "style": "formal",
+   "subject": "Meal counted twice on QR scan",
+   "text": "Respected sir/ma'am, my meal was recorded twice when the QR code was scanned at the mess, and the extra entry has been shown in my account statement. I request the entry to be corrected."
+  },
+  {
+   "style": "informal",
+   "subject": "qr scanner always hangs",
+   "text": "the scanner at the mess door hangs for minutes and a long line forms. sometimes it says invalid for no reason"
+  },
+  {
+   "style": "informal",
+   "subject": "mess not allowing me, says no entry",
+   "text": "they said my qr is inactive so no food. i paid mess charges already, why will it be inactive"
+  },
+  {
+   "style": "short",
+   "subject": "mess qr",
+   "text": "mess qr says invalid"
+  },
+  {
+   "style": "hinglish",
+   "subject": "QR scan nahi ho raha",
+   "text": "sir mess me mera QR scan nahi ho raha, guard bol raha hai system me naam nahi aa raha, fees to jama hai, check karo"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Do baar scan ho gaya",
+   "text": "mam ek hi baar scan kiya par mess me do meal kat gaye, mera meal count galat dikh raha hai, theek kar do"
+  },
+  {
+   "style": "urgent",
+   "subject": "QR blocked, no food tonight",
+   "text": "Sir, my mess QR is blocked since morning and I have not eaten properly. I have an exam on {date}, please activate it today so I can have dinner."
+  }
+ ],
+ "aai/student-services/vendor-and-contractor-management/terrace-cafe": [
+  {
+   "style": "formal",
+   "subject": "Terrace cafe overpriced items",
+   "text": "Respected sir/ma'am, the terrace cafe is charging {amount} for items that are priced much lower in other campus outlets, and the menu card displayed is outdated. Kindly review the pricing."
+  },
+  {
+   "style": "formal",
+   "subject": "Cafe order delayed excessively",
+   "text": "Respected sir/ma'am, my order at the terrace cafe took more than 50 minutes to arrive although the place was not crowded, and I missed my next class. Kindly ask the cafe to improve service time."
+  },
+  {
+   "style": "informal",
+   "subject": "cafe closes without notice",
+   "text": "terrace cafe was closed today afternoon with no notice and we had planned a group study there"
+  },
+  {
+   "style": "informal",
+   "subject": "cafe food quality dropped",
+   "text": "cafe pasta used to be good and now it is cold and bland. also portion is half than before"
+  },
+  {
+   "style": "short",
+   "subject": "terrace cafe",
+   "text": "terrace cafe service slow"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cafe me order late aaya",
+   "text": "sir terrace cafe me order dene ke 45 minute baad bhi khana nahi aaya, class chhodni padi, bahut slow service hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cafe ke rate bahut high",
+   "text": "mam terrace cafe ke rate bahut zyada hain aur students ke liye koi combo ya discount nahi hai, thoda check kar lo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Cafe booking for event on {date}",
+   "text": "Sir, our club booked the terrace cafe for {date} and the manager now says it is unavailable. Please confirm the booking before then, we have invited guests."
+  }
+ ],
+ "aai/student-services/vendor-and-contractor-management/tuck-shops": [
+  {
+   "style": "formal",
+   "subject": "Tuck shop selling above MRP",
+   "text": "Respected sir/ma'am, the tuck shop near {hostel} sells water bottles and snacks above the printed MRP and refuses to correct it when questioned. I request the authorities to check and make them follow the rate."
+  },
+  {
+   "style": "formal",
+   "subject": "Tuck shop closed during hours",
+   "text": "Respected sir/ma'am, the tuck shop is frequently closed during the evening hours when students are in need of stationery and snacks. Kindly make sure the shop opens on its stated timings."
+  },
+  {
+   "style": "informal",
+   "subject": "expired chips sold",
+   "text": "bought chips from tuck shop and the date had passed a month ago. he doesnt care when we tell"
+  },
+  {
+   "style": "informal",
+   "subject": "tuck shop not accepting upi",
+   "text": "tuck shop doesnt take upi and says cash only but we have no cash. ATM is far"
+  },
+  {
+   "style": "short",
+   "subject": "tuck shop",
+   "text": "tuck shop overcharging"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Tuck shop me zyada paise",
+   "text": "sir tuck shop wale MRP se 5-10 rupaye zyada lete hain aur poochne pe kehte hain delivery charge hai, ye sahi hai kya"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Tuck shop band rehti hai",
+   "text": "mam tuck shop raat ko jaldi band ho jati hai, jab zaroorat hoti hai tab nahi milta saman, timing badhwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Tuck shop stationery before {date}",
+   "text": "Sir, the tuck shop does not stock the stationery I need for my submission on {date} and it is the only shop nearby. Please ask them to arrange it before then."
+  }
+ ],
+ "aai/student-services/vendor-and-contractor-management/unimall": [
+  {
+   "style": "formal",
+   "subject": "Unimall item priced higher than MRP",
+   "text": "Respected sir/ma'am, I noticed that several products at the Unimall store are being sold above the maximum retail price and no bill is given unless asked. I request the authorities to inspect the pricing."
+  },
+  {
+   "style": "formal",
+   "subject": "Unimall refused to replace faulty item",
+   "text": "Respected sir/ma'am, I bought an electric kettle from Unimall which stopped working in two days, but the store staff refused to replace or refund it though I have the bill. Kindly help me resolve this."
+  },
+  {
+   "style": "informal",
+   "subject": "unimall billing counter crowded",
+   "text": "unimall has only one billing counter working and the line goes out of the door every evening. can they add one more"
+  },
+  {
+   "style": "informal",
+   "subject": "unimall out of stock always",
+   "text": "the basic stuff like notebooks and extension boards are always out of stock at unimall. why"
+  },
+  {
+   "style": "short",
+   "subject": "unimall",
+   "text": "unimall product defective"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Unimall ka saman kharab",
+   "text": "sir maine Unimall se jo saman liya wo kharab nikla aur wo log wapas nahi le rahe, bill mere paas hai, kya karun"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Unimall me rate zyada",
+   "text": "mam Unimall me bahar ke mukable rate zyada hain, aur UPI se payment lete to extra charge bhi maangte hain"
+  },
+  {
+   "style": "urgent",
+   "subject": "Refund from Unimall needed",
+   "text": "Sir, I need a refund for a wrongly billed item from Unimall before I leave for home on {date}. Please ask the store to process it before then."
+  }
+ ],
+ "aai/student-services/health-services/ambulance-services": [
+  {
+   "style": "formal",
+   "subject": "Ambulance delayed in emergency",
+   "text": "Respected sir/ma'am, when my roommate had a severe asthma attack at night, the ambulance took more than 35 minutes to reach {hostel}. I request that the response time of the ambulance service be improved."
+  },
+  {
+   "style": "formal",
+   "subject": "Ambulance contact number not working",
+   "text": "Respected sir/ma'am, I tried calling the ambulance helpline number listed on the notice board during an emergency, but it was either switched off or was not answered. Kindly ensure a working number is available."
+  },
+  {
+   "style": "informal",
+   "subject": "no ambulance at night",
+   "text": "at 2 am no ambulance was available and we had to take our friend by auto. is there no night service"
+  },
+  {
+   "style": "informal",
+   "subject": "ambulance driver absent",
+   "text": "the driver was not there when we called ambulance, they said he went home. thats really risky"
+  },
+  {
+   "style": "short",
+   "subject": "ambulance",
+   "text": "ambulance did not come"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Ambulance late aayi",
+   "text": "sir {hostel} me ek student ko bukhar aur chakkar aaye the, ambulance 30 minute baad aayi, itni late kyun, kuch kijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Ambulance ka number band",
+   "text": "mam emergency me ambulance ka number lagaya to koi pick nahi kar raha tha, sahi helpline number batao please"
+  },
+  {
+   "style": "urgent",
+   "subject": "Ambulance needed for patient tomorrow",
+   "text": "Sir, my friend needs to be shifted to a hospital in the city on {date} morning for a scheduled procedure. Please arrange the ambulance in advance, he cannot travel by bus."
+  }
+ ],
+ "aai/student-services/health-services/any-other-issue": [
+  {
+   "style": "formal",
+   "subject": "Health centre timing not suitable",
+   "text": "Respected sir/ma'am, the campus health centre closes at 5 pm though many students fall sick in the evening or at night and have no place to go. I request that the timing be extended or a night doctor be assigned."
+  },
+  {
+   "style": "formal",
+   "subject": "Request for medical certificate",
+   "text": "Respected sir/ma'am, I was unwell for a week and need a medical certificate from the university health centre to submit with my leave application. Kindly guide me on the procedure and the required documents."
+  },
+  {
+   "style": "informal",
+   "subject": "health insurance card not received",
+   "text": "i paid for the health insurance with my fees but never got the card or any papers. who do i ask"
+  },
+  {
+   "style": "informal",
+   "subject": "no female doctor available",
+   "text": "there is no lady doctor at the health centre most days, awkward for girls. can someone be appointed"
+  },
+  {
+   "style": "short",
+   "subject": "health centre",
+   "text": "medical certificate needed"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Health centre ka time",
+   "text": "sir health centre shaam ko jaldi band ho jata hai aur raat ko koi doctor nahi hota, emergency me kya karein batao"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Medical certificate chahiye",
+   "text": "mam mujhe leave ke liye medical certificate chahiye, health centre wale bol rahe hain pehle forms lao, process samjhao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Medical certificate by {date}",
+   "text": "Sir, I need the medical certificate from the health centre by {date} to submit with my leave for the missed exam. Please process it quickly, the deadline is strict."
+  }
+ ],
+ "aai/student-services/health-services/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Health centre staff rude",
+   "text": "Respected sir/ma'am, when I visited the health centre with high fever, the nurse at the counter spoke rudely and made me wait without checking my temperature. I request that staff be asked to treat patients respectfully."
+  },
+  {
+   "style": "formal",
+   "subject": "Doctor dismissive of my symptoms",
+   "text": "Respected sir/ma'am, the doctor at the campus health centre did not listen to my symptoms properly and told me I was exaggerating without any examination. I request that my concern be looked into."
+  },
+  {
+   "style": "informal",
+   "subject": "nurse shouted at me",
+   "text": "the nurse shouted at me for coming after lunch time even though i had severe stomach pain. not nice"
+  },
+  {
+   "style": "informal",
+   "subject": "staff laughing at my problem",
+   "text": "i told the staff about my skin problem and they laughed with each other. felt very embarrassed"
+  },
+  {
+   "style": "short",
+   "subject": "clinic staff rude",
+   "text": "health staff behaved badly"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Nurse ka behaviour",
+   "text": "sir health centre ki nurse ne mujhse bahut rudely baat ki, bolti rahi baad me aao jabki mujhe bukhar tha, please dekhiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Doctor ne suna nahi",
+   "text": "mam doctor ne meri baat poori suni hi nahi aur bina dekhe dawai de di, bahut lapparwahi lagi"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff refused treatment",
+   "text": "Sir, the staff refused to give me the medical slip and was very rude, and I need it for my exam on {date}. Please instruct them and help me get the slip today."
+  }
+ ],
+ "aai/student-services/health-services/medical-lab-services": [
+  {
+   "style": "formal",
+   "subject": "Lab test report delayed",
+   "text": "Respected sir/ma'am, I gave my blood sample at the campus lab five days ago but the report has not been shared with me yet, and the doctor needs it for my treatment. Kindly expedite the report."
+  },
+  {
+   "style": "formal",
+   "subject": "Request for lab test charges clarity",
+   "text": "Respected sir/ma'am, I was charged {amount} for a basic blood test at the campus lab though it was supposed to be free for students under the health plan. Kindly clarify the charges and the process for refund."
+  },
+  {
+   "style": "informal",
+   "subject": "lab report has wrong name",
+   "text": "my blood test report has someone else's name on it, pls correct it. i need it for my insurance"
+  },
+  {
+   "style": "informal",
+   "subject": "lab always crowded and slow",
+   "text": "the lab has only one technician, 40 mins wait just for a sugar test. can they add someone"
+  },
+  {
+   "style": "short",
+   "subject": "lab report",
+   "text": "lab report not received"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lab report nahi mili",
+   "text": "sir maine 4 din pehle blood test diya tha, report abhi tak nahi mili, doctor ko dikhana hai jaldi chahiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Test ke paise liye",
+   "text": "mam lab me test ke paise kaat liye gaye jabki bola gaya tha free hai, receipt bhi nahi mili, kya process hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Report needed for visa on {date}",
+   "text": "Sir, I need my medical test report for my visa appointment on {date}. The campus lab says it will take a week; please speed it up, it is extremely important."
+  }
+ ],
+ "aai/student-services/health-services/opd-hygiene-chemist-medicine": [
+  {
+   "style": "formal",
+   "subject": "Medicines unavailable at chemist",
+   "text": "Respected sir/ma'am, the chemist at the campus health centre did not have the antibiotic prescribed by the doctor and I had to travel outside the campus to get it. I request that basic medicines be kept in stock."
+  },
+  {
+   "style": "formal",
+   "subject": "Unhygienic OPD conditions",
+   "text": "Respected sir/ma'am, the OPD waiting area at the health centre is unclean with dirty chairs and an overflowing dustbin, and used cotton was seen on the floor. Kindly ensure regular cleaning for the health of patients."
+  },
+  {
+   "style": "informal",
+   "subject": "long queue in opd",
+   "text": "opd line is really long every morning, took me 1.5 hours to see the doctor with fever. need more doctors or token system"
+  },
+  {
+   "style": "informal",
+   "subject": "expired medicine given",
+   "text": "the tablets i got from the chemist expired last month. i noticed only at the hostel. someone should check"
+  },
+  {
+   "style": "short",
+   "subject": "medicine unavailable",
+   "text": "chemist out of medicines"
+  },
+  {
+   "style": "hinglish",
+   "subject": "OPD me bahut bheed",
+   "text": "sir OPD me subah bahut lambi line hoti hai aur doctor late aate hain, bukhar me khade rehna padta hai, kuch system lagao"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Dawai nahi milti",
+   "text": "mam health centre ke chemist ke paas bukhar ki simple dawai bhi nahi hoti, bahar jana padta hai, stock rakhwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Medicine needed today for exam",
+   "text": "Sir, I need a prescribed medicine that the campus chemist says is out of stock and my exam is on {date}. Please arrange it today as I cannot go outside the campus."
+  }
+ ],
+ "aai/student-services/alumni-cell/alumni-related-query": [
+  {
+   "style": "formal",
+   "subject": "Request for alumni contact details",
+   "text": "Respected sir/ma'am, I am a final year student and wish to seek career guidance from alumni working in my field. Kindly tell me how I can get in touch with alumni through the alumni cell."
+  },
+  {
+   "style": "formal",
+   "subject": "Alumni registration after graduation",
+   "text": "Respected sir/ma'am, I completed my degree last year and wanted to register as an alumnus but the alumni portal shows an error when I enter my details. Kindly help me complete the registration and get my alumni card."
+  },
+  {
+   "style": "informal",
+   "subject": "how to get alumni id card",
+   "text": "i passed out last year, how do i apply for the alumni id card? the website doesnt say anything"
+  },
+  {
+   "style": "informal",
+   "subject": "alumni meet details",
+   "text": "when is the next alumni meet and can current students attend? cant find info anywhere"
+  },
+  {
+   "style": "short",
+   "subject": "alumni card",
+   "text": "alumni registration help"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Alumni portal me register",
+   "text": "sir mera course khatam ho gaya hai, alumni portal pe register karna hai par OTP nahi aa raha, kaise hoga batao"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Alumni se baat karni hai",
+   "text": "mam mujhe apne field ke alumni se mentorship chahiye, alumni cell se kaise contact karun, koi list ya form hai kya"
+  },
+  {
+   "style": "urgent",
+   "subject": "Alumni certificate by {date}",
+   "text": "Sir, I need an alumni verification letter for my higher studies application by {date}. Please let me know how soon the alumni cell can issue it."
+  }
+ ],
+ "aai/student-services/alumni-cell/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Alumni cell staff unhelpful",
+   "text": "Respected sir/ma'am, the staff at the alumni cell was dismissive and rude when I asked about the alumni registration process and told me to read the website without any assistance. Kindly look into the behaviour."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff not responding to emails",
+   "text": "Respected sir/ma'am, I emailed the alumni cell three times regarding my alumni card and called the office, but nobody responded or treated my query seriously. I request that the staff be asked to respond politely and on time."
+  },
+  {
+   "style": "informal",
+   "subject": "alumni cell guy rude",
+   "text": "the person in the alumni office was talking on phone and just waved me away when i asked a question"
+  },
+  {
+   "style": "informal",
+   "subject": "no one replies at alumni office",
+   "text": "went there twice, first time they said come tomorrow, second time they said coordinator is not here, rude replies"
+  },
+  {
+   "style": "short",
+   "subject": "alumni staff rude",
+   "text": "alumni cell staff rude"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Alumni cell ka staff",
+   "text": "sir alumni cell ke staff ne mujhse achhe se baat nahi ki aur bola khud dekh lo, koi guide nahi kiya, please dekhiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Phone nahi uthate",
+   "text": "mam alumni office me phone karta hun to koi nahi uthata aur mail ka reply bhi nahi aata, staff ka attitude theek nahi"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff delaying my alumni letter",
+   "text": "Sir, the staff was rude and kept delaying my alumni letter though I explained I need it by {date} for a job. Please instruct them to process it politely and soon."
+  }
+ ],
+ "aai/student-welfare-dsw/community-service-cell/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Community service staff rude",
+   "text": "Respected sir/ma'am, the coordinator at the community service cell spoke harshly in front of other volunteers when I asked about my service hours and did not listen to my explanation. I request that the matter be looked into."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff discriminates among volunteers",
+   "text": "Respected sir/ma'am, the staff member in charge at the community service cell gives preference to some students for camp duties and ignores others who have applied earlier. Kindly look into this unfair behaviour."
+  },
+  {
+   "style": "informal",
+   "subject": "rude reply at community cell",
+   "text": "asked about my volunteering certificate and got a very rude reply from the person there. no one is helping"
+  },
+  {
+   "style": "informal",
+   "subject": "coordinator ignored us",
+   "text": "the community service coordinator ignored us for 40 min and then said come tomorrow. same story 3 times"
+  },
+  {
+   "style": "short",
+   "subject": "cell staff rude",
+   "text": "community cell staff rude"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Community cell ka staff",
+   "text": "sir community service cell ke coordinator ne mujhse bahut rudely baat ki jab maine apni service hours ke baare me pucha"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Favouritism ho raha hai",
+   "text": "mam community cell me kuch hi students ko camp ke liye choose karte hain, baaki ko ignore karte hain, ye unfair hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff refused to sign volunteer form",
+   "text": "Sir, the staff member refused to sign my volunteer form rudely and I need it by {date} for my scholarship. Please ask them to process it before then."
+  }
+ ],
+ "aai/student-welfare-dsw/community-service-cell/ncc": [
+  {
+   "style": "formal",
+   "subject": "NCC enrolment procedure",
+   "text": "Respected sir/ma'am, I am a first year student interested in joining the NCC unit of the university, but I could not find any information on the enrolment process or eligibility. Kindly guide me on how to apply."
+  },
+  {
+   "style": "formal",
+   "subject": "NCC parade attendance not updated",
+   "text": "Respected sir/ma'am, I attend the NCC parade regularly every week but my attendance is not reflected in my record, and my instructor says the list was not sent. Kindly correct my attendance."
+  },
+  {
+   "style": "informal",
+   "subject": "ncc certificate b exam",
+   "text": "when will the ncc b certificate exam be held and where do i fill the form? nobody is telling"
+  },
+  {
+   "style": "informal",
+   "subject": "ncc uniform not given",
+   "text": "been in ncc for two months and still no uniform or boots, they say stock is not available. whats the plan"
+  },
+  {
+   "style": "short",
+   "subject": "ncc",
+   "text": "ncc joining process"
+  },
+  {
+   "style": "hinglish",
+   "subject": "NCC me kaise join karun",
+   "text": "sir NCC join karni hai, kaun sa form bharna hai aur kab selection hota hai, kuch bhi website pe nahi hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "NCC camp ki jaankari",
+   "text": "mam NCC ka annual camp kab hai aur kya duty leave milegi, mere classes me attendance ka issue ho jayega"
+  },
+  {
+   "style": "urgent",
+   "subject": "NCC camp leave before {date}",
+   "text": "Sir, the NCC camp starts on {date} but my department has not accepted my duty leave letter. Please issue the proper letter before the camp so my attendance is protected."
+  }
+ ],
+ "aai/student-welfare-dsw/community-service-cell/nss": [
+  {
+   "style": "formal",
+   "subject": "NSS volunteer registration",
+   "text": "Respected sir/ma'am, I wish to enrol as a volunteer in the NSS unit of the university but the registration link is not working and I do not know whom to contact. Kindly help me register for the coming semester."
+  },
+  {
+   "style": "formal",
+   "subject": "NSS hours not recorded",
+   "text": "Respected sir/ma'am, I took part in the cleanliness drive and the blood donation camp organised by NSS, but my volunteering hours are not recorded on the portal. Kindly update them so I can get my certificate."
+  },
+  {
+   "style": "informal",
+   "subject": "nss certificate not issued",
+   "text": "i completed the nss camp 2 months ago and still no certificate. every time they say next week"
+  },
+  {
+   "style": "informal",
+   "subject": "nss activity timing clash",
+   "text": "nss activity is on the same day as my practical and nobody is allowing swapping. can we pick a different day"
+  },
+  {
+   "style": "short",
+   "subject": "nss",
+   "text": "nss certificate pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "NSS ka certificate nahi aaya",
+   "text": "sir maine NSS ke camp me poora hissa liya tha par certificate abhi tak nahi mila, kab tak milega batao please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "NSS ki hours add nahi hui",
+   "text": "mam NSS ki safai drive me gaya tha par meri hours portal me nahi dikh rahi, coordinator bol rahe hain baad me karenge"
+  },
+  {
+   "style": "urgent",
+   "subject": "NSS certificate needed by {date}",
+   "text": "Sir, I need the NSS certificate for my scholarship application by {date} and it has been delayed repeatedly. Please issue it urgently."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-cultural-affairs/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Cultural affairs staff rude",
+   "text": "Respected sir/ma'am, a staff member of the cultural affairs office spoke very rudely to me when I asked for the audition schedule and told me that they had no time to explain. Kindly address the behaviour."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff discouraged club participation",
+   "text": "Respected sir/ma'am, the staff at the cultural office made sarcastic remarks about my dance performance and discouraged me from participating in the club. Such behaviour demotivates students and I request that it be looked into."
+  },
+  {
+   "style": "informal",
+   "subject": "coordinator talks rudely",
+   "text": "the cultural coordinator shouted at us during rehearsal in front of everyone for no reason"
+  },
+  {
+   "style": "informal",
+   "subject": "no one is polite at cultural office",
+   "text": "every time we go to the cultural affairs office they behave like we are bothering them. rude people"
+  },
+  {
+   "style": "short",
+   "subject": "cultural staff rude",
+   "text": "cultural office staff rude"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cultural office ka staff",
+   "text": "sir cultural affairs office ke staff ne audition ke baare me pucha to bahut rudely jawab diya aur hume bhaga diya"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Rehearsal me daant",
+   "text": "mam rehearsal ke time coordinator ne sabke saamne daant diya aur apmaan kiya, students ko aise nahi bolna chahiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff blocked my performance entry",
+   "text": "Sir, the staff refused to add my name for the performance on {date} and spoke rudely about it. Please look into this before the event, I have practiced for weeks."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-clubs-related-queries-e-g-music-dance-theatre-fine-arts-literary": [
+  {
+   "style": "formal",
+   "subject": "Joining the music club",
+   "text": "Respected sir/ma'am, I am interested in joining the music club and would like to know the audition dates, eligibility and the way to register. Kindly share the details as I could not find them on the portal."
+  },
+  {
+   "style": "formal",
+   "subject": "Club rehearsal space not provided",
+   "text": "Respected sir/ma'am, the theatre club has no fixed room for practice and we keep getting asked to leave the classrooms by the staff. I request that a proper rehearsal space be allotted to us."
+  },
+  {
+   "style": "informal",
+   "subject": "how to join dance club",
+   "text": "want to join the dance club, whom do i contact and when are the auditions? nothing on notice board"
+  },
+  {
+   "style": "informal",
+   "subject": "club instruments not working",
+   "text": "the guitar and tabla in the music room are broken, strings snapped and no replacement for weeks"
+  },
+  {
+   "style": "short",
+   "subject": "club joining",
+   "text": "how to join theatre club"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Club join karna hai",
+   "text": "sir mujhe literary club join karna hai, audition kab hai aur kahan jaana hai, koi form bharna hota hai kya"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Practice room nahi mil raha",
+   "text": "mam fine arts club ko practice ke liye room nahi mil raha, har baar bhaga dete hain, ek fixed jagah dilwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Club audition on {date}",
+   "text": "Sir, auditions for the dance club are on {date} but my name is not on the list though I registered. Please add me before the auditions."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-cultural-affairs/cultural-performances-activities": [
+  {
+   "style": "formal",
+   "subject": "Request for performance slot",
+   "text": "Respected sir/ma'am, our group has prepared a classical dance item and we request a slot in the upcoming cultural programme. Kindly guide us on the procedure and the deadline for submitting the performance details."
+  },
+  {
+   "style": "formal",
+   "subject": "Sound system issues during performance",
+   "text": "Respected sir/ma'am, during our group's performance at the cultural night, the microphones and speakers kept failing and ruined our act. I request that the sound system be tested properly before events."
+  },
+  {
+   "style": "informal",
+   "subject": "performance slot not given",
+   "text": "we registered for the talent show weeks ago and still no slot or timing from the organizers"
+  },
+  {
+   "style": "informal",
+   "subject": "costume budget not given",
+   "text": "cultural dept said they will give a costume budget for the play but nothing yet and the show is near"
+  },
+  {
+   "style": "short",
+   "subject": "performance slot",
+   "text": "talent show slot request"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Performance ka slot nahi mila",
+   "text": "sir humne cultural programme ke liye naam diya tha par slot ka koi reply nahi aaya, kab confirm hoga batao"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Sound system kharab",
+   "text": "mam performance ke time mic kaam nahi kar raha tha, speaker bhi kharab tha, ek din pehle test karwa lo please"
+  },
+  {
+   "style": "urgent",
+   "subject": "Performance on {date}, no approval",
+   "text": "Sir, our performance is on {date} but the cultural office has not given final approval for our props and music. Please approve it by tomorrow, we cannot rehearse without it."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-cultural-affairs/events-certificates-spectra-one-india-one-world-etc": [
+  {
+   "style": "formal",
+   "subject": "Spectra participation certificate",
+   "text": "Respected sir/ma'am, I participated in the singing competition at Spectra last semester but I have not yet received my participation certificate. Kindly issue it or inform me where I can collect it."
+  },
+  {
+   "style": "formal",
+   "subject": "Wrong name on event certificate",
+   "text": "Respected sir/ma'am, the certificate I received for One India One World event has a spelling mistake in my name and the wrong event title. I request that a corrected certificate be issued."
+  },
+  {
+   "style": "informal",
+   "subject": "one india one world certificate pending",
+   "text": "did the one india one world event in march, certificates still not out. when are they coming"
+  },
+  {
+   "style": "informal",
+   "subject": "certificate says winner but i was runner up",
+   "text": "my certificate says first position but i was second. need it corrected before i use it anywhere"
+  },
+  {
+   "style": "short",
+   "subject": "event certificate",
+   "text": "spectra certificate not received"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Spectra ka certificate",
+   "text": "sir maine Spectra me dance me hissa liya tha, certificate abhi tak nahi mila, kab tak milega ya kahan se lena hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Certificate me galti",
+   "text": "mam mere certificate me naam ki spelling galat hai aur event ka naam bhi, naya certificate issue kar do please"
+  },
+  {
+   "style": "urgent",
+   "subject": "Certificate needed by {date}",
+   "text": "Sir, I need my event certificate for a scholarship form due {date}, and it has been pending for months. Please issue it quickly, I have no other proof of participation."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-cultural-affairs/general-queries": [
+  {
+   "style": "formal",
+   "subject": "Query about cultural events calendar",
+   "text": "Respected sir/ma'am, I would like to know the calendar of cultural events and festivals planned for this semester so that I can plan my participation. Kindly share the schedule or upload it on the portal."
+  },
+  {
+   "style": "formal",
+   "subject": "Eligibility for cultural duty leave",
+   "text": "Respected sir/ma'am, I want to understand whether students participating in cultural activities are eligible for attendance relaxation and what forms are needed. Kindly give clear guidance on the rules."
+  },
+  {
+   "style": "informal",
+   "subject": "who to contact for cultural stuff",
+   "text": "i have a doubt regarding cultural events, whom should i contact and where is their office"
+  },
+  {
+   "style": "informal",
+   "subject": "cultural notice not visible",
+   "text": "they keep posting notices only on whatsapp groups and some of us never get it. can it come on the portal"
+  },
+  {
+   "style": "short",
+   "subject": "cultural query",
+   "text": "cultural office timings"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cultural events ki jaankari",
+   "text": "sir is semester ke cultural events kab kab hain aur unme kaise participate kar sakte hain, koi list mil sakti hai kya"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cultural office kahan hai",
+   "text": "mam cultural affairs ka office kahan hai aur kis time khulta hai, mujhe ek form submit karna hai, koi bata nahi raha"
+  },
+  {
+   "style": "urgent",
+   "subject": "Cultural event form deadline {date}",
+   "text": "Sir, the registration deadline for the cultural event is {date} and I could not understand which form to fill. Please guide me immediately so I do not miss the last date."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-sports/availability-of-coaches": [
+  {
+   "style": "formal",
+   "subject": "No coach for basketball team",
+   "text": "Respected sir/ma'am, our university basketball team does not have a coach assigned for this semester and we are unable to prepare for the upcoming inter-university tournament. I request that a coach be made available."
+  },
+  {
+   "style": "formal",
+   "subject": "Coach frequently absent",
+   "text": "Respected sir/ma'am, the cricket coach is absent from the practice sessions on most days and we are left to practice on our own without any guidance. Kindly ensure that the coach attends as scheduled."
+  },
+  {
+   "style": "informal",
+   "subject": "no swimming coach",
+   "text": "the swimming pool is open but there is no coach to teach beginners. when will one be appointed"
+  },
+  {
+   "style": "informal",
+   "subject": "coach not turning up",
+   "text": "our volleyball coach doesnt come on practice days and nobody informs us in advance. waste of our evening"
+  },
+  {
+   "style": "short",
+   "subject": "coach not available",
+   "text": "no football coach available"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Coach nahi hai",
+   "text": "sir hamare badminton ke liye koi coach nahi hai, practice kaise karein, tournament aane wala hai please coach ka arrangement karo"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Coach late aate hain",
+   "text": "mam coach roz late aate hain ya aate hi nahi, hum akele practice karte hain, koi regular timing fix karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Coach needed before tournament {date}",
+   "text": "Sir, the inter-university tournament is on {date} and our team has no coach to train us. Please assign a coach this week, we have very little time to prepare."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-sports/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Sports staff rude behaviour",
+   "text": "Respected sir/ma'am, the staff member at the sports department spoke rudely to me when I requested to book the ground and said that students keep troubling them. I request that this behaviour be addressed."
+  },
+  {
+   "style": "formal",
+   "subject": "Coach misbehaved with players",
+   "text": "Respected sir/ma'am, a coach insulted players in front of the whole team after a poor match and used abusive words. I request that the sports department take note of this behaviour and counsel him."
+  },
+  {
+   "style": "informal",
+   "subject": "sports office guy shouted",
+   "text": "asked about the trial result and the guy in sports office shouted that he is not free for such questions"
+  },
+  {
+   "style": "informal",
+   "subject": "partial treatment in team selection",
+   "text": "coach picks his favourites for the team always, and talks badly to anyone who asks about selection"
+  },
+  {
+   "style": "short",
+   "subject": "sports staff rude",
+   "text": "sports dept staff rude"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Sports staff ka behaviour",
+   "text": "sir sports department ke staff ne ground booking ke liye bahut rudely baat ki aur hume wapas bhej diya, please dekhiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Coach ne gaali di",
+   "text": "mam match haarne ke baad coach ne sabke saamne gaali di aur insult kiya, ye behaviour theek nahi hai, action lo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff refused my trial entry",
+   "text": "Sir, the sports staff rudely refused to add my name to the trial list on {date}. Please ask them to include me before the trial, I am eligible and have submitted the form."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-sports/duty-leave-facility": [
+  {
+   "style": "formal",
+   "subject": "Duty leave for sports tournament",
+   "text": "Respected sir/ma'am, I represented the university in an inter-college tournament last week but my department has not marked duty leave for the days I was away. Kindly issue the duty leave letter so that my attendance can be corrected."
+  },
+  {
+   "style": "formal",
+   "subject": "Duty leave for practice sessions",
+   "text": "Respected sir/ma'am, team members are asked to attend daily practice during class timings, but teachers do not give attendance relaxation for these sessions. I request the department to issue duty leave for practice days also."
+  },
+  {
+   "style": "informal",
+   "subject": "duty leave not updated in attendance",
+   "text": "i got dl for the football match but attendance still shows absent. the sports dept says sent to my dept already"
+  },
+  {
+   "style": "informal",
+   "subject": "teacher not accepting dl letter",
+   "text": "my teacher says the duty leave letter from sports isnt valid and she wont change my attendance. what do i do"
+  },
+  {
+   "style": "short",
+   "subject": "duty leave",
+   "text": "sports dl not updated"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Duty leave nahi mili",
+   "text": "sir main tournament khelne gaya tha par mujhe duty leave nahi mili, attendance short ho gayi hai, please letter issue karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "DL attendance me nahi chadhi",
+   "text": "mam sports wale ne DL bhej di thi par attendance portal me abhi bhi absent dikh raha hai, department wale nahi maan rahe"
+  },
+  {
+   "style": "urgent",
+   "subject": "Duty leave needed before {date}",
+   "text": "Sir, my attendance will drop below the limit because of my tournament days, and the exam form closes on {date}. Please get the duty leave updated before then."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-sports/equipment-facility": [
+  {
+   "style": "formal",
+   "subject": "Sports equipment in poor condition",
+   "text": "Respected sir/ma'am, the bats, balls and nets issued by the sports department for practice are worn out and unsafe, with some of the badminton rackets having broken strings. I request that new equipment be provided."
+  },
+  {
+   "style": "formal",
+   "subject": "Equipment issue process unclear",
+   "text": "Respected sir/ma'am, whenever I ask for a basketball or racket for practice the staff tells me to come later and keeps denying the issue slips. Kindly make clear the procedure for borrowing equipment."
+  },
+  {
+   "style": "informal",
+   "subject": "gym equipment broken",
+   "text": "half the machines in the gym are out of order, treadmill is broken for weeks, pls get them repaired"
+  },
+  {
+   "style": "informal",
+   "subject": "no football to practise with",
+   "text": "the sports room says no football available since a month. team practice is suffering"
+  },
+  {
+   "style": "short",
+   "subject": "sports equipment",
+   "text": "need football and net"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Equipment kharab hai",
+   "text": "sir practice ke liye jo bat aur ball milte hain wo bahut purane aur toote hue hain, naye equipment dilwa do please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Equipment issue nahi karte",
+   "text": "mam sports room wale equipment dene se mana kar dete hain bolte hain stock nahi hai, hum practice kaise karein"
+  },
+  {
+   "style": "urgent",
+   "subject": "Equipment needed for match on {date}",
+   "text": "Sir, we have a match on {date} and the team kit and equipment are not yet provided. Please arrange the equipment by tomorrow so that we can practice."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-sports/play-ground-facility-in-campus": [
+  {
+   "style": "formal",
+   "subject": "Ground waterlogged and uneven",
+   "text": "Respected sir/ma'am, the football ground near {hostel} is waterlogged after every rain and has potholes, which has already led to injuries during practice. I request the ground be levelled and drained properly."
+  },
+  {
+   "style": "formal",
+   "subject": "Floodlights not working at ground",
+   "text": "Respected sir/ma'am, the floodlights at the main playground have not been working for two weeks, so we cannot practice in the evenings after classes. Kindly get them repaired at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "basketball court full always",
+   "text": "we can never get the basketball court as it is booked by the same groups all day. can there be a fair slot system"
+  },
+  {
+   "style": "informal",
+   "subject": "no drinking water at ground",
+   "text": "no water cooler or tap at the ground, we walk far during practice just to drink. pls arrange"
+  },
+  {
+   "style": "short",
+   "subject": "playground",
+   "text": "ground not available for practice"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Ground me paani bhar jata hai",
+   "text": "sir barish ke baad football ground me paani bhar jata hai aur kichad ho jata hai, khel nahi paate, theek karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Ground booking nahi mil rahi",
+   "text": "mam ground ki booking hamesha full dikhati hai, hamari team ko slot nahi mil raha, fair booking system lagao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Ground needed on {date} for match",
+   "text": "Sir, our class tournament is on {date} and the ground is still not allotted. Please confirm the ground booking before then, otherwise the match will be cancelled."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-sports/sports-certificates-and-medals": [
+  {
+   "style": "formal",
+   "subject": "Sports participation certificate pending",
+   "text": "Respected sir/ma'am, I represented the university in the inter-college athletics meet two months ago but I have not yet received the participation certificate. Kindly issue it as I need it for my records."
+  },
+  {
+   "style": "formal",
+   "subject": "Medal not handed over",
+   "text": "Respected sir/ma'am, our team won a medal in the zonal tournament, but the medals were not given to the players and are said to be kept in the sports office. Kindly arrange the distribution at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "sports certificate has mistakes",
+   "text": "my sports certificate shows the wrong year and my name is misspelled. how can i get it fixed"
+  },
+  {
+   "style": "informal",
+   "subject": "won gold but no certificate",
+   "text": "won gold in the intra university meet last sem, certificate never came. everyone else got theirs"
+  },
+  {
+   "style": "short",
+   "subject": "sports certificate",
+   "text": "medal and certificate pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Sports certificate nahi mila",
+   "text": "sir maine athletics meet me hissa liya tha par certificate abhi tak nahi mila, kab milega, mujhe scholarship ke liye chahiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Medal nahi mila",
+   "text": "mam hum tournament jeet gaye the par medal abhi tak player ko nahi mile, sports office me pade hain bol rahe hain"
+  },
+  {
+   "style": "urgent",
+   "subject": "Sports certificate needed by {date}",
+   "text": "Sir, I need my sports certificate for a quota application due on {date}. It has been pending for months; please issue it urgently or give me a bonafide letter."
+  }
+ ],
+ "aai/student-welfare-dsw/student-entrepreneurship-cell/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Entrepreneurship cell staff dismissive",
+   "text": "Respected sir/ma'am, the staff at the entrepreneurship cell was dismissive when I presented my startup idea and said that students should focus on studies instead. I request that students be treated with respect."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff not responding to emails",
+   "text": "Respected sir/ma'am, I mailed the cell about incubation support three times and visited the office, but the staff responded rudely and did not give a single clear answer. Kindly look into this."
+  },
+  {
+   "style": "informal",
+   "subject": "coordinator rude about my idea",
+   "text": "the coordinator laughed at my startup idea in front of everyone, felt very bad. we are just students trying"
+  },
+  {
+   "style": "informal",
+   "subject": "no one picks calls at ecell",
+   "text": "called the entrepreneurship cell 5 times and when someone answered he was rude and hung up"
+  },
+  {
+   "style": "short",
+   "subject": "ecell staff rude",
+   "text": "entrepreneurship cell staff rude"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cell ka behaviour",
+   "text": "sir entrepreneurship cell ke staff ne meri startup idea ka mazak udaya aur bola ye nahi chalega, aise discourage nahi karna chahiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Reply nahi dete",
+   "text": "mam incubation ke baare me mail kiya par reply nahi aaya aur office jaane pe staff ne bhaga diya, behaviour theek nahi"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff blocking my pitch slot",
+   "text": "Sir, the staff rudely refused to give me a slot for the startup pitch on {date}. Please instruct them to schedule me before the event, my team has prepared for weeks."
+  }
+ ],
+ "aai/student-welfare-dsw/student-entrepreneurship-cell/entrepreneurship-projects": [
+  {
+   "style": "formal",
+   "subject": "Incubation support for startup project",
+   "text": "Respected sir/ma'am, my team has developed a prototype of a mobile app for the campus and we are looking for incubation space and mentorship through the entrepreneurship cell. Kindly guide us on the application process."
+  },
+  {
+   "style": "formal",
+   "subject": "Startup project funding query",
+   "text": "Respected sir/ma'am, I would like to know whether the university provides seed funding for student startups and what documents are required to apply. Kindly share the guidelines and the contact for the funding committee."
+  },
+  {
+   "style": "informal",
+   "subject": "how to register my startup",
+   "text": "want to register my startup idea with the cell, what is the process and are there any forms. cant find it"
+  },
+  {
+   "style": "informal",
+   "subject": "project mentor not allotted",
+   "text": "my entrepreneurship project got approved but no mentor was assigned yet. its been a month"
+  },
+  {
+   "style": "short",
+   "subject": "startup incubation",
+   "text": "seed funding for startup"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Startup ke liye support",
+   "text": "sir mera ek startup project hai, incubation ya funding ke liye kaise apply karun, kaun se documents lagte hain, batao please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Project approve hua mentor nahi",
+   "text": "mam hamara project approve ho gaya tha par abhi tak mentor assign nahi hua aur lab space bhi nahi mila, kab tak hoga"
+  },
+  {
+   "style": "urgent",
+   "subject": "Startup pitch on {date}",
+   "text": "Sir, the startup pitch is on {date} and our project proposal has not yet been verified by the cell. Please verify it by tomorrow, otherwise we will miss the pitch."
+  }
+ ],
+ "aai/student-welfare-dsw/student-organization-cell/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Organization cell staff rude",
+   "text": "Respected sir/ma'am, the staff at the student organization cell refused to hear our request for club registration and answered in a rude manner in front of other students. I request that this be taken seriously."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff discriminating among clubs",
+   "text": "Respected sir/ma'am, the staff in charge gives easy approvals to some clubs but harasses ours with repeated objections and a disrespectful tone. Kindly look into this unequal behaviour."
+  },
+  {
+   "style": "informal",
+   "subject": "staff shouted at club members",
+   "text": "the person in the organization cell shouted at our club members just for asking about permission status"
+  },
+  {
+   "style": "informal",
+   "subject": "always says come tomorrow",
+   "text": "we have gone there like 6 times and they just say come tomorrow rudely. not even a proper answer"
+  },
+  {
+   "style": "short",
+   "subject": "cell staff rude",
+   "text": "organization cell behaved rudely"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Staff ka attitude",
+   "text": "sir student organization cell ke staff ne hamari club ki request sunne se mana kar diya aur bahut rudely baat ki"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bar bar chakkar lagwa rahe",
+   "text": "mam permission ke liye 5 baar gaye lekin staff har baar daant ke wapas bhej deta hai, koi clear jawab nahi"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff delayed event permission",
+   "text": "Sir, the staff behaved rudely and delayed our event permission, and the event is on {date}. Please instruct them to approve it before the date."
+  }
+ ],
+ "aai/student-welfare-dsw/student-organization-cell/general-queries": [
+  {
+   "style": "formal",
+   "subject": "Query on procedure for new society",
+   "text": "Respected sir/ma'am, a group of students wants to start a new society for photography, but we do not know the procedure or the minimum members required. Kindly guide us about the process and documents."
+  },
+  {
+   "style": "formal",
+   "subject": "Query regarding event permission",
+   "text": "Respected sir/ma'am, I would like to know how to get permission to conduct a technical workshop for our society, including the forms, approval chain and lead time. Kindly share the guidelines."
+  },
+  {
+   "style": "informal",
+   "subject": "where to submit society form",
+   "text": "where do we submit the club renewal form and who signs it? dont know the process at all"
+  },
+  {
+   "style": "informal",
+   "subject": "can we use auditorium for club event",
+   "text": "is it allowed to book the auditorium for our club event and what is the fee. no one told us anything"
+  },
+  {
+   "style": "short",
+   "subject": "society query",
+   "text": "club registration process"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Society kaise banayein",
+   "text": "sir hume ek naya society banana hai, kitne members chahiye aur kaise register hoga, koi guidelines mil sakti hain kya"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Event permission kaise milti hai",
+   "text": "mam club ke event ki permission ke liye kaun se forms bharne hain aur kis ko approve karna hota hai, kuch samajh nahi aa raha"
+  },
+  {
+   "style": "urgent",
+   "subject": "Society renewal last date {date}",
+   "text": "Sir, the last date for club renewal is {date} and we do not know where to submit the documents. Please tell us immediately so that our society is not deactivated."
+  }
+ ],
+ "aai/student-welfare-dsw/student-organization-cell/student-employment-continuing": [
+  {
+   "style": "formal",
+   "subject": "Continuing on-campus student job",
+   "text": "Respected sir/ma'am, I am working part time at the library under the student employment scheme and wish to continue for the next semester. Kindly let me know the procedure for renewal and the last date."
+  },
+  {
+   "style": "formal",
+   "subject": "Student employment stipend not paid",
+   "text": "Respected sir/ma'am, I have worked for three months under the student employment scheme but my stipend of {amount} has not been credited yet. Kindly look into the delay and process the payment."
+  },
+  {
+   "style": "informal",
+   "subject": "my job hours not recorded",
+   "text": "i work 10 hours a week at the campus office but the hours are not updated so my pay is less. who fixes this"
+  },
+  {
+   "style": "informal",
+   "subject": "employment renewal confusion",
+   "text": "my student job ended and i want it to continue, do i fill a new form or just inform the supervisor"
+  },
+  {
+   "style": "short",
+   "subject": "student job",
+   "text": "campus job stipend delayed"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Stipend nahi mila",
+   "text": "sir main campus me part time kaam karta hun par 3 mahine se stipend nahi aaya, account me check kiya, please process karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Job continue karna hai",
+   "text": "mam mujhe agle semester bhi student employment me kaam jaari rakhna hai, renewal ka form kahan hai aur kab tak bharna hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Stipend needed by {date}",
+   "text": "Sir, my student employment stipend is pending and I need it to pay my hostel fee by {date}. Please release it at the earliest, I depend on this income."
+  }
+ ],
+ "aai/student-welfare-dsw/student-organization-cell/student-organization": [
+  {
+   "style": "formal",
+   "subject": "Club recognition approval pending",
+   "text": "Respected sir/ma'am, we submitted all documents for recognition of our new coding club two months ago, but we have received neither approval nor any objection. Kindly update us on the status of the application."
+  },
+  {
+   "style": "formal",
+   "subject": "Request for club budget",
+   "text": "Respected sir/ma'am, our society was promised a budget of {amount} for the annual fest but it has not been released, and the vendors are asking for advance payment. Kindly release the amount."
+  },
+  {
+   "style": "informal",
+   "subject": "club office room not allotted",
+   "text": "our club got registered but still no room to keep our things and hold meetings. pls allot one"
+  },
+  {
+   "style": "informal",
+   "subject": "club president change",
+   "text": "our president graduated, how do we update the new office bearers in the organization records"
+  },
+  {
+   "style": "short",
+   "subject": "club approval",
+   "text": "club recognition pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Club recognition pending",
+   "text": "sir hamare club ke documents 2 mahine pehle diye the par approval abhi tak nahi aaya, status batao please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Club ka budget",
+   "text": "mam society ka annual budget abhi tak release nahi hua aur fest sar pe hai, vendors paise maang rahe hain, jaldi karo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Club budget needed by {date}",
+   "text": "Sir, our society's fest is on {date} and the sanctioned budget has not been released. Please release it urgently, vendors will not deliver without payment."
+  }
+ ],
+ "aai/student-welfare-dsw/y-tv-cell/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Y-TV staff rude behaviour",
+   "text": "Respected sir/ma'am, the staff member at the Y-TV cell spoke rudely when I asked about the status of my video submission and dismissed me without any explanation. I request that the behaviour be looked into."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff insulted my work",
+   "text": "Respected sir/ma'am, the Y-TV coordinator made insulting remarks about my video in front of other students, which was demotivating. I request that feedback be given respectfully and that the matter be reviewed."
+  },
+  {
+   "style": "informal",
+   "subject": "ytv guy rude",
+   "text": "asked about my video upload and the guy in the ytv cell snapped at me and said stop disturbing. not polite"
+  },
+  {
+   "style": "informal",
+   "subject": "ytv staff taunts volunteers",
+   "text": "ytv staff talk down to student volunteers and give them extra work without respect. really annoying"
+  },
+  {
+   "style": "short",
+   "subject": "ytv staff rude",
+   "text": "ytv cell staff rude"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Y-TV staff ka behaviour",
+   "text": "sir Y-TV cell ke staff ne mere video ke baare me pucha to rudely jawab diya aur bhaga diya, please check karo"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Kaam ki beizzati",
+   "text": "mam coordinator ne sabke saamne mere video edit ka mazak udaya, students ke saath aise nahi bolna chahiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff blocked video upload",
+   "text": "Sir, the Y-TV staff rudely refused to upload my video for the contest closing on {date}. Please instruct them to accept it before the deadline."
+  }
+ ],
+ "aai/student-welfare-dsw/y-tv-cell/y-tv-video-packages": [
+  {
+   "style": "formal",
+   "subject": "Y-TV video package access issue",
+   "text": "Respected sir/ma'am, I am unable to access the Y-TV video packages for my course on the portal, and it keeps showing that the content is not available for my account. Kindly check and restore my access."
+  },
+  {
+   "style": "formal",
+   "subject": "Video lectures not loading",
+   "text": "Respected sir/ma'am, the video package for {course} keeps buffering and several lectures show a playback error even on a good connection. I request that the videos be checked and fixed."
+  },
+  {
+   "style": "informal",
+   "subject": "ytv videos not playing",
+   "text": "ytv video packages keep saying error 404 when i click. tried different browsers, same problem"
+  },
+  {
+   "style": "informal",
+   "subject": "missing lecture videos for unit 3",
+   "text": "unit 3 videos of {course} are not uploaded though the exam covers it. who do we ask"
+  },
+  {
+   "style": "short",
+   "subject": "ytv videos",
+   "text": "video package not opening"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Video package nahi khul raha",
+   "text": "sir Y-TV ka video package {course} ke liye khul nahi raha, error aata hai, kya aap access check kar sakte hain"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Videos upload nahi hue",
+   "text": "mam {course} ke unit 3 ke videos upload nahi hue, exam aa raha hai, kab tak aayenge batao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Video lectures needed before {date}",
+   "text": "Sir, my exam is on {date} and the Y-TV video lectures for {course} are not available on my account. Please restore access today so I can study."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-youth-capital/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Youth capital staff rude",
+   "text": "Respected sir/ma'am, the staff member at the Department of Youth Capital was impolite when I asked about the status of my event participation, and told me that I was wasting their time. Kindly look into this."
+  },
+  {
+   "style": "formal",
+   "subject": "Student volunteers treated badly",
+   "text": "Respected sir/ma'am, student volunteers working for events organised by the department are shouted at and made to work for long hours without proper respect or breaks. I request that the staff be counselled."
+  },
+  {
+   "style": "informal",
+   "subject": "staff talked down at youth capital",
+   "text": "went to ask about my reimbursement and the staff there was so rude, they just said come later"
+  },
+  {
+   "style": "informal",
+   "subject": "coordinator gets angry quickly",
+   "text": "the coordinator gets angry at the smallest query and scolds in front of all. students are scared to ask"
+  },
+  {
+   "style": "short",
+   "subject": "youth capital staff",
+   "text": "staff behaviour rude"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Staff ka rawaiya",
+   "text": "sir Department of Youth Capital ke staff ne meri baat sune bina hi daant diya aur bola baad me aana, please dekhiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Volunteers ko daantna",
+   "text": "mam events me volunteer students ko bahut daanta jata hai aur bina break ke kaam karwate hain, aise behaviour theek nahi"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff refused to sign participation form",
+   "text": "Sir, the staff rudely refused to sign my participation form and I need it by {date} to travel for the event. Please instruct them to process it quickly."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-youth-capital/concoction": [
+  {
+   "style": "formal",
+   "subject": "Concoction participation registration",
+   "text": "Respected sir/ma'am, my team wishes to participate in Concoction this year but the registration page is not accessible and we are unsure of the last date. Kindly share the registration details and fee, if any."
+  },
+  {
+   "style": "formal",
+   "subject": "Concoction event result not declared",
+   "text": "Respected sir/ma'am, our team took part in a competition at Concoction last month but the results and certificates have not yet been announced. Kindly update us on when they will be published."
+  },
+  {
+   "style": "informal",
+   "subject": "concoction schedule clash",
+   "text": "two concoction events are scheduled at the same time and my team is in both. can the timing be changed"
+  },
+  {
+   "style": "informal",
+   "subject": "concoction fee confusion",
+   "text": "is concoction free or paid? website says one thing and the poster says another"
+  },
+  {
+   "style": "short",
+   "subject": "concoction",
+   "text": "concoction registration help"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Concoction me register karna hai",
+   "text": "sir Concoction me part lena hai par form nahi khul raha, last date kab hai aur fees lagegi kya batao"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Concoction ka result",
+   "text": "mam Concoction me jo competition hua tha uska result abhi tak nahi aaya aur certificate bhi pending hai, kab tak aayega"
+  },
+  {
+   "style": "urgent",
+   "subject": "Concoction entry deadline {date}",
+   "text": "Sir, the Concoction registration closes on {date} and our team's payment shows pending. Please confirm our entry before the deadline, we cannot lose the slot."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-youth-capital/magnitude": [
+  {
+   "style": "formal",
+   "subject": "Magnitude team selection query",
+   "text": "Respected sir/ma'am, I would like to know the selection procedure for the university team for Magnitude and whether the trials have been announced. Kindly share the details as I could not find them."
+  },
+  {
+   "style": "formal",
+   "subject": "Magnitude participation certificate",
+   "text": "Respected sir/ma'am, I participated in the Magnitude event but the participation certificate has not been shared yet, and I need it for my records. Kindly issue it as early as possible."
+  },
+  {
+   "style": "informal",
+   "subject": "magnitude rules unclear",
+   "text": "the rules for magnitude events are not clear and the poster doesnt mention team size. who can answer"
+  },
+  {
+   "style": "informal",
+   "subject": "magnitude venue changed no info",
+   "text": "venue for magnitude was changed at the last moment and we were not informed so we missed the event"
+  },
+  {
+   "style": "short",
+   "subject": "magnitude",
+   "text": "magnitude event details"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Magnitude ke trials",
+   "text": "sir Magnitude ke liye trials kab hain aur team selection kaise hota hai, koi notice nahi mili, jaankari do please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Venue change ka pata nahi",
+   "text": "mam Magnitude ka venue badal gaya tha par hume bataya nahi gaya, hum galat jagah pahunch gaye aur event miss ho gaya"
+  },
+  {
+   "style": "urgent",
+   "subject": "Magnitude trial on {date}",
+   "text": "Sir, the Magnitude trials are on {date} but my name is not in the list though I registered earlier. Please add my name before the trial, I have prepared for it."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-duty-leave": [
+  {
+   "style": "formal",
+   "subject": "Duty leave for off campus event",
+   "text": "Respected sir/ma'am, I represented the university at a national level competition held in another city, and was away for five days, but my duty leave has not been approved. Kindly issue it so my attendance is not affected."
+  },
+  {
+   "style": "formal",
+   "subject": "Duty leave letter not accepted",
+   "text": "Respected sir/ma'am, my teachers are not accepting the off campus participation letter from the department and say it is not valid for attendance. Kindly clarify the rule or issue a letter they will accept."
+  },
+  {
+   "style": "informal",
+   "subject": "off campus dl not showing",
+   "text": "participated in a fest at another college with university permission but dl isnt updated in my attendance"
+  },
+  {
+   "style": "informal",
+   "subject": "how to apply for dl before travel",
+   "text": "going for a competition outside next month, how do i apply for dl before leaving and what documents needed"
+  },
+  {
+   "style": "short",
+   "subject": "off campus duty leave",
+   "text": "dl for outside event pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Off campus DL nahi mili",
+   "text": "sir main bahar ke college me competition me gaya tha university ki taraf se, par duty leave abhi tak nahi mili, attendance kam ho gayi"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Teacher DL nahi maan rahe",
+   "text": "mam teachers bol rahe hain off campus participation ki letter valid nahi hai, aap ek proper DL issue karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "DL needed before {date} exam",
+   "text": "Sir, my duty leave for the off campus event is still pending and my attendance is short. The exam form closes on {date}, so please approve it urgently."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-youth-capital/off-campus-participation-reimbursements": [
+  {
+   "style": "formal",
+   "subject": "Reimbursement of travel expenses",
+   "text": "Respected sir/ma'am, I attended an inter-university event and submitted tickets and bills worth {amount} two months ago for reimbursement, but the amount has not been credited. Kindly update me on the status."
+  },
+  {
+   "style": "formal",
+   "subject": "Reimbursement partially paid",
+   "text": "Respected sir/ma'am, I received only a part of the reimbursement for the registration fee and accommodation for the event, and no reason has been provided. Kindly review the claim and release the remaining amount."
+  },
+  {
+   "style": "informal",
+   "subject": "travel claim not credited",
+   "text": "submitted all my bills for the trip two months back and still no money, they keep saying in process"
+  },
+  {
+   "style": "informal",
+   "subject": "bills rejected for no reason",
+   "text": "they rejected my train ticket bill saying not as per format but never told what the format is. pls help"
+  },
+  {
+   "style": "short",
+   "subject": "reimbursement",
+   "text": "travel reimbursement pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Reimbursement nahi aaya",
+   "text": "sir maine competition ke liye {amount} kharch kiye the aur bills de diye the par abhi tak paise wapas nahi aaye, kab tak aayenge"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Aadha paisa mila",
+   "text": "mam reimbursement ka sirf aadha amount aaya hai baaki kyun nahi aaya koi nahi batata, please check kar do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Reimbursement needed by {date}",
+   "text": "Sir, my reimbursement of {amount} is still pending and I need to pay my semester fee by {date}. Please release it urgently, I borrowed the money for the trip."
+  }
+ ],
+ "aai/student-welfare-dsw/department-of-youth-capital/youth-vibe-lpu-global-youth-fest": [
+  {
+   "style": "formal",
+   "subject": "Youth Vibe event registration",
+   "text": "Respected sir/ma'am, I would like to participate in the Youth Vibe fest in the singing category but I am unable to find the registration link or the guidelines. Kindly share the information and the deadline."
+  },
+  {
+   "style": "formal",
+   "subject": "Youth Vibe pass and entry issue",
+   "text": "Respected sir/ma'am, I registered for the global youth fest and paid the fee, but I have not received an entry pass or confirmation mail, and the helpdesk was unable to trace my details. Kindly resolve this."
+  },
+  {
+   "style": "informal",
+   "subject": "youth vibe schedule not out",
+   "text": "the schedule for youth vibe events is not uploaded yet and we need to plan. when will it be out"
+  },
+  {
+   "style": "informal",
+   "subject": "fest pass not received",
+   "text": "paid for youth vibe pass but no mail or pass came. payment shows done in my bank"
+  },
+  {
+   "style": "short",
+   "subject": "youth vibe",
+   "text": "youth vibe registration help"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Youth Vibe ka registration",
+   "text": "sir Youth Vibe me hissa lena hai, registration kahan se hoga aur last date kab hai, koi link nahi mil raha"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Pass nahi mila",
+   "text": "mam Youth Vibe ke liye fees bhar di thi par pass ya confirmation mail nahi aaya, kab milega batao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Youth Vibe entry on {date}",
+   "text": "Sir, Youth Vibe starts on {date} and my registration is still showing pending though I paid the fee. Please confirm it before the event so that I can participate."
+  }
+ ],
+ "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Event cell staff behaved rudely",
+   "text": "Respected sir/ma'am, the staff member at the event management cell was rude and disrespectful when I asked about the status of my volunteer approval, and told me to stop asking. I request that this be looked into."
+  },
+  {
+   "style": "formal",
+   "subject": "Volunteers shouted at during event",
+   "text": "Respected sir/ma'am, during the last event, the event cell coordinators shouted at student volunteers in front of guests and used offensive words. I request that appropriate action be taken for their behaviour."
+  },
+  {
+   "style": "informal",
+   "subject": "event team coordinator rude",
+   "text": "event coordinator scolded us in front of everyone for a small delay, very disrespectful"
+  },
+  {
+   "style": "informal",
+   "subject": "no respect for volunteers",
+   "text": "we work for free as volunteers and they treat us like servants. rude behaviour every time"
+  },
+  {
+   "style": "short",
+   "subject": "event cell staff rude",
+   "text": "event cell behaved rudely"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Event cell ka behaviour",
+   "text": "sir event management cell ke staff ne volunteer approval ke baare me poochne pe bahut rudely baat ki, please dekhiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Volunteers ko daanta",
+   "text": "mam event ke dauran coordinators ne guests ke saamne volunteers ko daanta, ye bahut galat tha, action lo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff blocked my volunteer entry",
+   "text": "Sir, the staff rudely stopped me from entering as a volunteer for the event on {date} though I have been approved. Please talk to them before the event."
+  }
+ ],
+ "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-duty-leave-certificates": [
+  {
+   "style": "formal",
+   "subject": "Duty leave for event volunteering",
+   "text": "Respected sir/ma'am, I volunteered at the annual concert for three days and my classes were missed, but the duty leave has not been marked. Kindly issue the duty leave and the volunteering certificate."
+  },
+  {
+   "style": "formal",
+   "subject": "Event certificate pending",
+   "text": "Respected sir/ma'am, I worked as part of the organising team in the cultural night last month and have not received the certificate yet. Kindly issue it as early as possible for my records."
+  },
+  {
+   "style": "informal",
+   "subject": "event dl not applied",
+   "text": "i was on event duty for 2 days and my teachers are marking me absent. dl not done yet"
+  },
+  {
+   "style": "informal",
+   "subject": "certificate says participant not organiser",
+   "text": "my event certificate says participant but i was in the core organising team. need it corrected"
+  },
+  {
+   "style": "short",
+   "subject": "event certificate",
+   "text": "event dl and certificate pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Event DL nahi mili",
+   "text": "sir maine concert me do din volunteer kiya tha par duty leave nahi mili, teachers absent laga rahe hain, please DL do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Certificate abhi tak nahi aaya",
+   "text": "mam event me team ka hissa tha par certificate abhi tak nahi mila, mail bhi nahi aaya, kab tak milega"
+  },
+  {
+   "style": "urgent",
+   "subject": "Event DL before exam on {date}",
+   "text": "Sir, my event duty leave is not yet approved and my attendance will be short for the exam on {date}. Please issue the leave letter before then."
+  }
+ ],
+ "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-queries": [
+  {
+   "style": "formal",
+   "subject": "Query about upcoming concert details",
+   "text": "Respected sir/ma'am, I would like to know the date, venue and ticket details of the upcoming concert on campus, and whether the entry will be free for students. Kindly share the details as nothing has been announced."
+  },
+  {
+   "style": "formal",
+   "subject": "Query regarding event refund",
+   "text": "Respected sir/ma'am, I purchased a ticket for a show that was cancelled and have not received the refund of {amount}, nor any message about the process. Kindly let me know how the refund will be processed."
+  },
+  {
+   "style": "informal",
+   "subject": "when is the next event",
+   "text": "is there any event this month? no posters anywhere and the whatsapp group is silent"
+  },
+  {
+   "style": "informal",
+   "subject": "how to get passes for event",
+   "text": "how do we get passes for the dj night, is it by id card or separate pass. nobody is telling"
+  },
+  {
+   "style": "short",
+   "subject": "event query",
+   "text": "concert ticket details"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Event ki jaankari",
+   "text": "sir agle concert ki date aur ticket kaise milega, free hai ya paid, kuch bhi announcement nahi hui, batao please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Show cancel, refund nahi aaya",
+   "text": "mam show cancel ho gaya par ticket ke paise wapas nahi aaye, refund kab milega aur kaise, koi mail nahi aaya"
+  },
+  {
+   "style": "urgent",
+   "subject": "Passes needed for event on {date}",
+   "text": "Sir, the event is on {date} and I still have not received the passes that I paid for. Please send them quickly, my family is travelling to attend."
+  }
+ ],
+ "aai/student-welfare-dsw/student-entertainment-and-event-management-cell/event-volunteering-facility": [
+  {
+   "style": "formal",
+   "subject": "Request to volunteer at events",
+   "text": "Respected sir/ma'am, I am keen to volunteer at the upcoming cultural events organised by the event management cell, but I could not find the application form or the selection process. Kindly let me know how to apply."
+  },
+  {
+   "style": "formal",
+   "subject": "Volunteer food and facilities not provided",
+   "text": "Respected sir/ma'am, volunteers at the last event worked from morning to night but were not given food, water or transport facilities as promised. I request that proper arrangements be made for volunteers."
+  },
+  {
+   "style": "informal",
+   "subject": "volunteer form not opening",
+   "text": "want to be a volunteer for the fest but the form shows error. where else can i register"
+  },
+  {
+   "style": "informal",
+   "subject": "volunteers not given any pass",
+   "text": "volunteer pass was promised but still not given, so guards are not allowing us inside the venue"
+  },
+  {
+   "style": "short",
+   "subject": "event volunteering",
+   "text": "volunteer registration for event"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Volunteer banna hai",
+   "text": "sir events me volunteer banna hai, kaise apply karna hai aur selection kab hoga, koi form ya link nahi mil raha"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Volunteers ko khana nahi",
+   "text": "mam volunteers ko pura din kaam karwaya par khana ya paani nahi diya gaya, aise arrangement thik nahi hain"
+  },
+  {
+   "style": "urgent",
+   "subject": "Volunteer pass needed by {date}",
+   "text": "Sir, I am a volunteer for the event on {date} but I have not received my volunteer pass or timing. Please share it before then, otherwise I cannot enter the venue."
+  }
+ ]
+}

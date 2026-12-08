@@ -1,0 +1,202 @@
+{
+  "mock": true,
+  "semantic": true,
+  "note": "Accuracies are measured; the old-form misroute rate and days per misroute come from the mock generator's assumptions.",
+  "ml_mock_features": 56675,
+  "ml_cards_features": 42347,
+  "mock_test": {
+    "cards_only": {
+      "n": 520,
+      "rules": {
+        "top1": 0.717,
+        "top3": 0.862
+      },
+      "ml": {
+        "top1": 0.829,
+        "top3": 0.944
+      },
+      "blend": {
+        "top1": 0.815,
+        "top3": 0.917
+      },
+      "semantic": {
+        "top1": 0.765,
+        "top3": 0.865
+      },
+      "blend_auto_routed": {
+        "n": 54,
+        "share": 0.104,
+        "right": 1.0
+      },
+      "blend_top1_by_style": {
+        "formal": 0.895,
+        "hinglish": 0.699,
+        "informal": 0.71,
+        "short": 0.983,
+        "urgent": 0.885
+      }
+    },
+    "cards_plus_mock": {
+      "n": 520,
+      "rules": {
+        "top1": 0.717,
+        "top3": 0.862
+      },
+      "ml": {
+        "top1": 0.829,
+        "top3": 0.96
+      },
+      "blend": {
+        "top1": 0.831,
+        "top3": 0.929
+      },
+      "semantic": {
+        "top1": 0.765,
+        "top3": 0.865
+      },
+      "blend_auto_routed": {
+        "n": 70,
+        "share": 0.135,
+        "right": 1.0
+      },
+      "blend_top1_by_style": {
+        "formal": 0.903,
+        "hinglish": 0.707,
+        "informal": 0.794,
+        "short": 0.967,
+        "urgent": 0.865
+      }
+    }
+  },
+  "synthetic_test": {
+    "cards_only": {
+      "n": 100,
+      "rules": {
+        "top1": 0.83,
+        "top3": 0.94
+      },
+      "ml": {
+        "top1": 0.89,
+        "top3": 0.96
+      },
+      "blend": {
+        "top1": 0.89,
+        "top3": 0.99
+      },
+      "semantic": {
+        "top1": 0.86,
+        "top3": 0.97
+      },
+      "blend_auto_routed": {
+        "n": 28,
+        "share": 0.28,
+        "right": 1.0
+      }
+    },
+    "cards_plus_mock": {
+      "n": 100,
+      "rules": {
+        "top1": 0.83,
+        "top3": 0.94
+      },
+      "ml": {
+        "top1": 0.86,
+        "top3": 0.97
+      },
+      "blend": {
+        "top1": 0.88,
+        "top3": 0.99
+      },
+      "semantic": {
+        "top1": 0.86,
+        "top3": 0.97
+      },
+      "blend_auto_routed": {
+        "n": 35,
+        "share": 0.35,
+        "right": 1.0
+      }
+    }
+  },
+  "real": {
+    "cards_only": {
+      "n": 31,
+      "rules": {
+        "top1": 0.645,
+        "top3": 0.677
+      },
+      "ml": {
+        "top1": 0.806,
+        "top3": 0.839
+      },
+      "blend": {
+        "top1": 0.806,
+        "top3": 0.839
+      },
+      "semantic": {
+        "top1": 0.71,
+        "top3": 0.806
+      },
+      "blend_auto_routed": {
+        "n": 7,
+        "share": 0.226,
+        "right": 1.0
+      }
+    },
+    "cards_plus_mock": {
+      "n": 31,
+      "rules": {
+        "top1": 0.645,
+        "top3": 0.677
+      },
+      "ml": {
+        "top1": 0.742,
+        "top3": 0.806
+      },
+      "blend": {
+        "top1": 0.774,
+        "top3": 0.839
+      },
+      "semantic": {
+        "top1": 0.71,
+        "top3": 0.806
+      },
+      "blend_auto_routed": {
+        "n": 7,
+        "share": 0.226,
+        "right": 1.0
+      }
+    }
+  },
+  "days_saved": {
+    "cards_only": {
+      "n": 520,
+      "extra_days_per_misroute": 4.67,
+      "old_form_misroute_rate": 0.242,
+      "new_form_misroute_rate": {
+        "accepts_first_choice": 0.117,
+        "picks_from_top3_when_unsure": 0.063
+      },
+      "days_saved_per_100_requests": {
+        "accepts_first_choice": 58.4,
+        "picks_from_top3_when_unsure": 83.5
+      }
+    },
+    "cards_plus_mock": {
+      "n": 520,
+      "extra_days_per_misroute": 4.67,
+      "old_form_misroute_rate": 0.242,
+      "new_form_misroute_rate": {
+        "accepts_first_choice": 0.112,
+        "picks_from_top3_when_unsure": 0.056
+      },
+      "days_saved_per_100_requests": {
+        "accepts_first_choice": 61.1,
+        "picks_from_top3_when_unsure": 87.1
+      }
+    }
+  },
+  "seconds": 726,
+  "deployed": "cards_only",
+  "deployed_reason": "worse on the separate test set or the real requests, so the app keeps the route-card model"
+}

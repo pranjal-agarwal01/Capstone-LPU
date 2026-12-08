@@ -304,6 +304,31 @@ class Store:
             "select id, request_id, filename, content_type, size, added_at, added_by from attachments"
             " where request_id = ? order by id", (rid,))]
 
+    def count(self) -> int:
+        return self.db.execute("select count(*) from requests").fetchone()[0]
+
+    def import_requests(self, rows: list[dict]) -> int:
+        """Mock demo history: requests with their own times and events (oldest first)."""
+        with self.db:
+            n = self.count()
+            for i, f in enumerate(rows, start=n + 1):
+                rid = f"R-{i:05d}"
+                self.db.execute(
+                    "insert into requests (id, created_at, subject, description, hostel, place, topic_id, route_id,"
+                    " desk, status, suggestions, student_pick, engine, priority, due_on, respond_by, urgency_reasons,"
+                    " student) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                    (rid, f["created_at"], f["subject"], f["description"], f.get("hostel"), f.get("place"),
+                     f["topic_id"], f["route_id"], f["desk"], f["status"], json.dumps(f["suggestions"]),
+                     f["student_pick"], f["engine"], f["priority"], f["due_on"], f["respond_by"],
+                     json.dumps(f["urgency_reasons"]), f.get("student")))
+                for e in f["events"]:
+                    self.db.execute(
+                        "insert into events (request_id, at, kind, by, from_desk, to_desk, from_route, to_route, note)"
+                        " values (?,?,?,?,?,?,?,?,?)",
+                        (rid, e["at"], e["kind"], e["by"], e.get("from_desk"), e.get("to_desk"), e.get("from_route"),
+                         e.get("to_route"), e.get("note")))
+        return len(rows)
+
     def reset(self) -> None:
         """Empty the demo requests, attachments, trial results and answer feedback. Accounts and
         circulars stay, so nobody is signed out and the admin's circulars are kept."""

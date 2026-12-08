@@ -14,7 +14,7 @@ export default function Console({ user }) {
   const [busy, setBusy] = useState("");
   const [replying, setReplying] = useState(null); // request id whose reply box is open
   const [reply, setReply] = useState("");
-  const [confirmClear, setConfirmClear] = useState(false);
+  const [confirmClear, setConfirmClear] = useState(false); // false, "clear" or "mock"
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
 
@@ -65,6 +65,17 @@ export default function Console({ user }) {
     try {
       await api("/demo/reset", { method: "POST" });
       setMessage("Demo requests cleared.");
+      await refresh("");
+    } catch (e) {
+      setError(e.message);
+    }
+  };
+
+  const loadMock = async () => {
+    setConfirmClear(false);
+    try {
+      const r = await api("/demo/load-mock", { method: "POST" });
+      setMessage(`Loaded ${r.loaded} mock requests from the last six weeks (mock data, not real RMS requests).`);
       await refresh("");
     } catch (e) {
       setError(e.message);
@@ -229,19 +240,28 @@ export default function Console({ user }) {
 
       {isAdmin ? (
         confirmClear ? (
-          <div className="confirm-clear" role="group" aria-label="Confirm clearing demo requests">
-            <span>Delete all {stats?.requests ?? 0} demo requests and trial results? This can't be undone.</span>
-            <button type="button" className="button" onClick={reset}>
-              Delete demo requests
+          <div className="confirm-clear" role="group" aria-label="Confirm replacing demo requests">
+            <span>
+              {confirmClear === "mock"
+                ? `Replace all ${stats?.requests ?? 0} demo requests and trial results with 300 mock requests? This can't be undone.`
+                : `Delete all ${stats?.requests ?? 0} demo requests and trial results? This can't be undone.`}
+            </span>
+            <button type="button" className="button" onClick={confirmClear === "mock" ? loadMock : reset}>
+              {confirmClear === "mock" ? "Replace with mock history" : "Delete demo requests"}
             </button>
             <button type="button" className="link" onClick={() => setConfirmClear(false)}>
               Keep them
             </button>
           </div>
         ) : (
-          <button type="button" className="link" onClick={() => setConfirmClear(true)}>
-            Clear demo requests
-          </button>
+          <div className="demo-data-actions">
+            <button type="button" className="link" onClick={() => setConfirmClear("clear")}>
+              Clear demo requests
+            </button>
+            <button type="button" className="link" onClick={() => setConfirmClear("mock")}>
+              Replace with mock history
+            </button>
+          </div>
         )
       ) : null}
     </div>

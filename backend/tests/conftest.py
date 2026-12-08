@@ -13,6 +13,7 @@ from fastapi.testclient import TestClient
 # The API tests run on rules + ML, so they never download the embedding model and their numbers
 # stay put; test_part_12.py tests the semantic matcher on its own.
 os.environ["SEMANTIC_MATCHER"] = "off"
+os.environ["MOCK_DEMO_DATA"] = "off"  # tests start from an empty database
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import app as app_module  # noqa: E402
 from store import Store  # noqa: E402

@@ -5,6 +5,7 @@ File > Download > CSV) into data/raw/, then:
 
     python analysis/survey_stats.py                         # newest .csv in data/raw/
     python analysis/survey_stats.py path/to/responses.csv
+    python analysis/survey_stats.py data/mock/survey_mock.csv --out analysis/output/mock_survey_stats.json
 
 Columns are found by their "Qn." prefix, so a question can be reworded as long as the prefix
 stays. Writes analysis/output/survey_stats.json. Free-text answers are printed with long numbers
@@ -183,6 +184,11 @@ def report(df: pd.DataFrame, s: dict) -> None:
 
 
 def main(args: list[str]) -> None:
+    global OUT_FILE
+    if "--out" in args:  # e.g. the mock survey, kept apart from the real answers' output
+        i = args.index("--out")
+        OUT_FILE = Path(args[i + 1]).resolve()
+        args = args[:i] + args[i + 2:]
     if args:
         path = Path(args[0])
     else:

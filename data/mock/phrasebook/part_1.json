@@ -1,0 +1,3194 @@
+{
+ "aai/academics/academics-concerns/ai-literacy-course": [
+  {
+   "style": "formal",
+   "subject": "AI literacy course not visible",
+   "text": "Respected sir/ma'am, the compulsory AI course for my batch is not showing in my UMS course list even though my classmates can see it. Kindly add it to my account so that I can attend the sessions and complete the required modules on time."
+  },
+  {
+   "style": "formal",
+   "subject": "Certificate of the AI module missing",
+   "text": "Respected sir/ma'am, I completed all lessons and the final quiz of the artificial intelligence literacy module two weeks ago, but no completion certificate has been issued yet and my credits are not reflecting. Please look into it and update my record."
+  },
+  {
+   "style": "informal",
+   "subject": "ai course quiz keeps crashing",
+   "text": "the quiz for the ai literacy thing keeps getting stuck at question 12 and when i reopen it the attempt is gone. tried 3 times already pls check"
+  },
+  {
+   "style": "informal",
+   "subject": "cant find ai course videos",
+   "text": "where do i watch the ai course lectures? there is no link on my dashboard and nobody in class knows, plz tell"
+  },
+  {
+   "style": "short",
+   "subject": "ai course",
+   "text": "ai course link not opening"
+  },
+  {
+   "style": "hinglish",
+   "subject": "AI course ka marks nahi aaya",
+   "text": "sir maine AI wala course pura kar liya tha lekin result me marks zero dikha raha hai, attendance bhi nahi chadhi. please check kar dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "AI course me registration nahi hua",
+   "text": "mam hamare section ko AI wale course me add hi nahi kiya gaya, baaki sections ko mil gaya hai. kya hum bhi enroll ho sakte hai?"
+  },
+  {
+   "style": "urgent",
+   "subject": "AI course deadline tomorrow",
+   "text": "Sir, the last date to finish the AI course is tomorrow, but the portal still shows my enrolment as pending and I cannot open any module. I need access today so that my result is not held back."
+  }
+ ],
+ "aai/academics/academics-concerns/backlog-summer-term-registration": [
+  {
+   "style": "formal",
+   "subject": "Request for summer term backlog registration",
+   "text": "Respected sir/ma'am, I have a backlog in {course} from the previous semester and wish to clear it in the summer term. Please guide me on the registration process, the applicable fee and the last date for submitting the form."
+  },
+  {
+   "style": "formal",
+   "subject": "Backlog course missing from summer list",
+   "text": "Respected sir/ma'am, I am eligible for the summer term but my failed paper does not appear in the list of courses offered for registration in UMS. Kindly add it or tell me whom to contact so I can register properly."
+  },
+  {
+   "style": "informal",
+   "subject": "summer term fee confusion",
+   "text": "is the summer term fee same as regular fee or different? i have only one backlog subject and dont want to pay full semester amount"
+  },
+  {
+   "style": "informal",
+   "subject": "backlog reg button not working",
+   "text": "summer term registration page opens but the submit button does nothing, i have a backlog in {course}. help pls"
+  },
+  {
+   "style": "short",
+   "subject": "summer term",
+   "text": "summer term registration help"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Backlog ke liye summer term",
+   "text": "sir meri ek subject me back aayi hai, summer term me kaise register karu? kitni fees lagegi aur classes kab se start hongi?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Summer term registration full dikha raha",
+   "text": "mam summer term me backlog bharne gaya to batata hai seats full hai. kya koi aur option hai ya manual registration ho sakta hai?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Summer term registration closes tomorrow",
+   "text": "Sir, summer term registration closes tomorrow and I still have not received the fee challan for my {course} backlog. Without this I will lose a full year. Please generate the challan or extend the window today."
+  }
+ ],
+ "aai/academics/academics-concerns/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Rude behaviour of a faculty member",
+   "text": "Respected sir/ma'am, I wish to report that a faculty member in my department spoke very rudely to me in front of the whole class when I asked a doubt. I request that the matter be looked into and the behaviour corrected."
+  },
+  {
+   "style": "formal",
+   "subject": "Faculty refuses to clarify doubts",
+   "text": "Respected sir/ma'am, one of my teachers regularly refuses to answer questions and tells students to figure it out themselves, sometimes with sarcastic remarks. This is affecting our understanding of the subject. Kindly take up the matter with the concerned person."
+  },
+  {
+   "style": "informal",
+   "subject": "teacher humiliated me in class",
+   "text": "the sir in {course} class insulted me for coming 5 mins late and said things about my background. i felt really bad, someone pls look into it"
+  },
+  {
+   "style": "informal",
+   "subject": "faculty biased in marking",
+   "text": "our teacher clearly favours some students and ignores the rest, even gives them extra marks for same answers. kinda unfair, want to complain"
+  },
+  {
+   "style": "short",
+   "subject": "rude teacher",
+   "text": "teacher misbehaved in class"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Teacher ka behaviour theek nahi",
+   "text": "sir hamare ek teacher bahut rudely baat karte hai aur class me sabke saamne daantate hai. hum complaint karna chahte hai lekin naam nahi dena"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Faculty ne dhamki di",
+   "text": "mam ek professor ne bola ki agar maine unke khilaf bola to internal marks kaat denge. mujhe dar lag raha hai, please help"
+  },
+  {
+   "style": "urgent",
+   "subject": "Faculty threatening before exam",
+   "text": "Sir, a faculty member has told me he will fail me in the practical exam on Monday if I report him for his comments. I need protection and an immediate inquiry before the exam begins."
+  }
+ ],
+ "aai/academics/academics-concerns/change-of-programme": [
+  {
+   "style": "formal",
+   "subject": "Request to change programme after first year",
+   "text": "Respected sir/ma'am, I joined the B.Tech programme but my interest lies in a different stream. I would like to know the eligibility criteria, the fee difference and the procedure for shifting to another programme in the next semester."
+  },
+  {
+   "style": "formal",
+   "subject": "Programme change request not processed",
+   "text": "Respected sir/ma'am, I submitted my application for changing my programme almost a month ago along with the required documents, but there has been no update in UMS. Kindly let me know the status and the next steps."
+  },
+  {
+   "style": "informal",
+   "subject": "want to shift from cse to another branch",
+   "text": "can i switch my branch after 2nd sem? my cgpa is decent, 7.8. what is the process and is there any seat limit"
+  },
+  {
+   "style": "informal",
+   "subject": "programme change fee how much",
+   "text": "if i change my course will i need to pay extra fee? nobody in the office is giving a clear answer"
+  },
+  {
+   "style": "short",
+   "subject": "branch change",
+   "text": "branch change process?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Programme badalna hai",
+   "text": "sir mujhe apna course change karna hai kyunki mera is stream me mann nahi lag raha. kya kuch credits transfer ho jayenge ya naye sire se shuru karna padega?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Change of programme approve nahi hua",
+   "text": "mam maine programme change ke liye form bhara tha par abhi tak approval nahi mila, naya session shuru ho gaya hai. status batao please"
+  },
+  {
+   "style": "urgent",
+   "subject": "Programme change decision needed by Friday",
+   "text": "Sir, the new programme requires me to join classes by Friday, but my change request is still pending with the department. If it is not approved by then, I will miss the semester. Kindly expedite the approval."
+  }
+ ],
+ "aai/academics/academics-concerns/class-makeup-adjustment": [
+  {
+   "style": "formal",
+   "subject": "Request for makeup class for missed lectures",
+   "text": "Respected sir/ma'am, due to illness I missed lectures of {course} for a week. Kindly arrange a makeup class or allow me to attend another section so that I do not fall behind on the syllabus before the CA test."
+  },
+  {
+   "style": "formal",
+   "subject": "Class adjustment due to timetable clash",
+   "text": "Respected sir/ma'am, two of my classes have been scheduled at the same time after the last revision. I request that one of them be adjusted or a makeup session be arranged so that I can attend both subjects properly."
+  },
+  {
+   "style": "informal",
+   "subject": "teacher cancelled class no makeup",
+   "text": "our {course} classes were cancelled 4 times this month and no makeup was held. syllabus is incomplete and test is near. please arrange something"
+  },
+  {
+   "style": "informal",
+   "subject": "want to shift to other section",
+   "text": "my lab and lecture are clashing, can i attend the lecture with section B for just this subject? sir said ask admin"
+  },
+  {
+   "style": "short",
+   "subject": "makeup class",
+   "text": "need makeup class arranged"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Class adjust karwani hai",
+   "text": "sir mera ek lecture lab ke saath clash ho raha hai, kya main dusre section me ye class attend kar sakta hu? permission chahiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Missed class ka makeup kab hoga",
+   "text": "mam hamari ek week ki classes teacher ke leave pe hone ki wajah se nahi hui. makeup class kab hogi? syllabus bahut baki hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Makeup class needed before test tomorrow",
+   "text": "Sir, our teacher was absent all of last week and the chapter test for {course} is tomorrow. We have not been taught half the syllabus. Please arrange a makeup class today or postpone the test."
+  }
+ ],
+ "aai/academics/academics-concerns/classroom-discipline": [
+  {
+   "style": "formal",
+   "subject": "Disruption in classroom by students",
+   "text": "Respected sir/ma'am, a group of students in our class keeps talking loudly and using phones during lectures, which disturbs everyone. The teacher has not been able to control it. Kindly take some action so that we can study properly."
+  },
+  {
+   "style": "formal",
+   "subject": "Discipline problem during lectures",
+   "text": "Respected sir/ma'am, many students enter the class late and leave in between, and there is constant noise at the back benches during the {course} lecture. I request the department to enforce proper discipline in the classroom."
+  },
+  {
+   "style": "informal",
+   "subject": "too much noise in class",
+   "text": "class is so noisy that i cant hear anything the teacher says. some boys keep shouting and nobody stops them"
+  },
+  {
+   "style": "informal",
+   "subject": "classmates misbehaving with teacher",
+   "text": "some students are making fun of our teacher and recording her in class without permission. thats not right, someone should handle it"
+  },
+  {
+   "style": "short",
+   "subject": "class noise",
+   "text": "noisy classroom, cannot study"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Class me bahut shor hota hai",
+   "text": "sir class me peeche wale bacche hamesha baat karte rehte hai aur teacher bhi kuch nahi bolte. hume padhai me dikkat ho rahi hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Students phone chalate hai class me",
+   "text": "mam lecture ke time pe kuch students gaane aur video chalate hai. kripya unhe warning de dijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Disorder in class before exams",
+   "text": "Sir, a few students are disrupting our revision lectures every day and the teacher stopped the class yesterday. Our exam is next Monday, so please act immediately so that regular teaching can resume tomorrow."
+  }
+ ],
+ "aai/academics/academics-concerns/classroom-teaching-feedback": [
+  {
+   "style": "formal",
+   "subject": "Feedback regarding teaching quality",
+   "text": "Respected sir/ma'am, I would like to submit feedback that the teaching of {course} is too fast and the examples given are not clear. I request the department to consider slowing down or arranging doubt sessions for those who struggle."
+  },
+  {
+   "style": "formal",
+   "subject": "Faculty not using the prescribed syllabus",
+   "text": "Respected sir/ma'am, the faculty teaching {course} is covering topics outside the syllabus while important units remain untouched. As students we are worried about the exams. Kindly convey our feedback to the concerned teacher."
+  },
+  {
+   "style": "informal",
+   "subject": "teacher only reads slides",
+   "text": "our teacher just reads ppt slides word by word, no explanation at all. is there any place where we can give proper feedback?"
+  },
+  {
+   "style": "informal",
+   "subject": "feedback form not opening",
+   "text": "the teaching feedback form in ums says expired but i never got to fill it. how do i submit my feedback now"
+  },
+  {
+   "style": "short",
+   "subject": "teaching feedback",
+   "text": "faculty teaching feedback submission"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Teacher padha nahi pate",
+   "text": "sir hamare teacher ka padhane ka tarika samajh nahi aata, sab kuch bahut fast hota hai. kya aap unko feedback pahucha sakte hai?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Feedback dene ka option nahi mil raha",
+   "text": "mam mujhe faculty feedback bharna hai par UMS me link nahi dikh raha. kaha se bharu?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Teaching issue before CA test",
+   "text": "Sir, our teacher has covered nothing from units 3 and 4 and the CA test is tomorrow. Kindly pass on this feedback and arrange a quick revision class so that we are not unfairly penalised."
+  }
+ ],
+ "aai/academics/academics-concerns/continuation-of-degree-degree-extension": [
+  {
+   "style": "formal",
+   "subject": "Application for degree extension",
+   "text": "Respected sir/ma'am, due to my backlogs and medical leave I could not complete my degree within the stipulated period. I request guidance on the procedure and fee for extending my degree duration by one more semester."
+  },
+  {
+   "style": "formal",
+   "subject": "Continuation of degree after break",
+   "text": "Respected sir/ma'am, I took a break from studies for family reasons and now wish to resume my degree. Kindly inform me about the rules for continuation, the documents required and whether my earlier credits will remain valid."
+  },
+  {
+   "style": "informal",
+   "subject": "degree duration is over what now",
+   "text": "my 4 years are over but i still have 2 papers left. can i get an extension and how much will it cost?"
+  },
+  {
+   "style": "informal",
+   "subject": "extension application stuck",
+   "text": "applied for degree extension a month back, still shows pending at hod level. no one is replying, what to do"
+  },
+  {
+   "style": "short",
+   "subject": "degree extension",
+   "text": "degree extension process"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Degree extend karwana hai",
+   "text": "sir meri degree ka time khatam ho gaya hai lekin do subjects baki hai. extension kaise milega aur fees kitni lagegi?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Padhai adhuri chhodi thi, wapas aana hai",
+   "text": "mam maine do saal pehle padhai chhod di thi, ab dobara continue karna chahta hu. kya meri purani credits count hongi?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Degree extension needed before registration ends",
+   "text": "Sir, my maximum duration ends this term and registration closes on {date}. If the extension is not approved before that, I cannot register for my last two subjects. Kindly process my file urgently."
+  }
+ ],
+ "aai/academics/academics-concerns/continuous-assessment-ca": [
+  {
+   "style": "formal",
+   "subject": "CA marks not updated in UMS",
+   "text": "Respected sir/ma'am, my marks for the continuous assessment of {course} have not been uploaded in UMS even though the faculty returned the checked answer sheet last month. Please get my CA marks updated at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Discrepancy in CA marks",
+   "text": "Respected sir/ma'am, my internal assessment marks in {course} appear lower than what was shown on my evaluated copy. I request the department to verify the records and correct the marks, and I can provide the answer sheet if required."
+  },
+  {
+   "style": "informal",
+   "subject": "ca test missed due to fever",
+   "text": "i missed the ca test because i had high fever, got a medical certificate too. can i get a re-test or will i get zero?"
+  },
+  {
+   "style": "informal",
+   "subject": "ca marks showing 0 in ums",
+   "text": "my ca marks are 0 in ums but i definitely appeared and teacher gave me 18 out of 25 on paper. please fix"
+  },
+  {
+   "style": "short",
+   "subject": "CA marks",
+   "text": "CA marks not updated"
+  },
+  {
+   "style": "hinglish",
+   "subject": "CA ke marks galat dikh rahe hai",
+   "text": "sir mera CA test maine acha kiya tha par UMS me bahut kam marks dikh rahe hai. kaise correct karwaun?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "CA ka re-test chahiye",
+   "text": "mam meri tabiyat kharab thi isliye CA nahi de paya. kya dobara test lene ka koi tareeka hai?"
+  },
+  {
+   "style": "urgent",
+   "subject": "CA marks needed before ETP form",
+   "text": "Sir, the CA marks of {course} are still not uploaded and the exam form has to be filled by {date}. If they remain blank I may not be allowed to fill the form. Please update them immediately."
+  }
+ ],
+ "aai/academics/academics-concerns/elective-polling": [
+  {
+   "style": "formal",
+   "subject": "Elective polling not available to me",
+   "text": "Respected sir/ma'am, the elective subject polling for next semester has started but the option does not appear on my dashboard. Kindly enable it for my account so that I can submit my preferences before the polling closes."
+  },
+  {
+   "style": "formal",
+   "subject": "Wrong elective allotted after polling",
+   "text": "Respected sir/ma'am, I gave my first preference as a data science elective but was allotted a subject which I had not even selected. I request you to review my allotment and change it according to my choice."
+  },
+  {
+   "style": "informal",
+   "subject": "elective poll seats full",
+   "text": "i opted for elective A but it says seats full. how are seats given, cgpa wise or first come first serve?"
+  },
+  {
+   "style": "informal",
+   "subject": "didnt know about polling",
+   "text": "missed the elective poll cause no notice came on my mail, now they gave me a random subject. can it be changed?"
+  },
+  {
+   "style": "short",
+   "subject": "elective poll",
+   "text": "elective poll option missing"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Elective choose nahi kar pa raha",
+   "text": "sir elective choose karne wale poll me mera naam hi nahi dikh raha. baaki dosto ko option mil gaya hai, mujhe kaise milega?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Mera elective change karna hai",
+   "text": "mam jo elective mujhe mila hai usme mujhe interest nahi hai, pehle wala choice dena tha. kya ab badal sakte hai?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Elective poll closes tonight",
+   "text": "Sir, the elective poll closes tonight and I am unable to submit my choices as the page shows an error. If I miss it a subject will be assigned randomly. Please help me today."
+  }
+ ],
+ "aai/academics/academics-concerns/guest-lecture-workshop-educational-visit": [
+  {
+   "style": "formal",
+   "subject": "Request to organise a guest lecture",
+   "text": "Respected sir/ma'am, on behalf of my classmates I request the department to arrange a guest lecture by an industry expert on cloud computing. It would help us understand current practices beyond the syllabus. Kindly let us know the procedure."
+  },
+  {
+   "style": "formal",
+   "subject": "Permission for educational visit",
+   "text": "Respected sir/ma'am, our class wishes to go on an educational visit to a nearby manufacturing plant as part of the course. Kindly guide us about permissions, transport arrangements and the approvals required from the university."
+  },
+  {
+   "style": "informal",
+   "subject": "workshop certificate not received",
+   "text": "attended the 2 day workshop last month but still no participation certificate. who do i contact for it?"
+  },
+  {
+   "style": "informal",
+   "subject": "can we get od for workshop",
+   "text": "going to another college for a workshop, will miss 2 days of classes. how do i get on duty leave marked"
+  },
+  {
+   "style": "short",
+   "subject": "guest lecture",
+   "text": "guest lecture attendance missing"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Workshop ka certificate nahi mila",
+   "text": "sir maine pichle mahine workshop attend kiya tha par certificate abhi tak nahi aaya. kab tak milega?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Educational visit ke liye permission",
+   "text": "mam hum log industrial visit pe jana chahte hai, uske liye form kaha se milega aur kisse sign karwana hai?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Visit permission needed before trip",
+   "text": "Sir, our educational visit is planned for {date} and the transport booking depends on university approval, which is still pending. Kindly clear our request by tomorrow so the trip is not cancelled."
+  }
+ ],
+ "aai/academics/academics-concerns/online-classes": [
+  {
+   "style": "formal",
+   "subject": "Online class link not working",
+   "text": "Respected sir/ma'am, the link given for the online lecture of {course} does not open and shows an access denied message. I have missed two sessions already. Kindly share a working link or the recorded lecture."
+  },
+  {
+   "style": "formal",
+   "subject": "Attendance not marked for online classes",
+   "text": "Respected sir/ma'am, I attended all the online sessions of {course} but my attendance has not been marked in UMS. I have screenshots of my presence and request you to update the record accordingly."
+  },
+  {
+   "style": "informal",
+   "subject": "online class audio keeps breaking",
+   "text": "teacher's audio cuts every minute in online class, we cant understand anything. is it a problem from university side?"
+  },
+  {
+   "style": "informal",
+   "subject": "no recordings of online lectures",
+   "text": "they said recordings will be uploaded but nothing since 2 weeks. i missed one class and need it badly"
+  },
+  {
+   "style": "short",
+   "subject": "online class",
+   "text": "online class link missing"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Online class ka link nahi aaya",
+   "text": "sir aaj ki online class ka link na mail pe aaya na UMS me. teacher ko bhi message kiya par reply nahi aaya"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Online lecture ki attendance nahi lagi",
+   "text": "mam main puri class me join tha par attendance absent dikha rahi hai. isko theek karwana hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Online class link needed within the hour",
+   "text": "Sir, the online class for {course} starts in an hour and I still do not have the joining link; today there is an internal quiz. Please send the link immediately or the quiz will be missed."
+  }
+ ],
+ "aai/academics/academics-concerns/programme-complete-mark": [
+  {
+   "style": "formal",
+   "subject": "Programme complete mark not applied",
+   "text": "Respected sir/ma'am, I have finished all semesters and cleared every paper, but my programme complete mark has not been put on my UMS profile. Kindly update my status so that I can apply for my degree certificate."
+  },
+  {
+   "style": "formal",
+   "subject": "Wrong programme complete status",
+   "text": "Respected sir/ma'am, my profile shows programme incomplete even though there are no pending courses or backlogs. I request that the records be verified and the correct completion mark be applied."
+  },
+  {
+   "style": "informal",
+   "subject": "marked incomplete but all papers cleared",
+   "text": "ums says programme not complete but i have no backlog. need this for my visa documents, pls check"
+  },
+  {
+   "style": "informal",
+   "subject": "when will my degree completion show",
+   "text": "finished my last sem in june, still no programme complete. how long does it normally take?"
+  },
+  {
+   "style": "short",
+   "subject": "programme complete",
+   "text": "completion mark pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Programme complete nahi dikh raha",
+   "text": "sir meri degree complete ho chuki hai par UMS me programme complete ka mark nahi laga. isko kaise karwau?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Final result ke baad status update",
+   "text": "mam final semester ka result aa gaya hai, ab bhi status ongoing dikha raha hai. kitne din lagte hai complete mark me?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Completion status for job joining",
+   "text": "Sir, my employer needs my provisional degree by {date} and it requires the completion mark which is still missing. Please update my profile urgently as the offer may be withdrawn."
+  }
+ ],
+ "aai/academics/academics-concerns/scheme-syllabus-instruction-plan-lab-manual-academic-calendars": [
+  {
+   "style": "formal",
+   "subject": "Syllabus of the course not available",
+   "text": "Respected sir/ma'am, I am unable to find the syllabus and lab manual for {course} on the portal. Kindly upload them or share the link, as I need the course outline to prepare for the upcoming assessments."
+  },
+  {
+   "style": "formal",
+   "subject": "Academic calendar clarification",
+   "text": "Respected sir/ma'am, the academic calendar for this term does not mention the dates of the mid-semester break and the final examinations. Kindly publish the complete calendar so that students can plan their travel and studies properly."
+  },
+  {
+   "style": "informal",
+   "subject": "instruction plan missing",
+   "text": "teacher hasnt shared the instruction plan for {course}, we dont know the topics or test schedule. where can we get it"
+  },
+  {
+   "style": "informal",
+   "subject": "lab manual old version",
+   "text": "the lab manual online is of last year and experiments are different from what we are doing. is there an updated one"
+  },
+  {
+   "style": "short",
+   "subject": "syllabus",
+   "text": "syllabus not uploaded"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Syllabus kaha milega",
+   "text": "sir mujhe {course} ka latest syllabus chahiye lekin portal pe sirf purana wala hai. kya aap sahi wala upload kar sakte hai?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Academic calendar nahi mila",
+   "text": "mam is semester ka academic calendar kahi nahi dikh raha, exam kab hai aur chhutti kab hai kuch pata nahi"
+  },
+  {
+   "style": "urgent",
+   "subject": "Syllabus needed to prepare for exam",
+   "text": "Sir, my exam for {course} is on {date} and the scheme or syllabus on the portal is incomplete with two units missing. Please upload the right version today so that I can prepare in time."
+  }
+ ],
+ "aai/academics/academics-concerns/semester-abroad-credit-tranfer": [
+  {
+   "style": "formal",
+   "subject": "Semester abroad application guidance",
+   "text": "Respected sir/ma'am, I want to apply for a semester abroad programme at a partner university. Kindly guide me on the eligibility, application process and the documents required, and also on how the credits will be recognised here."
+  },
+  {
+   "style": "formal",
+   "subject": "Credit transfer pending after semester abroad",
+   "text": "Respected sir/ma'am, I returned from my semester at a foreign university three months ago and submitted my transcript, but my credits have not been transferred in UMS. Kindly process the transfer so that I can register for the next term."
+  },
+  {
+   "style": "informal",
+   "subject": "credit transfer from other college",
+   "text": "i studied 2 subjects in another college through exchange, how do i get those credits added here?"
+  },
+  {
+   "style": "informal",
+   "subject": "which universities for semester abroad",
+   "text": "are there any tie ups for semester abroad in europe? what cgpa is needed and who handles applications"
+  },
+  {
+   "style": "short",
+   "subject": "credit transfer",
+   "text": "credit transfer status check"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Credit transfer nahi hua",
+   "text": "sir maine exchange program me jo subjects pass kiye the unke credits abhi tak add nahi hue. kab tak ho jayega?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Semester abroad ke liye kya karna hai",
+   "text": "mam mujhe next year semester abroad jana hai, form kaha se bharte hai aur kitni fees lagegi?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Credit transfer needed for registration",
+   "text": "Sir, next semester registration opens on {date} and I cannot register without my transferred credits from the foreign university. Kindly approve and update them by tomorrow, otherwise I will lose the semester."
+  }
+ ],
+ "aai/academics/academics-concerns/student-attendance": [
+  {
+   "style": "formal",
+   "subject": "Attendance shortage due to illness",
+   "text": "Respected sir/ma'am, my attendance in {course} has dropped below the required percentage because I was hospitalised for ten days. I have the medical certificate and request that the attendance be condoned so that I can sit for the exam."
+  },
+  {
+   "style": "formal",
+   "subject": "Attendance not updated correctly",
+   "text": "Respected sir/ma'am, my attendance on UMS is showing much lower than the classes I have attended, especially in the {course} lab. I request the faculty to verify the register and correct the record."
+  },
+  {
+   "style": "informal",
+   "subject": "proxy marked absent wrongly",
+   "text": "was in class the whole time but teacher marked me absent, now my attendance is 68%. how to get it fixed"
+  },
+  {
+   "style": "informal",
+   "subject": "attendance below 75 what to do",
+   "text": "my attendance is 72 in two subjects, will i be debarred? is there any condonation or something"
+  },
+  {
+   "style": "short",
+   "subject": "attendance",
+   "text": "attendance showing wrong"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Attendance kam dikha rahi hai",
+   "text": "sir main roz class aata hu par UMS me attendance bahut kam dikha rahi hai. isko kaise sahi karwaun?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Medical leave ki attendance",
+   "text": "mam main bimar tha aur doctor ka certificate bhi hai, kya meri attendance condone ho sakti hai?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Attendance condonation needed before exam",
+   "text": "Sir, I am at 70 percent attendance because of my illness and the exam starts on Monday. Unless the shortage is condoned by Friday I will not get the admit card. Please help me."
+  }
+ ],
+ "aai/academics/academics-concerns/term-off": [
+  {
+   "style": "formal",
+   "subject": "Application for term off",
+   "text": "Respected sir/ma'am, due to a serious health condition I wish to take a term off this semester and resume next session. Kindly guide me on the process, the documents needed and the effect on my fee and registration."
+  },
+  {
+   "style": "formal",
+   "subject": "Status of my leave request",
+   "text": "Respected sir/ma'am, I applied for a semester break two weeks ago for family reasons, but the request still shows pending in UMS. Kindly let me know whether it is approved and how my fee already paid will be adjusted."
+  },
+  {
+   "style": "informal",
+   "subject": "can i take a gap semester",
+   "text": "wanna take a break for one sem because of personal reasons. will i lose my seat or fee? what is the process"
+  },
+  {
+   "style": "informal",
+   "subject": "fee adjustment after break",
+   "text": "i got my semester break approved but the fee i paid for this sem is not adjusted next sem. who do i talk to"
+  },
+  {
+   "style": "short",
+   "subject": "term off",
+   "text": "term off application help"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Ek semester ka break chahiye",
+   "text": "sir mujhe ghar ki wajah se ek semester ka gap lena hai. form kaha milega aur fees ka kya hoga?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Semester break approve nahi hua",
+   "text": "mam maine semester break ke liye apply kiya tha par abhi tak reply nahi aaya, classes chalu ho gayi hai. kya kare?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Semester break must be approved by tomorrow",
+   "text": "Sir, I need to leave for treatment on {date} and my semester break request is still pending, so my attendance will be cut. Kindly approve it by tomorrow so that I am not marked as absent."
+  }
+ ],
+ "aai/academics/academics-concerns/time-table": [
+  {
+   "style": "formal",
+   "subject": "Timetable not published",
+   "text": "Respected sir/ma'am, the timetable for this semester has not been uploaded on UMS and we are attending classes based on messages from friends. Kindly publish the official timetable at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Request to change the class timing",
+   "text": "Respected sir/ma'am, my timetable contains classes from 8 am to 6 pm with no break and a long gap in between. I request that the schedule be revised so that students can manage lab and lecture hours properly."
+  },
+  {
+   "style": "informal",
+   "subject": "timetable keeps changing",
+   "text": "the timetable changes every other day and we only come to know when we reach class. can we get a fixed one"
+  },
+  {
+   "style": "informal",
+   "subject": "my subject missing in timetable",
+   "text": "{course} is registered for me but not coming in my timetable on ums, so i dont know when the class is"
+  },
+  {
+   "style": "short",
+   "subject": "timetable",
+   "text": "timetable not showing"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Timetable me galti hai",
+   "text": "sir mere timetable me ek subject do baar dikh raha hai aur ek ki class hai hi nahi. isko sudharna hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Timetable kab aayega",
+   "text": "mam naya semester shuru ho gaya hai par timetable abhi tak nahi aaya. kaun si class kab hai kuch pata nahi chal raha"
+  },
+  {
+   "style": "urgent",
+   "subject": "Timetable clash with exam tomorrow",
+   "text": "Sir, my class timetable clashes with the CA test scheduled for tomorrow and I will have to miss one of them. Please correct the schedule or inform the teachers today so that my attendance is not affected."
+  }
+ ],
+ "aai/academics/edu-revolution-moocs-value-added-course-lab/edu-revolution": [
+  {
+   "style": "formal",
+   "subject": "EDU Revolution course not showing",
+   "text": "Respected sir/ma'am, I have enrolled in the EDU Revolution programme but the learning content is not available on my login. Kindly resolve this so that I can start the modules before the cut-off date."
+  },
+  {
+   "style": "formal",
+   "subject": "Marks of the edu course not reflecting",
+   "text": "Respected sir/ma'am, I finished the online learning module and the assessment, but the score has not appeared in UMS even after a month. Kindly check with the concerned team and update my result."
+  },
+  {
+   "style": "informal",
+   "subject": "cant login to edu platform",
+   "text": "login for the edu platform says invalid user. i used my ums id and password only. pls check"
+  },
+  {
+   "style": "informal",
+   "subject": "how many credits for this course",
+   "text": "how many credits do we get after completing the edu course thing and is it compulsory for all?"
+  },
+  {
+   "style": "short",
+   "subject": "EDU revolution",
+   "text": "edu platform login failing"
+  },
+  {
+   "style": "hinglish",
+   "subject": "EDU course ka access nahi mil raha",
+   "text": "sir mere ko EDU wala course dikh hi nahi raha jabki fees bhar di hai. kaise start karu?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Assessment fail dikha raha hai",
+   "text": "mam maine pura test diya tha par result me fail aa gaya, shayad technical problem tha. kya main dobara de sakta hu?"
+  },
+  {
+   "style": "urgent",
+   "subject": "EDU module deadline ends tomorrow",
+   "text": "Sir, the last date to complete my EDU assessment is tomorrow but the test link is not opening on my account. Please unlock it today or extend the date, else I will lose the credits."
+  }
+ ],
+ "aai/academics/edu-revolution-moocs-value-added-course-lab/moocs-hackthon": [
+  {
+   "style": "formal",
+   "subject": "Registration for MOOCs course",
+   "text": "Respected sir/ma'am, I want to earn credits through an online MOOC course approved by the university. Kindly guide me about the list of approved courses, the registration procedure and the way the credits will be added."
+  },
+  {
+   "style": "formal",
+   "subject": "MOOC certificate verification pending",
+   "text": "Respected sir/ma'am, I submitted my MOOC completion certificate for credit exemption two months ago, but it has not been verified yet. Kindly look into it and update my credits so that I can proceed."
+  },
+  {
+   "style": "informal",
+   "subject": "hackathon participation permission",
+   "text": "our team wants to participate in a hackathon outside campus for 3 days. how to get duty leave and permission?"
+  },
+  {
+   "style": "informal",
+   "subject": "mooc credits not in ums",
+   "text": "completed a nptel course and uploaded certificate but credits are still not showing in my result"
+  },
+  {
+   "style": "short",
+   "subject": "MOOCs",
+   "text": "MOOC credit not added"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hackathon me jaane ki permission",
+   "text": "sir humari team ek hackathon me jana chahti hai, uske liye attendance aur permission kaise milegi?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "MOOC ke credits kab milenge",
+   "text": "mam maine NPTEL ka course pass kiya hai aur certificate bhi diya hai, par credits abhi tak add nahi hue"
+  },
+  {
+   "style": "urgent",
+   "subject": "MOOC certificate needed before result",
+   "text": "Sir, the result of this semester is due on {date} and my MOOC credits are still not added, so my result would be shown incomplete. Kindly verify my certificate and update it urgently."
+  }
+ ],
+ "aai/academics/edu-revolution-moocs-value-added-course-lab/values-added-courses-cohert-lab": [
+  {
+   "style": "formal",
+   "subject": "Value added course allotment issue",
+   "text": "Respected sir/ma'am, I was allotted a value added course that clashes with my regular classes. I request that I be shifted to a different batch or course so that I can complete it without missing my lectures."
+  },
+  {
+   "style": "formal",
+   "subject": "Lab cohort not assigned",
+   "text": "Respected sir/ma'am, my name is missing in the lab cohort list for the {course} practical and I am not being allowed to attend sessions. Kindly add me to a suitable cohort at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "value added course fee asked again",
+   "text": "i paid for the vac course once but ums is showing fee due again. what is going on"
+  },
+  {
+   "style": "informal",
+   "subject": "cohort timing not suitable",
+   "text": "my cohort class is at 7 am in the other campus end, impossible to reach. can i change to another group?"
+  },
+  {
+   "style": "short",
+   "subject": "value added course",
+   "text": "value added course registration problem"
+  },
+  {
+   "style": "hinglish",
+   "subject": "VAC course ka batch nahi mila",
+   "text": "sir value added course ke liye mera batch assign nahi hua hai. kaha se pata karu ki kab aur kahan class hai?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lab me entry nahi mil rahi",
+   "text": "mam mera naam lab ki list me hai hi nahi isliye guard andar nahi jane de raha. please list me add kar dijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Value added course registration closing",
+   "text": "Sir, registration for the value added course closes tomorrow and the page is showing an error each time I select a batch. I need this credit to meet my requirement, so please fix it today."
+  }
+ ],
+ "aai/academics/course-registration-issues/student-s-school": [
+  {
+   "style": "formal",
+   "subject": "Course registration for the semester",
+   "text": "Respected sir/ma'am, while registering for this semester some of my subjects are not appearing in the course list of my school. Kindly add them so that I can complete my course registration before the last date."
+  },
+  {
+   "style": "formal",
+   "subject": "Wrong course assigned in registration",
+   "text": "Respected sir/ma'am, a subject that I have already cleared has been mapped again in my registration while a required course is missing. Kindly correct the course mapping at the earliest so that my attendance is counted properly."
+  },
+  {
+   "style": "informal",
+   "subject": "course reg showing error",
+   "text": "every time i click save on course registration it says contact your school. which school and who exactly?"
+  },
+  {
+   "style": "informal",
+   "subject": "two subjects missing from my list",
+   "text": "registered but only 5 subjects are showing instead of 7. do i need to apply again or will they add automatically"
+  },
+  {
+   "style": "short",
+   "subject": "course registration",
+   "text": "course registration page error"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Course registration nahi ho raha",
+   "text": "sir course registration karte time error aa raha hai ki apne school se sampark kare. kisse milu?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Subject list me galti",
+   "text": "mam meri course list me ek subject galat dikh raha hai aur ek jo chahiye wo gayab hai. isko theek karwana hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Course registration last date tomorrow",
+   "text": "Sir, course registration closes tomorrow and two compulsory subjects are still not visible for me. If they are not added today I will have no attendance for them. Please arrange it urgently."
+  }
+ ],
+ "aai/administrative-office-students/concerns-related-to-faculty-staff/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Staff in student office rude to me",
+   "text": "Respected sir/ma'am, when I went to the student administrative office for my enquiry, the person at the counter spoke to me very rudely and refused to listen. I request that the staff be advised to behave politely with students."
+  },
+  {
+   "style": "formal",
+   "subject": "Made to wait without reason",
+   "text": "Respected sir/ma'am, I was made to wait for more than three hours at the administrative office and sent from one counter to another without anyone explaining what to do. Kindly look into the attitude of the staff and improve the process."
+  },
+  {
+   "style": "informal",
+   "subject": "office staff shouting at students",
+   "text": "the guy in the admin office shouts at everyone who asks a question, today he even threw my file back at me. so rude"
+  },
+  {
+   "style": "informal",
+   "subject": "no one helps at counter",
+   "text": "went to the office for my bonafide, they just say come tomorrow every day. staff is very careless and arrogant"
+  },
+  {
+   "style": "short",
+   "subject": "rude office staff",
+   "text": "admin office staff misbehaved"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Office wale bahut badtameezi se baat karte",
+   "text": "sir administrative office me jo staff baithe hai wo students se bahut ghamand se baat karte hai. hume kaam ke liye baar baar chakkar lagane padte hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Counter pe staff ne daant diya",
+   "text": "mam maine bas ek document ke baare me pucha tha aur staff ne sabke saamne daant diya. complaint karni hai, please dekhiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff refusing to accept my application",
+   "text": "Sir, the office staff refused to receive my application and said they will not take it today, though the last date for submission is tomorrow. Please direct them to accept it or I will lose my chance."
+  }
+ ],
+ "aai/admissions/admissions/accomodation-disclosure-issues": [
+  {
+   "style": "formal",
+   "subject": "Hostel facility disclosed wrongly at admission",
+   "text": "Respected sir/ma'am, at the time of admission I was told that a single room in the hostel would be provided, but now I have been allotted a triple room. I request you to look into this discrepancy and clarify what was promised in the offer."
+  },
+  {
+   "style": "formal",
+   "subject": "Accommodation details not matching offer",
+   "text": "Respected sir/ma'am, the accommodation fee and room type disclosed to me during counselling are different from what is shown in the final fee demand. I kindly request an explanation and correction of the extra charges."
+  },
+  {
+   "style": "informal",
+   "subject": "told ac room but got non ac",
+   "text": "counsellor said ac rooms for first years but i got a non ac one and fee is the same as the ac one. is that ok?"
+  },
+  {
+   "style": "informal",
+   "subject": "hidden charges for accommodation",
+   "text": "nobody told us about caution money and mess advance during admission, now they ask for extra {amount}. is this valid"
+  },
+  {
+   "style": "short",
+   "subject": "accommodation details",
+   "text": "hostel promise not matching"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Admission ke time kuch aur bataya tha",
+   "text": "sir admission ke waqt bola gaya tha ki hostel me ek room me do students honge, par ab teen log ek room me hai. aisa kyu?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel ki fees alag bata di",
+   "text": "mam counselling me hostel ka kharcha kam bataya tha par ab fee challan me zyada aa raha hai. kripya clarify karein"
+  },
+  {
+   "style": "urgent",
+   "subject": "Accommodation mismatch before moving in",
+   "text": "Sir, I am supposed to move into the hostel on {date} but the room category allotted is not what was disclosed during admission. Please resolve it before then, otherwise I will have to look for outside accommodation."
+  }
+ ],
+ "aai/admissions/admissions/admission-query": [
+  {
+   "style": "formal",
+   "subject": "Query regarding admission process",
+   "text": "Respected sir/ma'am, I have been selected for the B.Tech programme and would like to know the steps to complete my admission, the documents to be submitted, the fee payable and the last date to report to the campus."
+  },
+  {
+   "style": "formal",
+   "subject": "Clarification on programme eligibility",
+   "text": "Respected sir/ma'am, I wish to enquire whether I am eligible for admission to the M.Tech programme with my current graduation percentage and whether there is any entrance test required. Kindly guide me on the process."
+  },
+  {
+   "style": "informal",
+   "subject": "admission last date kya hai",
+   "text": "what is the last date for the spot admission? also do i need to bring original documents or photocopies are fine"
+  },
+  {
+   "style": "informal",
+   "subject": "seat availability in my course",
+   "text": "are seats still available for mba this year? i only passed my graduation in august so is it ok"
+  },
+  {
+   "style": "short",
+   "subject": "admission query",
+   "text": "admission last date?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Admission ke baare me jaankari",
+   "text": "sir mujhe LPU me admission lena hai, kaunse documents chahiye aur fees ka structure kaise hoga? kripya bata dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Counselling kab hogi",
+   "text": "mam mera admission test ho gaya hai, counselling ki date kab aayegi aur kya online bhi hota hai?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Need admission details before cut-off",
+   "text": "Sir, the admission window for my programme closes on {date} and I still do not know whether my application is accepted. Please confirm my status and the steps by tomorrow so that I do not miss the seat."
+  }
+ ],
+ "aai/admissions/admissions/any-other-issue": [
+  {
+   "style": "formal",
+   "subject": "Issue not listed in other categories",
+   "text": "Respected sir/ma'am, I could not find a proper category for my problem related to my admission record, so I am writing here. My enrolment details are showing incorrectly and I request the concerned office to look into it."
+  },
+  {
+   "style": "formal",
+   "subject": "Request for assistance with a general matter",
+   "text": "Respected sir/ma'am, I am facing a difficulty regarding my admission file that does not fall under any listed option. Kindly direct my request to the right department so that it can be addressed without further delay."
+  },
+  {
+   "style": "informal",
+   "subject": "dont know where to raise this",
+   "text": "my problem isnt in any category, name spelling in my admission record is wrong. which dept to approach?"
+  },
+  {
+   "style": "informal",
+   "subject": "admission form details changed",
+   "text": "some details in my admission form got changed by themselves, my dob is different now. not sure whom to ask"
+  },
+  {
+   "style": "short",
+   "subject": "other admission issue",
+   "text": "general admission problem"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Kisi category me nahi aa raha",
+   "text": "sir meri problem kisi bhi option me fit nahi ho rahi, admission me mera naam galat likha hua hai. kaise theek karwau?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Mujhe nahi pata kisko bolna hai",
+   "text": "mam admission ke baad mere enrolment me kuch gadbad hai, par samajh nahi aa raha kaunse department ko bolu. please guide"
+  },
+  {
+   "style": "urgent",
+   "subject": "Admission record error before document verification",
+   "text": "Sir, my document verification is on {date} and my admission record has a mistake in my name and father's name. Please get it corrected beforehand or I might be denied entry."
+  }
+ ],
+ "aai/admissions/admissions/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Behaviour of the admission office staff",
+   "text": "Respected sir/ma'am, during my admission process the staff at the counter was dismissive and gave conflicting information, making me visit several times. I request that the admission team be instructed to treat applicants with courtesy."
+  },
+  {
+   "style": "formal",
+   "subject": "Agent behaved improperly during counselling",
+   "text": "Respected sir/ma'am, the person who counselled me during admission pressured me to take a more costly programme and became angry when I declined. I request that the matter be reviewed and appropriate action be taken."
+  },
+  {
+   "style": "informal",
+   "subject": "admission staff not picking calls",
+   "text": "the admission helpdesk never picks up and when they do they talk very rudely. my parents are also getting irritated"
+  },
+  {
+   "style": "informal",
+   "subject": "staff giving wrong info and blaming us",
+   "text": "admission staff told me wrong last date and now says its my fault. very unprofessional, someone pls check"
+  },
+  {
+   "style": "short",
+   "subject": "admission staff rude",
+   "text": "admission counsellor behaved badly"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Admission wale staff ka behaviour",
+   "text": "sir admission counter pe baithe log ache se baat nahi karte aur galat jaankari dete hai. mere parents bhi pareshan ho gaye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Counsellor ne pressure banaya",
+   "text": "mam counselling ke time ek banda mujhe zabardasti mehnga course lene ko bol raha tha aur mana karne pe gussa hua"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff refused to help with admission",
+   "text": "Sir, the admission staff refused to take my fee and documents today saying the counter is closed, though the deadline is tomorrow. Kindly intervene and make sure my admission is not cancelled."
+  }
+ ],
+ "aai/admissions/admissions/faculty-staff-dependent-fee-waiver": [
+  {
+   "style": "formal",
+   "subject": "Fee waiver for staff dependent",
+   "text": "Respected sir/ma'am, my parent is working with the university and I am eligible for the dependent fee waiver. However, the concession has not been applied to my fee. Kindly guide me on the documents needed and update my fee."
+  },
+  {
+   "style": "formal",
+   "subject": "Waiver not reflected in the fee",
+   "text": "Respected sir/ma'am, I submitted the dependent certificate for the staff fee waiver at the time of admission but my fee statement still shows the full amount. Please verify the application and adjust the concession."
+  },
+  {
+   "style": "informal",
+   "subject": "waiver form for faculty ward",
+   "text": "how to apply for the fee concession as my dad is a faculty here? what papers do i need"
+  },
+  {
+   "style": "informal",
+   "subject": "waiver percent confusion",
+   "text": "they said 50% waiver for staff kids but ums shows only 25% reduced. which is right?"
+  },
+  {
+   "style": "short",
+   "subject": "staff ward waiver",
+   "text": "dependent fee waiver pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Staff dependent waiver nahi laga",
+   "text": "sir mere papa university me kaam karte hai par meri fees me waiver nahi laga. kya karna hoga?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Fee waiver ka form",
+   "text": "mam faculty ke bachhon ke liye jo fee waiver hai uska form kaha se milega aur kisse sign karwana hai?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Waiver needed before fee due date",
+   "text": "Sir, my fee instalment is due on {date} and the staff dependent waiver is still not applied, so I am being asked for {amount} extra. Please apply it before then to avoid the late fine."
+  }
+ ],
+ "aai/admissions/admissions/financial-aid": [
+  {
+   "style": "formal",
+   "subject": "Financial aid for continuing studies",
+   "text": "Respected sir/ma'am, my family is facing financial difficulty and I request information about the financial aid options for my course. Kindly guide me about the eligibility, the application form and the documents required."
+  },
+  {
+   "style": "formal",
+   "subject": "Financial assistance decision awaited",
+   "text": "Respected sir/ma'am, I applied for financial assistance a month ago with all supporting income documents but have not received any decision. Kindly let me know the status of my case and the expected timeline."
+  },
+  {
+   "style": "informal",
+   "subject": "any help for fee payment",
+   "text": "my dad lost his job and i cant pay this semester fee. is there some aid or installments option available"
+  },
+  {
+   "style": "informal",
+   "subject": "aid form rejected no reason",
+   "text": "my aid application got rejected without any reason. can i appeal or reapply"
+  },
+  {
+   "style": "short",
+   "subject": "fee help",
+   "text": "fee help application status"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Financial help chahiye",
+   "text": "sir meri family ki halat achi nahi hai, fees bharna mushkil hai. kya university se koi madad mil sakti hai?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Aid ka status",
+   "text": "mam maine aid ke liye apply kiya tha par ab tak kuch reply nahi aaya. kitna time lagega decision me?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Fee support needed before fee deadline",
+   "text": "Sir, my fee payment deadline is {date} and I have not heard anything about my aid application. If it is not decided by then I will be fined and may not be allowed to attend classes. Kindly help."
+  }
+ ],
+ "aai/admissions/admissions/id-card": [
+  {
+   "style": "formal",
+   "subject": "ID card not issued yet",
+   "text": "Respected sir/ma'am, I joined the university two months ago but my student identity card has not been issued yet. I am facing problems entering the campus facilities. Kindly arrange the card at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Lost identity card replacement",
+   "text": "Respected sir/ma'am, I lost my identity card last week and need a duplicate. Kindly inform me about the procedure and the fee for a replacement, and I can submit the application along with a photo if required."
+  },
+  {
+   "style": "informal",
+   "subject": "wrong photo on my card",
+   "text": "the photo on my college card is of someone else, looks like they mixed it up. how do i get it reprinted"
+  },
+  {
+   "style": "informal",
+   "subject": "card not scanning at gate",
+   "text": "my card doesnt work at the gate scanner and library, guard keeps stopping me. pls fix it"
+  },
+  {
+   "style": "short",
+   "subject": "ID card",
+   "text": "id card not received"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Card kho gaya",
+   "text": "sir mera Card kho gaya hai, duplicate kaise banwau aur kitne paise lagenge?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Card me galti hai",
+   "text": "mam mere card me naam ki spelling galat chhapi hai aur course bhi galat hai. dobara banwana hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Card needed for exam entry",
+   "text": "Sir, my exam is on Monday and I am not allowed into the exam hall without my card, which has still not been issued. Please arrange a card or a temporary pass by tomorrow."
+  }
+ ],
+ "aai/admissions/admissions/loan-issues-new-admissions": [
+  {
+   "style": "formal",
+   "subject": "Loan sanction letter required",
+   "text": "Respected sir/ma'am, I have applied for an education loan and the bank needs a fee structure and admission confirmation letter from the university. Kindly issue the required letters so that my loan can be sanctioned."
+  },
+  {
+   "style": "formal",
+   "subject": "Bank loan disbursement delayed",
+   "text": "Respected sir/ma'am, my education loan has been sanctioned but the bank says the university has not confirmed the details sent to them. Kindly coordinate with the bank so that the first instalment can reach the university."
+  },
+  {
+   "style": "informal",
+   "subject": "bank asking for admission letter",
+   "text": "bank manager wants a letter from the uni for my education loan, who issues it and how many days does it take?"
+  },
+  {
+   "style": "informal",
+   "subject": "loan amount credited but not shown",
+   "text": "bank says they transferred the loan money to lpu last week but it still shows pending in my fee. whats happening"
+  },
+  {
+   "style": "short",
+   "subject": "education loan",
+   "text": "loan letter for bank"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Loan ke liye letter chahiye",
+   "text": "sir bank wale education loan ke liye university ka letter maang rahe hai. kaha se milega aur kitne din lagenge?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Loan ka paisa fee me nahi dikh raha",
+   "text": "mam bank ne loan ka paisa bhej diya hai par UMS me fees abhi bhi baaki dikh rahi hai. please check karein"
+  },
+  {
+   "style": "urgent",
+   "subject": "Loan letter needed by bank deadline",
+   "text": "Sir, my bank needs the university loan letter by {date} to release the first instalment and my fee is due the same week. Kindly issue the letter at the earliest, otherwise the loan may lapse."
+  }
+ ],
+ "aai/admissions/admissions/pending-documents-new-admissions": [
+  {
+   "style": "formal",
+   "subject": "Pending documents after admission",
+   "text": "Respected sir/ma'am, I was admitted provisionally and told to submit my 12th marksheet and migration certificate later, but I am not sure how to upload them. Kindly guide me on the procedure and the last date."
+  },
+  {
+   "style": "formal",
+   "subject": "Document verification still pending",
+   "text": "Respected sir/ma'am, I submitted all the original documents on the day of reporting but my profile still shows documents pending. Kindly verify and update my status as I am receiving reminders and warnings."
+  },
+  {
+   "style": "informal",
+   "subject": "marksheet not available yet",
+   "text": "my final result isnt out from my board yet so i cant give marksheet. can i get extra time for submission?"
+  },
+  {
+   "style": "informal",
+   "subject": "documents marked pending but i gave all",
+   "text": "ums shows pending docs for me but i submitted everything on day one. who do i meet to clear this"
+  },
+  {
+   "style": "short",
+   "subject": "pending documents",
+   "text": "documents showing pending status"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Documents pending dikha raha hai",
+   "text": "sir maine saare documents jama kar diye the phir bhi UMS me pending dikha raha hai. isko kaise clear karwau?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Migration certificate baad me dena hai",
+   "text": "mam mera migration certificate abhi nahi aaya, kya main baad me submit kar sakta hu? koi penalty to nahi lagegi?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Document deadline and warning of cancellation",
+   "text": "Sir, I have received a notice that my admission will be cancelled if documents are not completed by {date}, but I already submitted them. Kindly verify my file immediately to avoid cancellation."
+  }
+ ],
+ "aai/admissions/admissions/pending-payments-new-admissions": [
+  {
+   "style": "formal",
+   "subject": "Pending payment shown incorrectly",
+   "text": "Respected sir/ma'am, my fee statement shows a pending payment of {amount} for the admission fee, although I have already paid it online and have the receipt. Kindly verify and update the pending status."
+  },
+  {
+   "style": "formal",
+   "subject": "Request to pay admission fee in instalments",
+   "text": "Respected sir/ma'am, I am unable to pay the entire admission fee at once. I request permission to pay in two parts and ask what the last dates are, so that my admission is not cancelled in the meantime."
+  },
+  {
+   "style": "informal",
+   "subject": "paid online but status pending",
+   "text": "i paid the admission fee through net banking, money got deducted but ums says unpaid. bank sent a receipt too"
+  },
+  {
+   "style": "informal",
+   "subject": "late fee on new admission",
+   "text": "they are charging a late fine on my admission payment but i got the challan only yesterday. why should i pay it"
+  },
+  {
+   "style": "short",
+   "subject": "pending payment",
+   "text": "payment deducted but not reflected"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Payment kata par update nahi hua",
+   "text": "sir maine admission ki fees online bhari, paisa kat gaya par UMS me abhi bhi pending dikha raha hai. receipt mere paas hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Fees kishton me dena hai",
+   "text": "mam ek saath poori fees dena mushkil hai, kya kishton me bhar sakte hai? koi last date to nahi hai?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Payment pending shows, deadline tomorrow",
+   "text": "Sir, my admission fee payment shows as pending although I paid {amount} three days ago, and the last date is tomorrow. Please confirm it today, otherwise my seat could be cancelled."
+  }
+ ],
+ "aai/admissions/admissions/referral-policy-students": [
+  {
+   "style": "formal",
+   "subject": "Referral policy details",
+   "text": "Respected sir/ma'am, I would like to know the university's referral policy for students who bring new admissions, including the benefit offered, the conditions and the process to claim it. Kindly share the guidelines."
+  },
+  {
+   "style": "formal",
+   "subject": "Referral benefit not credited",
+   "text": "Respected sir/ma'am, a friend of mine got admitted on my reference two months ago but I have not received the referral benefit mentioned in the policy. Kindly check and credit it to my account."
+  },
+  {
+   "style": "informal",
+   "subject": "how does referral work",
+   "text": "if i refer a friend for admission what do i get? is it money or fee waiver and when do i get it"
+  },
+  {
+   "style": "informal",
+   "subject": "referral form submitted no update",
+   "text": "put my friend's name in the referral form during his admission, still no reward. who handles this"
+  },
+  {
+   "style": "short",
+   "subject": "referral policy",
+   "text": "referral reward not received"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Referral ka fayda kya hai",
+   "text": "sir agar main kisi dost ko LPU me admission dilwaun to mujhe kya milega? policy kya hai?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Referral ka reward nahi mila",
+   "text": "mam mere dost ne mere reference se admission liya tha par mujhe abhi tak koi benefit nahi mila. kitne time me milta hai?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Referral claim before fee payment",
+   "text": "Sir, my next fee instalment is due on {date} and I wanted the referral benefit adjusted in it, but it has not been approved. Please process it by tomorrow so that I do not pay in full."
+  }
+ ],
+ "aai/admissions/admissions/refund-program-transfer-new-admissions": [
+  {
+   "style": "formal",
+   "subject": "Refund of the admission fee",
+   "text": "Respected sir/ma'am, I have decided to withdraw my admission within the permitted time due to a better opportunity elsewhere. Kindly guide me about the refund process, the deduction charges and the time required to receive the amount."
+  },
+  {
+   "style": "formal",
+   "subject": "Request for transfer to another programme",
+   "text": "Respected sir/ma'am, I am a newly admitted student and wish to transfer to a different programme in the first month itself. Kindly inform me about the procedure, the fee difference and the refund of the excess amount, if any."
+  },
+  {
+   "style": "informal",
+   "subject": "cancel admission refund how much",
+   "text": "if i cancel my admission now how much will they deduct and how long till money comes back"
+  },
+  {
+   "style": "informal",
+   "subject": "refund still not received",
+   "text": "cancelled admission 40 days back, form accepted, but refund has not been credited yet. who do i follow up with"
+  },
+  {
+   "style": "short",
+   "subject": "admission refund",
+   "text": "admission cancellation refund status"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Admission cancel karke refund chahiye",
+   "text": "sir maine admission cancel kar diya hai, mera paisa wapas kab milega aur kitna katega?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Program transfer ka paisa",
+   "text": "mam maine course change kiya tha aur fees me jo difference tha wo wapas nahi aaya. kaise milega?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Refund needed urgently",
+   "text": "Sir, I withdrew my admission last month and the refund of {amount} has still not been credited. I need to pay another college by {date}. Kindly process it urgently."
+  }
+ ],
+ "aai/admissions/admissions/scholarship-offered-by-lpu": [
+  {
+   "style": "formal",
+   "subject": "Scholarship offered at admission not applied",
+   "text": "Respected sir/ma'am, I was offered a scholarship on the basis of my entrance test rank at the time of admission, but it has not been reflected in my fee. Kindly verify and apply the scholarship at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Query on scholarship eligibility",
+   "text": "Respected sir/ma'am, I would like to know the eligibility criteria for the merit scholarships offered by the university and how a student can retain it in the following years. Kindly share the details."
+  },
+  {
+   "style": "informal",
+   "subject": "scholarship percentage lowered",
+   "text": "they gave me 50% scholarship at admission but ums shows only 30%. why did it reduce"
+  },
+  {
+   "style": "informal",
+   "subject": "how to keep my scholarship",
+   "text": "do i need to maintain some cgpa to continue my scholarship next year? nobody told us the rules"
+  },
+  {
+   "style": "short",
+   "subject": "scholarship",
+   "text": "scholarship not showing in fee"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Scholarship nahi lagi",
+   "text": "sir admission ke time scholarship ka bola tha par fees me discount nahi laga. kya karna padega?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Scholarship ke rules",
+   "text": "mam scholarship banaye rakhne ke liye kitne marks chahiye aur kya attendance ka bhi koi rule hai?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Scholarship to be applied before payment",
+   "text": "Sir, my fee due date is {date} and my scholarship has not been applied, so I am shown a larger amount to pay. Please correct it before then or I will be forced to pay a fine."
+  }
+ ],
+ "aai/admissions/admissions/turnstile": [
+  {
+   "style": "formal",
+   "subject": "Turnstile not accepting my card",
+   "text": "Respected sir/ma'am, the turnstile at the main entrance does not scan my identity card and I have to ask the guard to open it every time. Kindly get my card activated in the access system so that I can enter smoothly."
+  },
+  {
+   "style": "formal",
+   "subject": "Gate entry blocked repeatedly",
+   "text": "Respected sir/ma'am, my entry at the entry gate shows red and I am denied access although I am a regular student with no dues. I request that the access record be checked and corrected as I am getting late for classes."
+  },
+  {
+   "style": "informal",
+   "subject": "gate scanner says invalid",
+   "text": "the gate scanner says invalid card every morning, but it worked fine last month. what happened"
+  },
+  {
+   "style": "informal",
+   "subject": "gate scanner slow in rush",
+   "text": "only one gate scanner works in the morning and it makes a huge queue, many of us are late for first class"
+  },
+  {
+   "style": "short",
+   "subject": "turnstile",
+   "text": "turnstile not scanning card"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Gate pe card nahi chal raha",
+   "text": "sir gate ke scanner pe mera card scan nahi hota aur guard andar nahi jane deta. class ke liye late ho jata hu"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Gate pe entry block",
+   "text": "mam fee jama karne ke baad bhi gate pe entry nahi mil rahi, red light aati hai. isko kab tak theek karenge?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Gate access needed before exam",
+   "text": "Sir, I have an exam on Monday and my card is blocked at the gate, so I cannot enter the campus. Please reactivate my access by tomorrow morning to avoid missing it."
+  }
+ ],
+ "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-book-and-book-chapter": [
+  {
+   "style": "formal",
+   "subject": "Status of book publication incentive",
+   "text": "Respected sir/ma'am, I submitted a request for the incentive on my published book three months ago along with the required proofs but the status in the portal is unchanged. Kindly update me on the progress."
+  },
+  {
+   "style": "formal",
+   "subject": "Book chapter log request pending",
+   "text": "Respected sir/ma'am, my book chapter has been published by a reputed publisher and I raised a log request for it, but no approval has come. Kindly let me know the pending requirements for the incentive."
+  },
+  {
+   "style": "informal",
+   "subject": "chapter incentive not received",
+   "text": "my book chapter got published in march, applied for incentive on the portal long back. still shows under process"
+  },
+  {
+   "style": "informal",
+   "subject": "what proof for book incentive",
+   "text": "which documents do i upload for the book incentive, isbn page and publisher letter enough?"
+  },
+  {
+   "style": "short",
+   "subject": "book incentive",
+   "text": "book chapter incentive status"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Book chapter ka incentive",
+   "text": "sir mera book chapter publish ho gaya hai aur maine request bhi daali thi par abhi tak incentive nahi aaya. status bata dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Log request approve nahi hui",
+   "text": "mam book ke liye jo log request bheji thi wo approve nahi hui hai aur koi reason bhi nahi bataya. kya missing hai?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Book incentive needed before audit",
+   "text": "Sir, my department review is on {date} and my book incentive request is still pending. I need approval before that for my records. Please process the request urgently."
+  }
+ ],
+ "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-conference-papers": [
+  {
+   "style": "formal",
+   "subject": "Conference paper incentive status",
+   "text": "Respected sir/ma'am, I presented my paper at an international conference last semester and submitted the log request with the registration proof, but the incentive has not been released. Kindly update me on the current status of my request."
+  },
+  {
+   "style": "formal",
+   "subject": "Conference log request rejected",
+   "text": "Respected sir/ma'am, my log request for a conference paper was returned without detailed comments. Kindly tell me what additional documents are needed so I can resubmit and claim the incentive."
+  },
+  {
+   "style": "informal",
+   "subject": "conference registration fee reimbursement",
+   "text": "paid {amount} for conference registration, applied for reimbursement on the portal 2 months back. nothing yet"
+  },
+  {
+   "style": "informal",
+   "subject": "paper indexed in scopus incentive",
+   "text": "my conference paper is now in scopus. how do i raise the request for incentive and what is the amount"
+  },
+  {
+   "style": "short",
+   "subject": "conference incentive",
+   "text": "conference paper log pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Conference paper ka incentive",
+   "text": "sir maine conference me paper present kiya tha, uski incentive ki request daali thi par kuch update nahi aaya"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Conference log wapas aa gayi",
+   "text": "mam meri conference log request reject ho gayi aur wajah nahi batayi. kya documents chahiye dobara bhejne ke liye?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Conference incentive before travel",
+   "text": "Sir, I have another conference trip on {date} and need the earlier incentive amount before I travel. The log request is still pending, so kindly expedite it."
+  }
+ ],
+ "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-ipr": [
+  {
+   "style": "formal",
+   "subject": "Patent incentive request status",
+   "text": "Respected sir/ma'am, I filed a patent application as part of my project and submitted the request for IPR incentive with filing proof. There has been no update for two months. Kindly inform me about the status."
+  },
+  {
+   "style": "formal",
+   "subject": "IPR log request clarification",
+   "text": "Respected sir/ma'am, I want to know the documents required to register an IPR log for my published design patent and the criteria for receiving the incentive. Kindly guide me about the same."
+  },
+  {
+   "style": "informal",
+   "subject": "copyright registered but no incentive",
+   "text": "got my software copyright registered last year, put in the claim but the incentive hasnt come. how long normally"
+  },
+  {
+   "style": "informal",
+   "subject": "patent filing support",
+   "text": "my team wants to file a patent through the university. whom to contact and does the university pay the filing charges"
+  },
+  {
+   "style": "short",
+   "subject": "IPR incentive",
+   "text": "patent incentive status check"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Patent ka incentive kab milega",
+   "text": "sir maine patent file kiya tha aur incentive ke liye request bhi daali, abhi tak koi jawab nahi aaya"
+  },
+  {
+   "style": "hinglish",
+   "subject": "IPR log kaise banate hai",
+   "text": "mam copyright ke liye log request kaise daalte hai? kaunse documents chahiye?"
+  },
+  {
+   "style": "urgent",
+   "subject": "IPR incentive needed before submission",
+   "text": "Sir, I have to submit my IPR claim details for the annual report by {date} and the incentive request status is still blank. Kindly update it immediately so that I can finalise it."
+  }
+ ],
+ "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-mou-collaboration": [
+  {
+   "style": "formal",
+   "subject": "MOU collaboration log request",
+   "text": "Respected sir/ma'am, I facilitated an MOU between the university and an external organisation and raised the log request for the incentive, but it is still pending. Kindly let me know the status and any documents required."
+  },
+  {
+   "style": "formal",
+   "subject": "Collaboration incentive not credited",
+   "text": "Respected sir/ma'am, the collaboration signed through my effort was approved last year, but the corresponding incentive has not reached me. Kindly verify the records and process the payment."
+  },
+  {
+   "style": "informal",
+   "subject": "mou signed but no incentive",
+   "text": "helped get an mou signed with a company, put in the claim, nobody replied. who should i speak to"
+  },
+  {
+   "style": "informal",
+   "subject": "how to raise collaboration request",
+   "text": "how do i log a new collaboration with an outside institute on the portal? cant find the option"
+  },
+  {
+   "style": "short",
+   "subject": "MOU incentive",
+   "text": "MOU log request pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "MOU ka incentive",
+   "text": "sir maine ek company ke saath MOU karwaya tha uske incentive ki request bheji hai, par abhi tak kuch nahi hua"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Collaboration log nahi ban raha",
+   "text": "mam portal pe collaboration ka option nahi mil raha, kaise log request daalu?"
+  },
+  {
+   "style": "urgent",
+   "subject": "MOU incentive review before deadline",
+   "text": "Sir, the university review meeting is on {date} and my MOU log request must be approved before it. Please move the file forward to the next stage today."
+  }
+ ],
+ "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-grant": [
+  {
+   "style": "formal",
+   "subject": "Research grant incentive status",
+   "text": "Respected sir/ma'am, my research proposal received a grant from an external agency and I submitted the log request along with the sanction letter, but no incentive has been processed. Kindly inform me about the status."
+  },
+  {
+   "style": "formal",
+   "subject": "Grant log request returned",
+   "text": "Respected sir/ma'am, my grant log request was returned stating that some documents are missing, but it does not say which ones. Kindly share the list so that I can resubmit it without further delay."
+  },
+  {
+   "style": "informal",
+   "subject": "grant letter uploaded still pending",
+   "text": "i uploaded the grant sanction letter on the research portal weeks ago and nothing is happening. is some approval stuck"
+  },
+  {
+   "style": "informal",
+   "subject": "grant incentive percentage",
+   "text": "what percent of the grant do we get as incentive? asked a few people but each gave a different answer"
+  },
+  {
+   "style": "short",
+   "subject": "research grant",
+   "text": "grant incentive request pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Grant ka incentive nahi aaya",
+   "text": "sir mujhe research grant mila tha aur uske incentive ki request bheji thi, par abhi tak paisa nahi aaya"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Grant request return ho gayi",
+   "text": "mam meri grant ki log request wapas aa gayi hai, kaun se documents kam hai ye bataya nahi"
+  },
+  {
+   "style": "urgent",
+   "subject": "Grant incentive needed this week",
+   "text": "Sir, I need the incentive for my research grant by {date} to clear a pending project expense. The log request has been pending for months, so please take it up urgently."
+  }
+ ],
+ "aai/division-of-research-and-development/division-of-research-and-development/status-of-log-request-and-incentives-research-papers-in-journal": [
+  {
+   "style": "formal",
+   "subject": "Journal paper incentive pending",
+   "text": "Respected sir/ma'am, my research paper was published in a Scopus indexed journal last quarter and I submitted the log request with the publication proof, but the incentive has not been released. Kindly update me on the status."
+  },
+  {
+   "style": "formal",
+   "subject": "Incorrect journal category in log",
+   "text": "Respected sir/ma'am, the log request for my paper shows the wrong journal category which reduces my incentive amount. Kindly correct the details so that I receive the correct entitlement."
+  },
+  {
+   "style": "informal",
+   "subject": "paper published incentive status",
+   "text": "my paper got published in an sci journal in may, i put the request on the portal but dont know whats happening"
+  },
+  {
+   "style": "informal",
+   "subject": "impact factor proof needed?",
+   "text": "do we need to upload the impact factor proof separately for the paper incentive or is the journal link enough"
+  },
+  {
+   "style": "short",
+   "subject": "journal paper incentive",
+   "text": "journal incentive status"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Journal paper ka incentive",
+   "text": "sir mera research paper journal me chhap gaya hai aur log request bhi daali thi par incentive abhi tak nahi mila"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Paper ki category galat",
+   "text": "mam portal me mere paper ki journal category galat dikh rahi hai jisse incentive kam banta hai. correct karwana hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Journal incentive required before deadline",
+   "text": "Sir, my promotion review closes on {date} and I need the incentive status for my published research paper to be shown as approved. Please clear the request immediately."
+  }
+ ],
+ "aai/examination/results-seating-plan-umc-reappear-improvement-registration/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Rude behaviour of examination staff",
+   "text": "Respected sir/ma'am, when I went to the examination department to enquire about my admit card, the staff spoke to me rudely and refused to explain. I request that the examination staff be asked to behave politely with students."
+  },
+  {
+   "style": "formal",
+   "subject": "Exam cell staff not cooperating",
+   "text": "Respected sir/ma'am, I visited the exam branch four times for my result correction and each time the staff sent me away without checking my file. Kindly look into this behaviour and help me resolve my issue."
+  },
+  {
+   "style": "informal",
+   "subject": "exam branch people very rude",
+   "text": "the people at exam cell shout and say come later whenever we ask something about our marksheet. so unprofessional"
+  },
+  {
+   "style": "informal",
+   "subject": "staff ignored me for an hour",
+   "text": "stood in the exam office queue for an hour, the staff kept chatting and then said lunch break. this isnt fair"
+  },
+  {
+   "style": "short",
+   "subject": "exam staff rude",
+   "text": "exam cell staff misbehaved"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Exam cell staff ka behaviour",
+   "text": "sir exam branch me baithe staff students se bahut kharab tareeke se baat karte hai aur kuch batate bhi nahi hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Baar baar chakkar lagwaya",
+   "text": "mam marksheet ke kaam ke liye mujhe exam office ke paanch chakkar lagane pade, har baar kuch naya bahana dete hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Exam office refusing my form",
+   "text": "Sir, the exam office staff refused to accept my correction form and said I should come after the exam, but the last date is tomorrow. Kindly instruct them to take my form today."
+  }
+ ],
+ "aai/examination/results-seating-plan-umc-reappear-improvement-registration/issues-related-to-invigilation-proctoring": [
+  {
+   "style": "formal",
+   "subject": "Unfair invigilation in the exam hall",
+   "text": "Respected sir/ma'am, during my theory exam the invigilator repeatedly accused me of copying without any evidence and took away my paper for ten minutes. I request an inquiry into this incident as it affected my performance."
+  },
+  {
+   "style": "formal",
+   "subject": "Proctoring software problem during online exam",
+   "text": "Respected sir/ma'am, during my online proctored exam the camera kept showing a face not detected error and the exam was locked midway. I request that I be given another chance as I had followed all instructions."
+  },
+  {
+   "style": "informal",
+   "subject": "invigilator took my paper wrongly",
+   "text": "invigilator said my neighbour was copying from me and snatched my answer sheet, i didnt do anything wrong"
+  },
+  {
+   "style": "informal",
+   "subject": "proctored exam got terminated",
+   "text": "exam closed automatically cause my internet dropped for 30 seconds, now it shows as attempted. can i get a re-exam?"
+  },
+  {
+   "style": "short",
+   "subject": "invigilation issue",
+   "text": "invigilator accused me wrongly"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Invigilator ne galat ilzam lagaya",
+   "text": "sir exam me invigilator ne mujhe bina wajah copying ka bola aur meri copy le li. mujhe inquiry chahiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Proctoring me problem aayi",
+   "text": "mam online exam me camera detect nahi kar raha tha aur exam band ho gaya. kya dobara de sakta hu?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Proctoring error, result due soon",
+   "text": "Sir, my online exam got terminated because of a proctoring error, and the result will come out on {date}. Kindly allow a re-exam or evaluate my answers before that so I am not marked absent."
+  }
+ ],
+ "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-registration-re-evaluation-scrutiny": [
+  {
+   "style": "formal",
+   "subject": "Application for re-evaluation of answer sheet",
+   "text": "Respected sir/ma'am, I am not satisfied with my marks in {course} as I expected much more based on my performance. I request the re-evaluation of my answer sheet and also want to know the fee and procedure for scrutiny."
+  },
+  {
+   "style": "formal",
+   "subject": "Reappear registration for failed paper",
+   "text": "Respected sir/ma'am, I failed in {course} in the last term and wish to register for the reappear examination. Kindly guide me about the registration form, the fee and the last date for submission of the application."
+  },
+  {
+   "style": "informal",
+   "subject": "reevaluation fee how much",
+   "text": "how much do we have to pay for reevaluation per subject, and does the marks decrease if it goes down on checking"
+  },
+  {
+   "style": "informal",
+   "subject": "reappear form not opening",
+   "text": "reappear registration link is not opening in ums, shows page not found. exam is near and i want to fill it"
+  },
+  {
+   "style": "short",
+   "subject": "re-evaluation",
+   "text": "re-evaluation form help"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Re-evaluation karwana hai",
+   "text": "sir mere marks expectation se bahut kam aaye hai, paper dobara check karwana hai. fees kitni hai aur form kaha se milega?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Reappear ka form bharna hai",
+   "text": "mam ek subject me fail ho gaya hu, reappear ke liye form kaise bharun aur kab tak?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Reappear registration closing tomorrow",
+   "text": "Sir, the reappear registration for {course} closes tomorrow, but the portal does not show me any fee option. Kindly enable it today or accept my application offline, otherwise I lose a semester."
+  }
+ ],
+ "aai/examination/results-seating-plan-umc-reappear-improvement-registration/reappear-improvement-registration-with-ca-improvement": [
+  {
+   "style": "formal",
+   "subject": "Improvement registration along with CA",
+   "text": "Respected sir/ma'am, I wish to improve my grade in {course} and would like to repeat both the CA component and the end term examination. Kindly guide me on the registration process and the fee for it."
+  },
+  {
+   "style": "formal",
+   "subject": "CA improvement marks not updated",
+   "text": "Respected sir/ma'am, I had registered for improvement with CA and appeared in the test, but the new CA marks are not reflected in my result. Kindly check and update the improved marks."
+  },
+  {
+   "style": "informal",
+   "subject": "can i improve ca and exam both",
+   "text": "i want to improve cgpa by giving ca again and the exam of one subject. is that allowed, what is the process"
+  },
+  {
+   "style": "informal",
+   "subject": "improvement form asks wrong fee",
+   "text": "improvement registration shows fee of {amount} but notice said less. who is right"
+  },
+  {
+   "style": "short",
+   "subject": "improvement with CA",
+   "text": "improvement registration with CA"
+  },
+  {
+   "style": "hinglish",
+   "subject": "CA ke saath improvement",
+   "text": "sir mujhe ek subject me improvement karna hai CA aur exam dono dubara dena chahta hu. kya ye allowed hai?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Improvement ke marks nahi chadhe",
+   "text": "mam maine improvement diya tha par result me naye marks nahi aaye, purane wale hi dikh rahe hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Improvement form deadline tomorrow",
+   "text": "Sir, the last date for the improvement registration is tomorrow and my CA slot has not been shown in the form. Kindly sort this out today so that I can register in time."
+  }
+ ],
+ "aai/examination/results-seating-plan-umc-reappear-improvement-registration/result-on-job-training-ojt": [
+  {
+   "style": "formal",
+   "subject": "Result of on job training not declared",
+   "text": "Respected sir/ma'am, my on job training was completed two months ago and the report was submitted, but the result has not been declared in UMS. Kindly look into the matter and publish the result so that my semester can be completed."
+  },
+  {
+   "style": "formal",
+   "subject": "Wrong marks in OJT result",
+   "text": "Respected sir/ma'am, the result of my OJT shows absent although I attended the viva and submitted all reports. Kindly verify with my supervisor and correct my result at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "ojt result still not out",
+   "text": "everyone from my batch has got ojt result but mine is blank. is something missing from my side"
+  },
+  {
+   "style": "informal",
+   "subject": "ojt grade seems wrong",
+   "text": "got an F in ojt but my company gave me an excellent feedback letter. how to challenge this"
+  },
+  {
+   "style": "short",
+   "subject": "OJT result",
+   "text": "ojt result not declared"
+  },
+  {
+   "style": "hinglish",
+   "subject": "OJT ka result nahi aaya",
+   "text": "sir mera on job training ka result abhi tak nahi aaya hai jabki sab ho chuka hai. kab tak declare hoga?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "OJT me absent laga diya",
+   "text": "mam viva me main present tha lekin result me absent aa gaya. isko theek karwana hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "OJT result needed for degree",
+   "text": "Sir, the result of my on job training is blocking my final result and my company wants my degree by {date}. Kindly declare the OJT result urgently."
+  }
+ ],
+ "aai/examination/results-seating-plan-umc-reappear-improvement-registration/results-theory-etp-exams": [
+  {
+   "style": "formal",
+   "subject": "Result not declared for theory exam",
+   "text": "Respected sir/ma'am, the result of my {course} theory examination has still not been published although my classmates received theirs last week. Kindly check the reason and declare my result at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Discrepancy in the theory result",
+   "text": "Respected sir/ma'am, my result shows a fail grade in {course} even though I am confident I passed, and the total does not match the marks of my CA and ETP. I request a verification of my result record."
+  },
+  {
+   "style": "informal",
+   "subject": "result shows withheld",
+   "text": "my result is showing withheld in ums, i have no dues and no discipline case. what does this mean"
+  },
+  {
+   "style": "informal",
+   "subject": "marks missing for one subject",
+   "text": "result is out but one subject's marks are showing blank. do i need to wait or contact someone"
+  },
+  {
+   "style": "short",
+   "subject": "result",
+   "text": "result not declared"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Result me galti hai",
+   "text": "sir mere result me ek subject me fail dikh raha hai jabki paper achha gaya tha. kripya check karwa dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Result withheld dikha raha hai",
+   "text": "mam mera result withheld kyu dikha raha hai? kuch dues nahi hai aur koi case bhi nahi"
+  },
+  {
+   "style": "urgent",
+   "subject": "Result needed for placement drive",
+   "text": "Sir, I have a placement drive on {date} and my result is showing withheld, which means I cannot be shortlisted. Please release it by tomorrow."
+  }
+ ],
+ "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-on-job-training-ojt": [
+  {
+   "style": "formal",
+   "subject": "Seating plan for OJT assessment",
+   "text": "Respected sir/ma'am, the seating plan or the schedule for my on job training viva has not been published yet and I do not know where and when to report. Kindly publish the details at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Wrong centre in the OJT seating plan",
+   "text": "Respected sir/ma'am, the seating plan for my OJT assessment shows a centre in a different block, which is far from my work location. Kindly allot a suitable centre so that I am able to appear without difficulty."
+  },
+  {
+   "style": "informal",
+   "subject": "ojt viva schedule not given",
+   "text": "cant find the ojt viva date or room anywhere. exam notice only has names, no timings"
+  },
+  {
+   "style": "informal",
+   "subject": "my name missing in ojt seating",
+   "text": "name is not on the seating plan list for ojt, everyone else is there. do i just go anyway"
+  },
+  {
+   "style": "short",
+   "subject": "OJT seating plan",
+   "text": "ojt seating plan missing"
+  },
+  {
+   "style": "hinglish",
+   "subject": "OJT ka seating plan nahi aaya",
+   "text": "sir OJT ke viva ka seating plan ya time abhi tak nahi aaya. kab aur kaha report karna hai?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "List me mera naam nahi hai",
+   "text": "mam OJT ke seating plan ki list me mera naam hi nahi hai, kya main assessment de paunga?"
+  },
+  {
+   "style": "urgent",
+   "subject": "OJT seating plan not published, viva tomorrow",
+   "text": "Sir, my OJT viva is tomorrow and there is no seating plan or timing in UMS. I do not know where to report. Please publish the details today or tell me the venue."
+  }
+ ],
+ "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-theory-etp-exams": [
+  {
+   "style": "formal",
+   "subject": "Seating plan not available for exam",
+   "text": "Respected sir/ma'am, my theory examination is in two days and the seating plan is still not displayed in UMS. Kindly publish the room and seat details so that students know where to sit."
+  },
+  {
+   "style": "formal",
+   "subject": "Seat allotted in the wrong block",
+   "text": "Respected sir/ma'am, my seating plan shows an exam room in block {block}, whereas the other students of my section have been allotted a different block. Kindly check whether this is an error and correct it."
+  },
+  {
+   "style": "informal",
+   "subject": "cant find my exam room",
+   "text": "exam tomorrow and my seat no isnt shown on ums. is there any other place to check it"
+  },
+  {
+   "style": "informal",
+   "subject": "two exams same time seat plan",
+   "text": "seating plan has me in two different rooms for the same time slot. which one should i go to"
+  },
+  {
+   "style": "short",
+   "subject": "seating plan",
+   "text": "exam seat details missing"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Exam ka seating plan nahi dikh raha",
+   "text": "sir kal exam hai aur UMS me seating plan nahi dikh raha. kamra number kaise pata chalega?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Seat do jagah alot hai",
+   "text": "mam mujhe ek hi time pe do alag block me seat mili hai. kaha jaun?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Seating plan pending, exam tomorrow morning",
+   "text": "Sir, my exam is tomorrow at 9 am and my seating plan is still not available on the portal. Please share the room details today so that I can reach the right place."
+  }
+ ],
+ "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-community-development-project-cdp": [
+  {
+   "style": "formal",
+   "subject": "Result of CDP not declared",
+   "text": "Respected sir/ma'am, I completed my Community Development Project and submitted the report on time, but the result has not been declared yet. Kindly update my result so that I can proceed with the next semester registration."
+  },
+  {
+   "style": "formal",
+   "subject": "CDP evaluation schedule missing",
+   "text": "Respected sir/ma'am, the date of the evaluation for the Community Development Project has not been announced and our group is unsure when to present. Kindly publish the schedule at the earliest so that we can prepare."
+  },
+  {
+   "style": "informal",
+   "subject": "cdp marks not showing",
+   "text": "our group did the cdp and presented in april, marks are still not on ums. other groups got it"
+  },
+  {
+   "style": "informal",
+   "subject": "cdp report format confusion",
+   "text": "which format do we submit for the cdp report and where do we upload it? guide gave one thing and the notice says another"
+  },
+  {
+   "style": "short",
+   "subject": "CDP result",
+   "text": "cdp marks not uploaded"
+  },
+  {
+   "style": "hinglish",
+   "subject": "CDP ka result",
+   "text": "sir hamara community development project ka result abhi tak nahi aaya. report to kab ki jama kar di thi"
+  },
+  {
+   "style": "hinglish",
+   "subject": "CDP ki presentation date",
+   "text": "mam CDP ki presentation kab hai, kahi koi notice nahi dikh raha. group ko kuch pata nahi"
+  },
+  {
+   "style": "urgent",
+   "subject": "CDP result required for registration",
+   "text": "Sir, registration for next semester starts on {date} and my CDP result is not updated, which blocks my registration. Kindly update it by tomorrow."
+  }
+ ],
+ "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-capstone": [
+  {
+   "style": "formal",
+   "subject": "Capstone result not shown",
+   "text": "Respected sir/ma'am, I presented my capstone project to the panel last month and the faculty has already evaluated it, but my marks are not visible in UMS. Kindly update the result as it is affecting my final grade."
+  },
+  {
+   "style": "formal",
+   "subject": "Capstone presentation schedule",
+   "text": "Respected sir/ma'am, I would like to know the date and venue for the capstone project presentation, since no seating or timing details have been shared with our group. Kindly share them as early as possible."
+  },
+  {
+   "style": "informal",
+   "subject": "capstone viva date not given",
+   "text": "everyone is asking when is the capstone viva, supervisor doesnt know either. any notice coming?"
+  },
+  {
+   "style": "informal",
+   "subject": "capstone marks differ from panel",
+   "text": "panel gave us a good response and said we got an A but ums shows a b minus. can it be checked"
+  },
+  {
+   "style": "short",
+   "subject": "capstone result",
+   "text": "capstone viva schedule"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Capstone ke marks nahi aaye",
+   "text": "sir hamare capstone project ke marks UMS me nahi dikh rahe, viva ho chuka hai. kab tak aayenge?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Capstone ki viva date",
+   "text": "mam capstone ka viva kab hai? humne report bhi jama kar di hai par date ka kuch pata nahi"
+  },
+  {
+   "style": "urgent",
+   "subject": "Capstone viva schedule needed before leaving",
+   "text": "Sir, I have a job joining on {date} and I have not received the capstone viva schedule. Kindly give a slot by this week so that I can complete the formality before joining."
+  }
+ ],
+ "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-dissertation": [
+  {
+   "style": "formal",
+   "subject": "Dissertation result delay",
+   "text": "Respected sir/ma'am, my dissertation was submitted and the viva was conducted two months ago, but the result has not been uploaded in UMS. Kindly look into the delay since it is holding up my programme completion."
+  },
+  {
+   "style": "formal",
+   "subject": "Dissertation viva date request",
+   "text": "Respected sir/ma'am, I have completed my thesis and would like to schedule the dissertation viva. Kindly let me know the procedure, the slots available and whether the external examiner has been appointed."
+  },
+  {
+   "style": "informal",
+   "subject": "thesis marks not updated",
+   "text": "done with my thesis defence long back, no result in ums yet. who updates it, guide or exam cell"
+  },
+  {
+   "style": "informal",
+   "subject": "dissertation seating confusion",
+   "text": "no notice about where the dissertation presentation will be held, only date given. please tell the room"
+  },
+  {
+   "style": "short",
+   "subject": "dissertation result",
+   "text": "dissertation result not uploaded"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Dissertation ka result nahi aaya",
+   "text": "sir mera dissertation ka viva ho gaya hai par result abhi tak UMS me nahi dikh raha, kab tak aayega?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Thesis viva ke liye slot",
+   "text": "mam thesis submit kar diya hai, viva ke liye slot kaise milega aur external examiner kaun hoga?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Dissertation result for PhD admission",
+   "text": "Sir, my dissertation result is needed for a PhD application due on {date} but it still shows pending. Kindly update it within the week, as the application cannot be submitted without it."
+  }
+ ],
+ "aai/examination/results-seating-plan-umc-reappear-improvement-registration/seating-plan-result-summer-internship": [
+  {
+   "style": "formal",
+   "subject": "Summer internship result missing",
+   "text": "Respected sir/ma'am, I completed the summer internship and submitted the certificate and report to the department, but the result has not been published on UMS. Kindly check and update it so that I can register for the next term."
+  },
+  {
+   "style": "formal",
+   "subject": "Summer internship presentation schedule",
+   "text": "Respected sir/ma'am, there has been no notice about the evaluation of the summer internship and I am not sure when or where to present. Kindly publish the schedule and the seating details for students."
+  },
+  {
+   "style": "informal",
+   "subject": "internship marks not showing",
+   "text": "did my internship in june, submitted certificate and everything, marks are still pending in ums. who to ask"
+  },
+  {
+   "style": "informal",
+   "subject": "internship viva room not known",
+   "text": "internship evaluation is tomorrow but no room number is given anywhere. please share it"
+  },
+  {
+   "style": "short",
+   "subject": "internship result",
+   "text": "summer internship marks missing"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Internship ka result",
+   "text": "sir maine summer internship pura kar liya aur certificate bhi jama kar diya, par result UMS me nahi aaya"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Internship evaluation ki seating",
+   "text": "mam internship ke evaluation ke liye kaunsa kamra hai aur time kya hai? kahi notice nahi mil raha"
+  },
+  {
+   "style": "urgent",
+   "subject": "Internship result needed for scholarship",
+   "text": "Sir, I need my internship result for a scholarship renewal due on {date}, and it is still pending in UMS. Please publish it before then."
+  }
+ ],
+ "aai/examination/results-seating-plan-umc-reappear-improvement-registration/supervisor-allocation-capstone-dissertation": [
+  {
+   "style": "formal",
+   "subject": "Supervisor not allotted for capstone",
+   "text": "Respected sir/ma'am, my group has not been assigned a supervisor for the capstone project even though the semester started three weeks ago. Kindly allot a suitable guide so that we can begin the work without more delay."
+  },
+  {
+   "style": "formal",
+   "subject": "Request to change dissertation supervisor",
+   "text": "Respected sir/ma'am, my allotted dissertation supervisor is on long leave and is unable to guide me. I request that another faculty member from the relevant area be assigned so that my research is not delayed."
+  },
+  {
+   "style": "informal",
+   "subject": "guide not allotted yet",
+   "text": "everyone has a project guide except my group. we have been going to the dept every day but nobody responds"
+  },
+  {
+   "style": "informal",
+   "subject": "supervisor too busy to meet",
+   "text": "my allotted supervisor never gives time, 2 months and i have met him only once. can i switch to someone else"
+  },
+  {
+   "style": "short",
+   "subject": "supervisor allocation",
+   "text": "capstone guide not allotted"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Project guide nahi mila",
+   "text": "sir capstone ke liye hamare group ko abhi tak koi supervisor assign nahi hua. kaam shuru karna hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Supervisor change karna hai",
+   "text": "mam mere dissertation supervisor bahut busy hai aur time hi nahi dete. kya main dusre faculty ko le sakta hu?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Supervisor needed before deadline",
+   "text": "Sir, the first review of our capstone is on {date} and we still do not have a supervisor to approve the topic. Kindly allot one by tomorrow so that we can submit the synopsis."
+  }
+ ],
+ "aai/examination/results-seating-plan-umc-reappear-improvement-registration/umc-cases": [
+  {
+   "style": "formal",
+   "subject": "Notice regarding unfair means case",
+   "text": "Respected sir/ma'am, I received a notice regarding an unfair means case in {course} but I was only carrying my notes, which I had forgotten to keep outside. I request a fair hearing and a chance to present my explanation."
+  },
+  {
+   "style": "formal",
+   "subject": "Status of UMC hearing",
+   "text": "Respected sir/ma'am, I was called for a UMC hearing a month ago but have not been informed about the decision. My result is withheld and I request that the matter be concluded and communicated to me at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "accused of copying wrongly",
+   "text": "my result was cancelled because they said i copied but another student's paper was kept with mine by mistake. how to appeal"
+  },
+  {
+   "style": "informal",
+   "subject": "how long does umc decision take",
+   "text": "got umc notice 3 weeks ago and no hearing date yet, my result is stuck. is there a timeline"
+  },
+  {
+   "style": "short",
+   "subject": "UMC case",
+   "text": "UMC hearing date pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "UMC case me galat fasa diya",
+   "text": "sir mujhe UMC case me bina galti ke daal diya hai, kya main apni baat rakh sakta hu? kaise appeal karu?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "UMC ka decision kab aayega",
+   "text": "mam UMC hearing ho chuki hai par decision abhi tak nahi bataya, result bhi roka hua hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "UMC decision needed before next semester",
+   "text": "Sir, my UMC case has been pending for two months and the new semester registration closes on {date}. Kindly conclude the hearing before then so that my result and registration are not stopped."
+  }
+ ],
+ "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/bihar-students-credit-card-scheme-documents-verification-and-other-queries": [
+  {
+   "style": "formal",
+   "subject": "Documents verification for credit card scheme",
+   "text": "Respected sir/ma'am, I have applied under the state student credit card scheme for my education loan and the verification of my documents by the university is pending. Kindly complete the verification and send it to the concerned authority."
+  },
+  {
+   "style": "formal",
+   "subject": "Query regarding the scheme eligibility",
+   "text": "Respected sir/ma'am, I belong to Bihar and wish to know whether my course is eligible for the Bihar Student Credit Card scheme and what documents the university must attest. Kindly guide me about the process."
+  },
+  {
+   "style": "informal",
+   "subject": "bihar credit card form stuck",
+   "text": "my bihar student credit card application is stuck as the college verification is pending. whom to meet in uni"
+  },
+  {
+   "style": "informal",
+   "subject": "university letter for credit card",
+   "text": "the bank wants a college certificate for the bihar credit card scheme, which office signs it"
+  },
+  {
+   "style": "short",
+   "subject": "Bihar credit card",
+   "text": "credit card scheme verification pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bihar credit card ka verification",
+   "text": "sir mera Bihar student credit card ka form university verification ke liye pending hai. kab tak ho jayega?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Credit card scheme ke liye documents",
+   "text": "mam Bihar credit card scheme ke liye university se kaunse documents attest karwane hai aur kaha se milenge?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Credit card verification deadline",
+   "text": "Sir, the last date for the student credit card verification on the state portal is {date} and the university has still not completed its part. Please do it by tomorrow so that my application is not rejected."
+  }
+ ],
+ "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/scholarship-received-proof-submission-by-the-students-sanctioned-status": [
+  {
+   "style": "formal",
+   "subject": "Scholarship proof submission",
+   "text": "Respected sir/ma'am, I have received my state scholarship amount in my bank account and would like to submit the proof as required by the university. Kindly guide me on where to upload the proof and what documents are needed."
+  },
+  {
+   "style": "formal",
+   "subject": "Sanctioned status not updated",
+   "text": "Respected sir/ma'am, my scholarship has been sanctioned by the government as per the portal but the sanctioned status is not updated in UMS. Kindly verify and update it so that my fee can be adjusted."
+  },
+  {
+   "style": "informal",
+   "subject": "scholarship amount came how to submit",
+   "text": "got my scholarship money from the state yesterday. do i need to submit the bank statement here and where"
+  },
+  {
+   "style": "informal",
+   "subject": "scholarship sanctioned but fee still due",
+   "text": "scholarship shows sanctioned on the state website but lpu still shows full fee due. please check"
+  },
+  {
+   "style": "short",
+   "subject": "scholarship proof",
+   "text": "scholarship received proof upload"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Scholarship ka proof kaise dun",
+   "text": "sir scholarship ka paisa mere account me aa gaya hai, uska proof university me kaise jama karu?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Sanctioned status nahi dikh raha",
+   "text": "mam meri scholarship sanction ho gayi hai par UMS me status update nahi hua. fees abhi bhi baaki dikh rahi hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Scholarship status needed before fee due",
+   "text": "Sir, my fee due date is {date} and my scholarship sanctioned status is still not shown, so I am being charged a fine. Please update it by tomorrow so that I can avoid the penalty."
+  }
+ ],
+ "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/verification-and-eligibility-criteria-process-of-external-agency-scholarship-schemes-of-all-states-govt-private": [
+  {
+   "style": "formal",
+   "subject": "Eligibility for external scholarship",
+   "text": "Respected sir/ma'am, I wish to apply for a government scholarship available in my state and would like to know the eligibility criteria and verification process followed by the university. Kindly guide me about the procedure."
+  },
+  {
+   "style": "formal",
+   "subject": "Verification pending for private scholarship",
+   "text": "Respected sir/ma'am, I applied for a private foundation scholarship that requires verification by the university, but the form has been pending with the office for weeks. Kindly complete the verification at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "which scholarships can i apply",
+   "text": "is there a list of the state and private scholarships that lpu students can apply to, and how much is the income limit"
+  },
+  {
+   "style": "informal",
+   "subject": "university verification for scholarship",
+   "text": "the scholarship portal says college must verify my application. which office does that and how many days"
+  },
+  {
+   "style": "short",
+   "subject": "external scholarship",
+   "text": "scholarship verification pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Scholarship ke liye eligibility",
+   "text": "sir mujhe pata karna hai ki main kaun si sarkari scholarship ke liye eligible hu aur verification kaise hota hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Scholarship verification pending",
+   "text": "mam scholarship portal pe university verification pending dikha raha hai, kaun karega ye aur kab tak?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Scholarship verification closes soon",
+   "text": "Sir, the scholarship portal closes on {date} and the university has not verified my application yet. Please complete the verification within two days, or I will lose the scholarship this year."
+  }
+ ],
+ "aai/external-agency-scholarships-and-credit-card-schemes/state-scholarship-information-verification/west-bengal-students-credit-card-scheme-documents-verification-and-other-queries": [
+  {
+   "style": "formal",
+   "subject": "West Bengal credit card scheme verification",
+   "text": "Respected sir/ma'am, I am from West Bengal and applied under the Student Credit Card scheme, but the university's verification is still pending. Kindly complete the formalities so that the loan can be processed."
+  },
+  {
+   "style": "formal",
+   "subject": "Documents required for state credit card",
+   "text": "Respected sir/ma'am, I would like to know which documents of the university must be submitted for the West Bengal credit card scheme, including the fee structure and bonafide certificate. Kindly tell me the procedure."
+  },
+  {
+   "style": "informal",
+   "subject": "wb credit card university certificate",
+   "text": "bank is asking for a certificate from the university for my wb student credit card. how do i get it"
+  },
+  {
+   "style": "informal",
+   "subject": "credit card verification stuck",
+   "text": "my wb credit card application has been stuck at college verification stage for a month. whom to follow up with"
+  },
+  {
+   "style": "short",
+   "subject": "WB credit card",
+   "text": "credit card documents verification"
+  },
+  {
+   "style": "hinglish",
+   "subject": "West Bengal credit card ka kaam",
+   "text": "sir West Bengal student credit card ke liye university se documents verify karwane hai. kaha jaun aur kitna samay lagega?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Credit card ka form atka hai",
+   "text": "mam mera credit card ka form college verification pe atka hua hai. kab tak aage jayega?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Credit card verification due soon",
+   "text": "Sir, the bank's deadline for my student credit card documents is {date} and the university verification is still pending. Kindly verify it by tomorrow so that my loan is not cancelled."
+  }
+ ],
+ "aai/fee-and-accounts/academic-fee/academic-fee-not-updated": [
+  {
+   "style": "formal",
+   "subject": "Fee paid but not updated in account",
+   "text": "Respected sir/ma'am, I paid my tuition fee of {amount} through the online portal on {date} and received the bank confirmation, but my fee statement in UMS still shows it as unpaid. Kindly update the payment in my account."
+  },
+  {
+   "style": "formal",
+   "subject": "Fee paid by DD not reflected",
+   "text": "Respected sir/ma'am, I deposited the semester fee through a demand draft at the fee counter and was given a slip, but the amount is not appearing in my ledger. Kindly check the records and update my fee status."
+  },
+  {
+   "style": "informal",
+   "subject": "money deducted ums still shows due",
+   "text": "paid sem fee thru upi, money gone from account, ums says pending. it has been 5 days already"
+  },
+  {
+   "style": "informal",
+   "subject": "late fine added even though i paid",
+   "text": "they added late fine on my fee when i had paid before the last date. the receipt is with me. fix this"
+  },
+  {
+   "style": "short",
+   "subject": "fee not updated",
+   "text": "fee paid but showing due"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Fees bhar di par update nahi hui",
+   "text": "sir maine semester ki fees bhar di hai lekin UMS me abhi bhi baaki dikha raha hai. receipt bhi hai mere paas"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Fee ledger me payment nahi dikh rahi",
+   "text": "mam mera online payment successful tha par fee ledger me entry nahi aayi. paise bhi kat gaye hai, please check kijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Fee not updated, exam form blocked",
+   "text": "Sir, my exam form is blocked as the fee shows unpaid even though I paid {amount} last week and the last date to fill the form is tomorrow. Please update the payment today."
+  }
+ ],
+ "aai/fee-and-accounts/academic-fee/academic-fee-schedule-and-guidelines": [
+  {
+   "style": "formal",
+   "subject": "Academic fee schedule clarification",
+   "text": "Respected sir/ma'am, I would like to know the due dates for the academic fee instalments for this year and the late fine rules applicable. Kindly share the fee schedule and guidelines so that I can plan the payment."
+  },
+  {
+   "style": "formal",
+   "subject": "Instalment option for the tuition fee",
+   "text": "Respected sir/ma'am, I want to know whether the tuition fee can be paid in instalments and what the dates and any additional charges would be. Kindly guide me about the guidelines for fee payment."
+  },
+  {
+   "style": "informal",
+   "subject": "when is the last date for fee",
+   "text": "what is the last date to pay the next sem fee without fine? couldnt find it on ums"
+  },
+  {
+   "style": "informal",
+   "subject": "how much fine for late payment",
+   "text": "if i pay my fee 10 days late how much fine will they take? any relaxation possible"
+  },
+  {
+   "style": "short",
+   "subject": "fee schedule",
+   "text": "fee due dates and guidelines"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Fees ka schedule kya hai",
+   "text": "sir is saal ki fees kab kab bharni hai aur late fine kitna lagta hai? koi notice nahi mil raha"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Fees kishton me kaise bharein",
+   "text": "mam kya tuition fee do kishton me de sakte hai? agar haan to kaunsi dates hai?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Need fee dates before payment tomorrow",
+   "text": "Sir, I plan to pay my fee tomorrow but I am unsure whether the date is the final one or if a fine starts. Please confirm the fee schedule and due date today so that I do not pay extra."
+  }
+ ],
+ "aai/fee-and-accounts/academic-fee/academic-scholarship-related-issues": [
+  {
+   "style": "formal",
+   "subject": "Academic scholarship not applied",
+   "text": "Respected sir/ma'am, I secured a high CGPA last semester and was told I would get a merit scholarship, but it is not reflected in my fee statement. Kindly check my eligibility and apply the scholarship at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Scholarship amount reduced without notice",
+   "text": "Respected sir/ma'am, the scholarship percentage on my fee ledger has been reduced this semester without any intimation. I request the details of the criteria followed and a review of my case, as I have maintained the required CGPA."
+  },
+  {
+   "style": "informal",
+   "subject": "cgpa is 9 but no scholarship",
+   "text": "got 9.1 cgpa and still no scholarship in ums for this sem. some of my friends with lower got it"
+  },
+  {
+   "style": "informal",
+   "subject": "scholarship withdrawn why",
+   "text": "they removed my scholarship after one backlog, nobody told me this rule. is there any appeal"
+  },
+  {
+   "style": "short",
+   "subject": "academic scholarship",
+   "text": "merit scholarship not applied"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Scholarship nahi lagi fees me",
+   "text": "sir mere CGPA ke hisab se mujhe scholarship milni chahiye thi par fees me discount nahi laga. kya karun?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Scholarship kam kar di gayi",
+   "text": "mam is semester meri scholarship ka percentage kam dikha raha hai bina bataye. kaaran jaanna hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Scholarship to be applied before fee due",
+   "text": "Sir, my fee is due on {date} and my academic scholarship is still not applied, so I am shown {amount} more than I should pay. Kindly fix it before then or I will be fined."
+  }
+ ],
+ "aai/fee-and-accounts/academic-fee/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Behaviour of fee department staff",
+   "text": "Respected sir/ma'am, when I visited the fee counter regarding an incorrect amount, the staff member shouted at me and refused to check the record. I request that the fee staff be asked to deal with students politely."
+  },
+  {
+   "style": "formal",
+   "subject": "Fee counter staff giving wrong information",
+   "text": "Respected sir/ma'am, different staff members at the fee department gave me conflicting information about my pending amount, and one of them blamed me for the confusion. Kindly look into it and ask them to cooperate properly."
+  },
+  {
+   "style": "informal",
+   "subject": "accounts staff very rude",
+   "text": "went to ask about a double deduction and the accounts guy said it isnt his problem and told me to leave. what kind of behaviour is this"
+  },
+  {
+   "style": "informal",
+   "subject": "long queue and staff on phone",
+   "text": "waited for 2 hours at the fee counter and staff was on his phone most of the time and then said counter closed"
+  },
+  {
+   "style": "short",
+   "subject": "fee staff rude",
+   "text": "fee counter staff behaviour"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Fee counter pe staff ka behaviour",
+   "text": "sir fee counter ke staff bahut rudely baat karte hai aur kuch bhi pucho to bolte hai ye hamara kaam nahi. complaint karni hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Accounts wale taal-matol karte hai",
+   "text": "mam har baar accounts office jata hu to bolte hai kal aana. teen din se chakkar laga raha hu"
+  },
+  {
+   "style": "urgent",
+   "subject": "Fee staff refusing receipt",
+   "text": "Sir, the fee counter staff are refusing to issue my payment receipt and say it will take a week, but I need it for the bank by {date}. Please direct them to provide it by tomorrow."
+  }
+ ],
+ "aai/fee-and-accounts/academic-fee/demand-letter-for-loan-tuition-fee-certificates-for-tax-rebate": [
+  {
+   "style": "formal",
+   "subject": "Demand letter required for education loan",
+   "text": "Respected sir/ma'am, my bank has asked for a fee demand letter from the university to disburse my education loan for this semester. Kindly issue the demand letter in the prescribed format or inform me how I can apply for it."
+  },
+  {
+   "style": "formal",
+   "subject": "Tuition fee certificate for tax rebate",
+   "text": "Respected sir/ma'am, my parents need the tuition fee certificate of the last financial year to claim income tax rebate. Kindly provide the certificate with the breakup of tuition and other fees paid by me."
+  },
+  {
+   "style": "informal",
+   "subject": "fee certificate for tax",
+   "text": "dad wants fee paid certificate for income tax, how do i get it and does it show only tuition fee"
+  },
+  {
+   "style": "informal",
+   "subject": "demand letter has wrong amount",
+   "text": "the demand letter issued shows a wrong total, bank says it doesnt match their sanction. need a corrected one"
+  },
+  {
+   "style": "short",
+   "subject": "tuition fee certificate",
+   "text": "fee certificate for tax rebate"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Demand letter chahiye bank ke liye",
+   "text": "sir bank wale loan ke liye fee demand letter maang rahe hai. kahan se milega aur kitne din me?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Tax ke liye fee certificate",
+   "text": "mam papa ko income tax rebate ke liye tuition fee ka certificate chahiye. kaise apply karu?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Demand letter needed for loan disbursement",
+   "text": "Sir, the bank will not release my loan instalment until it receives the demand letter, and the due date for the fee is {date}. Kindly issue it by tomorrow to avoid the late fine."
+  }
+ ],
+ "aai/fee-and-accounts/academic-fee/fee-refund-continuing-students-reimbursement": [
+  {
+   "style": "formal",
+   "subject": "Refund of the excess fee paid",
+   "text": "Respected sir/ma'am, I accidentally paid the semester fee twice and the amount of {amount} is lying as extra with the university. I request that the excess payment be refunded to my bank account at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Reimbursement pending for the withdrawn course",
+   "text": "Respected sir/ma'am, I dropped one of my optional courses within the permitted time but the fee paid for it has not been returned or adjusted. Kindly process the reimbursement or adjust it in my next fee."
+  },
+  {
+   "style": "informal",
+   "subject": "double payment refund",
+   "text": "paid same fee two times due to a network error, one payment is extra. how do i get the refund and how long"
+  },
+  {
+   "style": "informal",
+   "subject": "refund request status unknown",
+   "text": "applied for refund 6 weeks ago and ums just says in process. nobody tells me anything"
+  },
+  {
+   "style": "short",
+   "subject": "fee refund",
+   "text": "refund of extra fee pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Double payment ka refund",
+   "text": "sir galti se fees do baar jama ho gayi, ek payment wapas chahiye. kaise milega aur kab tak?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Refund ka status",
+   "text": "mam maine refund ke liye apply kiya tha lekin abhi tak paisa nahi aaya. kaha se status pata karun?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Refund needed urgently",
+   "text": "Sir, I need the refund of my extra payment of {amount} by {date} for my medical expenses, but it has been pending for over a month. Please release it as soon as possible."
+  }
+ ],
+ "aai/fee-and-accounts/academic-fee/fee-structure-document-loan-letter-continuing-students": [
+  {
+   "style": "formal",
+   "subject": "Fee structure document for loan",
+   "text": "Respected sir/ma'am, my bank has asked for the complete fee structure of my programme for the upcoming academic years for the loan renewal. Kindly issue the fee structure letter signed by the authorised person."
+  },
+  {
+   "style": "formal",
+   "subject": "Loan letter for continuing student",
+   "text": "Respected sir/ma'am, I am a continuing student and need a letter confirming my enrolment and fee details to submit to the bank for my education loan instalment. Kindly guide me on how to get it."
+  },
+  {
+   "style": "informal",
+   "subject": "fee structure letter for bank",
+   "text": "bank wants the fee structure of all four years on university letterhead. who gives this"
+  },
+  {
+   "style": "informal",
+   "subject": "old fee structure given",
+   "text": "the loan letter has last year's fee numbers and the bank rejected it. can i get an updated one"
+  },
+  {
+   "style": "short",
+   "subject": "fee structure letter",
+   "text": "fee structure document for loan"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Fee structure ka letter chahiye",
+   "text": "sir bank ko poore course ka fee structure chahiye loan ke liye. university letterhead pe kaise milega?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Loan letter me galat fees",
+   "text": "mam loan letter me purane saal ki fees likhi hai, bank wale accept nahi kar rahe. naya letter chahiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Loan letter needed before bank deadline",
+   "text": "Sir, my bank will close my loan file on {date} if it does not receive the fee structure letter from the university. Kindly issue the letter by tomorrow."
+  }
+ ],
+ "aai/fee-and-accounts/academic-fee/refund-for-programme-complete": [
+  {
+   "style": "formal",
+   "subject": "Refund after programme completion",
+   "text": "Respected sir/ma'am, I have completed my programme and have some unused caution money and an excess amount remaining in my fee account. Kindly guide me about the refund procedure and the documents required for it."
+  },
+  {
+   "style": "formal",
+   "subject": "Caution money refund pending",
+   "text": "Respected sir/ma'am, I completed my degree six months ago and applied for the refund of my security deposit, but I have not received any amount. Kindly check the status and ensure the refund is credited to my account."
+  },
+  {
+   "style": "informal",
+   "subject": "caution money after graduating",
+   "text": "i graduated in june, how do i claim the caution deposit back and what documents do they ask"
+  },
+  {
+   "style": "informal",
+   "subject": "refund asking noc again and again",
+   "text": "they ask for no dues from library, hostel and everything again each time i apply for the refund. can it be done faster"
+  },
+  {
+   "style": "short",
+   "subject": "refund after degree",
+   "text": "programme complete refund pending"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Degree ke baad refund",
+   "text": "sir degree complete ho gayi hai, caution money wapas lena hai. process kya hai aur kitne din lagenge?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Security deposit abhi tak nahi aaya",
+   "text": "mam maine refund ka form kaafi pehle bhara tha par security deposit ka paisa nahi aaya"
+  },
+  {
+   "style": "urgent",
+   "subject": "Refund needed urgently after completion",
+   "text": "Sir, I have left the university and need my pending refund of {amount} before {date} for my course abroad. Kindly credit it to my bank account urgently."
+  }
+ ],
+ "aai/fee-and-accounts/residential-fee/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Rude behaviour at residential fee counter",
+   "text": "Respected sir/ma'am, when I visited the hostel fee office to ask about the extra amount charged, the staff spoke harshly and refused to check my account. Kindly ask the staff to deal with students courteously."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff not responding to hostel fee query",
+   "text": "Respected sir/ma'am, I have visited the residential fee section many times regarding the mess charges and each time I was told to come the next day without any proper answer. Kindly look into it and help me."
+  },
+  {
+   "style": "informal",
+   "subject": "hostel accounts staff arrogant",
+   "text": "the hostel accounts person talks to us like we are begging, says the system is not his responsibility. very frustrating"
+  },
+  {
+   "style": "informal",
+   "subject": "sent from one office to another",
+   "text": "they send us from hostel office to fee office and back again, no one takes the responsibility for my {hostel} fee issue"
+  },
+  {
+   "style": "short",
+   "subject": "hostel fee staff rude",
+   "text": "hostel fee office staff misbehaved"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel fee office ka behaviour",
+   "text": "sir hostel fee wale office ke staff bahut ruk-ruk ke baat karte hai aur madad nahi karte. kai baar jaana pada"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Staff ne kaam nahi kiya",
+   "text": "mam mess ke charges ke baare me puchne gaya to staff ne bola ye mera kaam nahi, kisi aur ke paas jao. {hostel} ke bacche bhi pareshan hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff refused to accept residential fee",
+   "text": "Sir, the residential fee staff refused to accept my payment today saying the system is slow and said to come after the due date, but the due date is tomorrow. Kindly intervene so that I do not pay a fine."
+  }
+ ],
+ "aai/fee-and-accounts/residential-fee/deallocation-of-residential-mess-laundry": [
+  {
+   "style": "formal",
+   "subject": "Request for deallocation of hostel room",
+   "text": "Respected sir/ma'am, I am leaving the hostel at the end of this semester and request that my room be deallocated and the mess and laundry services be cancelled. Kindly guide me on the procedure and the effect on my fee."
+  },
+  {
+   "style": "formal",
+   "subject": "Deallocation done but charges continue",
+   "text": "Respected sir/ma'am, I vacated my hostel room in {hostel} last month and my deallocation was approved, but the mess and residential charges are still being added to my account. Kindly stop the charges and correct the dues."
+  },
+  {
+   "style": "informal",
+   "subject": "mess charges after leaving hostel",
+   "text": "moved out of hostel two months back but ums still shows mess fee and laundry fee for me. who should i go to"
+  },
+  {
+   "style": "informal",
+   "subject": "how to cancel hostel allotment",
+   "text": "my parents want me to shift to a pg. how do i cancel my hostel and what happens to my paid fee"
+  },
+  {
+   "style": "short",
+   "subject": "hostel deallocation",
+   "text": "room deallocation charges still coming"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel chhodna hai",
+   "text": "sir mujhe hostel chhodna hai, room deallocate kaise hoga aur mess ka paisa wapas milega kya?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Deallocate hone ke baad bhi charges",
+   "text": "mam maine room {room} khali kar diya hai lekin mess aur laundry ke charges abhi bhi aa rahe hai. please hatao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Deallocation needed before next fee cycle",
+   "text": "Sir, the new residential fee will be charged from {date} and I want to cancel my hostel before that. Kindly process my deallocation by tomorrow, otherwise I will be charged for the full semester."
+  }
+ ],
+ "aai/fee-and-accounts/residential-fee/residential-electricity-charges": [
+  {
+   "style": "formal",
+   "subject": "Excess electricity charges in hostel",
+   "text": "Respected sir/ma'am, I have been charged {amount} as electricity charges for my room in {hostel} which is much more than what I used, and there is no meter reading attached. Kindly verify the charge and correct it."
+  },
+  {
+   "style": "formal",
+   "subject": "Request for electricity bill details",
+   "text": "Respected sir/ma'am, I would like to know how the electricity charges in the residential fee are calculated and request the detailed bill for room {room}, as there seems to be an error in the unit count."
+  },
+  {
+   "style": "informal",
+   "subject": "why such a high electricity bill",
+   "text": "my room has just a fan and a laptop but they charged {amount} for electricity. everyone else in {hostel} paid half of that"
+  },
+  {
+   "style": "informal",
+   "subject": "ac charge wrongly added",
+   "text": "got an electricity charge for ac use but i dont even have an ac in my room. pls check and remove it"
+  },
+  {
+   "style": "short",
+   "subject": "electricity charges",
+   "text": "hostel electricity bill wrong"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bijli ka bill zyada aaya",
+   "text": "sir mere room ka bijli ka charge bahut zyada laga hai jabki sirf ek fan aur laptop hai. kaise check karwau?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Electricity charge galat laga",
+   "text": "mam {hostel} me ek hi room me char log hai aur bill sabko poora laga diya gaya. isko divide kijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Electricity dues blocking exam form",
+   "text": "Sir, the electricity charges of {amount} are shown as due and are blocking my exam form which closes on {date}. These charges are wrong. Please correct the amount today so that I can fill the form."
+  }
+ ],
+ "aai/fee-and-accounts/residential-fee/residential-fee-not-updated": [
+  {
+   "style": "formal",
+   "subject": "Hostel fee paid but not reflected",
+   "text": "Respected sir/ma'am, I have paid the hostel and mess fee of {amount} online on {date} but it is still shown as pending in my residential ledger. Kindly update my payment so that I am not charged any late fine."
+  },
+  {
+   "style": "formal",
+   "subject": "Residential payment entry missing",
+   "text": "Respected sir/ma'am, the payment I made at the residential fee counter was receipted manually, but the entry is not available in UMS and my hostel allotment shows as on hold. Kindly update the record."
+  },
+  {
+   "style": "informal",
+   "subject": "hostel fee paid but room blocked",
+   "text": "paid hostel fee 4 days ago but room still shows blocked and mess card not activated. pls update"
+  },
+  {
+   "style": "informal",
+   "subject": "residential fee showing due twice",
+   "text": "my residential fee is showing two times in the ledger, i paid only once. system error maybe"
+  },
+  {
+   "style": "short",
+   "subject": "residential fee not updated",
+   "text": "hostel fee paid not showing"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel fees update nahi hui",
+   "text": "sir maine hostel ki fees bhar di hai par UMS me abhi bhi due dikha raha hai. kab tak update hoga?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Mess card activate nahi hua",
+   "text": "mam hostel ki payment ke baad bhi mess card activate nahi hua. shayad fees update nahi hui hai, please dekhiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Hostel fee not updated, allotment at risk",
+   "text": "Sir, my hostel fee of {amount} is not updated and the system says my room will be cancelled on {date} if dues remain. Kindly update my payment today to save my room."
+  }
+ ],
+ "aai/fee-and-accounts/residential-fee/residential-fee-schedule-and-guidelines": [
+  {
+   "style": "formal",
+   "subject": "Residential fee schedule and rules",
+   "text": "Respected sir/ma'am, I would like to know the due dates and the structure of the residential fee for the coming semester, including the mess and laundry charges, and the late fine rules. Kindly share the guidelines."
+  },
+  {
+   "style": "formal",
+   "subject": "Hostel fee for the next semester",
+   "text": "Respected sir/ma'am, could you please clarify whether the hostel fee for the next semester has to be paid along with the tuition fee or separately, and what the last date and instalment options are for it?"
+  },
+  {
+   "style": "informal",
+   "subject": "how much is hostel fee for ac room",
+   "text": "what is the hostel fee for a double ac room and does it include mess? cant find the pdf anywhere"
+  },
+  {
+   "style": "informal",
+   "subject": "mess charges non veg extra",
+   "text": "do we have to pay extra if we want non veg in mess or is it a fixed fee? someone please clarify"
+  },
+  {
+   "style": "short",
+   "subject": "hostel fee schedule",
+   "text": "hostel fee rules and dates"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel ki fees kitni hai",
+   "text": "sir double room hostel ki fees kitni hai aur kya usme mess aur laundry include hai? koi pdf nahi mil raha"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel fee ki last date",
+   "text": "mam agle semester ki hostel fees kab tak bharni hai aur late hone par kitna fine lagega?"
+  },
+  {
+   "style": "urgent",
+   "subject": "Hostel fee details needed before payment",
+   "text": "Sir, I have to pay the hostel fee on {date} and I am not sure about the final amount, as the notice and UMS show different numbers. Please confirm the correct fee today."
+  }
+ ],
+ "aai/fee-and-accounts/residential-fee/scholarship-edb-of-residential-mess-laundry-issues": [
+  {
+   "style": "formal",
+   "subject": "Scholarship not applied on hostel fee",
+   "text": "Respected sir/ma'am, I have a scholarship that includes a hostel fee concession as per my award letter, but it has not been adjusted in my residential account. Kindly apply the concession at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "EDB concession on mess charges",
+   "text": "Respected sir/ma'am, my mess and laundry charges should have been reduced under the concession given to me, but I am being charged the complete amount. Kindly verify the approval and adjust my residential dues accordingly."
+  },
+  {
+   "style": "informal",
+   "subject": "hostel concession not showing",
+   "text": "got a concession letter for hostel fee but ums charges me full amount. what do i do"
+  },
+  {
+   "style": "informal",
+   "subject": "laundry charges waived or not",
+   "text": "my scholarship says laundry is free but i am still being charged for it every month. please check"
+  },
+  {
+   "style": "short",
+   "subject": "hostel scholarship",
+   "text": "hostel fee concession not applied"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hostel fee me scholarship nahi lagi",
+   "text": "sir meri scholarship me hostel fee ka discount tha par residential fee me wo nahi laga. isko kaise theek karwau?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Mess ka discount",
+   "text": "mam mujhe mess ke charges me concession mila tha par abhi bhi poori fees dikha raha hai. please dekh lijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Hostel concession needed before payment",
+   "text": "Sir, I have to pay my residential fee on {date} and the scholarship concession is still not applied, which means I will pay {amount} more than due. Please adjust it before then."
+  }
+ ],
+ "aai/it-network-internet-wi-fi-ums/it-network-internet-wi-fi-ums/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Rude behaviour of IT support staff",
+   "text": "Respected sir/ma'am, when I visited the IT help desk with my UMS login problem the staff member spoke to me very rudely and said it was my own mistake, without checking anything. Kindly ask the IT team to deal with students politely."
+  },
+  {
+   "style": "formal",
+   "subject": "IT helpdesk not responding properly",
+   "text": "Respected sir/ma'am, I have contacted the IT helpdesk several times about my Wi-Fi issue and each time was told that someone would call me back, but no one did. I request that the staff attitude and response be improved."
+  },
+  {
+   "style": "informal",
+   "subject": "it guy was very arrogant",
+   "text": "went to the it office for password reset and the person told me to figure it out myself and shut the window. very unhelpful"
+  },
+  {
+   "style": "informal",
+   "subject": "helpdesk keeps ignoring tickets",
+   "text": "raised 3 tickets on the wifi problem, nobody responded and when i went there they said we are busy. what is the point of a helpdesk"
+  },
+  {
+   "style": "short",
+   "subject": "IT staff rude",
+   "text": "it helpdesk staff misbehaved"
+  },
+  {
+   "style": "hinglish",
+   "subject": "IT wale staff ka behaviour",
+   "text": "sir IT office ke log students se bahut kharab tareeke se baat karte hai aur problem sunte hi nahi. kya aap unhe bol sakte hai?"
+  },
+  {
+   "style": "hinglish",
+   "subject": "IT helpdesk se koi jawab nahi",
+   "text": "mam maine kai baar wifi ki complaint ki par IT wale ya to call nahi uthate ya bolte hai baad me aana. bahut pareshani hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "IT staff refused to fix UMS access",
+   "text": "Sir, the IT staff refused to reset my UMS access today and said to come next week, but my assignment submission closes tomorrow. Please direct them to resolve it today."
+  }
+ ]
+}

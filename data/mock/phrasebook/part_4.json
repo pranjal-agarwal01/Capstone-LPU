@@ -1,0 +1,3236 @@
+{
+ "aai/student-welfare-dsw/student-reserch-and-project-cell/behaviour-of-staff": [
+  {
+   "style": "formal",
+   "subject": "Rude behaviour at project cell counter",
+   "text": "Respected sir/ma'am, I visited the project cell office to ask about my team's file and the staff member there spoke to me very rudely in front of other students. I request you to kindly look into this and ask the staff to deal with students politely."
+  },
+  {
+   "style": "formal",
+   "subject": "Staff not responding to project queries",
+   "text": "Respected sir/ma'am, I have been going to the project cell for two weeks regarding my pending approval, but the staff keeps sending me back without any answer and refuses to even note my query. I request you to kindly intervene and guide me on the correct process."
+  },
+  {
+   "style": "informal",
+   "subject": "staff shouted at us",
+   "text": "the person sitting in the project cell shouted at our group just for asking one doubt about the form. very unprofessional, someone should talk to him"
+  },
+  {
+   "style": "informal",
+   "subject": "no one attends calls",
+   "text": "tried calling the project cell extension 5-6 times, they either dont pick up or just say come later. when we go there they say call first lol"
+  },
+  {
+   "style": "short",
+   "subject": "Staff misbehaviour",
+   "text": "project cell staff misbehaved with me"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Project cell staff ka behaviour",
+   "text": "sir project cell mein jo staff baitha hai wo bahut badtameezi se baat karta hai, humari baat suni hi nahi aur bola baad mein aana"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Staff ignore kar raha hai",
+   "text": "mam hum teen din se project cell ja rahe hain lekin staff phone mein busy rehta hai aur koi jawab nahi deta, please koi action lo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Staff refused to accept my file",
+   "text": "The project cell staff refused to accept my project file and spoke rudely when I insisted. My submission deadline is {date}. Kindly ask them to accept it and look into their behaviour before the last date."
+  }
+ ],
+ "aai/student-welfare-dsw/student-reserch-and-project-cell/duty-leaves-and-reimbursement": [
+  {
+   "style": "formal",
+   "subject": "Duty leave for research conference",
+   "text": "Respected sir/ma'am, I presented my research paper at a conference last month with my mentor's approval, but the duty leave for those days is still not reflected in my attendance. I request you to kindly update the duty leave at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Reimbursement of paper registration fee",
+   "text": "Respected sir/ma'am, I paid the registration fee for a national level paper presentation from my own pocket as informed by the cell. I have submitted the receipts and certificate but have not received the reimbursement yet. Kindly update me on the status."
+  },
+  {
+   "style": "informal",
+   "subject": "duty leave not added in attendance",
+   "text": "went for the tech fest with the university team, got the permission letter also but my attendance still shows absent for those 3 days"
+  },
+  {
+   "style": "informal",
+   "subject": "travel bills not reimbursed",
+   "text": "submitted train tickets and hotel bills for the project exhibition 2 months back, still no money in my account. who do i ask about this"
+  },
+  {
+   "style": "short",
+   "subject": "Reimbursement pending",
+   "text": "project reimbursement still not received"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Duty leave nahi chadha",
+   "text": "sir hum project competition ke liye bahar gaye the, duty leave approve ho gayi thi par attendance mein abhi bhi absent dikh raha hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Reimbursement ka paisa nahi aaya",
+   "text": "mam maine {amount} ka kharcha kiya tha prototype banane mein, bills jama kar diye the lekin reimbursement abhi tak nahi mila"
+  },
+  {
+   "style": "urgent",
+   "subject": "Duty leave needed before attendance cut-off",
+   "text": "My duty leave for the research expo is not marked and my attendance will fall below the limit. The exam eligibility list comes out on {date}. Please get the duty leave updated before that."
+  }
+ ],
+ "aai/student-welfare-dsw/student-reserch-and-project-cell/general-queries": [
+  {
+   "style": "formal",
+   "subject": "Query about research cell facilities",
+   "text": "Respected sir/ma'am, I am a second year student interested in taking up research work alongside my studies. I would like to know what facilities the project cell offers, who I should meet and what the eligibility criteria are for joining ongoing projects."
+  },
+  {
+   "style": "formal",
+   "subject": "Information on patent and publication support",
+   "text": "Respected sir/ma'am, my team has developed a small working model and we wish to know whether the cell helps students with patent filing or journal publication. Kindly guide us on the procedure and the contact person for this."
+  },
+  {
+   "style": "informal",
+   "subject": "how to join research projects",
+   "text": "hi, i want to work on some research project in my free time. does the cell take first year students also? what do i need to do"
+  },
+  {
+   "style": "informal",
+   "subject": "timings of project cell",
+   "text": "what are the office timings for the project cell and is it open on saturdays? went twice and it was locked"
+  },
+  {
+   "style": "short",
+   "subject": "Research cell info",
+   "text": "how to contact project cell"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Project cell ke baare mein jaankari",
+   "text": "sir mujhe jaanna hai ki project cell mein kaun kaun si activities hoti hain aur kya hum apna khud ka idea le ke aa sakte hain"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Kisse milna hai research ke liye",
+   "text": "mam research internship karna chahta hoon university ke andar hi, kis se baat karni hogi aur kya koi form bharna padta hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Need information on project cell call",
+   "text": "I heard the cell is taking applications for the student research programme and the last date might be {date}. I need to know the process and documents required urgently, please reply before the window closes."
+  }
+ ],
+ "aai/student-welfare-dsw/student-reserch-and-project-cell/project-allocation": [
+  {
+   "style": "formal",
+   "subject": "Project not allotted to my team",
+   "text": "Respected sir/ma'am, our team of four registered for a project under the research cell two weeks ago, but we have not been allotted any project or guide yet while other teams have already started. Kindly look into the matter and allocate a project to us."
+  },
+  {
+   "style": "formal",
+   "subject": "Request to change allotted project",
+   "text": "Respected sir/ma'am, the project allotted to my team is completely outside our domain and none of us has the required background. I humbly request you to reconsider the allocation and assign us a topic related to our specialization."
+  },
+  {
+   "style": "informal",
+   "subject": "still no project allotted",
+   "text": "all my friends got their projects and mentors last week but my name isnt on any list. did my registration fail or something"
+  },
+  {
+   "style": "informal",
+   "subject": "mentor not assigned",
+   "text": "we got a project title but no mentor is assigned, we dont know whom to report to. been waiting since the 1st"
+  },
+  {
+   "style": "short",
+   "subject": "Project not allotted",
+   "text": "project allocation pending for me"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Project allot nahi hua",
+   "text": "sir meri team ka project abhi tak allot nahi hua hai, baaki sabko mil gaya hai, please jaldi allot kar do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Guide change karna hai",
+   "text": "mam jo guide humein mile hain wo is domain ke hain hi nahi aur meeting ke liye time bhi nahi dete, kya guide badal sakte hain"
+  },
+  {
+   "style": "urgent",
+   "subject": "Project allocation needed before review",
+   "text": "Our first project review is on {date} and we still have no allotted project or guide, so we cannot even prepare anything. Please allot us a project and mentor urgently, otherwise we will lose marks."
+  }
+ ],
+ "aai/student-welfare-dsw/student-reserch-and-project-cell/project-idea-proposal-processing": [
+  {
+   "style": "formal",
+   "subject": "Proposal submitted but no response",
+   "text": "Respected sir/ma'am, I submitted my project idea proposal along with the synopsis three weeks ago through the portal. The status still shows under review and I have received no feedback. Kindly let me know whether any changes are needed so I can proceed."
+  },
+  {
+   "style": "formal",
+   "subject": "Proposal rejected without reason",
+   "text": "Respected sir/ma'am, my project proposal was marked as rejected on the portal without any remarks or reasons. I would like to understand what was lacking so that I can improve and resubmit it. Kindly help me with the committee's feedback."
+  },
+  {
+   "style": "informal",
+   "subject": "idea proposal stuck",
+   "text": "uploaded my idea proposal on the portal weeks ago, status is still pending. nobody is telling me who is reviewing it"
+  },
+  {
+   "style": "informal",
+   "subject": "funding approval for my idea",
+   "text": "my proposal got shortlisted but there is no update about the budget approval, do we need to submit anything more or just wait"
+  },
+  {
+   "style": "short",
+   "subject": "Proposal status",
+   "text": "proposal approval taking too long"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Proposal ka status",
+   "text": "sir maine apna project idea proposal submit kiya tha par abhi tak koi reply nahi aaya, approve hua ya nahi pata nahi chal raha"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Proposal reject kyun hua",
+   "text": "mam mera proposal reject dikha raha hai lekin koi reason nahi likha, kya main changes karke dobara bhej sakta hoon"
+  },
+  {
+   "style": "urgent",
+   "subject": "Proposal approval needed before event",
+   "text": "I need my project idea proposal processed before the national hackathon registration closes on {date}, as the cell's approval letter is mandatory. Please speed up the review, I have been waiting for a long time."
+  }
+ ],
+ "aai/student-welfare-dsw/student-reserch-and-project-cell/space-allocation": [
+  {
+   "style": "formal",
+   "subject": "Request for workspace for project",
+   "text": "Respected sir/ma'am, our team is building a hardware prototype and we need a dedicated room or bench space to keep our equipment safely. We request you to kindly allot us a workspace in the research cell premises for the duration of the project."
+  },
+  {
+   "style": "formal",
+   "subject": "Allotted space is not usable",
+   "text": "Respected sir/ma'am, the space allotted to our team in the project cell has no working power outlets or proper seating, so we are unable to work there. We request you to kindly shift us to a suitable place or get the arrangement fixed."
+  },
+  {
+   "style": "informal",
+   "subject": "need a room for team meetings",
+   "text": "we are 6 people working on one project and there is nowhere to sit and discuss in the evening. can the cell give us a room or cabin"
+  },
+  {
+   "style": "informal",
+   "subject": "our space given to another team",
+   "text": "the table we were using in the project lab got given to some other group and our stuff was just moved aside, nobody informed us"
+  },
+  {
+   "style": "short",
+   "subject": "Project workspace",
+   "text": "need workspace for our project"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Project ke liye jagah chahiye",
+   "text": "sir humein apna prototype rakhne ke liye ek jagah chahiye, hostel mein rakh nahi sakte, kya cell mein space mil sakta hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Space allot nahi ho raha",
+   "text": "mam teen baar form bhar chuke hain lab space ke liye lekin koi allot nahi kar raha, hum kahan kaam karein"
+  },
+  {
+   "style": "urgent",
+   "subject": "Space required before project demo",
+   "text": "Our final project demo is on {date} and we need a proper space to assemble and test the setup. We have no allocated place yet. Please allot a room or bench before then as it is very urgent."
+  }
+ ],
+ "aai/student-welfare-dsw/student-reserch-and-project-cell/tools-and-lab-source": [
+  {
+   "style": "formal",
+   "subject": "Request for equipment for project",
+   "text": "Respected sir/ma'am, for my project I need a few components and a soldering station which are not available in the regular labs. I request you to kindly guide me on whether the research cell can provide these tools and how to issue them."
+  },
+  {
+   "style": "formal",
+   "subject": "Lab access for research work",
+   "text": "Respected sir/ma'am, I have been asked by my guide to carry out experiments in the advanced lab, but I am not able to get access or the permission to use the instruments. Kindly arrange the access and let me know the booking process."
+  },
+  {
+   "style": "informal",
+   "subject": "sensors and boards needed",
+   "text": "need arduino, some sensors and a 3d printer slot for my project. do we get these from the cell or have to buy ourselves"
+  },
+  {
+   "style": "informal",
+   "subject": "lab instruments not working",
+   "text": "the oscilloscope in the research lab keeps showing wrong readings and the staff says there is no replacement. our testing is stuck"
+  },
+  {
+   "style": "short",
+   "subject": "Tools for project",
+   "text": "project tools not available in lab"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lab ka saman chahiye",
+   "text": "sir project ke liye kuch tools aur components chahiye, kya research cell issue karta hai ya humein khud lene padenge"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lab mein entry nahi mil rahi",
+   "text": "mam guide ne bola hai advanced lab mein kaam karne ko par guard andar nahi jaane deta, koi permission letter chahiye kya"
+  },
+  {
+   "style": "urgent",
+   "subject": "Components needed for demo",
+   "text": "We need the required sensors and test equipment from the research lab for our model, which is to be showcased on {date}. We have not been issued anything yet. Please arrange the tools urgently."
+  }
+ ],
+ "aai/uniform/uniform/uniform": [
+  {
+   "style": "formal",
+   "subject": "Uniform not received after payment",
+   "text": "Respected sir/ma'am, I paid the uniform charges at the time of admission but I have not been given my uniform set yet. Other students of my section already received theirs. I request you to kindly arrange the issue of my uniform at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Wrong size uniform issued",
+   "text": "Respected sir/ma'am, the uniform I was issued is of a much bigger size and does not fit at all. I request you to kindly allow me to exchange it for the correct size, as I need to wear it for the lab and university events."
+  },
+  {
+   "style": "informal",
+   "subject": "blazer size too small",
+   "text": "the blazer given to me is 2 sizes smaller, cant even button it. how do i get it changed, the store says only the counter can do it"
+  },
+  {
+   "style": "informal",
+   "subject": "uniform store always closed",
+   "text": "went to the uniform shop thrice, its always shut or the person says stock finished. when will the trousers come"
+  },
+  {
+   "style": "short",
+   "subject": "Uniform not issued",
+   "text": "still waiting for my uniform"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Uniform abhi tak nahi mila",
+   "text": "sir maine fees ke saath uniform ke paise bhi diye the lekin abhi tak uniform nahi mila, baaki log pehen ke aa rahe hain"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Uniform ka size galat hai",
+   "text": "mam jo uniform mila hai uska size bahut chhota hai, exchange karwana hai, kahan jaana padega"
+  },
+  {
+   "style": "urgent",
+   "subject": "Uniform needed for practical exam",
+   "text": "I do not have my uniform yet and the lab coat and formals are compulsory for my practical exam on {date}. Please get my uniform issued before then, otherwise I may be denied entry."
+  }
+ ],
+ "mec/maintenance-electrical/air-conditioner/split-a-c-not-working": [
+  {
+   "style": "formal",
+   "subject": "Split AC not cooling in room",
+   "text": "Respected sir/ma'am, the split AC installed in room {room} of block {block} is running but not cooling at all, and the room remains hot throughout the day. I request you to kindly send a technician to check the gas and the compressor."
+  },
+  {
+   "style": "formal",
+   "subject": "Split AC dripping water inside room",
+   "text": "Respected sir/ma'am, the split AC in room {room}, block {block} is continuously leaking water onto the floor and the furniture below it, making the area wet and slippery. Kindly arrange for a technician to repair the drain pipe soon."
+  },
+  {
+   "style": "informal",
+   "subject": "ac remote works but unit dead",
+   "text": "the split ac in block {block} turns on with a beep but then the compressor never starts, no cool air at all. been like this since monday"
+  },
+  {
+   "style": "informal",
+   "subject": "ac making loud noise",
+   "text": "split ac in room {room} makes a really loud rattling noise and shuts off after 10 min. cant study or sleep here"
+  },
+  {
+   "style": "short",
+   "subject": "AC not working",
+   "text": "split ac not cooling room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Split AC chal nahi raha",
+   "text": "sir block {block} ke room {room} ka split AC on hi nahi ho raha, remote mein battery bhi daali phir bhi light nahi jal rahi"
+  },
+  {
+   "style": "hinglish",
+   "subject": "AC se pani tapak raha hai",
+   "text": "mam room {room} mein AC thanda toh karta hai par uske neeche se pani tapakta rehta hai, saara farsh geela ho jaata hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Split AC repair needed before seminar",
+   "text": "The split AC of room {room}, block {block} has stopped cooling and a department seminar is scheduled there on {date}. Please get it repaired before then, the heat is unbearable with so many people."
+  }
+ ],
+ "mec/maintenance-electrical/air-conditioner/window-ac-not-working": [
+  {
+   "style": "formal",
+   "subject": "Window AC stopped working",
+   "text": "Respected sir/ma'am, the window AC in room {room} of block {block} has completely stopped working since yesterday and does not switch on even after resetting the power. I request you to kindly send an electrician to inspect and repair it."
+  },
+  {
+   "style": "formal",
+   "subject": "Window AC blowing hot air",
+   "text": "Respected sir/ma'am, the window AC fitted in room {room}, block {block} is only blowing normal warm air and not cooling the room even after running for hours. Kindly arrange for a technician to check it and top up the gas if required."
+  },
+  {
+   "style": "informal",
+   "subject": "window ac trips the mcb",
+   "text": "every time we switch on the window ac in room {room} the mcb trips immediately. tried 3 times, same thing"
+  },
+  {
+   "style": "informal",
+   "subject": "ac vibrating a lot",
+   "text": "window ac in block {block} vibrates and makes a grinding sound like the fan is hitting something, scared it will fall off the window"
+  },
+  {
+   "style": "short",
+   "subject": "Window AC dead",
+   "text": "window ac not on, room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Window AC thanda nahi kar raha",
+   "text": "sir room {room} ka window AC chal raha hai par bilkul thanda nahi kar raha, sirf hawa aa rahi hai garam"
+  },
+  {
+   "style": "hinglish",
+   "subject": "AC ka timer aur button kharab",
+   "text": "mam block {block} mein window AC ke buttons kaam nahi kar rahe, temperature set hi nahi hota, please theek karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "AC repair before guests arrive",
+   "text": "The window AC in room {room}, block {block} is not working and we are hosting a committee meeting there on {date}. Kindly send someone to fix it before then, the room gets very hot by afternoon."
+  }
+ ],
+ "mec/maintenance-electrical/carpentry/almirah-rack-repair": [
+  {
+   "style": "formal",
+   "subject": "Almirah door broken in room",
+   "text": "Respected sir/ma'am, the almirah in room {room} of block {block} has a broken hinge and its door has come off, so I cannot keep my belongings safely. I request you to kindly send a carpenter to repair or replace the hinge."
+  },
+  {
+   "style": "formal",
+   "subject": "Rack shelves collapsing",
+   "text": "Respected sir/ma'am, the wooden rack in room {room}, block {block} has loose shelves that are sagging and one plank has already fallen down with my books. Kindly arrange a carpenter to fix the rack properly."
+  },
+  {
+   "style": "informal",
+   "subject": "almirah lock jammed",
+   "text": "almirah lock in room {room} is stuck, key goes in but wont turn. all my clothes and documents are inside"
+  },
+  {
+   "style": "informal",
+   "subject": "rack plank broken",
+   "text": "one plank of the rack in my room broke, the whole shelf tilts now. someone please come and fix it before things fall"
+  },
+  {
+   "style": "short",
+   "subject": "Almirah repair",
+   "text": "almirah door broken room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Almirah ka darwaza toota",
+   "text": "sir room {room} mein almirah ka darwaza hinge se nikal gaya hai, band hi nahi hota, carpenter bhej do please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Rack ki shelf toot gayi",
+   "text": "mam block {block} ke room mein rack ki shelf toot gayi hai aur kitaabein neeche gir rahi hain, repair karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Almirah lock stuck with documents inside",
+   "text": "My almirah in room {room} is jammed and my original certificates are inside which I need for the placement drive on {date}. Please send a carpenter immediately to open and fix the lock."
+  }
+ ],
+ "mec/maintenance-electrical/carpentry/bed-repair": [
+  {
+   "style": "formal",
+   "subject": "Bed frame broken in room",
+   "text": "Respected sir/ma'am, the wooden bed in room {room} of block {block} has a cracked frame and one leg is wobbling badly, which makes sleeping unsafe. I request you to kindly arrange for a carpenter to repair or replace the bed at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Bed slats missing",
+   "text": "Respected sir/ma'am, several wooden slats supporting the mattress on my bed in room {room}, block {block} are broken, due to which the mattress sags to the floor. Kindly send a carpenter to fix the bed so that I can sleep comfortably."
+  },
+  {
+   "style": "informal",
+   "subject": "bed creaks and shakes",
+   "text": "my bed in room {room} shakes and makes loud noise whenever i turn, one of the joints seems loose. scared it will collapse"
+  },
+  {
+   "style": "informal",
+   "subject": "bunk bed ladder broken",
+   "text": "the ladder of the upper bunk in block {block} snapped, my roommate cant climb up. need repair asap"
+  },
+  {
+   "style": "short",
+   "subject": "Bed broken",
+   "text": "bed leg broken room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bed ka pair toot gaya",
+   "text": "sir mere room {room} mein bed ka ek pair toot gaya hai aur bed tedha ho gaya hai, soya nahi jaata, please repair karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bed ke neeche ke patte toot gaye",
+   "text": "mam bed ke patte toot gaye hain jisse gadda neeche dhans jaata hai, back mein dard ho raha hai, carpenter bhejiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Bed collapsed need urgent repair",
+   "text": "The bed in room {room}, block {block} collapsed last night and I have been sleeping on the floor. I have exams starting {date} and need proper rest. Please send a carpenter today or tomorrow."
+  }
+ ],
+ "mec/maintenance-electrical/carpentry/carpentry-work-in-rooms": [
+  {
+   "style": "formal",
+   "subject": "Carpentry work needed in room",
+   "text": "Respected sir/ma'am, several wooden fittings in room {room} of block {block} such as the window frame and the curtain rod holder are loose and damaged. I request you to kindly send a carpenter to complete the necessary repair work."
+  },
+  {
+   "style": "formal",
+   "subject": "Wooden shelf to be fitted on wall",
+   "text": "Respected sir/ma'am, there is no shelf in our room {room}, block {block} for keeping books and utensils, and we would like a wooden shelf fitted on the wall. Kindly arrange the carpenter to do this fitting work if permissible."
+  },
+  {
+   "style": "informal",
+   "subject": "window frame loose",
+   "text": "wooden window frame in room {room} is loose and rattles with every wind, also a gap near the top where bugs enter"
+  },
+  {
+   "style": "informal",
+   "subject": "hooks and pegs needed",
+   "text": "our room has no wall hooks or peg board, can carpenter fit some on the wall for hanging clothes and bags"
+  },
+  {
+   "style": "short",
+   "subject": "Carpentry work",
+   "text": "wooden panel loose in room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Room mein carpenter ka kaam",
+   "text": "sir room {room} mein khidki ka frame dheela ho gaya hai aur kaafi hilta hai, carpenter se theek karwa dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Wooden panel nikal gaya",
+   "text": "mam block {block} ke room mein deewar ke paas ka wooden panel nikal gaya hai, andar se keede aa rahe hain, repair chahiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Carpenter needed before room inspection",
+   "text": "There is a lot of wooden damage in room {room}, block {block} and the warden's room inspection is on {date}. Please send a carpenter to repair the panels and fittings before the inspection."
+  }
+ ],
+ "mec/maintenance-electrical/carpentry/computer-office-table": [
+  {
+   "style": "formal",
+   "subject": "Computer table drawer broken",
+   "text": "Respected sir/ma'am, the computer table in the lab of block {block} has a broken drawer and the keyboard tray is hanging loose, making it hard for students to work properly. I request you to kindly arrange a carpenter for the repair."
+  },
+  {
+   "style": "formal",
+   "subject": "Office table top damaged",
+   "text": "Respected sir/ma'am, the wooden top of the office table in room {room}, block {block} has cracked and a sharp edge has come out which can injure someone. Kindly get the table repaired or replaced as soon as possible."
+  },
+  {
+   "style": "informal",
+   "subject": "pc table wobbling",
+   "text": "the computer table in block {block} lab wobbles so much that the monitor shakes while typing. one leg is shorter or loose"
+  },
+  {
+   "style": "informal",
+   "subject": "table drawer lock missing",
+   "text": "office table in room {room} has no drawer lock and the drawer wont close properly either, need fixing for keeping files"
+  },
+  {
+   "style": "short",
+   "subject": "Computer table repair",
+   "text": "computer table broken block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Computer table ka drawer kharab",
+   "text": "sir block {block} ki lab mein computer table ka keyboard wala drawer toot gaya hai, keyboard neeche gir jaata hai, theek karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Office table hil rahi hai",
+   "text": "mam room {room} ki office table bahut hilti hai aur upar ka board bhi nikal raha hai, carpenter bhej do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Lab table repair before practical",
+   "text": "Three computer tables in the lab of block {block} are broken and our lab practical exam is on {date}. Kindly get the tables repaired before that so that all students can sit and work."
+  }
+ ],
+ "mec/maintenance-electrical/carpentry/door-problem": [
+  {
+   "style": "formal",
+   "subject": "Room door not closing properly",
+   "text": "Respected sir/ma'am, the door of room {room} in block {block} does not close or latch properly because the frame has shifted, which leaves the room unsafe. I request you to kindly send a carpenter to adjust or repair the door at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Door hinge broken",
+   "text": "Respected sir/ma'am, the main door hinge of room {room}, block {block} has broken and the door is hanging at an angle, scraping the floor each time it is opened. Kindly arrange a carpenter to replace the hinges."
+  },
+  {
+   "style": "informal",
+   "subject": "door lock not working",
+   "text": "my room door latch is stuck and the door wont lock, keeps swinging open. worried about my laptop when i go to class"
+  },
+  {
+   "style": "informal",
+   "subject": "door swelling and jammed",
+   "text": "the wooden door in room {room} is stuck and takes full force to open or close, probably swollen after the rain"
+  },
+  {
+   "style": "short",
+   "subject": "Door problem",
+   "text": "room {room} door wont close"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Darwaza band nahi hota",
+   "text": "sir room {room} ka darwaza theek se band nahi hota, kundi bhi toot gayi hai, raat ko darr lagta hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Door ka handle nikal gaya",
+   "text": "mam block {block} mein darwaze ka handle haath mein aa gaya, ab andar se khol hi nahi paa rahe, please jaldi bhejiye koi"
+  },
+  {
+   "style": "urgent",
+   "subject": "Door stuck student locked inside",
+   "text": "The door of room {room}, block {block} jammed from outside and we had trouble getting out. We are leaving for the interview on {date} and cannot risk getting stuck. Please repair the door quickly."
+  }
+ ],
+ "mec/maintenance-electrical/carpentry/float-glass": [
+  {
+   "style": "formal",
+   "subject": "Broken glass pane in window",
+   "text": "Respected sir/ma'am, a glass pane in the window of room {room} in block {block} has cracked and a part has fallen out, creating a risk of injury and letting rain and dust enter. I request you to kindly get the glass replaced."
+  },
+  {
+   "style": "formal",
+   "subject": "Glass panel of partition cracked",
+   "text": "Respected sir/ma'am, the float glass of the partition in the corridor of block {block} has a long crack running through it and could shatter at any time. Kindly arrange for urgent replacement of the glass for safety."
+  },
+  {
+   "style": "informal",
+   "subject": "window glass missing",
+   "text": "someone broke the glass of our window in room {room}, there is just an empty frame now and cold wind comes in all night"
+  },
+  {
+   "style": "informal",
+   "subject": "door glass cracked",
+   "text": "the glass on the door of the lab in block {block} cracked after a hit. sharp edges, please replace before somebody gets cut"
+  },
+  {
+   "style": "short",
+   "subject": "Glass broken",
+   "text": "window glass broken room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Khidki ka sheesha toota",
+   "text": "sir room {room} ki khidki ka sheesha toot gaya hai aur tukde neeche pade hain, naya sheesha lagwa do please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Glass mein crack aa gaya",
+   "text": "mam block {block} ke gate ke glass mein badi crack aa gayi hai, kisi ko chot lag sakti hai, jaldi badal do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Broken glass needs replacing before visit",
+   "text": "The window glass in room {room}, block {block} is shattered and the inspection team visits on {date}. Please replace the glass before then and also clear the broken pieces which are dangerous."
+  }
+ ],
+ "mec/maintenance-electrical/carpentry/looking-glass": [
+  {
+   "style": "formal",
+   "subject": "Mirror broken in washroom",
+   "text": "Respected sir/ma'am, the mirror above the washbasin in the washroom of block {block} is cracked and has sharp edges, so students cannot use it safely. I request you to kindly arrange for a new mirror to be fitted."
+  },
+  {
+   "style": "formal",
+   "subject": "No mirror in room",
+   "text": "Respected sir/ma'am, there is no mirror provided in room {room}, block {block}, and students have to go to the common washroom to get ready. I request you to kindly arrange for a looking glass to be installed in the room."
+  },
+  {
+   "style": "informal",
+   "subject": "mirror fell and broke",
+   "text": "the mirror on the wall of our room {room} fell down because the screws came out, now broken pieces everywhere"
+  },
+  {
+   "style": "informal",
+   "subject": "mirror is all patchy",
+   "text": "the mirror in the block {block} common area has gone black patches and you cant see anything in it, needs a replacement"
+  },
+  {
+   "style": "short",
+   "subject": "Mirror broken",
+   "text": "mirror cracked in room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Sheesha toot gaya",
+   "text": "sir washroom ka sheesha toot gaya hai block {block} mein, kinaare tez hain, naya lagwa dijiye please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Room mein aaina nahi hai",
+   "text": "mam room {room} mein koi aaina nahi hai, tayyar hone ke liye dikkat hoti hai, ek aaina lagwa do wall pe"
+  },
+  {
+   "style": "urgent",
+   "subject": "Mirror replacement before function",
+   "text": "The big mirror in the common room of block {block} is cracked and we have a cultural event there on {date}. Kindly replace or remove the broken glass before the function, it is unsafe."
+  }
+ ],
+ "mec/maintenance-electrical/carpentry/new-door-fitting": [
+  {
+   "style": "formal",
+   "subject": "New door fitting needed",
+   "text": "Respected sir/ma'am, the old door of room {room} in block {block} has rotted and cannot be repaired, so I request you to kindly arrange the fitting of a new door along with a proper lock and latch at the earliest convenience."
+  },
+  {
+   "style": "formal",
+   "subject": "Door missing in store room",
+   "text": "Respected sir/ma'am, the store room next to room {room}, block {block} has no door at all and the opening remains unsecured. We request you to kindly get a new door fitted so that the belongings kept there remain safe."
+  },
+  {
+   "style": "informal",
+   "subject": "need a new door for washroom",
+   "text": "the attached washroom of room {room} has no door shutter, just a curtain. please fit a proper door"
+  },
+  {
+   "style": "informal",
+   "subject": "door got broken in fight",
+   "text": "our room door got completely damaged and cant be fixed, need a new door fitted with a lock, not sure whom to ask"
+  },
+  {
+   "style": "short",
+   "subject": "New door",
+   "text": "new door required room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Naya darwaza lagwana hai",
+   "text": "sir room {room} ka purana darwaza gal gaya hai aur theek nahi ho sakta, naya darwaza lagwa dijiye lock ke saath"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Washroom mein door nahi hai",
+   "text": "mam block {block} ke washroom mein darwaza hai hi nahi, sirf parda hai, please ek darwaza fit karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "New door needed urgently",
+   "text": "The door of room {room}, block {block} has fallen off its frame and cannot be put back. Please fit a new door before {date} when I return from home, as the room stays open without it."
+  }
+ ],
+ "mec/maintenance-electrical/carpentry/revolving-chair-chair": [
+  {
+   "style": "formal",
+   "subject": "Revolving chair wheel broken",
+   "text": "Respected sir/ma'am, the revolving chair in room {room} of block {block} has a broken wheel and the seat is tilting to one side, which makes it uncomfortable and unsafe to use. I request you to kindly repair or replace the chair."
+  },
+  {
+   "style": "formal",
+   "subject": "Chairs damaged in classroom",
+   "text": "Respected sir/ma'am, several chairs in the classroom in block {block} have broken backs and loose seats, and students are struggling to sit through long lectures. We request you to kindly get these chairs repaired or replaced."
+  },
+  {
+   "style": "informal",
+   "subject": "chair height not adjusting",
+   "text": "the revolving chair in the lab wont stay up, it keeps sinking down to the lowest level as soon as someone sits"
+  },
+  {
+   "style": "informal",
+   "subject": "chair leg cracked",
+   "text": "study chair in room {room} has a cracked leg, wobbles a lot and i almost fell yesterday"
+  },
+  {
+   "style": "short",
+   "subject": "Chair broken",
+   "text": "chair broken in room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Chair ka pahiya toot gaya",
+   "text": "sir room {room} ki revolving chair ka ek pahiya toot gaya hai aur chair ek taraf jhuk jaati hai, nayi ya repair kara do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Kursi ki peeth toot gayi",
+   "text": "mam block {block} ki class mein bahut si kursiyon ki peeth toot gayi hai, baithna mushkil hai, repair karwa dijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Chairs needed before exam",
+   "text": "Six chairs in the exam hall of block {block} are broken and the university exam starts on {date}. Please repair or replace them before then so that all students can sit properly."
+  }
+ ],
+ "mec/maintenance-electrical/carpentry/study-table-repair": [
+  {
+   "style": "formal",
+   "subject": "Study table leg broken",
+   "text": "Respected sir/ma'am, the study table in room {room} of block {block} has a broken leg and tilts to one side so I am not able to keep my laptop or books on it. I request you to kindly send a carpenter to repair it."
+  },
+  {
+   "style": "formal",
+   "subject": "Study table drawer jammed",
+   "text": "Respected sir/ma'am, the drawer of my study table in room {room}, block {block} is jammed and cannot be pulled out, and my notes and stationery are stuck inside. Kindly arrange for a carpenter to fix the drawer slides."
+  },
+  {
+   "style": "informal",
+   "subject": "table top peeling off",
+   "text": "the laminate on my study table in room {room} is peeling and splinters keep poking my hands while writing"
+  },
+  {
+   "style": "informal",
+   "subject": "table wobbles while writing",
+   "text": "study table wobbles every time i write, tried putting paper under the leg but it doesnt help. someone fix it"
+  },
+  {
+   "style": "short",
+   "subject": "Study table repair",
+   "text": "study table wobbling room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Study table ka pair toota",
+   "text": "sir mere room {room} ki study table ka ek pair toot gaya hai aur table gir jaati hai, carpenter se theek karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Table ka drawer atak gaya",
+   "text": "mam block {block} mein table ka drawer atak gaya hai khulta hi nahi, andar mere notes hain, please jaldi theek karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Study table repair before exams",
+   "text": "My study table in room {room}, block {block} is broken and I cannot study properly. My semester exams begin on {date}. Please send a carpenter to fix the table in the next day or two."
+  }
+ ],
+ "mec/maintenance-electrical/carpentry/three-seater-repair": [
+  {
+   "style": "formal",
+   "subject": "Three seater bench broken",
+   "text": "Respected sir/ma'am, the three seater wooden bench in the waiting area of block {block} has a broken plank and one side is sinking down, so students cannot sit on it safely. I request you to kindly get it repaired by a carpenter."
+  },
+  {
+   "style": "formal",
+   "subject": "Three seater sofa torn and loose",
+   "text": "Respected sir/ma'am, the three seater in the common room of block {block} has a loose frame and the cushion base has given way, and it makes cracking sounds on sitting. Kindly arrange for repair work at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "bench leg came off",
+   "text": "the long three seater near the lift in block {block} lost a leg, it is just lying tilted. someone could get hurt"
+  },
+  {
+   "style": "informal",
+   "subject": "seater screws sticking out",
+   "text": "screws are sticking out of the three seater in room {room} corridor and tore my jeans yesterday, needs fixing"
+  },
+  {
+   "style": "short",
+   "subject": "Three seater repair",
+   "text": "three seater bench broken"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Three seater toot gaya",
+   "text": "sir block {block} ke corridor mein jo three seater hai uska ek patta toot gaya hai, baithne par neeche dhans jaata hai, repair karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bench hil raha hai",
+   "text": "mam room {room} ke bahar ka three seater bahut hilta hai aur joint nikal gaye hain, carpenter bula lijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Seating repair before event",
+   "text": "The three seaters in the hall of block {block} are broken and we have a department event there on {date}. Please get them repaired before then, otherwise we will not have enough seating."
+  }
+ ],
+ "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-repair": [
+  {
+   "style": "formal",
+   "subject": "Desert cooler motor not working",
+   "text": "Respected sir/ma'am, the desert cooler in room {room} of block {block} has stopped blowing air as the motor seems to have burnt out. Since the weather is extremely hot, I request you to kindly arrange an electrician to repair the cooler."
+  },
+  {
+   "style": "formal",
+   "subject": "Cooler giving electric shock on touch",
+   "text": "Respected sir/ma'am, the body of the desert cooler in room {room}, block {block} gives a mild shock when touched, which is dangerous especially because of the water in it. Kindly send an electrician to check the wiring and earthing immediately."
+  },
+  {
+   "style": "informal",
+   "subject": "cooler fan very slow",
+   "text": "cooler in room {room} runs so slow that hardly any air comes out, regulator seems fine, may be capacitor problem"
+  },
+  {
+   "style": "informal",
+   "subject": "cooler pump not pumping",
+   "text": "the water pump of the cooler in block {block} is humming but not throwing water to the pads, pads are completely dry"
+  },
+  {
+   "style": "short",
+   "subject": "Cooler repair",
+   "text": "cooler not working room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cooler band ho gaya",
+   "text": "sir room {room} ka desert cooler chalu hi nahi ho raha, switch on karne par bas hum hum ki awaaz aati hai, mechanic bhej do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cooler ki awaaz bahut aa rahi",
+   "text": "mam block {block} mein cooler bahut shor karta hai aur hawa bhi kam hai, raat ko neend nahi aati, theek karwa dijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Cooler repair needed in this heat",
+   "text": "The cooler in room {room}, block {block} has been dead for three days and temperature is very high. I have a viva on {date} and cannot study in this heat. Please get it repaired urgently."
+  }
+ ],
+ "mec/maintenance-electrical/desert-cooler-air-cooler-electrical/desert-cooler-replacement": [
+  {
+   "style": "formal",
+   "subject": "Replacement of old desert cooler",
+   "text": "Respected sir/ma'am, the desert cooler in room {room} of block {block} is very old and has been repaired several times without lasting results. I request you to kindly replace it with a new cooler so that we can manage in the summer heat."
+  },
+  {
+   "style": "formal",
+   "subject": "No cooler provided in room",
+   "text": "Respected sir/ma'am, our room {room} in block {block} does not have any cooler although other rooms in the same block have one. We request you to kindly provide a desert cooler for our room, as it faces the sun and becomes extremely hot."
+  },
+  {
+   "style": "informal",
+   "subject": "cooler body rusted through",
+   "text": "cooler body in room {room} is rusted and has holes, water drips out everywhere. need a new one, no use repairing"
+  },
+  {
+   "style": "informal",
+   "subject": "cooler removed and not returned",
+   "text": "they took our cooler for repair 2 weeks ago in block {block} and never brought it back, we are sweating here"
+  },
+  {
+   "style": "short",
+   "subject": "Cooler replacement",
+   "text": "need new cooler in room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Naya cooler chahiye",
+   "text": "sir room {room} ka cooler itna purana ho gaya hai ki baar baar kharab hota hai, please naya cooler laga do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cooler wapas nahi aaya",
+   "text": "mam block {block} se hamara cooler repair ke naam par le gaye the, ab tak wapas nahi aaya, replacement de do na"
+  },
+  {
+   "style": "urgent",
+   "subject": "Cooler needed before exams",
+   "text": "We have no working cooler in room {room}, block {block} and the exams start on {date}. Kindly provide a replacement cooler before that as studying in this heat is impossible."
+  }
+ ],
+ "mec/maintenance-electrical/desert-coolor-air-cooler-plumbing/desert-cooler-air-cooler": [
+  {
+   "style": "formal",
+   "subject": "Cooler water supply pipe leaking",
+   "text": "Respected sir/ma'am, the water pipe connected to the desert cooler outside room {room} in block {block} is leaking continuously and the corridor is getting flooded. I request you to kindly send a plumber to fix the connection."
+  },
+  {
+   "style": "formal",
+   "subject": "Cooler tank not filling with water",
+   "text": "Respected sir/ma'am, the cooler in room {room}, block {block} is not getting water filled automatically through its pipeline, and the pads dry up within hours. Kindly arrange for a plumber to check the float valve and the supply line."
+  },
+  {
+   "style": "informal",
+   "subject": "cooler overflowing",
+   "text": "water from the cooler in room {room} keeps overflowing and soaking the floor, the float thing is stuck probably"
+  },
+  {
+   "style": "informal",
+   "subject": "drain pipe of cooler blocked",
+   "text": "cooler drain in block {block} is clogged, dirty water collects below and smells bad. mosquitoes are everywhere"
+  },
+  {
+   "style": "short",
+   "subject": "Cooler water leakage",
+   "text": "cooler leaking water block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cooler ka pipe leak kar raha",
+   "text": "sir room {room} ke cooler ka pipe jod se leak kar raha hai, paani corridor mein phail jaata hai, plumber bhej do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cooler mein paani nahi bharta",
+   "text": "mam block {block} mein cooler ki tanki mein paani nahi aa raha, ghaas sukh jaati hai, pipe ya valve dekh lijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Cooler leakage flooding room",
+   "text": "The cooler water line in room {room}, block {block} burst and the room floor is flooded with my books on it. I have an exam on {date}. Please send a plumber right away to stop it."
+  }
+ ],
+ "mec/maintenance-electrical/electricity/electric-shock": [
+  {
+   "style": "formal",
+   "subject": "Electric shock from switchboard",
+   "text": "Respected sir/ma'am, I got a strong electric shock from the switchboard in room {room} of block {block} while charging my phone. The wiring appears to be faulty and could harm someone seriously. I request you to kindly send an electrician immediately."
+  },
+  {
+   "style": "formal",
+   "subject": "Current in metal bed and almirah",
+   "text": "Respected sir/ma'am, a tingling current is felt on the iron bed and almirah in room {room}, block {block} whenever they are touched, which suggests an earthing problem. Kindly inspect the wiring at the earliest before an accident occurs."
+  },
+  {
+   "style": "informal",
+   "subject": "got shock from tap",
+   "text": "got a shock when i touched the metal tap in the washroom of block {block}, my hand tingled for a while. wiring must be leaking current"
+  },
+  {
+   "style": "informal",
+   "subject": "geyser giving current",
+   "text": "geyser body in our room {room} shocks if you touch it with wet hands, nobody dares to use it now"
+  },
+  {
+   "style": "short",
+   "subject": "Electric shock",
+   "text": "current in switchboard room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Switch board se current laga",
+   "text": "sir room {room} ke switch board se mujhe current laga, haath jhan jhana gaya, kisi ko chot lag sakti hai, jaldi electrician bhejo"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Pipe mein current aa raha hai",
+   "text": "mam block {block} ke washroom mein lohe ke pipe mein current aa raha hai, chhune se jhatka lagta hai, please check karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Current leakage dangerous",
+   "text": "A student got an electric shock in room {room}, block {block} today. The fault must be fixed by {date} because everyone is scared to use the sockets. Please send an electrician without any delay."
+  }
+ ],
+ "mec/maintenance-electrical/electricity/electrical-shaft": [
+  {
+   "style": "formal",
+   "subject": "Electrical shaft door left open",
+   "text": "Respected sir/ma'am, the door of the electrical shaft on the floor of block {block} near room {room} has been left open and loose wires are visible inside. This is a safety risk for students. I request you to kindly get it secured and the wiring tidied up."
+  },
+  {
+   "style": "formal",
+   "subject": "Burning smell from electrical shaft",
+   "text": "Respected sir/ma'am, a strong burning smell and a humming noise are coming from the electrical shaft in the corridor of block {block}. I request you to kindly send an electrician to inspect it immediately as it may lead to a fire."
+  },
+  {
+   "style": "informal",
+   "subject": "wires hanging in shaft",
+   "text": "the shaft cover on our floor is broken and thick wires are hanging out, kids keep touching them while passing"
+  },
+  {
+   "style": "informal",
+   "subject": "sparking from shaft area",
+   "text": "saw some sparks near the electrical shaft in block {block} last night, then the lights flickered. someone should open and check"
+  },
+  {
+   "style": "short",
+   "subject": "Electrical shaft",
+   "text": "electrical shaft open in block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Shaft ka darwaza khula hai",
+   "text": "sir block {block} ki floor par electrical shaft ka darwaza toota hua hai aur andar ki taare bahar dikh rahi hain, band karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Shaft se jalne ki smell",
+   "text": "mam corridor mein electrical shaft ke paas se jalne ki badboo aa rahi hai aur garam bhi hai, please check karwa lo pehle koi hadsa ho"
+  },
+  {
+   "style": "urgent",
+   "subject": "Possible fire risk at shaft",
+   "text": "There is smoke and burning smell near the electrical shaft in block {block}. If this is not checked before {date} when all students return after the break, it may be dangerous. Please send an electrician urgently."
+  }
+ ],
+ "mec/maintenance-electrical/electricity/fan-problem": [
+  {
+   "style": "formal",
+   "subject": "Ceiling fan very slow",
+   "text": "Respected sir/ma'am, the ceiling fan in room {room} of block {block} is running very slowly even at the highest speed and does not give enough air. I request you to kindly send an electrician to check the capacitor or replace the fan."
+  },
+  {
+   "style": "formal",
+   "subject": "Fan making loud noise",
+   "text": "Respected sir/ma'am, the ceiling fan in room {room}, block {block} produces a loud rattling noise and wobbles a lot while running, which makes me worry that it may fall. Kindly arrange for it to be repaired or replaced."
+  },
+  {
+   "style": "informal",
+   "subject": "fan not starting",
+   "text": "fan in room {room} just hums and doesnt rotate unless you give it a push with a stick. been like this for days"
+  },
+  {
+   "style": "informal",
+   "subject": "regulator knob broken",
+   "text": "fan regulator in block {block} is broken, fan only runs at full speed and its too noisy to sleep"
+  },
+  {
+   "style": "short",
+   "subject": "Fan not working",
+   "text": "fan not working room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Pankha band hai",
+   "text": "sir room {room} ka pankha chal nahi raha, switch dabane par bhi kuch nahi hota, garmi mein bahut dikkat hai please theek karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Pankha dheere ghoom raha hai",
+   "text": "mam block {block} ke room ka pankha bahut dheere ghoomta hai aur hawa bilkul nahi aati, naya laga do ya capacitor badal do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Fan repair needed in hot weather",
+   "text": "The fan in room {room}, block {block} stopped working and the room is unbearably hot. My exam is on {date} and I cannot study. Please send an electrician today to repair or change the fan."
+  }
+ ],
+ "mec/maintenance-electrical/electricity/geyser-repair": [
+  {
+   "style": "formal",
+   "subject": "Geyser not heating water",
+   "text": "Respected sir/ma'am, the geyser in the bathroom of room {room} in block {block} is not heating the water even after being switched on for a long time, although the indicator light is on. I request you to kindly send an electrician to repair it."
+  },
+  {
+   "style": "formal",
+   "subject": "Geyser tripping the supply",
+   "text": "Respected sir/ma'am, whenever the geyser is switched on in room {room}, block {block}, the power in the whole room trips immediately. I request you to kindly send someone to check the heating element and wiring and repair the geyser."
+  },
+  {
+   "style": "informal",
+   "subject": "geyser light not on",
+   "text": "geyser switch is on but the light isnt glowing at all and water is freezing cold, thermostat dead maybe"
+  },
+  {
+   "style": "informal",
+   "subject": "geyser makes bubbling noise",
+   "text": "our geyser in block {block} makes weird bubbling and popping sounds and gets super hot and then cuts off. kinda scary"
+  },
+  {
+   "style": "short",
+   "subject": "Geyser repair",
+   "text": "geyser not working room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Geyser garam nahi kar raha",
+   "text": "sir room {room} ka geyser paani garam nahi kar raha, thande paani se nahana padta hai, subah subah bahut dikkat hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Geyser se current aata hai",
+   "text": "mam block {block} ke geyser mein switch on karte hi MCB gir jaata hai aur chhune par halka current bhi lagta hai, check karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Geyser needed before cold wave",
+   "text": "The geyser in room {room}, block {block} is dead and temperatures are very low. I need hot water to bathe before my exam on {date} and I am falling sick. Please repair it urgently."
+  }
+ ],
+ "mec/maintenance-electrical/electricity/hot-case": [
+  {
+   "style": "formal",
+   "subject": "Hot case not keeping food warm",
+   "text": "Respected sir/ma'am, the hot case at the counter in the mess of block {block} is not heating properly, and the food gets cold within minutes, especially in the evening. I request you to kindly send an electrician to repair the hot case."
+  },
+  {
+   "style": "formal",
+   "subject": "Hot case heating element failed",
+   "text": "Respected sir/ma'am, the hot case used for keeping rotis and snacks warm in block {block} has stopped working altogether and the indicator light is off. Kindly arrange an electrician to repair or replace it at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "hotcase gives shock",
+   "text": "the hot case in the canteen of block {block} gave a small shock when i touched the door, staff also say its been happening"
+  },
+  {
+   "style": "informal",
+   "subject": "hot case door not closing",
+   "text": "hot case door in block {block} wont shut properly so all heat escapes and food is cold, hinge broken"
+  },
+  {
+   "style": "short",
+   "subject": "Hot case problem",
+   "text": "hot case not heating block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hot case garam nahi hota",
+   "text": "sir block {block} ke mess ka hot case garam nahi ho raha, khana thanda ho jaata hai, electrician se theek karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Hot case ki light band",
+   "text": "mam hot case ki light nahi jal rahi aur heater bhi kaam nahi kar raha, raat ko roti bilkul thandi milti hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Hot case repair before function",
+   "text": "The hot case in block {block} is not working and we have a hostel dinner scheduled on {date}. Please repair it before the dinner so food can be kept warm for all students."
+  }
+ ],
+ "mec/maintenance-electrical/electricity/mcb-box": [
+  {
+   "style": "formal",
+   "subject": "MCB tripping repeatedly",
+   "text": "Respected sir/ma'am, the MCB of room {room} in block {block} keeps tripping repeatedly, even with just the fan and a light on, and we have to switch it back on every few minutes. I request you to kindly send an electrician to examine the box."
+  },
+  {
+   "style": "formal",
+   "subject": "MCB box cover broken",
+   "text": "Respected sir/ma'am, the cover of the MCB box near room {room}, block {block} is broken and the live connections are exposed in the corridor. This could injure students. Kindly arrange for a repair or replacement of the box cover at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "mcb switch wont stay on",
+   "text": "the mcb in my room {room} wont stay up at all, falls down as soon as i push it. no power since evening"
+  },
+  {
+   "style": "informal",
+   "subject": "mcb box sparking",
+   "text": "the mcb box in block {block} sparks every time its switched on, and its already black on the sides. please check"
+  },
+  {
+   "style": "short",
+   "subject": "MCB problem",
+   "text": "mcb trips in room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "MCB baar baar gir raha",
+   "text": "sir room {room} ka MCB baar baar gir jaata hai, thodi der mein light chali jaati hai, electrician se dikhwa lo"
+  },
+  {
+   "style": "hinglish",
+   "subject": "MCB box khula padha hai",
+   "text": "mam block {block} ke corridor mein MCB box ka dhakkan toot gaya hai aur taare bahar dikh rahi hain, bahut khatarnak hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "MCB fault leaving room without power",
+   "text": "The MCB of room {room}, block {block} burnt and we have no power for two days. We have an assignment submission on {date} and need our laptops charged. Please replace the MCB as soon as possible."
+  }
+ ],
+ "mec/maintenance-electrical/electricity/no-power-supply": [
+  {
+   "style": "formal",
+   "subject": "No electricity in the room",
+   "text": "Respected sir/ma'am, there has been no power supply in room {room} of block {block} since last night, though the neighbouring rooms have electricity. I request you to kindly send an electrician to find out and fix the fault in our line."
+  },
+  {
+   "style": "formal",
+   "subject": "Power cuts frequently in block",
+   "text": "Respected sir/ma'am, the entire block {block} faces power cuts multiple times a day for long durations, and there is no backup supply. This disturbs our studies badly. I request you to kindly look into the matter and ensure stable power supply."
+  },
+  {
+   "style": "informal",
+   "subject": "light gone since morning",
+   "text": "no light in our wing of block {block} since morning, everyone's phone and laptop is dead. is there some fault or what"
+  },
+  {
+   "style": "informal",
+   "subject": "only our room has no current",
+   "text": "all other rooms have power but room {room} doesnt. checked the switches and mcb, nothing. need electrician"
+  },
+  {
+   "style": "short",
+   "subject": "No power",
+   "text": "no light in room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Light nahi hai",
+   "text": "sir block {block} mein subah se light nahi hai, kab tak aayegi kuch pata nahi, generator bhi nahi chala"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Room mein bijli gayi hui hai",
+   "text": "mam sirf room {room} mein bijli nahi aa rahi, baaki sab jagah hai, kal raat se pareshaan hain, please dekh lijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Power not restored before exam",
+   "text": "There has been no power in block {block} for the last 6 hours and our online exam is scheduled on {date}. Please restore the electricity and arrange backup supply before then."
+  }
+ ],
+ "mec/maintenance-electrical/electricity/printer-machine": [
+  {
+   "style": "formal",
+   "subject": "Printer power cable faulty",
+   "text": "Respected sir/ma'am, the printer in the office of block {block} is not turning on because the power cable and socket seem to be faulty and sparks are seen at the plug. I request you to kindly send an electrician to inspect the connection."
+  },
+  {
+   "style": "formal",
+   "subject": "Photocopier machine tripping power",
+   "text": "Respected sir/ma'am, whenever the photocopier and printer in room {room}, block {block} are switched on, the power trips and the lights go off. We request you to kindly check the electrical connection and the load to resolve the problem."
+  },
+  {
+   "style": "informal",
+   "subject": "printer wont switch on",
+   "text": "the printer machine in block {block} doesnt power on at all, no light, plug and socket seem ok. may be internal wiring"
+  },
+  {
+   "style": "informal",
+   "subject": "xerox machine socket burnt",
+   "text": "socket of the xerox machine near room {room} is burnt black and smells like plastic. please replace before something catches fire"
+  },
+  {
+   "style": "short",
+   "subject": "Printer power problem",
+   "text": "printer not powering on"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Printer machine on nahi ho rahi",
+   "text": "sir block {block} ki printer machine on nahi ho rahi, bijli ka koi problem lag raha hai, electrician se check karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Xerox machine ka plug jal gaya",
+   "text": "mam room {room} mein xerox machine ke plug se chingari nikli aur socket kala ho gaya, naya lagwa dijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Printer power fault before submission",
+   "text": "The printer in block {block} has an electrical fault and I need printouts of my report for submission on {date}. Please get the power connection repaired before then."
+  }
+ ],
+ "mec/maintenance-electrical/electricity/short-circuit": [
+  {
+   "style": "formal",
+   "subject": "Short circuit in room wiring",
+   "text": "Respected sir/ma'am, there was a loud bang and sparks from the wall socket in room {room} of block {block} followed by a power cut, which seems like a short circuit. I request you to kindly send an electrician immediately to inspect the wiring."
+  },
+  {
+   "style": "formal",
+   "subject": "Burning smell from wiring",
+   "text": "Respected sir/ma'am, a burning smell is coming from the walls and the switchboard of room {room}, block {block}, and the lights are flickering, indicating a possible short circuit. Kindly get the wiring checked immediately to avoid a fire."
+  },
+  {
+   "style": "informal",
+   "subject": "sparks from extension board",
+   "text": "extension board in room {room} sparked and then the fuse blew, the wire is all melted. is the wall wiring also damaged"
+  },
+  {
+   "style": "informal",
+   "subject": "lights flickering and then bang",
+   "text": "lights in block {block} corridor flicker and then there was a bang and everything went off, might be short circuit"
+  },
+  {
+   "style": "short",
+   "subject": "Short circuit",
+   "text": "short circuit in room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Short circuit ho gaya",
+   "text": "sir room {room} mein socket se chingaari nikli aur phir bijli chali gayi, short circuit lagta hai, jaldi electrician bhejo"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Taar jalne ki smell",
+   "text": "mam block {block} mein deewar ke andar se taar jalne ki smell aa rahi hai aur light jhapak rahi hai, please check kar lo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Short circuit fire risk",
+   "text": "A short circuit occurred in room {room}, block {block} and the wiring is damaged. We are scared to keep anything plugged in and exams begin on {date}. Please repair the wiring urgently."
+  }
+ ],
+ "mec/maintenance-electrical/electricity/switch-socket-room-problem": [
+  {
+   "style": "formal",
+   "subject": "Socket not working in room",
+   "text": "Respected sir/ma'am, the wall socket near my study table in room {room} of block {block} does not supply any power and I cannot charge my laptop or phone. I request you to kindly send an electrician to repair or replace the socket."
+  },
+  {
+   "style": "formal",
+   "subject": "Switch broken and loose",
+   "text": "Respected sir/ma'am, the switch of the main light in room {room}, block {block} is broken and hanging out of its plate with wires visible. Kindly send an electrician to replace the switch as it could be dangerous."
+  },
+  {
+   "style": "informal",
+   "subject": "switch gives spark",
+   "text": "every time i press the fan switch in room {room} there is a small spark and click sound, may need to change it"
+  },
+  {
+   "style": "informal",
+   "subject": "3 pin socket loose",
+   "text": "the 3 pin socket in block {block} room is so loose that plugs keep falling out, charger doesnt stay connected"
+  },
+  {
+   "style": "short",
+   "subject": "Socket not working",
+   "text": "socket dead in room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Socket mein bijli nahi",
+   "text": "sir room {room} ke socket mein bijli nahi aa rahi, laptop charge nahi ho raha, electrician bhej do please"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Switch toot gaya hai",
+   "text": "mam block {block} ke room mein light ka switch toot gaya hai aur andar ki taar dikh rahi hai, kaafi khatarnak hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Socket needed for online exam",
+   "text": "The only working socket in room {room}, block {block} has stopped supplying power and I have an online test on {date} which needs my laptop charged. Please replace the socket before that."
+  }
+ ],
+ "mec/maintenance-electrical/electricity/tube-light-ceiling-lights-problem": [
+  {
+   "style": "formal",
+   "subject": "Tube light not working in room",
+   "text": "Respected sir/ma'am, the tube light in room {room} of block {block} has stopped working and the room is dark in the evening, making it difficult to study. I request you to kindly send an electrician to replace the tube and the starter."
+  },
+  {
+   "style": "formal",
+   "subject": "Corridor lights not glowing",
+   "text": "Respected sir/ma'am, the ceiling lights in the corridor of block {block} near room {room} are not working and it is very dark at night, which is a safety concern. Kindly get them replaced as soon as possible."
+  },
+  {
+   "style": "informal",
+   "subject": "tube light flickering",
+   "text": "tube light in room {room} keeps flickering and gives a headache while studying, maybe the choke is gone"
+  },
+  {
+   "style": "informal",
+   "subject": "bulb fused in washroom",
+   "text": "light in the washroom of block {block} is fused since last week, have to use phone torch, please change it"
+  },
+  {
+   "style": "short",
+   "subject": "Light not working",
+   "text": "tube light fused room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Tube light kharab ho gayi",
+   "text": "sir room {room} ki tube light kharab ho gayi hai, kamre mein andhera rehta hai, padhai nahi ho paati, nayi lagwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Corridor ki light nahi jal rahi",
+   "text": "mam block {block} ke corridor ki lights nahi jal rahi, raat ko bahut andhera hota hai, koi gir sakta hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Light fix before night study",
+   "text": "The tube light in room {room}, block {block} has failed and my exams start on {date}. I study at night and cannot manage in the dark. Please replace the light today or tomorrow."
+  }
+ ],
+ "mec/maintenance-electrical/energy-meter/energy-meter-problem": [
+  {
+   "style": "formal",
+   "subject": "Energy meter showing wrong reading",
+   "text": "Respected sir/ma'am, the energy meter of room {room} in block {block} shows very high readings and I am charged for far more units than I actually use. I request you to kindly get the meter checked and corrected and the bill reviewed."
+  },
+  {
+   "style": "formal",
+   "subject": "Energy meter display not working",
+   "text": "Respected sir/ma'am, the display of the energy meter installed for room {room}, block {block} is blank, and I cannot see my consumption or the balance. Kindly arrange for an electrician to repair or replace the meter."
+  },
+  {
+   "style": "informal",
+   "subject": "meter running too fast",
+   "text": "meter in our room {room} runs super fast even when only one fan and a light are on, bill is crazy this month"
+  },
+  {
+   "style": "informal",
+   "subject": "prepaid meter recharge not showing",
+   "text": "i recharged my room meter in block {block} for {amount} but the balance isnt updated and power got cut. what to do"
+  },
+  {
+   "style": "short",
+   "subject": "Energy meter fault",
+   "text": "meter reading wrong room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Meter ki reading galat hai",
+   "text": "sir room {room} ke meter mein bahut zyada units dikha rahe hain jabki use kam hota hai, please meter check karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Meter ka recharge nahi chadha",
+   "text": "mam maine block {block} ke meter mein {amount} ka recharge kiya par balance nahi dikha raha aur bijli kat gayi, please theek karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Meter fault cut off power",
+   "text": "The energy meter of room {room}, block {block} is showing zero balance after recharge and the power is cut. I need to study for my test on {date}. Please fix the meter today."
+  }
+ ],
+ "mec/maintenance-electrical/gas-welder/almirah-rack-repair": [
+  {
+   "style": "formal",
+   "subject": "Steel almirah door bent",
+   "text": "Respected sir/ma'am, the steel almirah in room {room} of block {block} has a bent door and a broken welded handle, so it does not close and the lock cannot be applied. I request you to kindly arrange for welding repair work."
+  },
+  {
+   "style": "formal",
+   "subject": "Iron rack frame broken",
+   "text": "Respected sir/ma'am, the iron rack in the store of block {block} has a broken weld on its frame and one of its shelves is hanging down dangerously. Kindly send a welder to repair it before it falls and hurts someone."
+  },
+  {
+   "style": "informal",
+   "subject": "almirah shelf fell off",
+   "text": "the metal shelf inside my almirah in room {room} came off its welding and all the books fell, need to be welded back"
+  },
+  {
+   "style": "informal",
+   "subject": "rack legs rusted",
+   "text": "iron rack legs in block {block} are rusted and weak, the rack tilts when loaded, needs welding or replacement"
+  },
+  {
+   "style": "short",
+   "subject": "Steel almirah repair",
+   "text": "almirah weld broken room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Almirah ka darwaza tedha",
+   "text": "sir room {room} ka lohe ka almirah ka darwaza tedha ho gaya hai aur band nahi hota, welding karwa dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Rack toot gaya hai",
+   "text": "mam block {block} mein lohe ka rack beech se toot gaya hai, saara saman neeche pada hai, welder bhej do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Almirah repair needed before vacation",
+   "text": "The steel almirah in room {room}, block {block} cannot be locked because the door is bent, and I leave for home on {date}. Please repair it before that as my belongings will be left in the room."
+  }
+ ],
+ "mec/maintenance-electrical/gas-welder/railing-repair": [
+  {
+   "style": "formal",
+   "subject": "Staircase railing broken",
+   "text": "Respected sir/ma'am, a part of the staircase railing in block {block} has broken off at the welded joint and there is a gap, so a student could fall through. I request you to kindly send a welder to repair it urgently."
+  },
+  {
+   "style": "formal",
+   "subject": "Balcony railing loose",
+   "text": "Respected sir/ma'am, the balcony railing outside room {room} in block {block} is loose and moves when anybody leans on it, which is very unsafe on the upper floor. Kindly arrange for welding repair of the railing at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "stair railing wobbling",
+   "text": "the railing on the stairs near room {room} wobbles a lot, one pole is completely loose. scary to hold it"
+  },
+  {
+   "style": "informal",
+   "subject": "railing missing on terrace",
+   "text": "a portion of railing on the terrace of block {block} is missing, left open for weeks now. please weld a new one"
+  },
+  {
+   "style": "short",
+   "subject": "Railing broken",
+   "text": "stair railing broken block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Railing toot gayi hai",
+   "text": "sir block {block} ki seedhiyon ki railing toot gayi hai aur beech mein jagah khali hai, kisi ke girne ka darr hai, jaldi weld karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Balcony ki railing hil rahi",
+   "text": "mam room {room} ke bahar balcony ki railing dheeli hai aur hilti hai, upar se girne ka dar lagta hai, theek karwa dijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Dangerous broken railing",
+   "text": "The railing at the top of the stairs in block {block} has broken and it is dangerous especially at night. Please weld it before {date} when the new batch arrives to avoid an accident."
+  }
+ ],
+ "mec/maintenance-electrical/gas-welder/three-seater-computer-chair-revolving-chair": [
+  {
+   "style": "formal",
+   "subject": "Metal chair frame welding broken",
+   "text": "Respected sir/ma'am, the metal frame of the computer chairs in the lab of block {block} has broken at the weld and several chairs are tilting while sitting. I request you to kindly send a welder to repair these chairs at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Three seater iron frame cracked",
+   "text": "Respected sir/ma'am, the iron frame of the three seater bench outside room {room}, block {block} has a cracked joint that makes it unstable and unsafe. Kindly arrange for it to be welded properly before it gives way completely."
+  },
+  {
+   "style": "informal",
+   "subject": "chair base welded part snapped",
+   "text": "the revolving chair base in room {room} snapped from the weld and the seat fell sideways while i was sitting"
+  },
+  {
+   "style": "informal",
+   "subject": "seater legs broken",
+   "text": "metal legs of the three seater near the library in block {block} are cracked at the joint, someone almost fell"
+  },
+  {
+   "style": "short",
+   "subject": "Chair welding repair",
+   "text": "metal chair broken in lab"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Computer chair ka joint toota",
+   "text": "sir block {block} ki computer lab mein chair ka lohe wala joint toot gaya hai, chair ek taraf gir jaati hai, welding karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Three seater ka frame kamzor",
+   "text": "mam room {room} ke bahar ke three seater ka frame kamzor ho gaya hai aur hilta hai, welder se jodwa dijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Chair frames to be welded before test",
+   "text": "Many computer chairs in block {block} lab are broken at the joints and our online lab test is on {date}. Kindly get them welded before then so that all of us can sit and give the test."
+  }
+ ],
+ "mec/maintenance-electrical/gas-welder/water-cooler": [
+  {
+   "style": "formal",
+   "subject": "Water cooler stand broken",
+   "text": "Respected sir/ma'am, the metal stand of the water cooler on the floor of block {block} has rusted and broken at the welds, and the cooler is leaning to one side. I request you to kindly arrange for it to be welded and secured."
+  },
+  {
+   "style": "formal",
+   "subject": "Water cooler body leaking from weld",
+   "text": "Respected sir/ma'am, the steel body of the water cooler near room {room} in block {block} has developed a crack at a welded joint and water is leaking from it constantly. Kindly arrange a welder to repair the same."
+  },
+  {
+   "style": "informal",
+   "subject": "cooler tank rusted",
+   "text": "the steel tank of the water cooler in block {block} is rusted and has a hole, water drips from the bottom all day"
+  },
+  {
+   "style": "informal",
+   "subject": "water cooler tap holder broken",
+   "text": "the tap holder plate of the water cooler near room {room} broke off the body, tap hangs loose and wastes water"
+  },
+  {
+   "style": "short",
+   "subject": "Water cooler welding",
+   "text": "water cooler stand broken block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Water cooler ka stand toota",
+   "text": "sir block {block} mein water cooler ka lohe ka stand toot gaya hai aur cooler jhuk gaya hai, welding se theek karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cooler ki body se paani tapakta",
+   "text": "mam room {room} ke paas water cooler ki body mein jod se paani leak ho raha hai, please welder bhejiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Water cooler about to collapse",
+   "text": "The water cooler stand in block {block} has broken and the unit may fall on someone. Please get it welded before {date} when all students arrive for the new session to avoid an accident."
+  }
+ ],
+ "mec/maintenance-electrical/lift/door": [
+  {
+   "style": "formal",
+   "subject": "Lift door not closing",
+   "text": "Respected sir/ma'am, the lift door in block {block} does not close properly and keeps opening and closing repeatedly, so the lift does not move. Many students are late for classes because of this. I request you to kindly arrange for its repair."
+  },
+  {
+   "style": "formal",
+   "subject": "Lift door opens between floors",
+   "text": "Respected sir/ma'am, the door of the lift in block {block} opens slightly when the lift is between floors and makes a grinding sound, which is frightening and unsafe. Kindly send a lift technician to inspect the door mechanism immediately."
+  },
+  {
+   "style": "informal",
+   "subject": "lift door stuck",
+   "text": "lift door in block {block} got stuck halfway today and we had to force it open to get out, please get it checked"
+  },
+  {
+   "style": "informal",
+   "subject": "door slams on people",
+   "text": "lift door closes too fast and hit my friend on the shoulder, the sensor seems dead"
+  },
+  {
+   "style": "short",
+   "subject": "Lift door problem",
+   "text": "lift door not closing block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lift ka darwaza band nahi hota",
+   "text": "sir block {block} ki lift ka darwaza band nahi hota aur lift chalti bhi nahi, sab seedhiyon se jaa rahe hain, theek karwa dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lift ka door aadha khula",
+   "text": "mam lift ka door beech mein atak jaata hai aur awaaz karta hai, andar jaate hue darr lagta hai, mechanic bulwa lo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Lift door fault before exam",
+   "text": "The lift door in block {block} is jammed and a student with a leg injury cannot reach the exam hall on the upper floor. Exams begin on {date}. Please repair the lift door urgently."
+  }
+ ],
+ "mec/maintenance-electrical/lift/fan": [
+  {
+   "style": "formal",
+   "subject": "Lift fan not working",
+   "text": "Respected sir/ma'am, the ventilation fan inside the lift in block {block} has stopped working and it becomes very stuffy and hot inside, especially when many students use it. I request you to kindly get the fan repaired."
+  },
+  {
+   "style": "formal",
+   "subject": "Lift fan makes loud noise",
+   "text": "Respected sir/ma'am, the fan in the lift of block {block} makes a loud rattling noise whenever the lift is in use, which is quite disturbing. Kindly have it checked and repaired or replaced by the technician."
+  },
+  {
+   "style": "informal",
+   "subject": "no air inside lift",
+   "text": "fan in the lift is dead and its so suffocating inside during the afternoon, cant even breathe with 8 people"
+  },
+  {
+   "style": "informal",
+   "subject": "lift fan wobbling",
+   "text": "the lift fan wobbles and looks like it may fall down. please see to it before it drops on someone"
+  },
+  {
+   "style": "short",
+   "subject": "Lift fan",
+   "text": "lift fan not working block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lift ka pankha band hai",
+   "text": "sir block {block} ki lift ka pankha band hai, andar bahut ghutan hoti hai, please chalu karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lift ke fan se awaaz",
+   "text": "mam lift ka fan bahut shor karta hai aur hilta bhi hai, please theek karwa dijiye ya badal dijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Lift ventilation needed urgently",
+   "text": "The lift fan in block {block} has failed and a student almost fainted inside due to suffocation today. Please repair it before the guests come on {date}, it is an urgent safety matter."
+  }
+ ],
+ "mec/maintenance-electrical/lift/light": [
+  {
+   "style": "formal",
+   "subject": "Lift light not working",
+   "text": "Respected sir/ma'am, the light inside the lift of block {block} has stopped working and the lift remains completely dark when in use, which is scary especially at night. I request you to kindly get the lamp replaced."
+  },
+  {
+   "style": "formal",
+   "subject": "Lift indicator lights faulty",
+   "text": "Respected sir/ma'am, the floor indicator light above the lift in block {block} does not show the correct floor and the call button lights are dead, so one cannot tell where the lift is. Kindly send a technician to repair it."
+  },
+  {
+   "style": "informal",
+   "subject": "lift is pitch dark",
+   "text": "the lift light in block {block} has fused, we use phone torch to see the buttons at night"
+  },
+  {
+   "style": "informal",
+   "subject": "lift light flickers",
+   "text": "lift bulb keeps blinking on and off while moving, makes me nervous every time, can someone check"
+  },
+  {
+   "style": "short",
+   "subject": "Lift light",
+   "text": "lift light fused block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lift mein andhera hai",
+   "text": "sir block {block} ki lift mein light nahi jalti, andar bilkul andhera rehta hai, raat ko bahut darr lagta hai, light lagwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lift ki indicator light kharab",
+   "text": "mam lift ke bahar floor wali light galat dikhati hai aur button ki light bhi nahi jalti, theek karwa dijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Lift light needed before night",
+   "text": "The lift in block {block} has no light and girls are scared to use it at night. Please replace the light before {date} as we have extended hours for lab work starting then."
+  }
+ ],
+ "mec/maintenance-electrical/lift/safe-probelm": [
+  {
+   "style": "formal",
+   "subject": "Lift stopped between floors",
+   "text": "Respected sir/ma'am, the lift in block {block} got stuck between two floors with students inside for around fifteen minutes today. It has done this more than once. I request you to kindly have the safety system checked thoroughly before a serious accident occurs."
+  },
+  {
+   "style": "formal",
+   "subject": "Lift jerks and drops suddenly",
+   "text": "Respected sir/ma'am, the lift in block {block} gives a strong jerk and drops a little while moving down, which is frightening for students. I request you to kindly arrange for a safety inspection and service of the lift immediately."
+  },
+  {
+   "style": "informal",
+   "subject": "emergency alarm not working",
+   "text": "the emergency button in the lift of block {block} does nothing when pressed, no alarm, no one comes. what if somebody is stuck"
+  },
+  {
+   "style": "informal",
+   "subject": "lift not levelling with floor",
+   "text": "lift stops 20 cm below the floor level so you have to step up, people are tripping. seems unsafe"
+  },
+  {
+   "style": "short",
+   "subject": "Lift safety issue",
+   "text": "lift stuck between floors block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lift beech mein atak gayi",
+   "text": "sir block {block} ki lift do floor ke beech mein atak gayi thi aur hum andar the, bahut der baad nikle, safety check karwa dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Emergency button kaam nahi karta",
+   "text": "mam lift ka emergency alarm button dabane par koi awaaz nahi aati, agar koi fas gaya toh kaun sunega, theek karwao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Unsafe lift needs inspection",
+   "text": "The lift in block {block} dropped suddenly and students are afraid to use it. Please get it inspected by a certified technician before {date}, when many visitors are coming and will use the lift."
+  }
+ ],
+ "mec/maintenance-electrical/lift/supply": [
+  {
+   "style": "formal",
+   "subject": "Lift not working due to no power",
+   "text": "Respected sir/ma'am, the lift in block {block} has not been working since morning as there appears to be no electrical supply to it, although the building has power. I request you to kindly send an electrician to restore the supply to the lift."
+  },
+  {
+   "style": "formal",
+   "subject": "Lift supply trips during use",
+   "text": "Respected sir/ma'am, the lift in block {block} loses its power supply suddenly when it is running and stops, leaving students stuck, and then it starts again after some time. Kindly get the lift's power line checked at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "lift dead no display",
+   "text": "the lift panel in block {block} has no display and buttons are dead, nothing happens. maybe power cut to the lift only"
+  },
+  {
+   "style": "informal",
+   "subject": "lift stops when power goes",
+   "text": "whenever light goes the lift stops dead as no backup, we get stuck. is there a way to connect it to the generator"
+  },
+  {
+   "style": "short",
+   "subject": "Lift no power",
+   "text": "no supply to lift block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lift mein bijli nahi aa rahi",
+   "text": "sir block {block} ki lift mein supply nahi hai, buttons dabane par kuch nahi hota, pichle 3 din se band hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Light jaate hi lift band",
+   "text": "mam jab bhi bijli jaati hai lift beech mein ruk jaati hai aur generator se bhi nahi chalti, please backup ka kuch karo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Lift supply needed for admissions",
+   "text": "The lift in block {block} has no power for the past two days and new students arrive on {date} with heavy luggage. Please restore the electrical supply to the lift before that."
+  }
+ ],
+ "mec/maintenance-electrical/lift/switch": [
+  {
+   "style": "formal",
+   "subject": "Lift call button not working",
+   "text": "Respected sir/ma'am, the call button on the ground floor of block {block} does not respond when pressed and the lift never arrives, so we have to wait for someone to press it from another floor. I request you to kindly repair the switch."
+  },
+  {
+   "style": "formal",
+   "subject": "Lift floor buttons faulty",
+   "text": "Respected sir/ma'am, several floor selection buttons inside the lift of block {block} are not working and the lift does not go to the chosen floor. Kindly send a technician to replace the faulty switches and panel."
+  },
+  {
+   "style": "informal",
+   "subject": "lift buttons stuck",
+   "text": "the button for 3rd floor in the lift is stuck inside and doesnt press back out, lift keeps going there anyway"
+  },
+  {
+   "style": "informal",
+   "subject": "need to press many times",
+   "text": "have to press the lift call switch like 10 times before it responds, button is worn out i think"
+  },
+  {
+   "style": "short",
+   "subject": "Lift button broken",
+   "text": "lift button not working block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lift ka button kaam nahi karta",
+   "text": "sir block {block} mein lift bulane ka button dabate hain toh kuch nahi hota, bahut der wait karna padta hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lift mein floor ka switch kharab",
+   "text": "mam lift ke andar kuch floors ke buttons dab hi nahi rahe, dusre floor pe utarna padta hai, panel theek karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Lift switch repair needed urgently",
+   "text": "The call switch and floor buttons of the lift in block {block} are not working and a student on crutches needs it daily. Please get it repaired before {date} when his exams begin."
+  }
+ ],
+ "mec/maintenance-electrical/marking/marker-required": [
+  {
+   "style": "formal",
+   "subject": "Markers required for classroom",
+   "text": "Respected sir/ma'am, the whiteboard markers in room {room} of block {block} have run out of ink and no new ones have been provided for several days, so lectures are being disturbed. I request you to kindly arrange a supply of markers for the class."
+  },
+  {
+   "style": "formal",
+   "subject": "Marking and signboard needed in block",
+   "text": "Respected sir/ma'am, there are no room number markings or direction signs on the corridor of block {block}, and new students find it very difficult to locate their rooms. I request you to kindly arrange for proper marking and signage."
+  },
+  {
+   "style": "informal",
+   "subject": "no marker in class",
+   "text": "professor had to stop mid class because there was no working marker in room {room}, can the dusters and markers be refilled regularly"
+  },
+  {
+   "style": "informal",
+   "subject": "room numbers faded",
+   "text": "room numbers on the doors in block {block} have faded so no one can read them, need repainting or new markings"
+  },
+  {
+   "style": "short",
+   "subject": "Markers required",
+   "text": "need whiteboard markers room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Class mein marker nahi hai",
+   "text": "sir room {room} mein whiteboard ke markers khatam ho gaye hain aur naye nahi mile, sir ko likhne mein dikkat hoti hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Room number ki marking mitt gayi",
+   "text": "mam block {block} mein darwazon par room number ki painting mit gayi hai, naye students ko room dhundhne mein pareshani hoti hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Markers needed before test",
+   "text": "We have a class test in room {room}, block {block} on {date} and there are no markers for the board. Please arrange new markers and a duster before the test."
+  }
+ ],
+ "mec/maintenance-electrical/mason/brick-work": [
+  {
+   "style": "formal",
+   "subject": "Boundary wall brick work damaged",
+   "text": "Respected sir/ma'am, a portion of the brick wall near block {block} has collapsed and the bricks are lying scattered on the pathway, which is dangerous for those walking by. I request you to kindly get the wall rebuilt by a mason."
+  },
+  {
+   "style": "formal",
+   "subject": "Brick wall cracked in room",
+   "text": "Respected sir/ma'am, a long crack has appeared in the brick wall of room {room} in block {block} and some bricks have become loose and are coming out. Kindly have the wall inspected and repaired by a mason at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "bricks falling from wall",
+   "text": "bricks keep falling off the wall behind block {block}, there is a hole big enough for a dog to enter. needs rebuilding"
+  },
+  {
+   "style": "informal",
+   "subject": "wall plaster and bricks broken",
+   "text": "someone broke the wall near my room {room} while moving furniture, bricks are showing, can mason fill it"
+  },
+  {
+   "style": "short",
+   "subject": "Brick work",
+   "text": "wall bricks broken block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Deewar ki eent nikal gayi",
+   "text": "sir block {block} ke peeche ki deewar ki eenten nikal gayi hain aur gir rahi hain, please mason se banwa dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Kamre ki deewar mein crack",
+   "text": "mam room {room} ki deewar mein badi crack aa gayi hai aur eenten dheeli ho gayi hain, jaldi theek karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Broken wall needs repair before event",
+   "text": "The brick wall near the entrance of block {block} has collapsed partly and the fest is on {date}. Please rebuild it before the event as thousands of visitors will walk through there."
+  }
+ ],
+ "mec/maintenance-electrical/mason/cement-work": [
+  {
+   "style": "formal",
+   "subject": "Cement plaster peeling off wall",
+   "text": "Respected sir/ma'am, the cement plaster on the wall of room {room} in block {block} is peeling off in large pieces and falling on the beds below. I request you to kindly send a mason to redo the plaster and make good the damaged area."
+  },
+  {
+   "style": "formal",
+   "subject": "Holes in floor need cement filling",
+   "text": "Respected sir/ma'am, there are several holes and broken patches in the floor outside room {room} of block {block} where people trip and fall, and the cement has come out. Kindly arrange for the repair work by the mason."
+  },
+  {
+   "style": "informal",
+   "subject": "hole in wall near socket",
+   "text": "big hole in the wall near the switchboard in room {room}, rats keep coming in. needs cement filling"
+  },
+  {
+   "style": "informal",
+   "subject": "step broken at entrance",
+   "text": "the cement step at the entrance of block {block} is broken and sharp, people trip all the time, plz repair"
+  },
+  {
+   "style": "short",
+   "subject": "Cement work",
+   "text": "cement plaster falling room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Plaster jhad raha hai",
+   "text": "sir room {room} ki deewar ka plaster jhad ke neeche gir raha hai, bistar par gir jaata hai, mason se karwa dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Seedhi toot gayi cement ki",
+   "text": "mam block {block} ke gate ki cement ki seedhi toot gayi hai aur kinaare tez hain, log gir rahe hain, repair kara do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Floor holes to be filled urgently",
+   "text": "The cemented floor outside block {block} has large holes and two students sprained their ankles. Please get it repaired before {date} when the new batch is joining."
+  }
+ ],
+ "mec/maintenance-electrical/mason/concrete-work": [
+  {
+   "style": "formal",
+   "subject": "Concrete slab cracked in block",
+   "text": "Respected sir/ma'am, a crack has appeared in the concrete slab of the corridor in block {block} and small pieces of concrete are falling, exposing the iron rods. I request you to kindly arrange for structural repair work by a qualified mason."
+  },
+  {
+   "style": "formal",
+   "subject": "Concrete pathway broken",
+   "text": "Respected sir/ma'am, the concrete pathway leading to block {block} has broken at several places and puddles of water collect there on rainy days, making it difficult to walk. Kindly get the concrete repaired or relaid."
+  },
+  {
+   "style": "informal",
+   "subject": "rods visible in ceiling",
+   "text": "concrete from the ceiling of room {room} fell down and now you can see rusted rods inside. kinda scary to sleep under it"
+  },
+  {
+   "style": "informal",
+   "subject": "ramp is broken",
+   "text": "the concrete ramp at the entry of block {block} is broken, wheelchair users cant use it. please fix"
+  },
+  {
+   "style": "short",
+   "subject": "Concrete work",
+   "text": "concrete ceiling falling block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Chhat ka concrete gir raha",
+   "text": "sir room {room} ki chhat se concrete ke tukde gir rahe hain aur sariya dikh raha hai, bahut khatarnak hai, jaldi dekh lijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Raste ka concrete toota",
+   "text": "mam block {block} tak jaane wale raste ka concrete toot gaya hai aur baarish mein paani bhar jaata hai, theek karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Ceiling concrete falling urgently",
+   "text": "Concrete pieces fell from the ceiling in block {block} corridor and could have hurt someone. Please inspect and repair it before {date} when the new session starts and the area gets crowded."
+  }
+ ],
+ "mec/maintenance-electrical/mason/grouting-in-washroom": [
+  {
+   "style": "formal",
+   "subject": "Tile grouting missing in washroom",
+   "text": "Respected sir/ma'am, the grouting between the tiles in the washroom of block {block} has come out and water is seeping through the gaps and making the walls damp. I request you to kindly have the grouting redone by a mason."
+  },
+  {
+   "style": "formal",
+   "subject": "Black fungus in tile joints",
+   "text": "Respected sir/ma'am, the tile joints in the bathroom of room {room}, block {block} have turned black with fungus and the grout has broken in many places, which is unhygienic. Kindly arrange for regrouting and cleaning of the washroom."
+  },
+  {
+   "style": "informal",
+   "subject": "tile gaps leaking",
+   "text": "gaps between tiles in washroom of room {room} let the water go through to the next room. needs grouting"
+  },
+  {
+   "style": "informal",
+   "subject": "grout falling off",
+   "text": "grout in our bathroom is crumbling and falling off in small bits, tiles also loose at some spots"
+  },
+  {
+   "style": "short",
+   "subject": "Washroom grouting",
+   "text": "tile grout broken washroom {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Tile ki grouting nikal gayi",
+   "text": "sir block {block} ke washroom mein tiles ke beech ki grouting nikal gayi hai aur paani deewar mein ghus raha hai, theek karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Bathroom ke tiles mein kaai",
+   "text": "mam room {room} ke bathroom mein tiles ke jod kaale ho gaye hain aur grouting toot gayi hai, gandi smell aati hai"
+  },
+  {
+   "style": "urgent",
+   "subject": "Washroom regrouting before inspection",
+   "text": "The washroom grouting in block {block} has fully gone and water is leaking to the room below. The inspection is on {date}. Please get the regrouting done before the visit."
+  }
+ ],
+ "mec/maintenance-electrical/mason/inter-locking": [
+  {
+   "style": "formal",
+   "subject": "Interlocking tiles sinking on road",
+   "text": "Respected sir/ma'am, the interlocking paver tiles on the road in front of block {block} have sunk and loosened, forming dips where water collects and students stumble. I request you to kindly arrange for the tiles to be relaid and levelled."
+  },
+  {
+   "style": "formal",
+   "subject": "Interlocking blocks missing from path",
+   "text": "Respected sir/ma'am, several interlocking blocks are missing from the walkway near block {block}, leaving holes and uneven ground, which is dangerous particularly at night. Kindly get the missing blocks fitted by a mason."
+  },
+  {
+   "style": "informal",
+   "subject": "paver blocks uneven",
+   "text": "the paver blocks near block {block} gate are sticking up and uneven, bikes skid and people trip"
+  },
+  {
+   "style": "informal",
+   "subject": "path with big pits",
+   "text": "the interlocking path to the library has deep pits where blocks are gone, fills with water after rain"
+  },
+  {
+   "style": "short",
+   "subject": "Interlocking tiles",
+   "text": "paver blocks broken near block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Interlocking tiles dhans gaye",
+   "text": "sir block {block} ke saamne wali sadak ke interlocking tiles dhans gaye hain aur gadde ban gaye hain, theek karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Raste ke tiles gayab",
+   "text": "mam walkway ke kai interlocking block gayab hain aur raat mein dikhte nahi, log gir jaate hain, naye lagwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Path repair before convocation",
+   "text": "The interlocking path near block {block} is badly damaged and the convocation is on {date}. Please repair the tiles before then as many guests will walk on it."
+  }
+ ],
+ "mec/maintenance-electrical/mason/printer-machine": [
+  {
+   "style": "formal",
+   "subject": "Platform needed for printer machine",
+   "text": "Respected sir/ma'am, a masonry platform is required to place the new printer machine in the office of block {block}, as the current table is unstable and the machine vibrates and moves. I request you to kindly get a proper platform constructed."
+  },
+  {
+   "style": "formal",
+   "subject": "Wall opening for printer cabling",
+   "text": "Respected sir/ma'am, a hole has to be cut in the wall and plastered for the printer machine's cable and pipe in room {room}, block {block}. I request you to kindly send a mason to carry out the work neatly."
+  },
+  {
+   "style": "informal",
+   "subject": "printer shifting needs wall work",
+   "text": "they are shifting the printer to a new corner in block {block} and the wall needs to be broken and fixed. can the mason do it"
+  },
+  {
+   "style": "informal",
+   "subject": "printer stand cracked",
+   "text": "the cement stand where the printer machine is kept is cracked and tilting, machine might fall"
+  },
+  {
+   "style": "short",
+   "subject": "Printer platform",
+   "text": "printer platform repair block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Printer ke liye platform chahiye",
+   "text": "sir block {block} mein printer machine rakhne ke liye cement ka platform chahiye, abhi jo table hai wo hilti hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Deewar mein printer ka kaam",
+   "text": "mam room {room} mein printer ka taar daalne ke liye deewar todni hai aur phir plaster karna hai, mason bhej do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Printer setup work before exams",
+   "text": "The printer platform in block {block} has collapsed and we need it ready for printing question papers by {date}. Please get the mason to repair it before the exam week."
+  }
+ ],
+ "mec/maintenance-electrical/mason/tile-work": [
+  {
+   "style": "formal",
+   "subject": "Broken floor tiles in room",
+   "text": "Respected sir/ma'am, several floor tiles in room {room} of block {block} are cracked and loose, and the sharp edges are hurting our feet while walking. I request you to kindly send a mason to replace the damaged tiles."
+  },
+  {
+   "style": "formal",
+   "subject": "Wall tiles falling in washroom",
+   "text": "Respected sir/ma'am, the wall tiles in the washroom of block {block} have started falling off and some are hanging loose near the shower area, which may injure someone. Kindly arrange the necessary tile work at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "tile popped out of floor",
+   "text": "a tile in room {room} popped out and the floor underneath is just cement, trips everyone who walks in"
+  },
+  {
+   "style": "informal",
+   "subject": "corridor tiles hollow sound",
+   "text": "tiles in the corridor of block {block} make a hollow sound and crack when stepped on, need to be relaid soon"
+  },
+  {
+   "style": "short",
+   "subject": "Tile work",
+   "text": "floor tile broken room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Floor ki tile toot gayi",
+   "text": "sir room {room} mein floor ki kai tiles toot gayi hain aur pair mein chubhti hain, mason bhej ke badalwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Washroom ki tiles gir rahi",
+   "text": "mam block {block} ke washroom ki deewar ki tiles gir rahi hain, kisi ko lag sakti hai, jaldi laga do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Tile replacement before inspection",
+   "text": "Many floor tiles in room {room}, block {block} are broken and the university inspection is on {date}. Please replace them before the inspection and clear the debris."
+  }
+ ],
+ "mec/maintenance-electrical/plumbing/ci-pipe-repair": [
+  {
+   "style": "formal",
+   "subject": "Cast iron pipe leaking in block",
+   "text": "Respected sir/ma'am, the cast iron pipe running along the wall of block {block} is leaking at the joint and dirty water is dripping down the wall, leaving a stain and a bad smell. I request you to kindly send a plumber to repair the pipe."
+  },
+  {
+   "style": "formal",
+   "subject": "CI pipe cracked near washroom",
+   "text": "Respected sir/ma'am, the CI pipe near the washroom of room {room}, block {block} has cracked and the water flows out whenever the flush is used, wetting the corridor floor. Kindly arrange for repair or replacement of the cracked pipe."
+  },
+  {
+   "style": "informal",
+   "subject": "pipe on wall rusted and leaking",
+   "text": "the old iron pipe outside our room {room} is rusted and drips all day, the wall below is full of green moss"
+  },
+  {
+   "style": "informal",
+   "subject": "pipe joint loose",
+   "text": "the joint of the vertical pipe in block {block} is loose and sewage trickles whenever someone flushes upstairs"
+  },
+  {
+   "style": "short",
+   "subject": "CI pipe leakage",
+   "text": "iron pipe leaking block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lohe ka pipe leak kar raha",
+   "text": "sir block {block} ka CI pipe jod se leak kar raha hai aur gandi deewar par paani bah raha hai, plumber se theek karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Pipe toot gaya hai",
+   "text": "mam room {room} ke paas ka purana pipe phat gaya hai aur flush karte hi paani bahar aata hai, jaldi badal dijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Pipe burst needs repair",
+   "text": "The CI pipe in block {block} has burst and wastewater is flowing through the corridor. We have guests coming on {date}. Please get it repaired before then, the smell is terrible."
+  }
+ ],
+ "mec/maintenance-electrical/plumbing/flush-problem": [
+  {
+   "style": "formal",
+   "subject": "Flush tank not filling",
+   "text": "Respected sir/ma'am, the flush cistern in the washroom of room {room} in block {block} does not fill with water after use, and we have to carry buckets to flush. I request you to kindly send a plumber to fix the float valve."
+  },
+  {
+   "style": "formal",
+   "subject": "Flush continuously running",
+   "text": "Respected sir/ma'am, the flush in the washroom of block {block} is running continuously and wasting a lot of water and also making noise throughout the night. Kindly arrange for a plumber to repair the flush mechanism."
+  },
+  {
+   "style": "informal",
+   "subject": "flush button stuck",
+   "text": "flush button in washroom of room {room} is stuck inside and doesnt press, no water comes at all"
+  },
+  {
+   "style": "informal",
+   "subject": "weak flush pressure",
+   "text": "flush is so weak in block {block} washrooms that nothing goes down, it needs 5 tries each time, disgusting"
+  },
+  {
+   "style": "short",
+   "subject": "Flush not working",
+   "text": "flush not working room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Flush mein paani nahi aata",
+   "text": "sir room {room} ke washroom ke flush mein paani nahi aa raha, baalti se karna padta hai, plumber bhej dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Flush ka paani bahta rehta hai",
+   "text": "mam block {block} ka flush band hi nahi hota, paani nonstop behta rehta hai aur bahut waste hota hai, theek karwa lo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Flush repair needed urgently",
+   "text": "The flush in my washroom, room {room}, block {block}, is not working and the smell is spreading. My parents are visiting on {date}. Please get the flush repaired as early as you can."
+  }
+ ],
+ "mec/maintenance-electrical/plumbing/geyser-problem": [
+  {
+   "style": "formal",
+   "subject": "Geyser leaking water",
+   "text": "Respected sir/ma'am, the geyser in the bathroom of room {room} in block {block} is leaking water from its bottom and from the pipe connection, and the leaking water is wetting the electrical socket nearby. I request you to kindly send a plumber at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "No hot water from geyser tap",
+   "text": "Respected sir/ma'am, the water coming from the hot tap in room {room}, block {block} is very slow and then stops completely although the geyser is on, suggesting that the inlet pipe is blocked. Kindly arrange a plumber to check it."
+  },
+  {
+   "style": "informal",
+   "subject": "geyser pipe dripping",
+   "text": "the pipe going into the geyser in room {room} drips constantly, floor stays wet. valve may be loose"
+  },
+  {
+   "style": "informal",
+   "subject": "geyser pressure valve hissing",
+   "text": "geyser hisses and drips from the safety valve at top whenever it heats, is that normal? block {block}"
+  },
+  {
+   "style": "short",
+   "subject": "Geyser leaking",
+   "text": "geyser leaking room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Geyser se paani tapak raha",
+   "text": "sir room {room} ke geyser se neeche se paani tapak raha hai aur floor geela rehta hai, plumber se dikhwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Garam paani ka pressure kam",
+   "text": "mam block {block} mein geyser ka garam paani bahut dheere aata hai, pipe mein shayad kuch fas gaya hai, check karwa lo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Geyser leak near socket",
+   "text": "The geyser in room {room}, block {block} is leaking directly onto the socket and I am afraid of an accident. Please send a plumber before {date}, I have not been able to bathe properly for days."
+  }
+ ],
+ "mec/maintenance-electrical/plumbing/gi-pipe": [
+  {
+   "style": "formal",
+   "subject": "GI pipe leaking in washroom",
+   "text": "Respected sir/ma'am, the galvanized iron water pipe in the washroom of block {block} is leaking from a rusted joint and the floor is constantly wet. I request you to kindly send a plumber to replace the damaged section of the GI pipe."
+  },
+  {
+   "style": "formal",
+   "subject": "Water supply pipe burst on wall",
+   "text": "Respected sir/ma'am, the GI water supply pipe running along the wall outside room {room}, block {block} has burst and water is spraying out, resulting in the loss of water supply to the entire floor. Kindly get it repaired urgently."
+  },
+  {
+   "style": "informal",
+   "subject": "rusty water from pipe",
+   "text": "water coming from the pipe in room {room} is brown and rusty, probably the old GI pipe is corroded inside"
+  },
+  {
+   "style": "informal",
+   "subject": "pipe connection loose and dripping",
+   "text": "the connection between the pipe and the wall tap in block {block} is dripping non stop, wasting so much water"
+  },
+  {
+   "style": "short",
+   "subject": "GI pipe problem",
+   "text": "GI pipe leaking block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "GI pipe se paani leak",
+   "text": "sir block {block} ke washroom ka GI pipe jang lagne se leak kar raha hai, plumber bhej ke badalwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Pipe phat gaya paani nahi aa raha",
+   "text": "mam room {room} ke bahar ka pipe phat gaya hai aur poori floor ka paani band ho gaya hai, jaldi theek karwao"
+  },
+  {
+   "style": "urgent",
+   "subject": "Burst pipe, no water on floor",
+   "text": "The GI pipe in block {block} burst and there is no water on our floor since morning. We need water for the practical exam on {date}. Please send a plumber immediately."
+  }
+ ],
+ "mec/maintenance-electrical/plumbing/roof-leakage": [
+  {
+   "style": "formal",
+   "subject": "Roof leaking in room during rain",
+   "text": "Respected sir/ma'am, during the rain water seeps through the ceiling of room {room} in block {block} and drips onto my bed and desk, damaging my books and clothes. I request you to kindly get the roof waterproofed and repaired."
+  },
+  {
+   "style": "formal",
+   "subject": "Damp patches and seepage on ceiling",
+   "text": "Respected sir/ma'am, large damp patches have appeared on the ceiling of room {room}, block {block} and the plaster is flaking off, which indicates that water is leaking in from the terrace. Kindly arrange for the leakage to be fixed."
+  },
+  {
+   "style": "informal",
+   "subject": "water dripping from ceiling",
+   "text": "it rained last night and water was pouring from the roof in my room {room}, had to put buckets everywhere"
+  },
+  {
+   "style": "informal",
+   "subject": "wall seepage from terrace",
+   "text": "the wall below the terrace in block {block} is always wet and has fungus, water seeps in even when it hasnt rained recently"
+  },
+  {
+   "style": "short",
+   "subject": "Roof leakage",
+   "text": "roof leaking in room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Chhat se paani tapakta hai",
+   "text": "sir baarish mein room {room} ki chhat se paani tapakta hai aur bistar gila ho jaata hai, kitaabein kharab ho gayi, theek karwa dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Deewar mein seelan",
+   "text": "mam block {block} ki deewar mein seelan aa gayi hai aur plaster jhad raha hai, terrace se paani aata hai, please dekh lo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Roof leakage before monsoon exams",
+   "text": "The roof in room {room}, block {block} leaks heavily and my laptop was almost damaged. Exams start on {date} and more rain is forecast. Please repair the roof before that."
+  }
+ ],
+ "mec/maintenance-electrical/plumbing/shower": [
+  {
+   "style": "formal",
+   "subject": "Shower not giving water",
+   "text": "Respected sir/ma'am, the shower in the bathroom of room {room} in block {block} is clogged and gives only a very thin stream of water, due to which it is difficult to take a bath. I request you to kindly send a plumber to clean or replace the shower head."
+  },
+  {
+   "style": "formal",
+   "subject": "Shower pipe leaking",
+   "text": "Respected sir/ma'am, the pipe and joint of the shower in room {room}, block {block} is leaking and water drips even when the shower is off, thus wasting water and wetting the wall. Kindly send a plumber to repair it."
+  },
+  {
+   "style": "informal",
+   "subject": "shower head broken",
+   "text": "the shower head fell off in my hand and now water just comes out of the pipe in a jet, need a new one"
+  },
+  {
+   "style": "informal",
+   "subject": "shower mixer not working",
+   "text": "shower mixer in block {block} washroom wont turn, hot and cold both stuck, only cold comes"
+  },
+  {
+   "style": "short",
+   "subject": "Shower problem",
+   "text": "shower not working room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Shower mein paani kam aata hai",
+   "text": "sir room {room} ke shower mein paani bahut kam aata hai, chhed band ho gaye hain, plumber se saaf ya naya lagwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Shower toot gaya",
+   "text": "mam block {block} ke bathroom ka shower toot gaya hai aur paani idhar udhar girta hai, naya shower lagwa dijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Shower repair needed before event",
+   "text": "The shower in room {room}, block {block} is broken and I have a university event and interview on {date}. Please get it repaired before then, I am bathing with a bucket right now."
+  }
+ ],
+ "mec/maintenance-electrical/plumbing/tap-problem": [
+  {
+   "style": "formal",
+   "subject": "Tap leaking continuously",
+   "text": "Respected sir/ma'am, the tap in the washroom of room {room}, block {block} is leaking constantly even after tightening, and a lot of water is being wasted every day. I request you to kindly send a plumber to replace the washer or the tap."
+  },
+  {
+   "style": "formal",
+   "subject": "Tap handle broken",
+   "text": "Respected sir/ma'am, the handle of the water tap in the common washroom of block {block} has broken off, so it cannot be turned on or off without using a plier. Kindly arrange for a plumber to fit a new tap at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "tap wont close",
+   "text": "the tap in room {room} wont close properly, drip drip all night, cant sleep"
+  },
+  {
+   "style": "informal",
+   "subject": "tap stolen",
+   "text": "somebody took the tap from the washbasin in block {block} and now water just pours out of the open pipe"
+  },
+  {
+   "style": "short",
+   "subject": "Tap problem",
+   "text": "tap leaking room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Nal se paani tapakta hai",
+   "text": "sir room {room} ka nal band karne ke baad bhi tapakta rehta hai, paani waste hota hai, plumber se theek karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Tap ka handle toot gaya",
+   "text": "mam block {block} ke washroom ke nal ka handle toot gaya hai, ghumta hi nahi, naya nal lagwa dijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Open tap flooding washroom",
+   "text": "The tap in block {block} washroom broke and cannot be closed, flooding the floor. Please send a plumber before {date}, when everyone returns from vacation and the water gets wasted further."
+  }
+ ],
+ "mec/maintenance-electrical/plumbing/urinal-pot": [
+  {
+   "style": "formal",
+   "subject": "Urinal pot blocked and overflowing",
+   "text": "Respected sir/ma'am, the urinal pots in the washroom of block {block} are blocked and overflowing and the floor is wet with a very bad smell all around. I request you to kindly send a plumber and a cleaner to resolve this issue."
+  },
+  {
+   "style": "formal",
+   "subject": "Urinal flush not working",
+   "text": "Respected sir/ma'am, the flush of the urinals in block {block} is not working at all, no water comes after use, making the washroom unhygienic. Kindly arrange for a plumber to repair the water supply to the urinal pots."
+  },
+  {
+   "style": "informal",
+   "subject": "urinal cracked",
+   "text": "one urinal pot in block {block} washroom is cracked and leaks onto the floor, smell everywhere"
+  },
+  {
+   "style": "informal",
+   "subject": "urinal not draining",
+   "text": "urinal on the ground floor of block {block} isnt draining, stands filled with yellow water. gross"
+  },
+  {
+   "style": "short",
+   "subject": "Urinal problem",
+   "text": "urinal blocked block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Urinal pot bhar gaya",
+   "text": "sir block {block} ke washroom ka urinal pot jam gaya hai aur paani bahar aa raha hai, badboo se rehna mushkil hai"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Urinal mein flush nahi",
+   "text": "mam urinal ke flush mein paani nahi aata, saaf nahi hota, plumber se theek karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Urinal repair before event",
+   "text": "The urinal pots in block {block} washroom are broken and overflowing and we have a large event on {date}. Please repair and clean them before then."
+  }
+ ],
+ "mec/maintenance-electrical/plumbing/washbasin": [
+  {
+   "style": "formal",
+   "subject": "Washbasin cracked and leaking",
+   "text": "Respected sir/ma'am, the washbasin in the washroom of room {room}, block {block} has a crack and water leaks out onto the floor each time it is used. I request you to kindly arrange for a plumber to replace the washbasin."
+  },
+  {
+   "style": "formal",
+   "subject": "Washbasin drain blocked",
+   "text": "Respected sir/ma'am, the washbasin in the common area of block {block} is blocked, the water does not go down and stays in the basin giving off a bad odour. Kindly send a plumber to clear the pipe at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "basin coming off wall",
+   "text": "the washbasin in our room {room} is loosening from the wall, comes down a bit more each day, may fall"
+  },
+  {
+   "style": "informal",
+   "subject": "basin water goes slow",
+   "text": "water drains very slowly from the washbasin in block {block}, brushing teeth means standing in a pool"
+  },
+  {
+   "style": "short",
+   "subject": "Washbasin problem",
+   "text": "washbasin blocked room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Washbasin mein crack",
+   "text": "sir room {room} ka washbasin toot gaya hai aur paani neeche gir raha hai, naya lagwa dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Basin ka paani nahi jaata",
+   "text": "mam block {block} ke basin mein paani ruk jaata hai aur nikalta nahi, badboo bhi aati hai, plumber bhej do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Basin repair needed before visit",
+   "text": "The washbasin in block {block} is broken and leaking, and an inspection team is visiting on {date}. Please replace or repair it before the visit."
+  }
+ ],
+ "mec/maintenance-electrical/plumbing/water-tank": [
+  {
+   "style": "formal",
+   "subject": "Water tank overflowing",
+   "text": "Respected sir/ma'am, the overhead water tank of block {block} overflows every morning and a large amount of water goes to waste, flooding the area behind the hostel. I request you to kindly get the float valve repaired."
+  },
+  {
+   "style": "formal",
+   "subject": "Water tank not filling",
+   "text": "Respected sir/ma'am, the water tank of block {block} is not getting filled and we get no water in the upper floors after eight in the morning. Kindly send a plumber to check the pipeline and the pump connection."
+  },
+  {
+   "style": "informal",
+   "subject": "tank water dirty",
+   "text": "the water coming from the tank in block {block} is muddy and has a smell, tank probably needs cleaning"
+  },
+  {
+   "style": "informal",
+   "subject": "tank lid missing",
+   "text": "the lid of the overhead tank is gone and leaves and a dead pigeon are floating in it, seriously"
+  },
+  {
+   "style": "short",
+   "subject": "Water tank issue",
+   "text": "tank overflowing block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Tanki overflow ho rahi hai",
+   "text": "sir block {block} ki tanki roz subah overflow hoti hai aur bahut paani barbaad hota hai, valve theek karwa dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Tanki mein paani nahi bhar raha",
+   "text": "mam upar ki manzil par paani nahi aa raha kyunki tanki bhar hi nahi rahi, plumber bhejiye please"
+  },
+  {
+   "style": "urgent",
+   "subject": "Tank cleaning and repair needed",
+   "text": "The tank water in block {block} is dirty and students are falling sick. Please clean and repair the tank before {date} when the new batch arrives."
+  }
+ ],
+ "mec/maintenance-electrical/sewerage/ci-pipe-blockage": [
+  {
+   "style": "formal",
+   "subject": "CI pipe blocked with sewage backing up",
+   "text": "Respected sir/ma'am, the cast iron drain pipe near block {block} is blocked and sewage water is backing up into the washroom of room {room} on the ground floor. I request you to kindly arrange for the blockage to be cleared immediately."
+  },
+  {
+   "style": "formal",
+   "subject": "Foul smell from blocked drain pipe",
+   "text": "Respected sir/ma'am, a very bad smell is coming from the vertical drain pipe in the corridor of block {block}, and water gurgles in it whenever someone uses the washroom upstairs. Kindly get the blockage cleared."
+  },
+  {
+   "style": "informal",
+   "subject": "pipe choked, washroom water coming up",
+   "text": "every time someone flushes upstairs the water comes up in my washroom in room {room}. pipe must be choked"
+  },
+  {
+   "style": "informal",
+   "subject": "drain pipe overflowing outside",
+   "text": "the pipe outside block {block} is overflowing with dirty water and it flows to the walkway"
+  },
+  {
+   "style": "short",
+   "subject": "CI pipe blocked",
+   "text": "drain pipe choked block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Pipe jam ho gaya",
+   "text": "sir block {block} ka CI pipe jam ho gaya hai aur gandha paani washroom mein wapas aa raha hai, safai karwa dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Drain pipe se badboo",
+   "text": "mam room {room} ke paas drain pipe se bahut badboo aa rahi hai aur paani gurgle karta hai, jaldi khulwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Sewage backing up needs clearing",
+   "text": "Sewage has come into the ground floor washroom of room {room}, block {block} due to a blocked pipe. Please clear it before {date} when the new students are joining."
+  }
+ ],
+ "mec/maintenance-electrical/sewerage/main-sewer-line-or-rain-drain": [
+  {
+   "style": "formal",
+   "subject": "Main sewer line overflowing",
+   "text": "Respected sir/ma'am, the main sewer line behind block {block} is overflowing and dirty water is flowing onto the road and near the mess entrance, creating health hazards. I request you to kindly get the sewer line cleaned immediately."
+  },
+  {
+   "style": "formal",
+   "subject": "Rain drain blocked causing waterlogging",
+   "text": "Respected sir/ma'am, the rain drain beside block {block} is full of silt and plastic, and during rain water gets logged in front of the building up to our ankles. Kindly arrange for cleaning of the drain before the monsoon."
+  },
+  {
+   "style": "informal",
+   "subject": "sewer smell near block",
+   "text": "huge stink near block {block} from the sewer line, manhole cover is broken and dirty water is bubbling out"
+  },
+  {
+   "style": "informal",
+   "subject": "drain choked with garbage",
+   "text": "the drain in front of block {block} is choked with garbage and mosquitoes breed there, someone clean it"
+  },
+  {
+   "style": "short",
+   "subject": "Sewer line overflowing",
+   "text": "sewer overflowing near block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Sewer line overflow ho rahi",
+   "text": "sir block {block} ke peeche sewer line overflow ho rahi hai aur gandha paani sadak par aa gaya hai, jaldi saaf karwao"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Naali jam ho gayi",
+   "text": "mam baarish mein block {block} ke saamne paani bhar jaata hai kyunki naali kachre se jam hai, safai karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Sewer overflow before inspection",
+   "text": "The sewer near block {block} is overflowing and the stench is spreading. Please clear it before {date}, the day of the accreditation visit, as it is also a health risk."
+  }
+ ],
+ "mec/maintenance-electrical/sewerage/terrace": [
+  {
+   "style": "formal",
+   "subject": "Terrace drain blocked",
+   "text": "Respected sir/ma'am, the drain outlet on the terrace of block {block} is blocked with dirt and leaves and rainwater stands there for days, finally seeping into the rooms below. I request you to kindly get the terrace drain pipes cleaned."
+  },
+  {
+   "style": "formal",
+   "subject": "Terrace water pipe broken",
+   "text": "Respected sir/ma'am, the downpipe from the terrace of block {block} has broken and rainwater falls directly on the wall near room {room} and the pathway. Kindly arrange to repair the pipe at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "water collects on terrace",
+   "text": "terrace of block {block} has a pond after every rain, drain hole is covered with plastic and mud"
+  },
+  {
+   "style": "informal",
+   "subject": "terrace pipe overflow wall",
+   "text": "water from terrace comes pouring down the outside wall near room {room}, pipe is cracked in the middle"
+  },
+  {
+   "style": "short",
+   "subject": "Terrace drain",
+   "text": "terrace drain blocked block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Terrace par paani jama",
+   "text": "sir block {block} ki terrace par paani jama rehta hai kyunki drain band hai, neeche chhat se rista hai, saaf karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Terrace ka pipe toota",
+   "text": "mam terrace ka downpipe toot gaya hai aur baarish ka paani seedha deewar pe girta hai, room {room} mein seelan aa gayi"
+  },
+  {
+   "style": "urgent",
+   "subject": "Terrace drain before rains",
+   "text": "The terrace drain in block {block} is fully blocked and heavy rain is expected on {date}. Please clean it before the rain as the rooms below will flood."
+  }
+ ],
+ "mec/maintenance-electrical/sewerage/washroom-blockage": [
+  {
+   "style": "formal",
+   "subject": "Washroom drain blocked",
+   "text": "Respected sir/ma'am, the floor drain in the washroom of room {room}, block {block} is completely blocked and water stands on the floor after every bath, which also gives off a bad smell. I request you to kindly arrange to have the drain unblocked."
+  },
+  {
+   "style": "formal",
+   "subject": "Toilet pan choked",
+   "text": "Respected sir/ma'am, the toilet pan in the washroom of block {block} is choked and the water does not go down even after repeated flushing. Kindly send a plumber or sweeper to clear the blockage at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "toilet clogged",
+   "text": "toilet in room {room} is clogged with something and water rises on flush, been like this for two days"
+  },
+  {
+   "style": "informal",
+   "subject": "bathroom water not draining",
+   "text": "bathing water doesnt go out, we stand in ankle deep dirty water. block {block} second floor"
+  },
+  {
+   "style": "short",
+   "subject": "Washroom blocked",
+   "text": "toilet choked room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Washroom ka drain jam",
+   "text": "sir room {room} ke washroom ka drain jam ho gaya hai, nahane ke baad paani bhar jaata hai, saaf karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Toilet choke ho gaya",
+   "text": "mam block {block} ka toilet choke ho gaya hai, flush karne par paani upar aata hai, sweeper ya plumber bhej do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Blocked toilet unusable",
+   "text": "The only toilet on our wing of block {block} is choked and unusable. Please unblock it before {date}, because we have a large number of students and exams in two days."
+  }
+ ],
+ "mec/maintenance-electrical/sewerage/water-cooler-blockage": [
+  {
+   "style": "formal",
+   "subject": "Water cooler drain blocked",
+   "text": "Respected sir/ma'am, the drain below the water cooler on the floor of block {block} is blocked and dirty water collects around the cooler, producing a bad smell and attracting mosquitoes. I request you to kindly clear the drainage at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Water cooler wastewater overflow",
+   "text": "Respected sir/ma'am, the wastewater outlet of the water cooler near room {room}, block {block} is clogged and water overflows onto the corridor floor, making it slippery. Kindly arrange the cleaning of the drain pipe."
+  },
+  {
+   "style": "informal",
+   "subject": "water cooler area always wet",
+   "text": "the floor around the drinking water cooler in block {block} is always wet and muddy, drain hole is choked"
+  },
+  {
+   "style": "informal",
+   "subject": "cooler drain smelling",
+   "text": "drain next to the water cooler smells so bad that nobody wants to drink there, needs cleaning"
+  },
+  {
+   "style": "short",
+   "subject": "Water cooler drain",
+   "text": "water cooler drain blocked block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Water cooler ka drain jam",
+   "text": "sir block {block} ke water cooler ke neeche ka drain jam hai aur gandha paani jama hai, saaf karwa dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cooler ke paas phisalan",
+   "text": "mam water cooler ke paas ka paani nikalta nahi aur floor phisalan wala ho gaya hai, koi gir jayega, nali khulwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Drain blockage near water cooler",
+   "text": "The water cooler drain in block {block} is blocked and the corridor is flooded, which is slippery for an event on {date}. Please clear the blockage before the event."
+  }
+ ],
+ "mec/maintenance-electrical/tailor/tailor-work": [
+  {
+   "style": "formal",
+   "subject": "Curtain stitching required",
+   "text": "Respected sir/ma'am, the curtains in room {room} of block {block} have torn at the stitching and the hooks have come off, so they no longer cover the window. I request you to kindly arrange for the tailor to repair or restitch them."
+  },
+  {
+   "style": "formal",
+   "subject": "Mattress cover torn",
+   "text": "Respected sir/ma'am, the cover of the mattress provided in room {room}, block {block} has torn and the cotton is coming out, which is unhygienic. Kindly get the cover stitched or replaced by the tailor at the earliest."
+  },
+  {
+   "style": "informal",
+   "subject": "uniform alteration",
+   "text": "uniform trousers are too loose, can the tailor in the campus do alteration, where is he in block {block}"
+  },
+  {
+   "style": "informal",
+   "subject": "pillow cover missing and torn",
+   "text": "pillows in our room {room} have torn covers, stuffing coming out and nothing to cover them with"
+  },
+  {
+   "style": "short",
+   "subject": "Tailor work",
+   "text": "curtain torn room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Parde ki silai kholi",
+   "text": "sir room {room} ke parde ki silai khul gayi hai aur chhalle bhi nikal gaye hain, tailor se theek karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Gadde ka cover phata",
+   "text": "mam block {block} mein gadde ka cover phat gaya hai aur andar ki rui nikal rahi hai, silai ya naya cover chahiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Alteration needed before function",
+   "text": "My formal uniform needs alteration for the university function on {date} and the tailor is not available in block {block}. Please arrange the tailor before then, it is urgent."
+  }
+ ],
+ "mec/maintenance-electrical/water-cooler-drinking-water-cooling-issue/water-cooler-drinking-water-issue": [
+  {
+   "style": "formal",
+   "subject": "Drinking water not cold",
+   "text": "Respected sir/ma'am, the water cooler in block {block} has stopped cooling and gives only normal temperature water even in summer. I request you to kindly arrange for the cooling unit to be checked and repaired by a technician."
+  },
+  {
+   "style": "formal",
+   "subject": "Water cooler making noise and not cooling",
+   "text": "Respected sir/ma'am, the water cooler near room {room} in block {block} makes a loud noise and the water is not cold, which makes it difficult for students to drink water in this heat. Kindly arrange for repair of the compressor."
+  },
+  {
+   "style": "informal",
+   "subject": "cooler gives warm water",
+   "text": "the drinking water cooler on our floor gives lukewarm water since a week, compressor sound is also gone"
+  },
+  {
+   "style": "informal",
+   "subject": "too cold water ice forms",
+   "text": "water from the cooler in block {block} is freezing, almost ice, thermostat must be broken, hurts the throat"
+  },
+  {
+   "style": "short",
+   "subject": "Water not cold",
+   "text": "water cooler not cooling block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cooler ka paani thanda nahi",
+   "text": "sir block {block} ke water cooler ka paani thanda nahi hota, garmi mein bahut dikkat hai, mechanic se theek karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cooler ka compressor kharab",
+   "text": "mam floor ke water cooler ka compressor chal hi nahi raha, paani garam hai, please dekh lijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Cold water required for event",
+   "text": "The drinking water cooler in block {block} is not cooling at all and we have a sports meet on {date}. Please repair it before the event as students need cold water."
+  }
+ ],
+ "mec/maintenance-electrical/water-cooler-drinking-water-electrical-issue/electrical-switch-board-problem": [
+  {
+   "style": "formal",
+   "subject": "Water cooler switch board damaged",
+   "text": "Respected sir/ma'am, the switch board connected to the water cooler in block {block} is damaged, with its cover broken and wires exposed in a wet area, which is dangerous. I request you to kindly send an electrician to replace the board."
+  },
+  {
+   "style": "formal",
+   "subject": "Water cooler tripping switchboard",
+   "text": "Respected sir/ma'am, whenever the water cooler on the floor of block {block} is switched on, the board trips and the power of nearby rooms goes out. Kindly arrange for an electrician to check the wiring and the switch board."
+  },
+  {
+   "style": "informal",
+   "subject": "sparks from cooler plug",
+   "text": "saw sparks from the plug of the water cooler in block {block} when i pressed the button, board is wet and black"
+  },
+  {
+   "style": "informal",
+   "subject": "switch not working for cooler",
+   "text": "the switch for the water cooler doesnt work, have to pull the plug out to turn it off, wiring looks dodgy"
+  },
+  {
+   "style": "short",
+   "subject": "Cooler switch board",
+   "text": "cooler switchboard damaged block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Water cooler ka switch board kharab",
+   "text": "sir block {block} mein water cooler ka switch board toota hua hai aur taar dikhte hain, paani ke paas hai, bahut khatarnak"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cooler on karte hi board gir jaata",
+   "text": "mam water cooler on karte hi board ka MCB gir jaata hai aur aas paas ke kamron ki bijli jaati hai, electrician se dikhwa lo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Exposed wiring near water cooler",
+   "text": "The switch board of the water cooler in block {block} has exposed wires near water and a child could get hurt. Please replace it before {date}, when more students come."
+  }
+ ],
+ "mec/maintenance-electrical/water-cooler-drinking-water-plumbing-issue/plumbing-issue": [
+  {
+   "style": "formal",
+   "subject": "Water cooler tap leaking",
+   "text": "Respected sir/ma'am, the tap of the drinking water cooler on the floor of block {block} is leaking continuously and the floor around it gets very wet. I request you to kindly send a plumber to replace the tap or the washer."
+  },
+  {
+   "style": "formal",
+   "subject": "No water supply to water cooler",
+   "text": "Respected sir/ma'am, the water cooler near room {room} in block {block} is not getting any water from the pipeline, and the tank in it is empty. Kindly arrange a plumber to check the connection and restore the supply."
+  },
+  {
+   "style": "informal",
+   "subject": "cooler pipe leaking at back",
+   "text": "water leaks from the pipe behind the water cooler in block {block}, small puddle forms every day"
+  },
+  {
+   "style": "informal",
+   "subject": "water cooler tap stuck",
+   "text": "the push tap on the water cooler is stuck, water either flows non stop or doesnt come at all"
+  },
+  {
+   "style": "short",
+   "subject": "Water cooler plumbing",
+   "text": "water cooler leaking block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Water cooler ka nal tapak raha",
+   "text": "sir block {block} ke water cooler ka nal tapakta rehta hai aur paani waste hota hai, plumber se theek karwa dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Cooler mein paani nahi aa raha",
+   "text": "mam water cooler mein pipe se paani nahi aa raha, tanki khaali hai, koi drinking water nahi mil raha"
+  },
+  {
+   "style": "urgent",
+   "subject": "No drinking water supply on floor",
+   "text": "The water cooler on our floor of block {block} has no water supply and nothing is available for drinking. Please fix the plumbing before {date}, as students have exams."
+  }
+ ],
+ "mec/maintenance-electrical/water-purifier-ro-system/water-purifier-ro-system": [
+  {
+   "style": "formal",
+   "subject": "RO purifier not giving water",
+   "text": "Respected sir/ma'am, the RO water purifier installed in block {block} has stopped giving water and the tank seems empty, so students have to use unfiltered tap water. I request you to kindly send a technician to repair the RO system."
+  },
+  {
+   "style": "formal",
+   "subject": "RO water tastes bad",
+   "text": "Respected sir/ma'am, the water from the RO purifier in block {block} has a salty and bitter taste, and the filters have not been changed for a long time. Kindly arrange the servicing and filter replacement of the RO system."
+  },
+  {
+   "style": "informal",
+   "subject": "ro leaking water",
+   "text": "the RO unit in block {block} leaks from the bottom and the floor remains wet, no one has serviced it in months"
+  },
+  {
+   "style": "informal",
+   "subject": "ro light red and no water",
+   "text": "red light blinking on the RO purifier since 4 days and water is just dripping out slowly, filter may need changing"
+  },
+  {
+   "style": "short",
+   "subject": "RO not working",
+   "text": "RO purifier not working block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "RO se paani nahi aa raha",
+   "text": "sir block {block} ka RO purifier kaam nahi kar raha, paani nahi aa raha, hum nal ka paani peene ko majboor hain"
+  },
+  {
+   "style": "hinglish",
+   "subject": "RO ka paani kadwa hai",
+   "text": "mam RO ka paani namkeen aur kadwa lagta hai, filter badalwa do aur service karwa do please"
+  },
+  {
+   "style": "urgent",
+   "subject": "RO repair before exam week",
+   "text": "The RO purifier in block {block} is not working and several students have fallen ill from tap water. Please repair it and change the filters before {date}, when the exams begin."
+  }
+ ],
+ "mec/maintenance-electrical/welding/angle-frame": [
+  {
+   "style": "formal",
+   "subject": "Angle frame broken",
+   "text": "Respected sir/ma'am, the angle iron frame supporting the shelf in the store of block {block} has broken at the joint and the shelf is leaning dangerously. I request you to kindly get the angle frame welded and strengthened."
+  },
+  {
+   "style": "formal",
+   "subject": "Angle frame needed for fitting",
+   "text": "Respected sir/ma'am, an angle iron frame needs to be fabricated and fixed for the notice board and the shoe rack outside room {room}, block {block}. Kindly arrange for the welder to prepare and install it."
+  },
+  {
+   "style": "informal",
+   "subject": "frame rusted and weak",
+   "text": "the iron angle frame holding the water tank platform in block {block} is badly rusted, might give way"
+  },
+  {
+   "style": "informal",
+   "subject": "frame needed for shoe rack",
+   "text": "we need an angle frame welded outside block {block} for placing shoes, its all on the floor right now"
+  },
+  {
+   "style": "short",
+   "subject": "Angle frame",
+   "text": "angle frame broken block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Angle frame toot gaya",
+   "text": "sir block {block} ke store mein angle ka frame jod se toot gaya hai aur shelf gir rahi hai, weld karwa dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Frame banwana hai",
+   "text": "mam room {room} ke bahar joote rakhne ke liye angle ka frame banwana hai, welder se kara dijiye"
+  },
+  {
+   "style": "urgent",
+   "subject": "Frame collapse risk",
+   "text": "The angle frame holding the platform in block {block} is about to collapse and needs welding before {date}. Please send a welder as soon as possible."
+  }
+ ],
+ "mec/maintenance-electrical/welding/door-window-repair": [
+  {
+   "style": "formal",
+   "subject": "Iron window grill broken",
+   "text": "Respected sir/ma'am, the iron grill of the window in room {room} of block {block} has broken at the welds and a person can easily put a hand through, which is a security risk. I request you to kindly arrange for welding repair."
+  },
+  {
+   "style": "formal",
+   "subject": "Metal door frame bent",
+   "text": "Respected sir/ma'am, the metal door of the lab in block {block} has a bent frame and the latch does not match, so the door does not close properly. Kindly send a welder to straighten and repair the door."
+  },
+  {
+   "style": "informal",
+   "subject": "window grill rod missing",
+   "text": "two rods of the window grill in room {room} are cut off, someone can get in or things can be taken out"
+  },
+  {
+   "style": "informal",
+   "subject": "window hinge broke",
+   "text": "iron window in block {block} hanging by one hinge, wind banging it all night, need welding"
+  },
+  {
+   "style": "short",
+   "subject": "Window grill repair",
+   "text": "window grill broken room {room}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Khidki ki jaali toot gayi",
+   "text": "sir room {room} ki khidki ki lohe ki jaali toot gayi hai aur chori ka khatra hai, welding karwa dijiye"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Lohe ka darwaza tedha",
+   "text": "mam block {block} mein lohe ka darwaza tedha ho gaya hai aur band nahi hota, welder se seedha karwa do"
+  },
+  {
+   "style": "urgent",
+   "subject": "Grill repair before vacation",
+   "text": "The window grill in room {room}, block {block} is broken and I am leaving for the holidays on {date}. Please weld it before then as my belongings are at risk."
+  }
+ ],
+ "mec/maintenance-electrical/welding/main-m-s-gate-welding": [
+  {
+   "style": "formal",
+   "subject": "Main gate broken weld",
+   "text": "Respected sir/ma'am, the main mild steel gate of block {block} has a broken weld on its hinge and one side sags down, due to which it is difficult to open and close. I request you to kindly send a welder to repair the gate at the earliest."
+  },
+  {
+   "style": "formal",
+   "subject": "Main gate lock plate broken",
+   "text": "Respected sir/ma'am, the lock plate and latch of the main M.S. gate of block {block} have broken off, so the gate cannot be locked at night, which compromises security. Kindly arrange for it to be welded back."
+  },
+  {
+   "style": "informal",
+   "subject": "gate not closing",
+   "text": "main gate of block {block} drags on the ground and screeches, the hinge weld is cracked, need fixing"
+  },
+  {
+   "style": "informal",
+   "subject": "gate bars loose",
+   "text": "some bars of the main gate are loose and can be pulled out, welding needed soon"
+  },
+  {
+   "style": "short",
+   "subject": "Main gate welding",
+   "text": "main gate hinge broken block {block}"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Main gate ka hinge toota",
+   "text": "sir block {block} ke main gate ka hinge toot gaya hai aur gate ek taraf jhuk gaya hai, welding karwa do"
+  },
+  {
+   "style": "hinglish",
+   "subject": "Gate ka lock nahi lagta",
+   "text": "mam gate ka kundi aur lock wali patti toot gayi hai, raat ko gate band nahi hota, bahut risk hai, jaldi weld karo"
+  },
+  {
+   "style": "urgent",
+   "subject": "Gate unsafe needs welding",
+   "text": "The main gate of block {block} cannot be locked and anyone can enter at night. Please weld the latch and hinge before {date} when the hostel reopens."
+  }
+ ]
+}

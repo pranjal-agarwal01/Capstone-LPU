@@ -45,7 +45,7 @@ import urgency  # noqa: E402
 from engines import combine  # noqa: E402
 from ml_router import MLRouter  # noqa: E402
 from routing import AUTO_ROUTE_AT, CONFIRM_AT, ROOT, Router, decision, explain, resolve  # noqa: E402
-from store import Store, now as store_now  # noqa: E402
+from store import IST, Store, now as store_now  # noqa: E402
 
 TRIAGE = "TRIAGE"
 ESCALATE_TIMES = 2          # an unanswered request is escalated at most twice, then stays flagged overdue
@@ -98,6 +98,30 @@ def seed_accounts() -> None:
 
 
 seed_accounts()
+
+# Mock demo history (analysis/mock_demo_seed.py): 300 requests from the last six weeks, loaded into an
+# empty database so a fresh start (Render restarts with an empty one) has queues and a dashboard to show.
+# MOCK_DEMO_DATA=off starts empty instead.
+MOCK_SEED = ROOT / "data" / "mock" / "demo_seed.json"
+
+
+def load_mock_history(force: bool = False) -> int:
+    if not MOCK_SEED.exists() or (store.count() and not force):
+        return 0
+    at = datetime.now(IST)
+    rows = []
+    for r in json.loads(MOCK_SEED.read_text(encoding="utf-8"))["requests"]:
+        created = at - timedelta(hours=r["age_hours"])
+        u = urgency.assess(f"{r['subject']}. {r['description']}", now=created)
+        rows.append({**r, "created_at": created.isoformat(timespec="seconds"), "priority": u["priority"],
+                     "due_on": u["due_on"], "respond_by": u["respond_by"], "urgency_reasons": u["reasons"],
+                     "events": [{**e, "at": (created + timedelta(hours=e["after_h"])).isoformat(timespec="seconds")}
+                                for e in r["events"]]})
+    return store.import_requests(rows)
+
+
+if os.environ.get("MOCK_DEMO_DATA", "on").lower() != "off":
+    load_mock_history()
 
 # Part 17: the circulars instant answers come from (files in data/circulars/ plus the admin's).
 answer_index = answers_module.Answers(semantic)
@@ -842,7 +866,8 @@ def evaluate(wait: bool = False, user: dict = Depends(need("staff", "admin"))):
             _run_eval(ml)
         else:
             threading.Thread(target=_run_eval, args=(ml,), daemon=True).start()
-    return {**eval_state, "model": None, "trial": evaluation.trial_summary(store.trial_results())}
+    return {**eval_state, "model": None, "trial": evaluation.trial_summary(store.trial_results()),
+            "mock": evaluation.mock_report()}
 
 
 @app.get("/api/trial/scenarios", tags=["evaluation"])
@@ -879,6 +904,13 @@ def reset(user: dict = Depends(need("admin"))):
     """Empty the demo requests and trial results (accounts stay)."""
     store.reset()
     return {"ok": True}
+
+
+@app.post("/api/demo/load-mock", tags=["demo"])
+def load_mock(user: dict = Depends(need("admin"))):
+    """Replace the demo requests with the mock history (300 requests from the last six weeks, MOCK data)."""
+    store.reset()
+    return {"ok": True, "loaded": load_mock_history(force=True)}
 
 
 # The built React site (npm run build) is served from the same address, so one Render service runs it all.

@@ -1,10 +1,10 @@
 title: Admit cards and exam schedules
-source: Sample text for the demo. Replace with the Examination office's own notice.
+source: Mock text for the demo. The menu paths, dates and amounts are invented, not taken from an LPU notice; replace with the office's own circular.
 sample: true
 
 ## When admit cards can be downloaded
 
-Admit cards for the end-term exams can be downloaded from UMS under [menu path from the exam notice] from [date on the exam notice]. An admit card is not generated while fees are pending or attendance is below the required level.
+Admit cards for the end-term exams can be downloaded from UMS under UMS Navigation > Examination > Admit Card from seven days before the first exam. An admit card is not generated while fees are pending or attendance is below the required level.
 
 ## Admit card not generated
 
@@ -12,4 +12,4 @@ If the fee is paid and the attendance is above the required level but the admit 
 
 ## Where to see the exam schedule
 
-The exam date sheet is published in UMS under [menu path from the exam notice]. Clashes between two exams go to the Examination office as a request.
+The exam date sheet is published in UMS under UMS Navigation > Examination > Admit Card. Clashes between two exams go to the Examination office as a request.

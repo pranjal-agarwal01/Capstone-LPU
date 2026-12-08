@@ -59,7 +59,9 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173 and pick a demo account on the sign-in page. As a student, use the examples on **Log a request**, then **My requests**. Sign in as the desk it went to (or as `admin`) for the **Staff console**, **Dashboard** and **Evaluation**; `admin` also has **Circulars**. Ask a question such as "How do I download my fee receipt?" on **Log a request** to see an instant answer. Staff and the admin can download requests as CSV (no request text, no student ids). Tests: `cd backend` then `python -m pytest -q` (50 tests; the real-model test is skipped until `python semantic.py` has run).
+Open http://localhost:5173 and pick a demo account on the sign-in page. As a student, use the examples on **Log a request**, then **My requests**. Sign in as the desk it went to (or as `admin`) for the **Staff console**, **Dashboard** and **Evaluation**; `admin` also has **Circulars**. Ask a question such as "How do I download my fee receipt?" on **Log a request** to see an instant answer. Staff and the admin can download requests as CSV (no request text, no student ids). Tests: `cd backend` then `python -m pytest -q` (54 tests; the real-model test is skipped until `python semantic.py` has run).
+
+The demo starts with 300 **mock** requests from the last six weeks, so the queues, **My requests** (for the three demo students) and the **Dashboard** have something to show. The admin can clear them or load them again at the bottom of the **Staff console**; set `MOCK_DEMO_DATA=off` to start empty.
 
 ## Analysis
 
@@ -76,6 +78,19 @@ python analysis/build_route_cards.py   # Part 6: check and merge the route cards
 python analysis/evaluate_router.py     # Part 8: held-out accuracy (--dev for the tuning half)
 python analysis/confusion_map.py       # Part 5: run after evaluate_router.py
 python analysis/evaluate_engines.py    # Parts 11, 12: rules vs ML vs semantic vs the blends
+```
+
+### Mock data (until real registers and survey answers arrive)
+
+`data/mock/` holds 2,000 MOCK requests, 220 mock survey answers and the demo history. None of it is real; its
+README says how each file is made and which rates are assumptions. Rebuild and score it with:
+
+```bash
+python analysis/mock_dataset.py        # Part 4 stand-in: data/mock/requests_mock.csv
+python analysis/mock_survey.py         # Part 2 stand-in: data/mock/survey_mock.csv
+python analysis/survey_stats.py data/mock/survey_mock.csv --out analysis/output/mock_survey_stats.json
+python analysis/evaluate_mock.py       # every engine on the mock test split, days-saved estimate (about 12 min)
+python analysis/mock_demo_seed.py      # the demo's 300 requests: data/mock/demo_seed.json
 ```
 
 Build the survey form by pasting `survey/create_form.gs` into a new project at https://script.google.com and running `createRmsSurvey`. Capture the RMS categories by pasting `capture/rms_taxonomy.js` into the browser console on the RMS Log Request form, once per Category Type.
@@ -121,7 +136,9 @@ Build the survey form by pasting `survey/create_form.gs` into a new project at h
 | `data/eval/` | Part 8: `synthetic_test.csv` (200 requests by a separate author; even ids tune, odd ids test) and `router_misses.csv` |
 | `analysis/output/router_eval.json` | Part 8: the accuracy numbers |
 | `analysis/evaluate_engines.py` | Parts 11, 12: rules vs ML vs semantic vs the blends, written to `analysis/output/engine_eval.json` |
-| `data/circulars/` | Part 17: circulars that instant answers come from (`README.md` there gives the format); the current ones are samples |
+| `data/circulars/` | Part 17: circulars that instant answers come from (`README.md` there gives the format); the current eight are mock samples |
+| `data/mock/` | MOCK stand-ins for Parts 2 and 4: 2,000 requests, the phrasebook they are written from, 220 survey answers, the demo history |
+| `analysis/mock_*.py`, `analysis/evaluate_mock.py` | Build and score the mock data; outputs in `analysis/output/mock_*.json` |
 | `reports/pages/` | Source of the published Part 5, 6 and 7 pages (git-ignored, kept outside the repository) |
 
 ## Next steps
@@ -136,6 +153,6 @@ One free Render service builds the React site and runs the API, which serves the
 2. In Render: **New → Blueprint**, pick the repository. Render reads `render.yaml`; its build step also downloads the embedding model. If that download fails, the build still passes and the app runs without the semantic matcher.
 3. When asked, fill in `FOUNDRY_ENDPOINT`, `FOUNDRY_API_KEY` and `FOUNDRY_DEPLOYMENT` from your Azure AI Foundry deployment. Without them the app still runs, with rules + ML only.
 4. Optional but recommended: under **Environment**, add `DEMO_PASSWORD` with a password of your own and share it with the team.
-5. Open the `onrender.com` link. The free tier sleeps after 15 minutes idle, so the first visit takes about 30 seconds. Demo requests, attachments, circulars added in the app, accounts made on the sign-up page, trial results and a retrained model are cleared when the service restarts; the demo accounts and the circulars in `data/circulars/` come back on start-up. The whole app uses about 270 MB of the free tier's 512 MB.
+5. Open the `onrender.com` link. The free tier sleeps after 15 minutes idle, so the first visit takes about 30 seconds. Demo requests, attachments, circulars added in the app, accounts made on the sign-up page, trial results and a retrained model are cleared when the service restarts; the demo accounts, the circulars in `data/circulars/` and the 300 mock requests come back on start-up. The whole app uses about 270 MB of the free tier's 512 MB.
 
 Locally, put the same three values in `backend/.env` (see `backend/.env.example`), then run `npm --prefix frontend run build` and `uvicorn app:app --port 8000` from `backend/`, and open http://localhost:8000.

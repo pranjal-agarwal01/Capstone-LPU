@@ -148,6 +148,8 @@ export default function Evaluation() {
         </>
       )}
 
+      {state.mock ? <MockSection mock={state.mock} /> : null}
+
       <h3>Old form vs new form trial</h3>
       {trial.participants === 0 ? (
         <p className="muted">
@@ -191,5 +193,89 @@ export default function Evaluation() {
         </>
       )}
     </div>
+  );
+}
+
+// The 2,000-request MOCK dataset (analysis/mock_dataset.py), scored offline by analysis/evaluate_mock.py.
+function MockSection({ mock }) {
+  const { dataset: d, eval: ev } = mock;
+  const models = [
+    ["cards_only", "ML on route cards"],
+    ["cards_plus_mock", `ML on route cards + ${d.split.train} mock requests`],
+  ];
+  const sets = [
+    ["mock_test", `Mock test split (${ev.mock_test.cards_only.n})`],
+    ["synthetic_test", `Separate test set (${ev.synthetic_test.cards_only.n})`],
+    ["real", `Real requests (${ev.real.cards_only.n})`],
+  ];
+  const days = ev.days_saved[ev.deployed || "cards_only"];
+  return (
+    <section className="mock-section" aria-labelledby="mock-heading">
+      <h3 id="mock-heading">Mock dataset: a year of RMS at full volume</h3>
+      <p className="notice mock-notice">
+        <strong>Mock data.</strong> These {d.requests.toLocaleString()} requests were generated to stand in for real
+        registers. The router accuracies below are real measurements of this code on mock text. The old form's misroute
+        rate ({pc(d.misroute_rate.academic_and_admin)} of academic and admin requests) and the days a misroute costs are
+        the generator's assumptions, so the days-saved figure shows the method, not a result.
+      </p>
+      <dl className="tiles">
+        <div>
+          <dt>Old form: at the wrong desk (all requests, test split)</dt>
+          <dd>{pc(days.old_form_misroute_rate)}</dd>
+        </div>
+        <div>
+          <dt>New form: at the wrong desk (same requests)</dt>
+          <dd>
+            {pc(days.new_form_misroute_rate.picks_from_top3_when_unsure)}–{pc(days.new_form_misroute_rate.accepts_first_choice)}
+          </dd>
+        </div>
+        <div>
+          <dt>Days saved per 100 requests</dt>
+          <dd>
+            {days.days_saved_per_100_requests.accepts_first_choice}–{days.days_saved_per_100_requests.picks_from_top3_when_unsure}
+          </dd>
+        </div>
+        <div>
+          <dt>Extra days a misroute costs (mock)</dt>
+          <dd>{days.extra_days_per_misroute}</dd>
+        </div>
+      </dl>
+      <div className="table-wrap">
+        <table>
+          <caption>Router's first choice right (blend, what the form uses)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Model</th>
+              {sets.map(([k, label]) => (
+                <th key={k} scope="col" className="num">
+                  {label}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {models.map(([m, label]) => (
+              <tr key={m}>
+                <th scope="row">
+                  {label}
+                  {ev.deployed === m ? " (running now)" : ""}
+                </th>
+                {sets.map(([k]) => (
+                  <td key={k} className="num">
+                    {pc(ev[k][m].blend.top1)}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="muted">
+        The mock test split uses wordings never seen in training (each topic's 8 phrasings were dealt 5 train, 1 tuning,
+        2 test), but the same writers wrote both, so it flatters a model trained on mock requests. The separate test set
+        and the real requests are the fairer check. New-form range: the student always keeps the router's first choice,
+        or, when it is under 75% sure, picks the right topic from its top 3.
+      </p>
+    </section>
   );
 }
